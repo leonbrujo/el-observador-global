@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>El Observador Global — Edición Diaria Internacional</title>
+  <link rel="stylesheet" href="assets/css/estilos.css" />
+</head>
+<body>
+  <div class="top-bar sans">
+    <div>EDICIÓN DIGITAL PERSONALIZADA · ACTUALIZACIÓN AUTOMÁTICA 08:00 AM (AMERICA/NEW_YORK)</div>
+    <div class="top-bar-controls">
+      <span id="meta-publicacion"></span>
+      <button id="btn-tema" class="btn-ui" type="button">Modo oscuro / claro</button>
+    </div>
+  </div>
+
+  <header class="masthead">
+    <div class="masthead-inner">
+      <div class="brand-box">
+        <div class="economist-badge sans">El<br>Observador<br>Global</div>
+        <div>
+          <h1 class="brand-title">El Observador Global</h1>
+          <p class="brand-subtitle">Análisis internacional, economía política, Washington D.C. y actualidad deportiva</p>
+        </div>
+      </div>
+      <div class="edition-meta sans">
+        <div id="meta-fecha" style="font-weight:700; color:var(--texto-principal);"></div>
+        <div id="meta-edicion"></div>
+      </div>
+    </div>
+  </header>
+
+  <nav class="section-nav sans" aria-label="Secciones del periódico">
+    <a href="#sec-mundo-hoy">El mundo hoy</a>
+    <a href="#sec-grandes">Las tres grandes noticias</a>
+    <a href="#sec-otras">Otras noticias</a>
+    <a href="#sec-conectado">El mundo conectado</a>
+    <a href="#sec-seguir">Qué hay que seguir</a>
+    <a href="#sec-dmv">Washington y alrededores</a>
+    <a href="#sec-river">Rincón Millonario</a>
+  </nav>
+
+  <section class="archive-bar sans" aria-label="Archivo histórico y búsqueda">
+    <div class="archive-group">
+      <label for="selector-ediciones"><strong>Archivo histórico:</strong></label>
+      <select id="selector-ediciones"></select>
+    </div>
+    <div class="archive-group">
+      <label for="buscador-input"><strong>Buscar en la edición:</strong></label>
+      <input id="buscador-input" type="search" placeholder="Filtrar noticias, países o temas..." />
+    </div>
+  </section>
+
+  <main class="container">
+    <!-- A. El mundo hoy -->
+    <section id="sec-mundo-hoy">
+      <div class="section-header">
+        <h2 class="sans">A. El mundo hoy</h2>
+        <span class="sans" style="font-size:0.8rem; color:var(--texto-secundario);">Toca los términos subrayados para abrir contexto</span>
+      </div>
+      <div class="world-today-box">
+        <p id="mundo-hoy-resumen">Cargando edición...</p>
+        <ul id="mundo-hoy-puntos" class="key-points"></ul>
+      </div>
+    </section>
+
+    <!-- B. Las tres grandes noticias -->
+    <section id="sec-grandes">
+      <div class="section-header">
+        <h2 class="sans">B. Las tres grandes noticias</h2>
+      </div>
+      <div id="tres-grandes-container" class="lead-grid"></div>
+    </section>
+
+    <!-- C. Otras noticias importantes -->
+    <section id="sec-otras">
+      <div class="section-header">
+        <h2 class="sans">C. Otras noticias importantes</h2>
+      </div>
+      <div id="otras-noticias-container" class="other-news-grid"></div>
+    </section>
+
+    <!-- D. El mundo conectado -->
+    <section id="sec-conectado">
+      <div class="section-header">
+        <h2 class="sans">D. El mundo conectado</h2>
+      </div>
+      <div class="connected-box">
+        <h3 id="mundo-conectado-titulo"></h3>
+        <p id="mundo-conectado-texto"></p>
+      </div>
+    </section>
+
+    <!-- E. Qué hay que seguir -->
+    <section id="sec-seguir">
+      <div class="section-header">
+        <h2 class="sans">E. Qué hay que seguir</h2>
+      </div>
+      <div id="seguir-container" class="other-news-grid"></div>
+    </section>
+
+    <!-- F y G. Washington DMV y Rincón Millonario -->
+    <section class="two-col">
+      <div id="sec-dmv">
+        <div class="section-header">
+          <h2 class="sans">F. Washington y alrededores</h2>
+        </div>
+        <div id="dmv-container" class="panel-box"></div>
+      </div>
+
+      <div id="sec-river">
+        <div class="section-header">
+          <h2 class="sans">G. Rincón Millonario</h2>
+        </div>
+        <div class="panel-box">
+          <p id="river-resumen" style="margin-bottom:0.9rem; font-style:italic;"></p>
+          <div id="river-container"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Tarjeta flotante del Diccionario Contextual -->
+  <aside id="ctx-popover" class="ctx-popover" role="dialog" aria-live="polite">
+    <div class="ctx-popover-header sans">
+      <span id="ctx-category" class="kicker" style="margin:0;"></span>
+      <button id="ctx-close" class="ctx-close" type="button" aria-label="Cerrar">&times;</button>
+    </div>
+    <h4 id="ctx-title" style="margin-bottom:0.35rem;"></h4>
+    <p id="ctx-body" style="font-size:0.9rem;"></p>
+  </aside>
+
+  <footer class="sans">
+    <div><strong>El Observador Global</strong> · Archivo permanente y diccionario contextual interactivo.</div>
+    <div id="estado-sistema"></div>
+  </footer>
+
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
