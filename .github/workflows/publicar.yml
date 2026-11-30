@@ -3,6 +3,13 @@ on:
   schedule:
     - cron: '0 12,13,15,18 * * *'
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'assets/js/app.js'
+      - 'assets/css/estilos.css'
+      - 'generar_glosarios.py'
+      - '.github/workflows/publicar.yml'
 permissions:
   contents: write
   pages: write
@@ -23,6 +30,7 @@ jobs:
           python-version: '3.11'
       - run: pip install -r requirements.txt
       - name: Generar edición
+        if: github.event_name != 'push'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODELS: ${{ vars.GEMINI_MODELS }}
@@ -31,6 +39,7 @@ jobs:
           if [ "$GITHUB_EVENT_NAME" = schedule ] && [ "$hour" -lt 8 ]; then exit 0; fi
           python generar_edicion.py
       - name: Archivar
+        if: github.event_name != 'push'
         run: |
           git config user.name 'El Observador Global Bot'
           git config user.email 'actions@users.noreply.github.com'
@@ -40,6 +49,7 @@ jobs:
       - run: |
           mkdir -p _site
           cp -r index.html assets data _site/
+          python generar_glosarios.py _site
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
