@@ -39,6 +39,10 @@
 
   function renderizarEdicion(data, filtroTexto = '') {
     edicionActual = data;
+    const lectura = $('lectura-completa');
+    if (lectura && /^\d{4}-\d{2}-\d{2}$/.test(data.fecha)) {
+      lectura.href = new URL(`data/lectura/${data.fecha}.html`, document.baseURI).href;
+    }
     const dicc = data.diccionario_contextual || {};
     const q = filtroTexto.trim().toLowerCase();
 
