@@ -44,8 +44,8 @@ EDICIONES_DIR = BASE_DIR / "data" / "ediciones"
 TZ_NY = pytz.timezone("America/New_York")
 
 MODELOS_POR_DEFECTO = [
-    "gemini-2.5-flash",
-    "gemini-2.5-flash-lite",
+    "gemini-3.8-flash",
+    "gemini-3.5-flash-lite",
 
 ]
 
