@@ -1,1 +1,13 @@
-{"ultima_edicion":"","total_ediciones":0,"ediciones":[]}
+{
+  "ultima_edicion": "2026-11-30",
+  "total_ediciones": 1,
+  "ediciones": [
+    {
+      "fecha": "2026-11-30",
+      "fecha_legible": "Lunes, 30 de noviembre de 2026",
+      "numero_edicion": 1,
+      "titular_principal": "La derecha alcanza la mayoría absoluta y provoca la dimisión de Pedro Sánchez",
+      "archivo": "data/ediciones/2026-11-30.json"
+    }
+  ]
+}

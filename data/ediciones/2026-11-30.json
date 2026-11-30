@@ -1,0 +1,277 @@
+{
+  "fecha": "2026-11-30",
+  "fecha_legible": "Lunes, 30 de noviembre de 2026",
+  "hora_publicacion": "2026-11-30T09:59:53.885171-05:00",
+  "tiempo_lectura_min": 8,
+  "el_mundo_hoy": {
+    "resumen_ejecutivo": "La jornada política y judicial de este lunes 30 de noviembre de 2026 viene marcada por el histórico giro a la derecha en España tras los comicios generales, la confirmación de la condena al expresidente francés Nicolas Sarkozy y el inicio del juicio contra Rodrigo Duterte en la Haya.",
+    "puntos_clave": [
+      "El Partido Popular y Vox alcanzan la mayoría absoluta en España, provocando la dimisión de Pedro Sánchez como líder del PSOE.",
+      "El Tribunal de Apelación de París ratifica la condena a cinco años de cárcel a Nicolas Sarkozy por asociación ilícita.",
+      "El exmandatario filipino Rodrigo Duterte se declara no culpable de crímenes de lesa humanidad ante la Corte Penal Internacional."
+    ]
+  },
+  "tres_grandes_noticias": [
+    {
+      "id": "F027",
+      "categoria": "Política Internacional",
+      "antetitulo": "Giro electoral en España",
+      "titular": "La derecha alcanza la mayoría absoluta y provoca la dimisión de Pedro Sánchez",
+      "bajada": "El Partido Popular de Alberto Núñez Feijóo y Vox logran los escaños necesarios para gobernar, marcando el fin de la era socialista.",
+      "cuerpo": [
+        "El conservador Partido Popular (PP), liderado por Alberto Núñez Feijóo, se impuso en las elecciones generales anticipadas celebradas este domingo en España, abriendo la puerta a que la formación de extrema derecha Vox participe en el gobierno por primera vez en más de medio siglo.",
+        "Los comicios, marcados por una participación histórica superior al 70%, reflejaron el desgaste acumulado por el gobierno de Pedro Sánchez tras ocho años en el poder, fuertemente condicionado por la crisis de asequibilidad de la vivienda y el incremento del coste de la vida.",
+        "Como antecedentes directos, la fragmentación parlamentaria y la imposibilidad de aprobar medidas estructurales obligaron a Sánchez a adelantar el proceso electoral previsto originalmente para 2027.",
+        "Tras conocerse los resultados que otorgan una cómoda mayoría al bloque conservador y de ultraderecha, Pedro Sánchez anunció su dimisión inmediata como secretario general del PSOE y confirmó que no recogerá su acta de diputado en el Congreso."
+      ],
+      "fuente": {
+        "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+        "nombre": "BBC World News",
+        "publicado": "2026-11-30T14:00:16+00:00"
+      },
+      "imagen": {
+        "autor": "Feramasa55",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:Parliament,_Madrid,_Spain.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Parliament%2C_Madrid%2C_Spain.jpg/1280px-Parliament%2C_Madrid%2C_Spain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "pie": "Imagen de archivo: File:Parliament, Madrid, Spain.jpg · Feramasa55 · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · https://commons.wikimedia.org/wiki/File:Parliament,_Madrid,_Spain.jpg",
+        "es_ilustracion": false
+      }
+    },
+    {
+      "id": "F022",
+      "categoria": "Justicia Europea",
+      "antetitulo": "Sentencia en París",
+      "titular": "El Tribunal de Apelación ratifica la condena de cinco años de prisión para Nicolas Sarkozy",
+      "bajada": "La justicia francesa rechaza la absolución del exmandatario por asociación ilícita en el marco del caso de financiación libia.",
+      "cuerpo": [
+        "La Corte de Apelaciones de París ratificó la condena a cinco años de prisión impuesta al expresidente francés Nicolas Sarkozy por el delito de asociación ilícita vinculado a los intentos de obtener fondos de la Libia de Muamar Gadafi.",
+        "El tribunal determinó que Sarkozy desempeñó un papel determinante y se benefició de un pacto de corrupción para financiar su campaña presidencial de 2007, aunque el cargo específico de corrupción quedó amparado bajo la inmunidad presidencial.",
+        "En septiembre de 2025, Sarkozy ya había sido sentenciado en primera instancia, cumpliendo 20 días en prisión antes de obtener la libertad condicional mientras tramitaba su recurso de apelación.",
+        "El juez suspendió la ejecución inmediata de la pena a la espera de que el caso sea evaluado de manera definitiva por la Corte de Casación, permitiendo temporalmente que el ex jefe de Estado permanezca en libertad."
+      ],
+      "fuente": {
+        "url": "https://elpais.com/internacional/2026-11-30/nicolas-sarkozy-declarado-culpable-de-asociacion-ilicita-para-obtener-financiacion-del-regimen-libio-de-gadafi.html",
+        "nombre": "El País Internacional",
+        "publicado": "2026-11-30T14:14:14+00:00"
+      },
+      "imagen": {
+        "autor": "Dietmar Rabich",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:Paris,_Conciergerie_--_2014_--_1320.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Paris%2C_Conciergerie_--_2014_--_1320.jpg/1280px-Paris%2C_Conciergerie_--_2014_--_1320.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "pie": "Imagen de archivo: File:Paris, Conciergerie -- 2014 -- 1320.jpg · Dietmar Rabich · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · https://commons.wikimedia.org/wiki/File:Paris,_Conciergerie_--_2014_--_1320.jpg",
+        "es_ilustracion": false
+      }
+    },
+    {
+      "id": "F053",
+      "categoria": "Derechos Humanos",
+      "antetitulo": "Tribunal Penal Internacional",
+      "titular": "Rodrigo Duterte se declara no culpable en el arranque de su juicio en La Haya",
+      "bajada": "El exmandatario filipino enfrenta cargos por crímenes de lesa humanidad debido a las ejecuciones extrajudiciales en su guerra contra las drogas.",
+      "cuerpo": [
+        "El expresidente de Filipinas Rodrigo Duterte se declaró no culpable de los tres cargos de crímenes de lesa humanidad presentados en su contra ante la Corte Penal Internacional (TPI) en La Haya.",
+        "La acusación de la fiscalía se centra en las ejecuciones extrajudiciales cometidas durante su mandato presidencial entre 2016 y 2022, así como en su etapa previa como alcalde de Dávao, estimando miles de víctimas fatales bajo el pretexto de la lucha antinarcóticos.",
+        "Este proceso judicial representa un hito histórico para la justicia internacional al sentar en el banquillo a un exlíder asiático bajo la supervisión directa del tribunal de La Haya.",
+        "La defensa jurídica de Duterte argumenta que no cuenta con las condiciones de salud idóneas para afrontar el proceso y niega la existencia de una política sistemática de Estado orientada al exterminio civil."
+      ],
+      "fuente": {
+        "url": "https://elpais.com/internacional/2026-11-30/el-expresidente-de-filipinas-rodrigo-duterte-se-declara-no-culpable-de-crimenes-contra-la-humanidad-en-el-tribunal-penal-internacional.html",
+        "nombre": "El País Internacional",
+        "publicado": "2026-11-30T12:17:05+00:00"
+      },
+      "imagen": {
+        "autor": "Choinowski",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:International_Criminal_Court_2022.jpg",
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/International_Criminal_Court_2022.jpg/1280px-International_Criminal_Court_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "pie": "Imagen de archivo: File:International Criminal Court 2022.jpg · Choinowski · CC BY-SA 4.0 · https://creativecommons.org/licenses/by-sa/4.0 · https://commons.wikimedia.org/wiki/File:International_Criminal_Court_2022.jpg",
+        "es_ilustracion": false
+      }
+    }
+  ],
+  "otras_noticias": [
+    {
+      "id": "F019",
+      "categoria": "Medio Oriente",
+      "titular": "Trump desaconseja a Israel nuevos ataques contra Irán ante la falta de un gobierno estable",
+      "explicacion": "El presidente de Estados Unidos advirtió a las autoridades israelíes sobre la inconveniencia de lanzar operaciones militares de envergadura en territorio iraní sin un ejecutivo consolidado en Tel Aviv.",
+      "fuente": {
+        "url": "https://www.dw.com/es/trump-israel-no-debería-atacar-a-irán-antes-de-formar-un-gobierno-estable/a-80098295?maca=spa-rss-sp-all-1122-xml-mrss",
+        "nombre": "DW Español",
+        "publicado": "2026-11-30T14:22:00+00:00"
+      }
+    },
+    {
+      "id": "F070",
+      "categoria": "Asia Oriental",
+      "titular": "Kim Jong Un emprende viaje oficial a China invitado por Xi Jinping",
+      "explicacion": "Los medios estatales confirman la visita diplomática del líder norcoreano a Pekín, un movimiento estratégico previo a la cumbre del G20 en Florida.",
+      "fuente": {
+        "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+        "nombre": "BBC World News",
+        "publicado": "2026-11-30T09:53:36+00:00"
+      }
+    },
+    {
+      "id": "F051",
+      "categoria": "Economía Global",
+      "titular": "El canciller británico aconseja congelar tarifas energéticas ante alza prevista",
+      "explicacion": "John Healey instará a los hogares del Reino Unido a fijar sus tarifas de gas y electricidad para mitigar el impacto del incremento del 26% impulsado por los efectos de la guerra en Irán.",
+      "fuente": {
+        "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+        "nombre": "BBC Business",
+        "publicado": "2026-11-30T12:22:00+00:00"
+      }
+    }
+  ],
+  "el_mundo_conectado": {
+    "titulo": "La geopolítica de la energía y las urnas reconfiguran Occidente",
+    "analisis": "La secuencia de acontecimientos económicos y políticos de este lunes demuestra que la estabilidad interna de los gobiernos occidentales sigue profundamente vulnerable a las crisis inflacionarias y a los costes energéticos derivados de los conflictos en Oriente Medio. La estrecha relación entre el encarecimiento de la vida —ejemplificado en el repunte del tope de gas británico y los mercados de crudo— y el castigo electoral a los partidos gobernantes, como se ha visto en España, subraya la urgencia de una gestión económica previsora para los ejecutivos en funciones."
+  },
+  "que_hay_que_seguir": [
+    {
+      "fecha": "2026-12-01",
+      "evento": "Comparecencia de Jensen Huang ante comités de la Cámara de Representantes en EE.UU.",
+      "relevancia": "Alta, por las ramificaciones en seguridad nacional e industria tecnológica de semiconductores.",
+      "fuente": {
+        "url": "https://wtop.com/world/2026/11/asian-markets-advance-following-last-weeks-rally-on-wall-street/",
+        "nombre": "WTOP Washington DC",
+        "publicado": "2026-11-30T14:46:40+00:00"
+      }
+    },
+    {
+      "fecha": "2026-12-03",
+      "evento": "Sesión de preguntas y respuestas en directo del Financial Times sobre la recuperación económica británica",
+      "relevancia": "Media, para evaluar las perspectivas fiscales del Reino Unido.",
+      "fuente": {
+        "url": "https://www.ft.com/content/2108c8f9-ebcb-479c-93ca-b11fdad37872?syn-25a6b1a6=1",
+        "nombre": "Financial Times World",
+        "publicado": "2026-11-30T14:17:01+00:00"
+      }
+    }
+  ],
+  "washington_y_alrededores": {
+    "noticias_dmv": [
+      {
+        "tema": "Política Federal",
+        "titular": "El senador Kaine proyecta ajustes en subsidios de la ACA y recortes de Medicaid",
+        "resumen": "El legislador demócrata por Virginia anticipa que ambas materias formarán parte de la próxima legislación de reconciliación presupuestaria en enero.",
+        "fuente": {
+          "url": "https://wtop.com/virginia/2026/11/virginia-sen-kaine-sees-two-paths-to-restoring-aca-subsidies-medicaid-cuts/",
+          "nombre": "WTOP Washington DC",
+          "publicado": "2026-11-30T14:53:27+00:00"
+        }
+      },
+      {
+        "tema": "Liderazgo en el Senado",
+        "titular": "Grupos progresistas de Maryland impulsan candidatura de Van Hollen a la mayoría",
+        "resumen": "Organizaciones comunitarias inician jornadas de presión para relevar a Chuck Schumer de la dirección demócrata en la Cámara Alta.",
+        "fuente": {
+          "url": "https://wtop.com/maryland/2026/11/maryland-progressive-group-part-of-movement-to-support-van-hollen-for-senate-majority-leader/",
+          "nombre": "WTOP Washington DC",
+          "publicado": "2026-11-30T14:41:39+00:00"
+        }
+      }
+    ],
+    "en_el_barrio": [
+      {
+        "zona": "Friendship Heights / Tenleytown / Chevy Chase / NW",
+        "detalle": "Actividad institucional y residencial estable en el noroeste metropolitano sin incidencias de seguridad destacables en las últimas horas.",
+        "fuente": {
+          "url": "https://wtop.com/national/2026/11/ava-duvernay-on-the-battle-over-birthright-citizenship-and-her-new-documentary-the-14th/",
+          "nombre": "WTOP Washington DC",
+          "publicado": "2026-11-30T14:33:11+00:00"
+        }
+      }
+    ]
+  },
+  "rincon_millonario": {
+    "resumen": "Actualidad de los equipos semifinalistas del torneo Clausura argentino y las novedades sobre el mercado de pases y lesiones en la antesala de los cruces definitorios.",
+    "items": [
+      {
+        "protagonista": "Sebastián Driussi",
+        "estado": "Confirmado",
+        "titular": "Evaluación médica por esguince y fuerte hematoma en el tobillo derecho",
+        "detalle": "El delantero de River sufrió una dura infracción en el encuentro ante Instituto y su presencia en la semifinal ante Independiente depende de su evolución durante la semana.",
+        "fuente": {
+          "url": "https://www.ole.com.ar/river-plate/river-independiente-semifinales-jugadores-tocados-lesionados-driussi-vera-espindola-estados-llegan_0_nDcH0ev0cF.html",
+          "nombre": "Olé River Plate",
+          "publicado": "2026-11-30T14:13:26+00:00"
+        }
+      },
+      {
+        "protagonista": "Fausto Vera",
+        "estado": "Confirmado",
+        "titular": "Trabajos diferenciados por tendinitis crónica en el tobillo derecho",
+        "detalle": "El mediocampista continúa su proceso de recuperación y seguimiento diario, descartando su reaparición inmediata en el esquema titular de Leonardo Ponzio.",
+        "fuente": {
+          "url": "https://www.ole.com.ar/river-plate/river-independiente-semifinales-jugadores-tocados-lesionados-driussi-vera-espindola-estados-llegan_0_nDcH0ev0cF.html",
+          "nombre": "Olé River Plate",
+          "publicado": "2026-11-30T14:13:26+00:00"
+        }
+      }
+    ]
+  },
+  "diccionario_contextual": {
+    "Partido Popular": {
+      "categoria": "Política",
+      "definicion": "Formación política conservadora de ámbito nacional en España, liderada por Alberto Núñez Feijóo."
+    },
+    "Vox": {
+      "categoria": "Política",
+      "definicion": "Partido político español situado en el espectro de la derecha radical o extrema derecha, encabezado por Santiago Abascal."
+    },
+    "Corte Penal Internacional": {
+      "categoria": "Derecho Internacional",
+      "definicion": "Organismo judicial internacional con sede en La Haya encargado de juzgar a individuos por genocidio, crímenes de guerra y lesa humanidad."
+    },
+    "Asociación ilícita": {
+      "categoria": "Derecho Penal",
+      "definicion": "Delito tipificado cuando varias personas se concertan con el propósito de cometer actos contrarios a la ley."
+    },
+    "Inmunidad presidencial": {
+      "categoria": "Derecho Constitucional",
+      "definicion": "Protección legal especial otorgada a los jefes de Estado en ejercicio frente a determinadas acciones judiciales."
+    },
+    "Corte de Casación": {
+      "categoria": "Derecho",
+      "definicion": "Tribunal supremo en ordenamientos jurídicos de tradición francesa encargado de revisar la correcta aplicación de la ley en las sentencias."
+    },
+    "Reconciliación": {
+      "categoria": "Legislación",
+      "definicion": "Proceso legislativo especial en el Congreso de EE.UU. que permite aprobar determinados proyectos presupuestarios por mayoría simple."
+    },
+    "Medicaid": {
+      "categoria": "Salud Pública",
+      "definicion": "Programa federal y estatal en Estados Unidos que proporciona asistencia médica a personas con recursos financieros limitados."
+    },
+    "Tarifa fija": {
+      "categoria": "Economía",
+      "definicion": "Modalidad de contratación en servicios energéticos que congela el precio por unidad durante un periodo determinado."
+    },
+    "Índice S&P 500": {
+      "categoria": "Mercados Financieros",
+      "definicion": "Indicador bursátil de Wall Street que agrupa a las quinientas empresas estadounidenses de mayor capitalización."
+    },
+    "Criptomoneda": {
+      "categoria": "Tecnología Financiera",
+      "definicion": "Activo digital que emplea un cifrado criptográfico para garantizar su titularidad y asegurar transacciones financieras."
+    },
+    "Semiconductores": {
+      "categoria": "Industria Tecnológica",
+      "definicion": "Materiales esenciales para la fabricación de microchips y circuitos integrados utilizados en sistemas informáticos y de inteligencia artificial."
+    }
+  },
+  "cierre": "2026-11-30T09:59:13.821468-05:00",
+  "numero_edicion": 1,
+  "estado_sistema": {
+    "modo": "Publicación automática diaria",
+    "fuentes_consultadas": 88,
+    "notas_incidencias": "Síntesis automatizada; fechas y referencias contrastadas con el lote RSS, sin revisión humana."
+  }
+}

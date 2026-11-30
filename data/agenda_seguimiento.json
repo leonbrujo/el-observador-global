@@ -1,1 +1,66 @@
-{"procesos":[]}
+{
+  "procesos": [
+    {
+      "titular": "La derecha alcanza la mayoría absoluta y provoca la dimisión de Pedro Sánchez",
+      "fuente": {
+        "url": "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss",
+        "nombre": "BBC World News",
+        "publicado": "2026-11-30T14:00:16+00:00"
+      },
+      "last_covered": "2026-11-30",
+      "last_verifiable_development_date": null
+    },
+    {
+      "titular": "El Tribunal de Apelación ratifica la condena de cinco años de prisión para Nicolas Sarkozy",
+      "fuente": {
+        "url": "https://elpais.com/internacional/2026-11-30/nicolas-sarkozy-declarado-culpable-de-asociacion-ilicita-para-obtener-financiacion-del-regimen-libio-de-gadafi.html",
+        "nombre": "El País Internacional",
+        "publicado": "2026-11-30T14:14:14+00:00"
+      },
+      "last_covered": "2026-11-30",
+      "last_verifiable_development_date": null
+    },
+    {
+      "titular": "Rodrigo Duterte se declara no culpable en el arranque de su juicio en La Haya",
+      "fuente": {
+        "url": "https://elpais.com/internacional/2026-11-30/el-expresidente-de-filipinas-rodrigo-duterte-se-declara-no-culpable-de-crimenes-contra-la-humanidad-en-el-tribunal-penal-internacional.html",
+        "nombre": "El País Internacional",
+        "publicado": "2026-11-30T12:17:05+00:00"
+      },
+      "last_covered": "2026-11-30",
+      "last_verifiable_development_date": null
+    },
+    {
+      "titular": "Trump desaconseja a Israel nuevos ataques contra Irán ante la falta de un gobierno estable",
+      "fuente": {
+        "url": "https://www.dw.com/es/trump-israel-no-debería-atacar-a-irán-antes-de-formar-un-gobierno-estable/a-80098295?maca=spa-rss-sp-all-1122-xml-mrss",
+        "nombre": "DW Español",
+        "publicado": "2026-11-30T14:22:00+00:00"
+      },
+      "last_covered": "2026-11-30",
+      "last_verifiable_development_date": null
+    },
+    {
+      "titular": "Kim Jong Un emprende viaje oficial a China invitado por Xi Jinping",
+      "fuente": {
+        "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
+        "nombre": "BBC World News",
+        "publicado": "2026-11-30T09:53:36+00:00"
+      },
+      "last_covered": "2026-11-30",
+      "last_verifiable_development_date": null
+    },
+    {
+      "titular": "El canciller británico aconseja congelar tarifas energéticas ante alza prevista",
+      "fuente": {
+        "url": "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss",
+        "nombre": "BBC Business",
+        "publicado": "2026-11-30T12:22:00+00:00"
+      },
+      "last_covered": "2026-11-30",
+      "last_verifiable_development_date": null
+    }
+  ],
+  "anterior": [],
+  "ultima_actualizacion": "2026-11-30T09:59:13.821468-05:00"
+}
