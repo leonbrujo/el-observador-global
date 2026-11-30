@@ -17,7 +17,10 @@
     let out = '', last = 0; const str = String(texto || '');
     for (const m of str.matchAll(re)) {
       const term = terms.find(t=>t.toLowerCase()===m[0].toLowerCase());
-      out += esc(str.slice(last,m.index)) + `<button type="button" class="ctx-term" data-term="${esc(term)}">${esc(m[0])}</button>`;
+      const fecha = edicionActual?.fecha || "";
+      const anchor = "t-" + Array.from(term, ch => ch.codePointAt(0).toString(16)).join("-");
+      const href = new URL(`data/glosarios/${encodeURIComponent(fecha)}.html#${anchor}`, document.baseURI).href;
+      out += esc(str.slice(last,m.index)) + `<a class="ctx-term" href="${esc(href)}" data-term="${esc(term)}">${esc(m[0])}</a>`;
       last = m.index + m[0].length;
     }
     return out + esc(str.slice(last));
@@ -161,6 +164,10 @@
     // Estado del sistema
     const est = data.estado_sistema || {};
     $('estado-sistema').textContent = `Estado editorial: ${est.modo || 'Operativo'} · ${est.notas_incidencias || ''}`;
+    const glossaryLink = document.createElement('a');
+    glossaryLink.href = new URL(`data/glosarios/${encodeURIComponent(data.fecha)}.html`, document.baseURI).href;
+    glossaryLink.textContent = 'Consultar diccionario completo';
+    $('estado-sistema').append(' · ', glossaryLink);
   }
 
   async function cargarEdicionPorArchivo(rutaArchivo) {
@@ -190,8 +197,12 @@
 
     document.addEventListener('click', (e) => {
       const termEl = e.target.closest('.ctx-term');
-      if (termEl) {
-        mostrarTarjetaContextual(termEl.getAttribute('data-term'));
+      if (termEl && !e.defaultPrevented && e.button === 0 && !e.ctrlKey && !e.metaKey && !e.shiftKey && !e.altKey) {
+        const term = termEl.getAttribute('data-term');
+        if (edicionActual?.diccionario_contextual?.[term]) {
+          e.preventDefault();
+          mostrarTarjetaContextual(term);
+        }
       }
     });
 
