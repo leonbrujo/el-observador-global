@@ -6,48 +6,253 @@
   "ventana_horas": 30,
   "timeout_segundos": 15,
   "fuentes": [
-    {"nombre": "BBC Mundo", "categoria": "internacional", "url": "https://feeds.bbci.co.uk/mundo/rss.xml", "idioma": "es"},
-    {"nombre": "BBC News (World)", "categoria": "internacional", "url": "https://feeds.bbci.co.uk/news/world/rss.xml", "idioma": "en"},
-    {"nombre": "BBC News (Business)", "categoria": "economia", "url": "https://feeds.bbci.co.uk/news/business/rss.xml", "idioma": "en"},
-    {"nombre": "BBC News (Latin America)", "categoria": "america_latina", "url": "https://feeds.bbci.co.uk/news/world/latin_america/rss.xml", "idioma": "en"},
-    {"nombre": "The Guardian (World)", "categoria": "internacional", "url": "https://www.theguardian.com/world/rss", "idioma": "en"},
-    {"nombre": "The Guardian (Business)", "categoria": "economia", "url": "https://www.theguardian.com/business/rss", "idioma": "en"},
-    {"nombre": "The Guardian (US)", "categoria": "estados_unidos", "url": "https://www.theguardian.com/us-news/rss", "idioma": "en"},
-    {"nombre": "El País (Internacional)", "categoria": "internacional", "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada", "idioma": "es"},
-    {"nombre": "El País (Economía)", "categoria": "economia", "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/economia/portada", "idioma": "es"},
-    {"nombre": "El País (América)", "categoria": "america_latina", "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada", "idioma": "es"},
-    {"nombre": "France 24 (Español)", "categoria": "internacional", "url": "https://www.france24.com/es/rss", "idioma": "es"},
-    {"nombre": "DW (Español)", "categoria": "internacional", "url": "https://rss.dw.com/xml/rss-sp-all", "idioma": "es"},
-    {"nombre": "DW (English)", "categoria": "internacional", "url": "https://rss.dw.com/rdf/rss-en-all", "idioma": "en"},
-    {"nombre": "Al Jazeera English", "categoria": "internacional", "url": "https://www.aljazeera.com/xml/rss/all.xml", "idioma": "en"},
-    {"nombre": "NPR (World)", "categoria": "internacional", "url": "https://feeds.npr.org/1004/rss.xml", "idioma": "en"},
-    {"nombre": "NPR (Economy)", "categoria": "economia", "url": "https://feeds.npr.org/1017/rss.xml", "idioma": "en"},
-    {"nombre": "NPR (Politics)", "categoria": "estados_unidos", "url": "https://feeds.npr.org/1014/rss.xml", "idioma": "en"},
-    {"nombre": "Financial Times (World)", "categoria": "economia", "url": "https://www.ft.com/world?format=rss", "idioma": "en"},
-    {"nombre": "CNBC (World)", "categoria": "economia", "url": "https://www.cnbc.com/id/100727362/device/rss/rss.html", "idioma": "en"},
-    {"nombre": "IMF (News)", "categoria": "organismos", "url": "https://www.imf.org/en/News/rss", "idioma": "en"},
-    {"nombre": "UN News", "categoria": "organismos", "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml", "idioma": "en"},
-    {"nombre": "Federal Reserve (Press)", "categoria": "organismos", "url": "https://www.federalreserve.gov/feeds/press_all.xml", "idioma": "en"},
-    {"nombre": "European Central Bank (Press)", "categoria": "organismos", "url": "https://www.ecb.europa.eu/rss/press.html", "idioma": "en"},
-    {"nombre": "La Nación (Argentina)", "categoria": "argentina", "url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/?outputType=xml", "idioma": "es"},
-    {"nombre": "Clarín (Lo último)", "categoria": "argentina", "url": "https://www.clarin.com/rss/lo-ultimo/", "idioma": "es"},
-    {"nombre": "Infobae", "categoria": "argentina", "url": "https://www.infobae.com/arc/outboundfeeds/rss/", "idioma": "es"},
-    {"nombre": "WTOP (Local)", "categoria": "dmv", "url": "https://wtop.com/local/feed/", "idioma": "en"},
-    {"nombre": "WTOP", "categoria": "dmv", "url": "https://wtop.com/feed/", "idioma": "en"},
-    {"nombre": "WAMU", "categoria": "dmv", "url": "https://wamu.org/feed/", "idioma": "en"},
-    {"nombre": "The Washington Post (Local)", "categoria": "dmv", "url": "https://feeds.washingtonpost.com/rss/local", "idioma": "en"},
-    {"nombre": "Washington City Paper", "categoria": "dmv", "url": "https://washingtoncitypaper.com/feed/", "idioma": "en"},
-    {"nombre": "Greater Greater Washington", "categoria": "dmv", "url": "https://ggwash.org/feed", "idioma": "en"},
-    {"nombre": "Bethesda Today", "categoria": "dmv", "url": "https://bethesdamagazine.com/feed/", "idioma": "en"},
-    {"nombre": "ARLnow", "categoria": "dmv", "url": "https://www.arlnow.com/feed/", "idioma": "en"},
-    {"nombre": "Forest Hills Connection (Upper NW)", "categoria": "barrio", "url": "https://www.foresthillsconnection.com/feed/", "idioma": "en"},
-    {"nombre": "PoPville", "categoria": "barrio", "url": "https://www.popville.com/feed/", "idioma": "en",
-     "filtro": ["Tenleytown", "Friendship Heights", "Chevy Chase", "Wisconsin Ave", "Upper NW", "AU Park", "Van Ness", "Cleveland Park", "Spring Valley"]},
-    {"nombre": "WMATA (Metro)", "categoria": "dmv", "url": "https://www.wmata.com/about/news/rss.cfm", "idioma": "en"},
-    {"nombre": "Olé (River Plate)", "categoria": "river", "url": "https://www.ole.com.ar/rss/river-plate/", "idioma": "es"},
-    {"nombre": "ESPN (Fútbol Argentina)", "categoria": "river", "url": "https://www.espn.com.ar/espn/rss/futbol/news", "idioma": "es",
-     "filtro": ["River", "Julián Álvarez", "Enzo Fernández", "Mastantuono", "Gallardo", "Monumental", "Millonario"]},
-    {"nombre": "Clarín (Deportes)", "categoria": "river", "url": "https://www.clarin.com/rss/deportes/", "idioma": "es",
-     "filtro": ["River", "Julián Álvarez", "Enzo Fernández", "Mastantuono", "Gallardo", "Monumental", "Millonario"]}
+    {
+      "nombre": "BBC Mundo",
+      "categoria": "internacional",
+      "url": "https://feeds.bbci.co.uk/mundo/rss.xml",
+      "idioma": "es"
+    },
+    {
+      "nombre": "BBC News (World)",
+      "categoria": "internacional",
+      "url": "https://feeds.bbci.co.uk/news/world/rss.xml",
+      "idioma": "en"
+    },
+    {
+      "nombre": "BBC News (Business)",
+      "categoria": "economia",
+      "url": "https://feeds.bbci.co.uk/news/business/rss.xml",
+      "idioma": "en"
+    },
+    {
+      "nombre": "BBC News (Latin America)",
+      "categoria": "america_latina",
+      "url": "https://feeds.bbci.co.uk/news/world/latin_america/rss.xml",
+      "idioma": "en"
+    },
+    {
+      "nombre": "El País (Internacional)",
+      "categoria": "internacional",
+      "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/internacional/portada",
+      "idioma": "es"
+    },
+    {
+      "nombre": "El País (Economía)",
+      "categoria": "economia",
+      "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/economia/portada",
+      "idioma": "es"
+    },
+    {
+      "nombre": "El País (América)",
+      "categoria": "america_latina",
+      "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/america/portada",
+      "idioma": "es"
+    },
+    {
+      "nombre": "France 24 (Español)",
+      "categoria": "internacional",
+      "url": "https://www.france24.com/es/rss",
+      "idioma": "es"
+    },
+    {
+      "nombre": "DW (Español)",
+      "categoria": "internacional",
+      "url": "https://rss.dw.com/xml/rss-sp-all",
+      "idioma": "es"
+    },
+    {
+      "nombre": "DW (English)",
+      "categoria": "internacional",
+      "url": "https://rss.dw.com/rdf/rss-en-all",
+      "idioma": "en"
+    },
+    {
+      "nombre": "Al Jazeera English",
+      "categoria": "internacional",
+      "url": "https://www.aljazeera.com/xml/rss/all.xml",
+      "idioma": "en"
+    },
+    {
+      "nombre": "NPR (World)",
+      "categoria": "internacional",
+      "url": "https://feeds.npr.org/1004/rss.xml",
+      "idioma": "en"
+    },
+    {
+      "nombre": "NPR (Economy)",
+      "categoria": "economia",
+      "url": "https://feeds.npr.org/1017/rss.xml",
+      "idioma": "en"
+    },
+    {
+      "nombre": "NPR (Politics)",
+      "categoria": "estados_unidos",
+      "url": "https://feeds.npr.org/1014/rss.xml",
+      "idioma": "en"
+    },
+    {
+      "nombre": "Financial Times (World)",
+      "categoria": "economia",
+      "url": "https://www.ft.com/world?format=rss",
+      "idioma": "en"
+    },
+    {
+      "nombre": "CNBC (World)",
+      "categoria": "economia",
+      "url": "https://www.cnbc.com/id/100727362/device/rss/rss.html",
+      "idioma": "en"
+    },
+    {
+      "nombre": "UN News",
+      "categoria": "organismos",
+      "url": "https://news.un.org/feed/subscribe/en/news/all/rss.xml",
+      "idioma": "en"
+    },
+    {
+      "nombre": "Federal Reserve (Press)",
+      "categoria": "organismos",
+      "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+      "idioma": "en"
+    },
+    {
+      "nombre": "European Central Bank (Press)",
+      "categoria": "organismos",
+      "url": "https://www.ecb.europa.eu/rss/press.html",
+      "idioma": "en"
+    },
+    {
+      "nombre": "La Nación (Argentina)",
+      "categoria": "argentina",
+      "url": "https://www.lanacion.com.ar/arc/outboundfeeds/rss/?outputType=xml",
+      "idioma": "es"
+    },
+    {
+      "nombre": "Clarín (Lo último)",
+      "categoria": "argentina",
+      "url": "https://www.clarin.com/rss/lo-ultimo/",
+      "idioma": "es"
+    },
+    {
+      "nombre": "Infobae",
+      "categoria": "argentina",
+      "url": "https://www.infobae.com/arc/outboundfeeds/rss/",
+      "idioma": "es"
+    },
+    {
+      "nombre": "WTOP (Local)",
+      "categoria": "dmv",
+      "url": "https://wtop.com/local/feed/",
+      "idioma": "en"
+    },
+    {
+      "nombre": "WTOP",
+      "categoria": "dmv",
+      "url": "https://wtop.com/feed/",
+      "idioma": "en"
+    },
+    {
+      "nombre": "WAMU",
+      "categoria": "dmv",
+      "url": "https://wamu.org/feed/",
+      "idioma": "en"
+    },
+    {
+      "nombre": "The Washington Post (Local)",
+      "categoria": "dmv",
+      "url": "https://feeds.washingtonpost.com/rss/local",
+      "idioma": "en"
+    },
+    {
+      "nombre": "Washington City Paper",
+      "categoria": "dmv",
+      "url": "https://washingtoncitypaper.com/feed/",
+      "idioma": "en"
+    },
+    {
+      "nombre": "Bethesda Today",
+      "categoria": "dmv",
+      "url": "https://bethesdamagazine.com/feed/",
+      "idioma": "en"
+    },
+    {
+      "nombre": "ARLnow",
+      "categoria": "dmv",
+      "url": "https://www.arlnow.com/feed/",
+      "idioma": "en"
+    },
+    {
+      "nombre": "Forest Hills Connection (Upper NW)",
+      "categoria": "barrio",
+      "url": "https://www.foresthillsconnection.com/feed/",
+      "idioma": "en"
+    },
+    {
+      "nombre": "PoPville",
+      "categoria": "barrio",
+      "url": "https://www.popville.com/feed/",
+      "idioma": "en",
+      "filtro": [
+        "Tenleytown",
+        "Friendship Heights",
+        "Chevy Chase",
+        "Wisconsin Ave",
+        "Upper NW",
+        "AU Park",
+        "Van Ness",
+        "Cleveland Park",
+        "Spring Valley"
+      ]
+    },
+    {
+      "nombre": "Olé (River Plate)",
+      "categoria": "river",
+      "url": "https://www.ole.com.ar/rss/river-plate/",
+      "idioma": "es"
+    },
+    {
+      "nombre": "Clarín (Deportes)",
+      "categoria": "river",
+      "url": "https://www.clarin.com/rss/deportes/",
+      "idioma": "es",
+      "filtro": [
+        "River",
+        "Julián Álvarez",
+        "Enzo Fernández",
+        "Mastantuono",
+        "Gallardo",
+        "Monumental",
+        "Millonario"
+      ]
+    },
+    {
+      "nombre": "TyC Sports",
+      "categoria": "river",
+      "url": "https://www.tycsports.com/rss.xml",
+      "idioma": "es",
+      "filtro": [
+        "River",
+        "Julián Álvarez",
+        "Enzo Fernández",
+        "Mastantuono",
+        "Gallardo",
+        "Monumental",
+        "Millonario"
+      ]
+    },
+    {
+      "nombre": "Infobae (Deportes)",
+      "categoria": "river",
+      "url": "https://www.infobae.com/arc/outboundfeeds/rss/category/deportes/",
+      "idioma": "es",
+      "filtro": [
+        "River",
+        "Julián Álvarez",
+        "Enzo Fernández",
+        "Mastantuono",
+        "Gallardo",
+        "Monumental",
+        "Millonario"
+      ]
+    }
   ]
 }

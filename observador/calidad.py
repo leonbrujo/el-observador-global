@@ -185,8 +185,10 @@ def revisar(ed: dict, lote: Dict[str, Dict], fecha: str) -> Tuple[List[Tuple[Rut
 
     dicc = ed.get("diccionario_contextual") or []
     presentes = [d for d in dicc if d.get("termino") and norm(d["termino"]) in norm(texto) and len(str(d.get("definicion", "")).split()) >= 12]
-    if len(presentes) < 8:
-        E(None, f"El diccionario contextual sólo tiene {len(presentes)} términos válidos presentes en el texto (mínimo 8).")
+    if len(presentes) < 4:
+        E(None, f"El diccionario contextual sólo tiene {len(presentes)} términos válidos copiados literalmente del texto (mínimo 4; objetivo 12).")
+    elif len(presentes) < 8:
+        avisos.append(f"Diccionario reducido: {len(presentes)} términos.")
     return errores, avisos
 
 

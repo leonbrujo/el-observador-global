@@ -62,46 +62,63 @@ class MotorGemini:
                                            response_json_schema=self.esquema, max_output_tokens=32768)
 
     def generar(self, mensajes: List[Dict]) -> Optional[Dict]:
-        """mensajes: [{'role': 'user'|'model', 'text': str}]. Devuelve dict o lanza si todo falla."""
+        """mensajes: [{'role': 'user'|'model', 'text': str}]. Devuelve dict o lanza si todo falla.
+
+        - 503/500 (sobrecarga temporal de Google): reintentos con espera creciente y, tras recorrer
+          todos los modelos, nuevas pasadas completas (hasta 3) con pausas de 2 minutos.
+        - 429 por minuto: espera 65 s y reintenta. 429 diario: el modelo se descarta hasta mañana.
+        - 404: modelo retirado; se descarta.
+        """
         contenidos = [types.Content(role=m["role"], parts=[types.Part(text=m["text"])]) for m in mensajes]
         ultimo = None
-        for modelo in self.modelos:
-            if modelo in self.agotados:
-                continue
-            for intento in range(1, 4):
-                t0 = time.time()
-                try:
-                    log.info("Redacción con '%s' (intento %d/3)…", modelo, intento)
-                    resp = self.client.models.generate_content(model=modelo, contents=contenidos, config=self._config())
-                    texto = (resp.text or "").strip()
-                    if texto.startswith("```"):
-                        texto = re.sub(r"^```(?:json)?\s*|\s*```$", "", texto, flags=re.S)
-                    data = json.loads(texto)
-                    uso = getattr(resp, "usage_metadata", None)
-                    self.registro.append({"modelo": modelo, "resultado": "ok", "segundos": round(time.time() - t0),
-                                          "tokens_entrada": getattr(uso, "prompt_token_count", None),
-                                          "tokens_salida": getattr(uso, "candidates_token_count", None)})
-                    data["_modelo"] = modelo
-                    data["_texto_crudo"] = texto
-                    return data
-                except json.JSONDecodeError as exc:
-                    ultimo = exc
-                    self.registro.append({"modelo": modelo, "resultado": "json_invalido", "detalle": str(exc)[:120]})
-                    log.warning("JSON inválido de '%s': %s", modelo, exc)
-                except Exception as exc:
-                    ultimo = exc
-                    msg = str(exc)
-                    if "RESOURCE_EXHAUSTED" in msg or "429" in msg[:20] or "quota" in msg.lower():
-                        self.agotados.add(modelo)
-                        self.registro.append({"modelo": modelo, "resultado": "cuota_agotada", "detalle": msg[:200]})
-                        log.warning("Cuota agotada o límite de ritmo en '%s'; se prueba el siguiente modelo.", modelo)
-                        break
-                    if "NOT_FOUND" in msg or "404" in msg[:20] or "not supported" in msg.lower() or "INVALID_ARGUMENT" in msg:
-                        self.agotados.add(modelo)
-                        self.registro.append({"modelo": modelo, "resultado": "no_disponible", "detalle": msg[:200]})
-                        log.warning("Modelo '%s' no disponible: %s", modelo, msg[:200])
-                        break
-                    self.registro.append({"modelo": modelo, "resultado": "error_temporal", "detalle": msg[:200]})
-                    log.warning("Error temporal con '%s': %s", modelo, msg[:300])
-                time.sleep(min(60, 5 * 2 ** intento))
+        for pasada in range(3):
+            if pasada:
+                log.info("Todos los modelos saturados; nueva pasada %d/3 tras 120 s.", pasada + 1)
+                time.sleep(120)
+            for modelo in self.modelos:
+                if modelo in self.agotados:
+                    continue
+                for intento in range(1, 4):
+                    t0 = time.time()
+                    try:
+                        log.info("Redacción con '%s' (intento %d/3, pasada %d)…", modelo, intento, pasada + 1)
+                        resp = self.client.models.generate_content(model=modelo, contents=contenidos, config=self._config())
+                        texto = (resp.text or "").strip()
+                        if texto.startswith("```"):
+                            texto = re.sub(r"^```(?:json)?\s*|\s*```$", "", texto, flags=re.S)
+                        data = json.loads(texto)
+                        uso = getattr(resp, "usage_metadata", None)
+                        self.registro.append({"modelo": modelo, "resultado": "ok", "segundos": round(time.time() - t0),
+                                              "tokens_entrada": getattr(uso, "prompt_token_count", None),
+                                              "tokens_salida": getattr(uso, "candidates_token_count", None)})
+                        data["_modelo"] = modelo
+                        data["_texto_crudo"] = texto
+                        return data
+                    except json.JSONDecodeError as exc:
+                        ultimo = exc
+                        self.registro.append({"modelo": modelo, "resultado": "json_invalido", "detalle": str(exc)[:120]})
+                        log.warning("JSON inválido de '%s': %s", modelo, exc)
+                        time.sleep(5)
+                        continue
+                    except Exception as exc:
+                        ultimo = exc
+                        msg = str(exc)
+                        if "NOT_FOUND" in msg or msg.startswith("404") or "not supported" in msg.lower() or "INVALID_ARGUMENT" in msg:
+                            self.agotados.add(modelo)
+                            self.registro.append({"modelo": modelo, "resultado": "no_disponible", "detalle": msg[:200]})
+                            log.warning("Modelo '%s' no disponible: %s", modelo, msg[:200])
+                            break
+                        if msg.startswith("429") or "RESOURCE_EXHAUSTED" in msg:
+                            if re.search(r"per ?day|PerDay|daily", msg, re.I):
+                                self.agotados.add(modelo)
+                                self.registro.append({"modelo": modelo, "resultado": "cuota_diaria_agotada", "detalle": msg[:200]})
+                                log.warning("Cuota DIARIA agotada en '%s'; se descarta hasta mañana.", modelo)
+                                break
+                            self.registro.append({"modelo": modelo, "resultado": "limite_por_minuto", "detalle": msg[:200]})
+                            log.warning("Límite por minuto en '%s'; espera de 65 s.", modelo)
+                            time.sleep(65)
+                            continue
+                        self.registro.append({"modelo": modelo, "resultado": "error_temporal", "detalle": msg[:200]})
+                        log.warning("Error temporal con '%s': %s", modelo, msg[:200])
+                        time.sleep(15 * intento)
         raise RuntimeError(f"Ningún modelo Gemini pudo redactar la edición. Último error: {ultimo}")
