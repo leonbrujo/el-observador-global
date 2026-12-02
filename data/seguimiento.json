@@ -1,0 +1,107 @@
+{
+  "procesos": {
+    "la-derecha-alcanza-la-mayoria-absoluta-y-provoca-l": {
+      "titulo": "La derecha alcanza la mayoría absoluta y provoca la dimisión de Pedro Sánchez",
+      "primera_fecha": "2026-11-30",
+      "ultima_fecha": "2026-11-30",
+      "estado": "activo",
+      "historial": [
+        {
+          "fecha": "2026-11-30",
+          "edicion": 1,
+          "titular": "La derecha alcanza la mayoría absoluta y provoca la dimisión de Pedro Sánchez",
+          "resumen": "El conservador Partido Popular (PP), liderado por Alberto Núñez Feijóo, se impuso en las elecciones generales anticipadas celebradas este domingo en España, abriendo la puerta a que la formación de extrema derecha Vox participe en el gobierno por primera vez en más de medio siglo.",
+          "fuentes": [
+            "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss"
+          ]
+        }
+      ]
+    },
+    "el-tribunal-de-apelacion-ratifica-la-condena-de-ci": {
+      "titulo": "El Tribunal de Apelación ratifica la condena de cinco años de prisión para Nicolas Sarkozy",
+      "primera_fecha": "2026-11-30",
+      "ultima_fecha": "2026-11-30",
+      "estado": "activo",
+      "historial": [
+        {
+          "fecha": "2026-11-30",
+          "edicion": 1,
+          "titular": "El Tribunal de Apelación ratifica la condena de cinco años de prisión para Nicolas Sarkozy",
+          "resumen": "La Corte de Apelaciones de París ratificó la condena a cinco años de prisión impuesta al expresidente francés Nicolas Sarkozy por el delito de asociación ilícita vinculado a los intentos de obtener fondos de la Libia de Muamar Gadafi.",
+          "fuentes": [
+            "https://elpais.com/internacional/2026-11-30/nicolas-sarkozy-declarado-culpable-de-asociacion-ilicita-para-obtener-financiacion-del-regimen-libio-de-gadafi.html"
+          ]
+        }
+      ]
+    },
+    "rodrigo-duterte-se-declara-no-culpable-en-el-arran": {
+      "titulo": "Rodrigo Duterte se declara no culpable en el arranque de su juicio en La Haya",
+      "primera_fecha": "2026-11-30",
+      "ultima_fecha": "2026-11-30",
+      "estado": "activo",
+      "historial": [
+        {
+          "fecha": "2026-11-30",
+          "edicion": 1,
+          "titular": "Rodrigo Duterte se declara no culpable en el arranque de su juicio en La Haya",
+          "resumen": "El expresidente de Filipinas Rodrigo Duterte se declaró no culpable de los tres cargos de crímenes de lesa humanidad presentados en su contra ante la Corte Penal Internacional (TPI) en La Haya.",
+          "fuentes": [
+            "https://elpais.com/internacional/2026-11-30/el-expresidente-de-filipinas-rodrigo-duterte-se-declara-no-culpable-de-crimenes-contra-la-humanidad-en-el-tribunal-penal-internacional.html"
+          ]
+        }
+      ]
+    },
+    "trump-desaconseja-a-israel-nuevos-ataques-contra-i": {
+      "titulo": "Trump desaconseja a Israel nuevos ataques contra Irán ante la falta de un gobierno estable",
+      "primera_fecha": "2026-11-30",
+      "ultima_fecha": "2026-11-30",
+      "estado": "activo",
+      "historial": [
+        {
+          "fecha": "2026-11-30",
+          "edicion": 1,
+          "titular": "Trump desaconseja a Israel nuevos ataques contra Irán ante la falta de un gobierno estable",
+          "resumen": "El presidente de Estados Unidos advirtió a las autoridades israelíes sobre la inconveniencia de lanzar operaciones militares de envergadura en territorio iraní sin un ejecutivo consolidado en Tel Aviv.",
+          "fuentes": [
+            "https://www.dw.com/es/trump-israel-no-debería-atacar-a-irán-antes-de-formar-un-gobierno-estable/a-80098295?maca=spa-rss-sp-all-1122-xml-mrss"
+          ]
+        }
+      ]
+    },
+    "kim-jong-un-emprende-viaje-oficial-a-china-invitad": {
+      "titulo": "Kim Jong Un emprende viaje oficial a China invitado por Xi Jinping",
+      "primera_fecha": "2026-11-30",
+      "ultima_fecha": "2026-11-30",
+      "estado": "activo",
+      "historial": [
+        {
+          "fecha": "2026-11-30",
+          "edicion": 1,
+          "titular": "Kim Jong Un emprende viaje oficial a China invitado por Xi Jinping",
+          "resumen": "Los medios estatales confirman la visita diplomática del líder norcoreano a Pekín, un movimiento estratégico previo a la cumbre del G20 en Florida.",
+          "fuentes": [
+            "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss"
+          ]
+        }
+      ]
+    },
+    "el-canciller-britanico-aconseja-congelar-tarifas-e": {
+      "titulo": "El canciller británico aconseja congelar tarifas energéticas ante alza prevista",
+      "primera_fecha": "2026-11-30",
+      "ultima_fecha": "2026-11-30",
+      "estado": "activo",
+      "historial": [
+        {
+          "fecha": "2026-11-30",
+          "edicion": 1,
+          "titular": "El canciller británico aconseja congelar tarifas energéticas ante alza prevista",
+          "resumen": "John Healey instará a los hogares del Reino Unido a fijar sus tarifas de gas y electricidad para mitigar el impacto del incremento del 26% impulsado por los efectos de la guerra en Irán.",
+          "fuentes": [
+            "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss"
+          ]
+        }
+      ]
+    }
+  },
+  "ultima_actualizacion": "2026-11-30"
+}

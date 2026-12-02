@@ -1,0 +1,19 @@
+{
+  "intentos": {},
+  "historial": [
+    {
+      "momento": "2026-12-01 (hora exacta no disponible)",
+      "fecha_edicion": "2026-12-01",
+      "resultado": "error",
+      "detalle": "Reconstruido en la auditoría: la ejecución programada terminó como 'exitosa' sin generar edición (el flujo anterior salía con éxito sin redactar). No se publicó la edición del 1 de diciembre."
+    },
+    {
+      "momento": "2026-12-02 (hora exacta no disponible)",
+      "fecha_edicion": "2026-12-02",
+      "resultado": "error",
+      "detalle": "Reconstruido en la auditoría: igual que el 1 de diciembre; no se publicó la edición del 2 de diciembre."
+    }
+  ],
+  "ultima_ejecucion": null,
+  "ultimo_resultado": "auditoria"
+}

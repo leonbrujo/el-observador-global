@@ -1,0 +1,19 @@
+/* Versión de lectura completa: una columna, sin JavaScript, apta para lectores inmersivos. */
+:root { color-scheme: light dark; }
+body { font: 1.15rem/1.75 Georgia, "Iowan Old Style", "Times New Roman", serif; max-width: 44rem; margin: 1.5rem auto 3rem; padding: 0 1.2rem; }
+h1, h2, h3, h4 { line-height: 1.25; }
+h1 { font-size: 2rem; margin: .2rem 0; }
+h2 { margin-top: 2.4rem; border-top: 2px solid; padding-top: .7rem; }
+h3 { margin-top: 1.6rem; }
+h4 { margin: 1.2rem 0 .2rem; font-size: 1rem; text-transform: uppercase; letter-spacing: .04em; }
+.marca { font: 700 .9rem system-ui, sans-serif; letter-spacing: .1em; text-transform: uppercase; color: #b4532a; margin: 0; }
+.meta, .nav-lectura, figcaption, .fuentes { font: .85rem/1.5 system-ui, sans-serif; overflow-wrap: anywhere; }
+img { max-width: 100%; height: auto; }
+figure { margin: 1.2rem 0; }
+figcaption span { display: inline; }
+.fuentes ul { margin: .2rem 0 0; padding-left: 1.1rem; }
+.etq { font-weight: 700; }
+a { color: inherit; }
+a[href*="glosario"] { text-decoration-style: dotted; text-underline-offset: 3px; }
+dt { font-weight: 700; margin-top: .8rem; }
+dd { margin-left: 0; }

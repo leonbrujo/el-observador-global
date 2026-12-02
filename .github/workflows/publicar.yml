@@ -1,57 +1,146 @@
 name: Publicar El Observador Global
+
+# GitHub ejecuta los cron en UTC y a veces los retrasa u omite. Por eso se programa cada 30 minutos:
+# el generador decide en hora de Nueva York (con cambio de horario automático) si debe redactar.
+# 11:10 UTC = 06:10 EST / 07:10 EDT; las ejecuciones continúan hasta las 03:40 UTC del día siguiente
+# para recuperar fallos. Si la edición del día ya existe, la ejecución sólo comprueba el despliegue.
 on:
   schedule:
-    - cron: '0 12,13,15,18 * * *'
+    - cron: '10,40 11-23 * * *'
+    - cron: '10,40 0-3 * * *'
   workflow_dispatch:
   push:
     branches: [main]
     paths:
-      - 'assets/js/app.js'
-      - 'assets/css/estilos.css'
-      - 'generar_glosarios.py'
+      - 'assets/**'
+      - 'observador/**'
+      - 'construir_sitio.py'
+      - 'generar_edicion.py'
+      - 'config/**'
+      - 'data/correcciones.json'
       - '.github/workflows/publicar.yml'
+
 permissions:
   contents: write
   pages: write
   id-token: write
+
 concurrency:
   group: observador-global
   cancel-in-progress: false
+
+env:
+  URL_SITIO: https://leonbrujo.github.io/el-observador-global/
+
 jobs:
   publicar:
     runs-on: ubuntu-latest
+    timeout-minutes: 40
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.despliegue.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
       - uses: actions/setup-python@v5
         with:
-          python-version: '3.11'
-      - run: pip install -r requirements.txt
-      - name: Generar edición
+          python-version: '3.12'
+          cache: pip
+
+      - name: Instalar dependencias
+        run: |
+          for i in 1 2 3; do pip install -r requirements.txt && break; echo "Reintento $i"; sleep 15; done
+
+      - name: Pruebas del sistema
+        run: python -m pytest -q tests
+
+      - name: Redactar la edición del día
+        id: generar
         if: github.event_name != 'push'
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODELS: ${{ vars.GEMINI_MODELS }}
         run: |
-          hour=$(TZ=America/New_York date +%H)
-          if [ "$GITHUB_EVENT_NAME" = schedule ] && [ "$hour" -lt 8 ]; then exit 0; fi
-          python generar_edicion.py
-      - name: Archivar
+          set +e
+          if [ "$GITHUB_EVENT_NAME" = "schedule" ]; then python generar_edicion.py --programado; else python generar_edicion.py; fi
+          echo "codigo=$?" >> "$GITHUB_OUTPUT"
+
+      - name: Archivar en el repositorio
         if: github.event_name != 'push'
         run: |
           git config user.name 'El Observador Global Bot'
           git config user.email 'actions@users.noreply.github.com'
+          # Protección del archivo: ninguna edición publicada puede modificarse ni borrarse aquí.
+          if git status --porcelain data/ediciones | grep -E '^( M|M |D | D)'; then
+            echo "::error::Se intentó modificar o borrar una edición publicada. Las correcciones se registran en data/correcciones.json."
+            exit 1
+          fi
           git add data/
-          if ! git diff --cached --quiet; then git commit -m 'Nueva edición'; git push; fi
+          if git diff --cached --quiet; then echo "Sin cambios que archivar."; exit 0; fi
+          fecha=$(TZ=America/New_York date +%F)
+          if [ "${{ steps.generar.outputs.nueva_edicion }}" = "true" ]; then msg="Edición del $fecha"; else msg="Registro de ejecución $fecha"; fi
+          git commit -q -m "$msg"
+          for i in 1 2 3 4; do
+            git pull --rebase -q origin main && git push -q origin HEAD:main && exit 0
+            echo "Reintento de push $i"; sleep $((i * 10))
+          done
+          echo "::error::No se pudo archivar en el repositorio tras 4 intentos."; exit 1
+
+      - name: Construir y verificar el sitio
+        run: python construir_sitio.py _site
+
+      - name: ¿Hace falta desplegar?
+        id: decidir
+        run: |
+          local=$(python -c "import json;print(json.load(open('data/indice_ediciones.json')).get('ultima_edicion',''))")
+          remota=$(curl -fsSL --retry 3 "${URL_SITIO}data/indice_ediciones.json" 2>/dev/null | python -c "import json,sys;print(json.load(sys.stdin).get('ultima_edicion',''))" 2>/dev/null || echo "")
+          estado_remoto=$(curl -fsSL --retry 3 "${URL_SITIO}estado/" -o /dev/null -w '%{http_code}' 2>/dev/null || echo 000)
+          echo "Última edición en el repositorio: $local · publicada en el sitio: ${remota:-desconocida} · /estado/: $estado_remoto"
+          if [ "$GITHUB_EVENT_NAME" != "schedule" ] || [ "$local" != "$remota" ] || [ "$estado_remoto" != "200" ] \
+             || [ "${{ steps.generar.outputs.nueva_edicion }}" = "true" ]; then
+            echo "desplegar=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "desplegar=false" >> "$GITHUB_OUTPUT"; echo "El sitio ya está al día; no se despliega."
+          fi
+
       - uses: actions/configure-pages@v5
-      - run: |
-          mkdir -p _site
-          cp -r index.html assets data _site/
-          python generar_glosarios.py _site
+        if: steps.decidir.outputs.desplegar == 'true'
+
       - uses: actions/upload-pages-artifact@v3
+        if: steps.decidir.outputs.desplegar == 'true'
         with:
           path: _site
-      - uses: actions/deploy-pages@v4
-        id: deployment
+
+      - name: Desplegar en GitHub Pages
+        id: despliegue
+        if: steps.decidir.outputs.desplegar == 'true'
+        continue-on-error: true
+        uses: actions/deploy-pages@v4
+
+      - name: Esperar antes de reintentar el despliegue
+        if: steps.decidir.outputs.desplegar == 'true' && steps.despliegue.outcome == 'failure'
+        run: sleep 60
+      - name: Segundo intento de despliegue
+        if: steps.decidir.outputs.desplegar == 'true' && steps.despliegue.outcome == 'failure'
+        uses: actions/deploy-pages@v4
+
+      - name: Comprobar el sitio publicado
+        if: steps.decidir.outputs.desplegar == 'true'
+        run: |
+          esperada=$(python -c "import json;print(json.load(open('data/indice_ediciones.json')).get('ultima_edicion',''))")
+          for i in 1 2 3 4 5 6; do
+            sleep 20
+            remota=$(curl -fsSL "${URL_SITIO}data/indice_ediciones.json?t=$(date +%s)" | python -c "import json,sys;print(json.load(sys.stdin).get('ultima_edicion',''))" || true)
+            if [ "$remota" = "$esperada" ] && curl -fsS -o /dev/null "${URL_SITIO}lectura/${esperada}.html"; then
+              echo "Verificado: el sitio publica la edición $esperada (también la versión de lectura)."; exit 0
+            fi
+          done
+          echo "::error::El sitio no muestra la edición $esperada tras el despliegue."; exit 1
+
+      - name: Resultado de la redacción
+        if: github.event_name != 'push' && steps.generar.outputs.codigo != '0'
+        run: |
+          echo "::error::La edición de hoy no se publicó en esta ejecución (ver el paso 'Redactar la edición del día' y data/estado_sistema.json). Se conserva la última edición válida; la próxima ejecución lo reintentará."
+          exit 1
