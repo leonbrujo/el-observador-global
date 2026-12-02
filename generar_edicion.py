@@ -321,6 +321,10 @@ def main() -> int:
     # ------------------------------------------------ ensamblado y publicación
     ed = ensamblar(prog)
     avisos = list(prog["avisos"])
+    try:
+        verificador.completar_diccionario(motor.generar, ed)
+    except Exception as exc:
+        avisos.append(f"Diccionario no ampliado: {str(exc)[:100]}")
     errores, av = calidad.revisar(ed, lote, fecha)
     avisos += av + [m for e, m in errores if calidad.es_secundario((e, m))]
     criticos = [m for e, m in errores if not calidad.es_secundario((e, m))]
@@ -332,10 +336,6 @@ def main() -> int:
         registrar_estado(fecha, "en_curso", msg[:1500])
         return 1
     calidad.depurar_diccionario(ed)
-    try:
-        verificador.completar_diccionario(motor.generar, ed)
-    except Exception as exc:
-        avisos.append(f"Diccionario no ampliado: {str(exc)[:100]}")
     adjuntar_fuentes(ed, lote)
     for n in ed["tres_grandes_noticias"]:
         img = imagenes.imagen_para(n.pop("imagen_wikipedia", ""))
