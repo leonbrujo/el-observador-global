@@ -78,6 +78,15 @@ def main(base: str) -> int:
             problemas.append(f"foto {i} no carga: {img['url']}")
         if not (img.get("licencia") and img.get("autor") and img.get("archivo_url")):
             problemas.append(f"foto {i}: atribución incompleta")
+    corr = get(f"{base}data/correcciones.json?v={sello}")
+    propias = [c for c in (corr.json().get("correcciones", []) if corr else []) if c.get("edicion") == fecha]
+    if propias:
+        p = get(f"{base}ediciones/{fecha}/?v={sello}")
+        vis = texto_visible(p.text) if p else ""
+        ok = all(plano(c["descripcion"]) in vis for c in propias)
+        informe.append(f"fe de erratas: {len(propias)} correcciones {'visibles' if ok else 'NO visibles'}")
+        if not ok:
+            problemas.append("fe de erratas no visible en la edición publicada")
     a = get(f"{base}archivo/?v={sello}")
     informe.append(f"archivo: {'OK' if a and fecha in a.text else 'NO'}")
     if not a or fecha not in a.text:

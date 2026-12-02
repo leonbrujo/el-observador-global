@@ -81,7 +81,8 @@ def figura(img: Optional[Dict]) -> str:
     lic_html = f'<a href="{url_segura(img.get("licencia_url"))}" rel="license noopener">{lic}</a>' if url_segura(img.get("licencia_url")) else lic
     orig = url_segura(img.get("archivo_url"))
     dims = f' width="{int(img["ancho"])}" height="{int(img["alto"])}"' if img.get("ancho") and img.get("alto") else ""
-    return (f'<figure class="foto"><img src="{url_segura(img["url"])}" alt="{e(desc)}" loading="lazy" decoding="async"{dims}>'
+    clase = "foto foto-ilustracion" if re.search(r"\.svg", img.get("url", ""), re.I) else "foto"
+    return (f'<figure class="{clase}"><img src="{url_segura(img["url"])}" alt="{e(desc)}" loading="lazy" decoding="async"{dims}>'
             f'<figcaption><span class="archivo">Imagen de archivo</span> {e(desc)} '
             f'<span class="credito">Autoría: {e(img.get("autor"))} · Licencia: {lic_html}'
             f'{f" · <a href=\"{orig}\" rel=\"noopener\">Original en Wikimedia Commons</a>" if orig else ""}</span></figcaption></figure>')
