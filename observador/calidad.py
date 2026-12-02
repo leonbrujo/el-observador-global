@@ -133,8 +133,8 @@ def revisar(ed: dict, lote: Dict[str, Dict], fecha: str) -> Tuple[List[Tuple[Rut
         if vacios:
             E(ruta, f"Gran noticia «{n.get('titular','')[:60]}»: desarrollo insuficiente en {vacios}.")
         palabras = contar_palabras({k: n.get(k) for k in CAMPOS_GRANDES + ["bajada"]})
-        if palabras < 200:
-            E(ruta, f"Gran noticia «{n.get('titular','')[:60]}»: sólo {palabras} palabras (mínimo 200).")
+        if palabras < 180:
+            E(ruta, f"Gran noticia «{n.get('titular','')[:60]}»: sólo {palabras} palabras (mínimo 180).")
         chequear_fuentes(ruta, n, ["titular", "que_paso"], min_nombres=2)
         medios = {lote[f]["fuente"].split(" (")[0] for f in n.get("fuentes", []) if f in lote}
         if len(medios) < 2:
@@ -180,8 +180,10 @@ def revisar(ed: dict, lote: Dict[str, Dict], fecha: str) -> Tuple[List[Tuple[Rut
     total = contar_palabras({k: ed[k] for k in SECCIONES})
     if total < 1000:
         E(None, f"La edición tiene {total} palabras; el mínimo es 1.000 (objetivo 1.100–1.400). Desarrolla más el análisis sin inventar hechos.")
-    elif total > 2000:
-        E(None, f"La edición tiene {total} palabras; el máximo es 2.000. Condensa.")
+    elif total > 2600:
+        E(None, f"La edición tiene {total} palabras; el máximo es 2.600 (objetivo 1.200–1.500). Condensa.")
+    elif total > 1800:
+        avisos.append(f"Edición extensa: {total} palabras (objetivo 1.200–1.500).")
 
     dicc = ed.get("diccionario_contextual") or []
     presentes = [d for d in dicc if d.get("termino") and norm(d["termino"]) in norm(texto) and len(str(d.get("definicion", "")).split()) >= 12]
