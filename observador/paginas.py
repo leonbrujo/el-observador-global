@@ -151,7 +151,7 @@ def editorial(v: dict, base: str, nav_ediciones: str, canonical: str = "") -> st
          barra_superior(base, v, f'<a href="{base}lectura/{f}.html" class="destacado">Lectura completa (una columna)</a><a href="{base}glosario/{f}.html">Diccionario</a>'),
          cabecera(base), f'<nav class="secciones" aria-label="Secciones">{nav}</nav>',
          f'<main id="contenido"><article class="edicion" aria-label="Edición del {e(v["fecha_legible"])}">',
-         f'<h1 class="sr-solo">{SITIO}: edición del {e(v["fecha_legible"])}</h1>']
+         f'<h1 class="sr-solo">{SITIO}: edición del {e(v["fecha_legible"])}</h1>', aviso_correcciones(v)]
     # A
     L.nueva_seccion()
     puntos = "".join(f"<li>{L(p)}</li>" for p in v["hoy"]["puntos"])
@@ -229,6 +229,17 @@ def editorial(v: dict, base: str, nav_ediciones: str, canonical: str = "") -> st
     return "\n".join(h)
 
 
+def aviso_correcciones(v: dict) -> str:
+    if not v["correcciones"]:
+        return ""
+    items = "".join(f"<li><strong>{e(c.get('elemento', ''))}</strong> ({e(c.get('fecha'))}): {e(c.get('descripcion'))}</li>"
+                    for c in v["correcciones"])
+    n = len(v["correcciones"])
+    return (f'<aside class="fe-erratas" id="correcciones" role="note"><p class="etq">Fe de erratas · {n} '
+            f'{"corrección" if n == 1 else "correcciones"} posteriores a la publicación</p><ul>{items}</ul>'
+            f'<p class="nota">El texto original se conserva sin alterar; las correcciones prevalecen sobre él.</p></aside>')
+
+
 def pie_edicion(v: dict, base: str) -> str:
     partes = [f'<a href="{base}glosario/{v["fecha"]}.html">Diccionario contextual de esta edición</a>',
               f'<a href="{base}lectura/{v["fecha"]}.html">Versión de lectura completa</a>',
@@ -239,7 +250,7 @@ def pie_edicion(v: dict, base: str) -> str:
     if v.get("palabras"):
         nota.append(f"{e(v['palabras'])} palabras.")
     nota.append("Redacción automatizada a partir de fuentes periodísticas citadas, con control de calidad automático y sin revisión humana previa.")
-    corr = "".join(f"<li><strong>{e(c.get('fecha'))}:</strong> {e(c.get('descripcion'))}</li>" for c in v["correcciones"])
+    corr = ""
     avisos = "".join(f"<li>{e(a)}</li>" for a in v["avisos"])
     return (f'<footer class="pie-edicion"><p>{" · ".join(partes)}</p><p class="nota">{" ".join(nota)}</p>'
             + (f'<details open><summary>Correcciones</summary><ul>{corr}</ul></details>' if corr else "")
@@ -273,6 +284,8 @@ def lectura(v: dict, base: str, archivo_links: str) -> str:
 <article>
 <header><p class="marca">{SITIO}</p><h1>Edición del {e(v['fecha_legible'])}</h1>
 <p class="meta">Edición N.º {e(v['numero'])}{f" · {e(v['lectura_min'])} minutos de lectura" if v.get('lectura_min') else ""}{f" · Publicada: {e(v['publicado'])}" if v.get('publicado') else ""}</p></header>"""]
+    if v["correcciones"]:
+        h.append(aviso_correcciones(v))
     L.nueva_seccion()
     h.append("<section>" + S("A", "El mundo hoy") + f"<p>{L(v['hoy']['resumen'])}</p>"
              + ("<ul>" + "".join(f"<li>{L(p)}</li>" for p in v["hoy"]["puntos"]) + "</ul>" if v["hoy"]["puntos"] else "") + "</section>")
@@ -318,8 +331,6 @@ def lectura(v: dict, base: str, archivo_links: str) -> str:
     h.append("<section><h2>Diccionario de esta edición</h2><dl>" + "".join(
         f'<dt><a href="{base}glosario/{f}.html#{g["id"]}">{e(g["termino"])}</a></dt><dd>{e(g["definicion"])}</dd>' for g in v["glosario"])
         + "</dl></section>")
-    if v["correcciones"]:
-        h.append("<section><h2>Correcciones</h2><ul>" + "".join(f"<li>{e(c.get('fecha'))}: {e(c.get('descripcion'))}</li>" for c in v["correcciones"]) + "</ul></section>")
     h.append(f"</article></main><footer><h2>Otras ediciones</h2><ul>{archivo_links}</ul></footer></body></html>")
     return "\n".join(h)
 

@@ -209,3 +209,8 @@ th, td { text-align: left; padding: .45rem .5rem; border-bottom: 1px solid var(-
   body { background: #fff; color: #000; }
   a.term { text-decoration: none; }
 }
+
+/* Fe de erratas */
+.fe-erratas { margin: 1.4rem 0 0; padding: .9rem 1.1rem; border: 1px solid #b3261e; border-left: 6px solid #b3261e; background: var(--superficie); font-size: .95rem; }
+.fe-erratas .etq { color: #b3261e; }
+.fe-erratas ul { margin: .3rem 0; padding-left: 1.1rem; }

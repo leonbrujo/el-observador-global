@@ -17,3 +17,4 @@ a { color: inherit; }
 a[href*="glosario"] { text-decoration-style: dotted; text-underline-offset: 3px; }
 dt { font-weight: 700; margin-top: .8rem; }
 dd { margin-left: 0; }
+.fe-erratas { border: 2px solid #b3261e; padding: .6rem 1rem; margin: 1rem 0; }

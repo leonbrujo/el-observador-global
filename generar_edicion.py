@@ -74,25 +74,53 @@ def redactar(fecha, ahora, lote_lista, mem, anterior):
         raise
 
 
+def _es_blando(err):
+    return bool(err[0]) and err[0][0] == "_blando"
+
+
 def _bucle_redaccion(motor, mensajes, lote, fecha):
+    from observador import verificador
     historial_qc = []
     for ronda in range(RONDAS_CORRECCION + 1):
         ed = motor.generar(mensajes)
         modelo, crudo = ed.pop("_modelo"), ed.pop("_texto_crudo")
         errores, avisos = calidad.revisar(ed, lote, fecha)
-        historial_qc.append({"ronda": ronda, "modelo": modelo, "errores": len(errores)})
-        log.info("Control de calidad, ronda %d (%s): %d errores, %d avisos.", ronda, modelo, len(errores), len(avisos))
+        verificado = False
+        if not [e for e in errores if not _es_blando(e)]:
+            try:
+                errores += verificador.verificar(motor, ed, lote)
+                verificado = True
+            except Exception as exc:  # sin verificador disponible no se publica: se reintenta más tarde
+                errores.append((None, f"No se pudo completar la verificación de datos: {str(exc)[:200]}"))
+        duros = [e for e in errores if not _es_blando(e)]
+        historial_qc.append({"ronda": ronda, "modelo": modelo, "errores": len(duros), "verificada": verificado})
+        log.info("Control de calidad, ronda %d (%s): %d errores, %d observaciones de estilo, %d avisos.",
+                 ronda, modelo, len(duros), len(errores) - len(duros), len(avisos))
         for _, e in errores:
             log.info("   ✗ %s", e)
-        if not errores:
-            return ed, avisos, [], historial_qc, motor.registro, modelo
+        if not duros and (not errores or ronda == RONDAS_CORRECCION):
+            avisos += [e for _, e in errores]
+            return _cerrar(motor, ed, avisos, [], historial_qc, modelo)
         if ronda < RONDAS_CORRECCION:
             mensajes += [{"role": "model", "text": crudo}, {"role": "user", "text": prompt_correccion([e for _, e in errores])}]
     # Última oportunidad: retirar elementos secundarios que siguen sin respaldo.
-    ed, retirados = calidad.podar(ed, errores)
-    errores, avisos = calidad.revisar(ed, lote, fecha)
-    if errores:
-        raise RuntimeError("La edición no superó el control de calidad: " + " | ".join(e for _, e in errores[:8]))
+    ed, retirados = calidad.podar(ed, duros)
+    pendientes = [e for e in duros if not e[0] or e[0][0] == "tres_grandes_noticias"]
+    nuevos, avisos = calidad.revisar(ed, lote, fecha)
+    pendientes += [e for e in nuevos if not _es_blando(e) and e not in pendientes]
+    pendientes = [e for e in pendientes if not (e[0] is None and e[1].startswith("Verificación de datos"))]
+    if pendientes:
+        raise RuntimeError("La edición no superó el control de calidad: " + " | ".join(e for _, e in pendientes[:8]))
+    return _cerrar(motor, ed, avisos, retirados, historial_qc, modelo)
+
+
+def _cerrar(motor, ed, avisos, retirados, historial_qc, modelo):
+    from observador import verificador
+    calidad.depurar_diccionario(ed)
+    try:
+        verificador.completar_diccionario(motor, ed)
+    except Exception as exc:
+        avisos.append(f"No se pudo ampliar el diccionario: {str(exc)[:120]}")
     return ed, avisos, retirados, historial_qc, motor.registro, modelo
 
 

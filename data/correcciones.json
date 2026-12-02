@@ -1,4 +1,17 @@
 {
   "descripcion": "Registro público de correcciones. Las ediciones publicadas nunca se sobrescriben: cada corrección se añade aquí con fecha, edición afectada y descripción, y se muestra en la propia edición.",
-  "correcciones": []
+  "correcciones": [
+    {
+      "edicion": "2026-12-02",
+      "fecha": "2026-12-02",
+      "elemento": "B. Las tres grandes noticias — 1. Ataques rusos en Ucrania",
+      "descripcion": "El titular y el primer párrafo atribuyen los 14 muertos a ataques contra Kiev y Cherníhiv. Según la fuente citada (AP, publicada por WTOP), los 14 muertos se produjeron en Kiev y Járkov, incluido un ataque contra una estación de autobuses de Járkov. El apagón que afectó a más de 200.000 habitantes corresponde a Cherníhiv (Infobae), donde la fuente no informa de víctimas mortales. Según DW, el ataque con drones provocó un incendio cerca de la embajada de Alemania en Kiev; no consta que la embajada resultara dañada. La cifra de ocho muertos en Kiev no figura en las fuentes citadas."
+    },
+    {
+      "edicion": "2026-12-02",
+      "fecha": "2026-12-02",
+      "elemento": "C. Otras noticias — Paraguay",
+      "descripcion": "La noticia describe a Santiago Peña como «destituido expresidente». La fuente citada (BBC) presenta a Leticia Ocampos como ex primera dama, pero la calificación de «destituido» no pudo verificarse en esa fuente y no debió publicarse como hecho."
+    }
+  ]
 }

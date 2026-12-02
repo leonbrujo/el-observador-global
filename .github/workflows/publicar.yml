@@ -16,6 +16,7 @@ on:
       - 'observador/**'
       - 'construir_sitio.py'
       - 'generar_edicion.py'
+      - 'verificar_publicacion.py'
       - 'config/**'
       - 'data/correcciones.json'
       - '.github/workflows/publicar.yml'
@@ -138,6 +139,10 @@ jobs:
             fi
           done
           echo "::error::El sitio no muestra la edición $esperada tras el despliegue."; exit 1
+
+      - name: Verificar el contenido del sitio público
+        if: steps.decidir.outputs.desplegar == 'true'
+        run: python verificar_publicacion.py "$URL_SITIO"
 
       - name: Resultado de la redacción
         if: github.event_name != 'push' && steps.generar.outputs.codigo != '0'

@@ -57,11 +57,11 @@ class MotorGemini:
         self.agotados: set = set()
         self.registro: List[Dict] = []  # se publica en estado_sistema.json
 
-    def _config(self):
-        return types.GenerateContentConfig(temperature=0.3, response_mime_type="application/json",
-                                           response_json_schema=self.esquema, max_output_tokens=32768)
+    def _config(self, esquema=None):
+        return types.GenerateContentConfig(temperature=0.3 if esquema is None else 0.1, response_mime_type="application/json",
+                                           response_json_schema=esquema or self.esquema, max_output_tokens=32768)
 
-    def generar(self, mensajes: List[Dict]) -> Optional[Dict]:
+    def generar(self, mensajes: List[Dict], esquema: Optional[dict] = None, ligero: bool = False) -> Optional[Dict]:
         """mensajes: [{'role': 'user'|'model', 'text': str}]. Devuelve dict o lanza si todo falla.
 
         - 503/500 (sobrecarga temporal de Google): reintentos con espera creciente y, tras recorrer
@@ -75,14 +75,15 @@ class MotorGemini:
             if pasada:
                 log.info("Todos los modelos saturados; nueva pasada %d/3 tras 120 s.", pasada + 1)
                 time.sleep(120)
-            for modelo in self.modelos:
+            orden = sorted(self.modelos, key=lambda m: "lite" not in m) if ligero else self.modelos
+            for modelo in orden:
                 if modelo in self.agotados:
                     continue
                 for intento in range(1, 4):
                     t0 = time.time()
                     try:
                         log.info("Redacción con '%s' (intento %d/3, pasada %d)…", modelo, intento, pasada + 1)
-                        resp = self.client.models.generate_content(model=modelo, contents=contenidos, config=self._config())
+                        resp = self.client.models.generate_content(model=modelo, contents=contenidos, config=self._config(esquema))
                         texto = (resp.text or "").strip()
                         if texto.startswith("```"):
                             texto = re.sub(r"^```(?:json)?\s*|\s*```$", "", texto, flags=re.S)

@@ -182,8 +182,8 @@ def revisar(ed: dict, lote: Dict[str, Dict], fecha: str) -> Tuple[List[Tuple[Rut
         E(None, f"La edición tiene {total} palabras; el mínimo es 1.000 (objetivo 1.100–1.400). Desarrolla más el análisis sin inventar hechos.")
     elif total > 2600:
         E(None, f"La edición tiene {total} palabras; el máximo es 2.600 (objetivo 1.200–1.500). Condensa.")
-    elif total > 1800:
-        avisos.append(f"Edición extensa: {total} palabras (objetivo 1.200–1.500).")
+    elif total > 1700:
+        E(("_blando", 0), f"Edición extensa: {total} palabras (objetivo 1.200–1.500). Condensa C, F y G y acorta frases sin perder hechos.")
 
     dicc = ed.get("diccionario_contextual") or []
     presentes = [d for d in dicc if d.get("termino") and norm(d["termino"]) in norm(texto) and len(str(d.get("definicion", "")).split()) >= 12]
