@@ -10,7 +10,7 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 BASE_DIR = Path(__file__).resolve().parent.parent
-DATA_DIR = BASE_DIR / "data"
+DATA_DIR = Path(os.getenv("OBSERVADOR_DATA_DIR") or (BASE_DIR / "data"))  # ensayos: copia aislada
 EDICIONES_DIR = DATA_DIR / "ediciones"
 INDICE_PATH = DATA_DIR / "indice_ediciones.json"
 SEGUIMIENTO_PATH = DATA_DIR / "seguimiento.json"

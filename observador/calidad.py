@@ -1,7 +1,10 @@
 """Control de calidad editorial previo a la publicación.
 
-Errores: impiden publicar (se pide corrección al modelo, o se retira el elemento).
-Avisos: se publican y quedan registrados de forma transparente en la edición.
+Errores CRÍTICOS (impiden aprobar el bloque): referencias inexistentes, texto que no coincide con
+sus fuentes, cifras sin respaldo, contradicciones detectadas por el verificador, desarrollo
+insuficiente de las grandes noticias.
+Errores SECUNDARIOS (nunca bloquean la edición; quedan registrados): extensión total, tamaño del
+diccionario, ausencia de fotografía. Los elementos secundarios con errores críticos se retiran.
 """
 import re
 import unicodedata
@@ -122,11 +125,13 @@ def revisar(ed: dict, lote: Dict[str, Dict], fecha: str) -> Tuple[List[Tuple[Rut
 
     # B
     grandes = ed.get("tres_grandes_noticias") or []
-    minimo = 3 if len(lote) >= 60 else 1
+    minimo = 2 if len(lote) >= 60 else 1
     if len(grandes) < minimo:
-        E(None, f"Se requieren {minimo} grandes noticias y hay {len(grandes)}.")
+        E(("tres_grandes_noticias", -1), f"Se requieren al menos {minimo} grandes noticias (objetivo 3) y hay {len(grandes)}.")
+    elif len(grandes) < 3:
+        avisos.append(f"Esta edición tiene {len(grandes)} grandes noticias verificadas en lugar de tres.")
     if len(grandes) > 3:
-        E(None, "Hay más de tres grandes noticias.")
+        E(("tres_grandes_noticias", -1), "Hay más de tres grandes noticias.")
     for i, n in enumerate(grandes):
         ruta = ("tres_grandes_noticias", i)
         vacios = [c for c in CAMPOS_GRANDES if len(str(n.get(c, "")).split()) < 12]
@@ -142,13 +147,13 @@ def revisar(ed: dict, lote: Dict[str, Dict], fecha: str) -> Tuple[List[Tuple[Rut
     # C
     otras = ed.get("otras_noticias") or []
     if len(otras) > 7:
-        E(None, "Hay más de siete noticias en 'Otras noticias'.")
+        E(("otras_noticias", -1), "Hay más de siete noticias en 'Otras noticias'.")
     for i, n in enumerate(otras):
         chequear_fuentes(("otras_noticias", i), n, ["titular", "explicacion"])
     # D
     con = ed.get("el_mundo_conectado") or {}
     if contar_palabras(con) < 150:
-        E(None, "«El mundo conectado» es demasiado breve (mínimo 150 palabras).")
+        E(("_conectado", -1), "«El mundo conectado» es demasiado breve (mínimo 150 palabras).")
     # E
     for i, s in enumerate(ed.get("que_hay_que_seguir") or []):
         ruta = ("que_hay_que_seguir", i)
@@ -173,22 +178,22 @@ def revisar(ed: dict, lote: Dict[str, Dict], fecha: str) -> Tuple[List[Tuple[Rut
     # A y texto global
     hoy = ed.get("el_mundo_hoy") or {}
     if len(str(hoy.get("resumen_ejecutivo", "")).split()) < 50:
-        E(None, "«El mundo hoy»: el resumen ejecutivo es demasiado breve (mínimo 50 palabras).")
+        E(("_hoy", -1), "«El mundo hoy»: el resumen ejecutivo es demasiado breve (mínimo 50 palabras).")
     texto = todo_el_texto({k: v for k, v in ed.items() if k in SECCIONES})
     if URL_RE.search(texto):
-        E(None, "Hay URLs escritas dentro del texto de la edición.")
+        E(("_global", -1), "Hay URLs escritas dentro del texto de la edición.")
     total = contar_palabras({k: ed[k] for k in SECCIONES})
     if total < 1000:
-        E(None, f"La edición tiene {total} palabras; el mínimo es 1.000 (objetivo 1.100–1.400). Desarrolla más el análisis sin inventar hechos.")
+        E(("_blando", 0), f"La edición tiene {total} palabras; el mínimo es 1.000 (objetivo 1.100–1.400). Desarrolla más el análisis sin inventar hechos.")
     elif total > 2600:
-        E(None, f"La edición tiene {total} palabras; el máximo es 2.600 (objetivo 1.200–1.500). Condensa.")
+        E(("_blando", 0), f"La edición tiene {total} palabras; el máximo es 2.600 (objetivo 1.200–1.500). Condensa.")
     elif total > 1700:
         E(("_blando", 0), f"Edición extensa: {total} palabras (objetivo 1.200–1.500). Condensa C, F y G y acorta frases sin perder hechos.")
 
     dicc = ed.get("diccionario_contextual") or []
     presentes = [d for d in dicc if d.get("termino") and norm(d["termino"]) in norm(texto) and len(str(d.get("definicion", "")).split()) >= 12]
     if len(presentes) < 4:
-        E(None, f"El diccionario contextual sólo tiene {len(presentes)} términos válidos copiados literalmente del texto (mínimo 4; objetivo 12).")
+        E(("_diccionario", -1), f"El diccionario contextual sólo tiene {len(presentes)} términos válidos copiados literalmente del texto (mínimo 4; objetivo 12).")
     elif len(presentes) < 8:
         avisos.append(f"Diccionario reducido: {len(presentes)} términos.")
     return errores, avisos
@@ -225,3 +230,21 @@ def depurar_diccionario(ed: dict) -> None:
             vistos.add(norm(t))
             limpio.append({"termino": t, "categoria": d.get("categoria", ""), "definicion": d["definicion"].strip()})
     ed["diccionario_contextual"] = limpio
+
+
+SECUNDARIOS = {"_blando", "_diccionario"}
+PROPIETARIOS = {
+    "grandes": {"tres_grandes_noticias"},
+    "otras": {"otras_noticias"},
+    "local": {"noticias_dmv", "en_el_barrio", "rincon_millonario"},
+    "sintesis": {"_hoy", "_conectado", "que_hay_que_seguir"},
+}
+
+
+def es_secundario(err) -> bool:
+    return bool(err[0]) and err[0][0] in SECUNDARIOS
+
+
+def errores_de(bloque: str, errores):
+    """Errores críticos que pertenecen a un bloque."""
+    return [e for e in errores if e[0] and e[0][0] in PROPIETARIOS[bloque]]

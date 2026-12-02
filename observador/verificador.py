@@ -51,8 +51,12 @@ ELEMENTOS:
 {json.dumps(casos, ensure_ascii=False)}"""
 
 
-def verificar(motor, ed: dict, lote: Dict[str, Dict]) -> List[tuple]:
-    r = motor.generar([{"role": "user", "text": prompt_verificacion(ed, lote)}], esquema=ESQUEMA_VERIF, ligero=False)
+def verificar(generar, ed: dict, lote: Dict[str, Dict]) -> List[tuple]:
+    """generar: función con la firma de MotorGemini.generar."""
+    casos = list(_elementos(ed))
+    if not casos:
+        return []
+    r = generar([{"role": "user", "text": prompt_verificacion(ed, lote)}], esquema=ESQUEMA_VERIF, ligero=False)
     errores = []
     for p in r.get("problemas", []) or []:
         el = str(p.get("elemento", ""))
@@ -66,7 +70,7 @@ def verificar(motor, ed: dict, lote: Dict[str, Dict]) -> List[tuple]:
     return errores
 
 
-def completar_diccionario(motor, ed: dict, minimo: int = 10) -> None:
+def completar_diccionario(generar, ed: dict, minimo: int = 10) -> None:
     actual = ed.get("diccionario_contextual") or []
     if len(actual) >= minimo:
         return
@@ -76,7 +80,7 @@ Cada "termino" debe copiarse EXACTAMENTE como aparece en el texto (misma ortogra
 
 TEXTO:
 {texto}"""
-    r = motor.generar([{"role": "user", "text": prompt}], esquema=ESQUEMA_DICC, ligero=True)
+    r = generar([{"role": "user", "text": prompt}], esquema=ESQUEMA_DICC, ligero=True)
     vistos = {norm(d["termino"]) for d in actual}
     for d in r.get("terminos", []) or []:
         t = (d.get("termino") or "").strip()

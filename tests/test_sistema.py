@@ -79,32 +79,50 @@ def repo(tmp_path, monkeypatch):
         del sys.modules[m]
 
 
-def preparar(monkeypatch, respuestas, problemas_verif=None):
+BLOQUE_DE = {"tres_grandes_noticias": "grandes", "otras_noticias": "otras", "washington_y_alrededores": "local", "el_mundo_hoy": "sintesis"}
+
+
+def preparar(monkeypatch, respuestas, problemas_verif=None, fallar=None):
+    """respuestas: lista de ediciones completas; la llamada n-ésima a un bloque usa respuestas[n] (o la última).
+    fallar: conjunto de bloques cuya primera llamada lanza un error (p. ej. cuota)."""
     problemas_verif = list(problemas_verif or [])
+    fallar = set(fallar or [])
     import generar_edicion as g
     from observador import imagenes, motor_gemini, rss
     monkeypatch.setattr(rss, "recopilar", lambda ahora: (lote_falso(), {"ok": ["x"], "fallidas": [], "vacias": []}))
     monkeypatch.setattr(imagenes, "imagen_para", lambda t: {"url": "https://upload.wikimedia.org/x.jpg", "descripcion": "Palais des Nations, Geneva",
                                                            "autor": "Autor", "licencia": "CC BY-SA 4.0", "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
                                                            "archivo_url": "https://commons.wikimedia.org/wiki/File:X.jpg", "es_archivo": True})
-    llamadas, verif = [], []
+    llamadas = []
 
     class Falso:
         def __init__(self, *a, **k):
             self.registro = []
 
         def generar(self, mensajes, esquema=None, ligero=False):
-            if esquema is not None:
-                if "problemas" in esquema["properties"]:
-                    verif.append(mensajes)
-                    return {"problemas": problemas_verif.pop(0) if problemas_verif else []}
-                return {"terminos": [{"termino": "Zelensky", "categoria": "Persona", "definicion": P}]}
-            llamadas.append(mensajes)
-            r = copy.deepcopy(respuestas[min(len(llamadas) - 1, len(respuestas) - 1)])
+            props = esquema["properties"]
+            if "problemas" in props:
+                llamadas.append(("verificar", mensajes))
+                return {"problemas": problemas_verif.pop(0) if problemas_verif else []}
+            if "terminos" in props:
+                llamadas.append(("diccionario", mensajes))
+                return {"terminos": edicion_falsa()["diccionario_contextual"] + [{"termino": "Zelensky", "categoria": "Persona", "definicion": P}]}
+            bloque = next(BLOQUE_DE[k] for k in props if k in BLOQUE_DE)
+            if bloque in fallar:
+                fallar.discard(bloque)
+                raise RuntimeError("503 UNAVAILABLE simulado")
+            n = sum(1 for b, _ in llamadas if b == bloque)
+            llamadas.append((bloque, mensajes))
+            ed = copy.deepcopy(respuestas[min(n, len(respuestas) - 1)])
+            r = {k: ed[k] for k in props}
             r["_modelo"], r["_texto_crudo"] = "gemini-falso", json.dumps(r)
             return r
     monkeypatch.setattr(motor_gemini, "MotorGemini", Falso)
     return g, llamadas
+
+
+def de(llamadas, bloque):
+    return [m for b, m in llamadas if b == bloque]
 
 
 def test_publica_edicion_valida_y_construye_sitio(repo, monkeypatch):
@@ -112,6 +130,7 @@ def test_publica_edicion_valida_y_construye_sitio(repo, monkeypatch):
     g, llamadas = preparar(monkeypatch, [edicion_falsa()])
     sys.argv = ["generar_edicion.py", "--programado"]
     assert g.main() == 0
+    assert [b for b, _ in llamadas].count("grandes") == 1 and len(llamadas) <= 8
     ed = json.loads((repo / "data/ediciones/2026-12-03.json").read_text())
     assert ed["numero_edicion"] == previas + 1 and ed["version_esquema"] == 2
     assert ed["tres_grandes_noticias"][0]["fuentes"][0]["url"].startswith("https://example.org/")
@@ -123,7 +142,8 @@ def test_publica_edicion_valida_y_construye_sitio(repo, monkeypatch):
     assert json.loads((repo / "data/estado_sistema.json").read_text())["ultimo_resultado"] == "publicada"
     # Segunda ejecución el mismo día: no duplica ni sobrescribe.
     antes = (repo / "data/ediciones/2026-12-03.json").read_text()
-    assert g.main() == 0 and len(llamadas) == 1
+    n_llamadas = len(llamadas)
+    assert g.main() == 0 and len(llamadas) == n_llamadas
     assert (repo / "data/ediciones/2026-12-03.json").read_text() == antes
     # Construcción y verificación de todas las versiones.
     r = subprocess.run([sys.executable, "construir_sitio.py", "_site"], capture_output=True, text=True)
@@ -133,34 +153,64 @@ def test_publica_edicion_valida_y_construye_sitio(repo, monkeypatch):
     assert (repo / "_site/ediciones/2026-11-30/index.html").exists()
 
 
-def test_corrige_cifras_sin_respaldo(repo, monkeypatch):
+def test_cifra_sin_respaldo_en_gran_noticia_se_corrige(repo, monkeypatch):
     mala = edicion_falsa()
-    mala["otras_noticias"][0]["explicacion"] = "Milei anunció un recorte de 4.700 millones. " + P
+    mala["tres_grandes_noticias"][1]["que_paso"] = "La Federal Reserve de Powell anunció un recorte de 4.700 millones. " + P
     g, llamadas = preparar(monkeypatch, [mala, edicion_falsa()])
     sys.argv = ["generar_edicion.py", "--programado"]
     assert g.main() == 0
-    assert len(llamadas) == 2 and "4700" in llamadas[1][-1]["text"]
+    assert len(de(llamadas, "grandes")) == 2 and "4700" in de(llamadas, "grandes")[1][-1]["text"]
+    assert len(de(llamadas, "otras")) == 1 and len(de(llamadas, "local")) == 1  # los demás bloques no se repiten
 
 
-def test_retira_elemento_secundario_inventado(repo, monkeypatch):
+def test_elemento_secundario_se_retira_sin_regenerar(repo, monkeypatch):
     mala = edicion_falsa()
+    mala["otras_noticias"][0]["explicacion"] = "Milei anunció un recorte de 4.700 millones. " + P
     mala["washington_y_alrededores"]["en_el_barrio"] = [{"zona": "Chevy Chase", "detalle": "Robo en Chevy Chase.", "fuentes": ["F001"]}]
     g, llamadas = preparar(monkeypatch, [mala])
     sys.argv = ["generar_edicion.py", "--programado"]
     assert g.main() == 0
     ed = json.loads((repo / "data/ediciones/2026-12-03.json").read_text())
-    assert ed["washington_y_alrededores"]["en_el_barrio"] == []
-    assert ed["control_calidad"]["elementos_retirados"]
+    assert ed["otras_noticias"] == [] and ed["washington_y_alrededores"]["en_el_barrio"] == []
+    assert len(ed["control_calidad"]["elementos_retirados"]) == 2
+    assert len(de(llamadas, "otras")) == 1 and len(de(llamadas, "local")) == 1
 
 
-def test_no_publica_si_gran_noticia_no_coincide_con_fuente(repo, monkeypatch):
+def test_gran_noticia_irrecuperable_se_retira_y_se_publica_con_dos(repo, monkeypatch):
     mala = edicion_falsa()
     mala["tres_grandes_noticias"][1]["fuentes"] = ["F007"]  # Milei no respalda una noticia sobre la Fed
-    g, _ = preparar(monkeypatch, [mala])
+    g, llamadas = preparar(monkeypatch, [mala])
+    sys.argv = ["generar_edicion.py", "--programado"]
+    assert g.main() == 0
+    ed = json.loads((repo / "data/ediciones/2026-12-03.json").read_text())
+    assert len(ed["tres_grandes_noticias"]) == 2
+    assert len(de(llamadas, "grandes")) == 1 + g.CORRECCIONES_POR_BLOQUE_DIA
+
+
+def test_reanuda_desde_el_bloque_que_fallo(repo, monkeypatch):
+    g, llamadas = preparar(monkeypatch, [edicion_falsa()], fallar={"sintesis"})
+    sys.argv = ["generar_edicion.py", "--programado"]
+    assert g.main() == 1  # falla la síntesis (sobrecarga simulada)
+    prog = json.loads((repo / "data/borradores/2026-12-03/progreso.json").read_text())
+    assert {b: v["estado"] for b, v in prog["bloques"].items() if v["estado"] == "aprobado"} == {"grandes": "aprobado", "otras": "aprobado", "local": "aprobado"}
+    antes = len(llamadas)
+    assert g.main() == 0  # segunda ejecución: sólo redacta la síntesis
+    nuevas = [b for b, _ in llamadas[antes:]]
+    assert "grandes" not in nuevas and "otras" not in nuevas and "local" not in nuevas and "sintesis" in nuevas
+    assert not (repo / "data/borradores/2026-12-03").exists()
+    assert (repo / "data/ediciones/2026-12-03.json").exists()
+
+
+def test_presupuesto_de_llamadas(repo, monkeypatch):
+    mala = edicion_falsa()
+    for n in mala["tres_grandes_noticias"]:
+        n["fuentes"] = ["F007"]
+    g, llamadas = preparar(monkeypatch, [mala])
+    monkeypatch.setattr(g, "LLAMADAS_POR_DIA", 3)
     sys.argv = ["generar_edicion.py", "--programado"]
     assert g.main() == 1
-    assert not (repo / "data/ediciones/2026-12-03.json").exists()
-    assert json.loads((repo / "data/estado_sistema.json").read_text())["ultimo_resultado"] == "error"
+    assert len(llamadas) <= 3
+    assert g.main() == 0 and len(llamadas) <= 3  # día agotado: no se llama más a Gemini
 
 
 def test_edicion_breve_rechazada(repo, monkeypatch):
@@ -171,6 +221,7 @@ def test_edicion_breve_rechazada(repo, monkeypatch):
     g, _ = preparar(monkeypatch, [corta])
     sys.argv = ["generar_edicion.py", "--programado"]
     assert g.main() == 1
+    assert not (repo / "data/ediciones/2026-12-03.json").exists()
 
 
 def test_ventana_horaria(repo, monkeypatch):
@@ -178,9 +229,8 @@ def test_ventana_horaria(repo, monkeypatch):
     g, llamadas = preparar(monkeypatch, [edicion_falsa()])
     sys.argv = ["generar_edicion.py", "--programado"]
     assert g.main() == 0 and not llamadas
-    # Horario de verano: 07:20 EDT del 1 de julio también está dentro de la ventana.
-    monkeypatch.setenv("OBSERVADOR_AHORA", "2026-07-01T11:20:00+00:00")
-    assert g.main() == 0 and len(llamadas) == 1
+    monkeypatch.setenv("OBSERVADOR_AHORA", "2026-07-01T11:20:00+00:00")  # 07:20 EDT, horario de verano
+    assert g.main() == 0 and de(llamadas, "grandes")
 
 
 def test_sin_clave_falla_de_forma_visible(repo, monkeypatch):
@@ -192,15 +242,7 @@ def test_sin_clave_falla_de_forma_visible(repo, monkeypatch):
 
 def test_verificador_obliga_a_corregir_gran_noticia(repo, monkeypatch):
     problema = [{"elemento": "tres_grandes_noticias[0]", "afirmacion": "Kiev y Cherníhiv", "problema": "la fuente dice Kiev y Járkov", "gravedad": "contradicha"}]
-    g, llamadas = preparar(monkeypatch, [edicion_falsa(), edicion_falsa()], [problema, []])
+    g, llamadas = preparar(monkeypatch, [edicion_falsa()], [problema, []])
     sys.argv = ["generar_edicion.py", "--programado"]
     assert g.main() == 0
-    assert len(llamadas) == 2 and "Járkov" in llamadas[1][-1]["text"]
-
-
-def test_verificador_persistente_impide_publicar(repo, monkeypatch):
-    problema = [{"elemento": "tres_grandes_noticias[1]", "afirmacion": "x", "problema": "contradicha", "gravedad": "contradicha"}]
-    g, _ = preparar(monkeypatch, [edicion_falsa()], [problema] * 10)
-    sys.argv = ["generar_edicion.py", "--programado"]
-    assert g.main() == 1
-    assert not (repo / "data/ediciones/2026-12-03.json").exists()
+    assert len(de(llamadas, "grandes")) == 2 and "Járkov" in de(llamadas, "grandes")[1][-1]["text"]

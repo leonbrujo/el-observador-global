@@ -9,6 +9,11 @@ on:
     - cron: '10,40 11-23 * * *'
     - cron: '10,40 0-3 * * *'
   workflow_dispatch:
+    inputs:
+      ensayo:
+        description: 'Ensayo: redactar con RSS y Gemini reales en una copia aislada, sin publicar'
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths:
@@ -57,9 +62,32 @@ jobs:
       - name: Pruebas del sistema
         run: python -m pytest -q tests
 
+      - name: Ensayo aislado (no publica)
+        if: inputs.ensayo
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODELS: ${{ vars.GEMINI_MODELS }}
+        run: |
+          rm -rf /tmp/ensayo && mkdir -p /tmp/ensayo && cp -r data /tmp/ensayo/
+          rm -f /tmp/ensayo/data/ediciones/$(TZ=America/New_York date +%F).json
+          export OBSERVADOR_DATA_DIR=/tmp/ensayo/data
+          set +e; python generar_edicion.py; codigo=$?; set -e
+          python - <<'PY'
+          import json, glob
+          for f in glob.glob('/tmp/ensayo/data/ediciones/*.json'):
+              d = json.load(open(f))
+              if d.get('version_esquema') == 2 and d.get('control_calidad', {}).get('bloques'):
+                  qc = d['control_calidad']
+                  print('ENSAYO', d['fecha'], d['palabras'], 'palabras', qc['llamadas_gemini'], 'llamadas', len(d['diccionario_contextual']), 'términos')
+                  print('AVISOS', qc['avisos']); print('RETIRADOS', qc['elementos_retirados'])
+                  for n in d['tres_grandes_noticias']:
+                      print('GRANDE', n['titular'], '|', [x['nombre'] + ': ' + x['titulo'] for x in n['fuentes']])
+          PY
+          exit $codigo
+
       - name: Redactar la edición del día
         id: generar
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' && !inputs.ensayo
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           GEMINI_MODELS: ${{ vars.GEMINI_MODELS }}
@@ -69,7 +97,7 @@ jobs:
           echo "codigo=$?" >> "$GITHUB_OUTPUT"
 
       - name: Archivar en el repositorio
-        if: github.event_name != 'push'
+        if: github.event_name != 'push' && !inputs.ensayo
         run: |
           git config user.name 'El Observador Global Bot'
           git config user.email 'actions@users.noreply.github.com'
@@ -90,10 +118,12 @@ jobs:
           echo "::error::No se pudo archivar en el repositorio tras 4 intentos."; exit 1
 
       - name: Construir y verificar el sitio
+        if: ${{ !inputs.ensayo }}
         run: python construir_sitio.py _site
 
       - name: ¿Hace falta desplegar?
         id: decidir
+        if: ${{ !inputs.ensayo }}
         run: |
           local=$(python -c "import json;print(json.load(open('data/indice_ediciones.json')).get('ultima_edicion',''))")
           remota=$(curl -fsSL --retry 3 "${URL_SITIO}data/indice_ediciones.json" 2>/dev/null | python -c "import json,sys;print(json.load(sys.stdin).get('ultima_edicion',''))" 2>/dev/null || echo "")
@@ -145,7 +175,7 @@ jobs:
         run: python verificar_publicacion.py "$URL_SITIO"
 
       - name: Resultado de la redacción
-        if: github.event_name != 'push' && steps.generar.outputs.codigo != '0'
+        if: github.event_name != 'push' && !inputs.ensayo && steps.generar.outputs.codigo != '0'
         run: |
           echo "::error::La edición de hoy no se publicó en esta ejecución (ver el paso 'Redactar la edición del día' y data/estado_sistema.json). Se conserva la última edición válida; la próxima ejecución lo reintentará."
           exit 1
