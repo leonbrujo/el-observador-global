@@ -1,7 +1,20 @@
 {
-  "ultima_edicion": "2026-11-30",
-  "total_ediciones": 1,
+  "ultima_edicion": "2026-12-02",
+  "total_ediciones": 2,
   "ediciones": [
+    {
+      "fecha": "2026-12-02",
+      "fecha_legible": "Miércoles, 2 de diciembre de 2026",
+      "numero_edicion": 2,
+      "publicado": "2026-12-02T11:43:25-05:00",
+      "titular_principal": "Ataques rusos contra infraestructuras en Kiev y Cherníhiv dejan al menos 14 muertos y agravan la crisis humanitaria",
+      "titulares": [
+        "Ataques rusos contra infraestructuras en Kiev y Cherníhiv dejan al menos 14 muertos y agravan la crisis humanitaria",
+        "El Tribunal Supremo de Estados Unidos evalúa la constitucionalidad de las prohibiciones a los fusiles semiautomáticos",
+        "Fallece a los 96 años Warren Buffett, el legendario inversor y filántropo conocido como el 'Oráculo de Omaha'"
+      ],
+      "archivo": "data/ediciones/2026-12-02.json"
+    },
     {
       "fecha": "2026-11-30",
       "fecha_legible": "Lunes, 30 de noviembre de 2026",

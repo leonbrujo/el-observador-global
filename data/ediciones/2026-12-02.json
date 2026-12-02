@@ -1,0 +1,570 @@
+{
+  "version_esquema": 2,
+  "fecha": "2026-12-02",
+  "fecha_legible": "Miércoles, 2 de diciembre de 2026",
+  "numero_edicion": 2,
+  "publicado": "2026-12-02T11:43:25-05:00",
+  "cierre_informativo": "2026-12-02T11:33-05:00",
+  "palabras": 2312,
+  "tiempo_lectura_min": 14,
+  "el_mundo_hoy": {
+    "resumen_ejecutivo": "La jornada del 2 de diciembre de 2026 estuvo marcada por la escalada de la tensión militar en Europa del Este, donde ataques rusos contra infraestructuras energéticas en Cherníhiv y Kiev dejaron múltiples víctimas mortales, mientras la OTAN debate los riesgos de expansión del conflicto. En paralelo, Washington centró su atención en el Tribunal Supremo y su análisis sobre la legalidad de los rifles semiautomáticos, y los mercados globales lamentan la muerte del inversor Warren Buffett a los 96 años.",
+    "puntos_clave": [
+      "Ataques rusos contra Cherníhiv y Kiev dejan muertos y cortes eléctricos masivos en pleno invierno.",
+      "El Tribunal Supremo de Estados Unidos evalúa la constitucionalidad de las prohibiciones a los fusiles semiautomáticos AR-15.",
+      "Fallece a los 96 años Warren Buffett, considerado uno de los inversores más exitosos de la historia.",
+      "La Unión Europea intercepta por primera vez en el mar Arábigo un petrolero de la flota fantasma rusa que navegaba sin bandera."
+    ]
+  },
+  "tres_grandes_noticias": [
+    {
+      "categoria": "Geopolítica y Conflictos",
+      "antetitulo": "Escalada en Ucrania",
+      "titular": "Ataques rusos contra infraestructuras en Kiev y Cherníhiv dejan al menos 14 muertos y agravan la crisis humanitaria",
+      "bajada": "Las fuerzas de Moscú intensifican sus bombardeos sobre centros urbanos ucranianos, afectando zonas residenciales y de suministro eléctrico en pleno invierno.",
+      "que_paso": "Una serie de ataques rusos con drones y misiles contra las ciudades ucranianas de Kiev y Cherníhiv dejó un total de 14 muertos y numerosos heridos durante la jornada del miércoles. En Cherníhiv, un bombardeo destruyó una instalación energética y dejó sin electricidad a más de 200.000 habitantes con temperaturas cercanas a los -6°C. En Kiev, el impacto directo de un dron causó la muerte de al menos ocho personas y dañó la embajada de Alemania.",
+      "por_que": "Moscú ha incrementado sistemáticamente sus ofensivas contra nodos logísticos, redes ferroviarias y plantas energéticas ucranianas con el objetivo de colapsar la capacidad de resistencia civil y militar de Ucrania a medida que el conflicto se aproxima a cumplir cinco años.",
+      "antecedentes": "Desde la invasión a gran escala ordenada por el Kremlin en febrero de 2022, la infraestructura crítica de Ucrania ha sido blanco constante de campañas militares destinadas a debilitar el suministro de calefacción y electricidad durante los meses invernales.",
+      "actores": "El presidente de Ucrania, Volodimir Zelensky, lidera la respuesta gubernamental y condena el impacto sobre las misiones diplomáticas, mientras que las fuerzas armadas rusas ejecutan las operaciones de bombardeo en un escenario de creciente fricción regional.",
+      "importancia": "El ataque directo contra las inmediaciones de la embajada alemana y las advertencias del secretario de Estado estadounidense, Marco Rubio, sobre el riesgo de que la guerra se extienda hacia territorio de la OTAN elevan la tensión diplomática internacional.",
+      "consecuencias": "Se incrementa la presión sobre los aliados occidentales para reforzar los sistemas de defensa antiaérea de Ucrania y se discuten en Bruselas posibles respuestas a la vulneración de la seguridad regional.",
+      "que_observar": "Las deliberaciones en la cumbre de ministros de Exteriores de la OTAN en Bruselas respecto a la propuesta de derribar misiles rusos en el espacio aéreo próximo.",
+      "seguimiento": {
+        "proceso_id": "escalada-rusia-ucrania-2026",
+        "es_continuacion": true,
+        "antes_sabiamos": "Los bombardeos rusos afectaban principalmente a posiciones militares y redes energéticas del este y sur del país.",
+        "novedad": "La afectación directa a misiones diplomáticas en el centro de Kiev y el saldo de 14 muertos en un solo día en Kiev y Cherníhiv.",
+        "que_cambio": "El nivel de riesgo operativo para las representaciones extranjeras en la capital ucraniana.",
+        "incierto": "La capacidad de las defensas ucranianas para proteger los centros urbanos ante la intensificación de los ataques con drones.",
+        "proximo_hito": "Las conclusiones de la cumbre de la OTAN en Bruselas sobre la contención de la expansión del conflicto."
+      },
+      "fuentes": [
+        {
+          "id": "F005",
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/america/mundo/2026/12/02/un-ataque-ruso-dejo-sin-electricidad-a-los-mas-de-200000-habitantes-de-la-ciudad-ucraniana-de-chernihiv/",
+          "titulo": "Un ataque ruso dejó sin electricidad a los más de 200.000 habitantes de la ciudad ucraniana de Cherníhiv",
+          "publicado": "2026-12-02T16:30:22+00:00"
+        },
+        {
+          "id": "F019",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/world/2026/12/ukrainian-authorities-say-at-least-6-killed-12-injured-in-russian-strike-on-bus-station-in-kharkiv/",
+          "titulo": "Russian attacks in the cities of Kyiv and Kharkiv kill a total of 14 people, Ukrainian officials say",
+          "publicado": "2026-12-02T16:25:06+00:00"
+        },
+        {
+          "id": "F075",
+          "nombre": "DW (English)",
+          "url": "https://www.dw.com/en/ukraine-drone-strike-sparks-fire-near-german-embassy-in-kyiv/a-80116890?maca=en-rss-en-all-1573-rdf",
+          "titulo": "Ukraine: Drone strike sparks fire near German Embassy in Kyiv",
+          "publicado": "2026-12-02T15:14:00+00:00"
+        },
+        {
+          "id": "F089",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/marco-rubio-la-guerra-de-ucrania-puede-metastatizarse/a-80118984?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Marco Rubio: la guerra de Ucrania puede \"metastatizarse\"",
+          "publicado": "2026-12-02T14:53:00+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "ancho": 1400,
+        "alto": 1814,
+        "descripcion": "Official portrait of Ukrainian President Volodymyr Zelenskyy.",
+        "articulo_wikipedia": "Volodymyr Zelenskyy",
+        "autor": "Press Service of the President of Ukraine",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelensky_2022_official_portrait_(cropped).jpg",
+        "fecha_original": "2022",
+        "es_archivo": true
+      }
+    },
+    {
+      "categoria": "Instituciones y Justicia",
+      "antetitulo": "Segunda Enmienda en debate",
+      "titular": "El Tribunal Supremo de Estados Unidos evalúa la constitucionalidad de las prohibiciones a los fusiles semiautomáticos",
+      "bajada": "La alta corte analiza restricciones locales a armas tipo AR-15 en un caso que enfrenta a defensores del control de armas y partidarios constitucionales.",
+      "que_paso": "El Tribunal Supremo de Estados Unidos escuchó este miércoles los argumentos en un litigio clave sobre la legalidad de las prohibiciones de fusiles semiautomáticos, como el AR-15, implementadas en estados como Connecticut y condados de Illinois. Decenas de activistas y familiares de víctimas se manifestaron frente a la sede judicial en Washington para exigir mayores regulaciones.",
+      "por_que": "El caso pone a prueba los límites de la Segunda Enmienda constitucional tras el fallo histórico de 2022 que amplió el derecho a portar armas, generando un fuerte choque entre las políticas de seguridad pública y los derechos de los propietarios.",
+      "antecedentes": "Tras la expiración en 2004 de una ley federal que restringía armas semiautomáticas, varios estados demócratas han promulgado normativas propias para prohibir fusiles de asalto vinculados a tiroteos masivos con un alto número de víctimas.",
+      "actores": "Los demandantes que buscan anular las restricciones locales, los grupos de activistas a favor del control de armas y los magistrados del Tribunal Supremo.",
+      "importancia": "El fallo que emita la corte podría modificar sustancialmente la legislación sobre armas de fuego en aproximadamente una docena de estados y numerosas ciudades del país.",
+      "consecuencias": "Una resolución favorable a los demandantes invalidaría las prohibiciones locales actuales, mientras que un aval a las restricciones consolidaría el poder regulatorio estatal en materia de seguridad.",
+      "que_observar": "La emisión de opiniones preliminares o fallos por parte de los jueces del Supremo en las próximas semanas.",
+      "seguimiento": {
+        "proceso_id": "supremo-eeuu-segunda-enmienda",
+        "es_continuacion": false,
+        "antes_sabiamos": "",
+        "novedad": "El inicio de las audiencias orales en el Tribunal Supremo sobre las prohibiciones estatales de fusiles semiautomáticos.",
+        "que_cambio": "El debate judicial pasó de cortes federales inferiores al máximo tribunal del país.",
+        "incierto": "El criterio que adoptará la mayoría conservadora del tribunal respecto a la definición de armas de \"uso común\".",
+        "proximo_hito": "La publicación de la sentencia definitiva del Tribunal Supremo sobre el caso."
+      },
+      "fuentes": [
+        {
+          "id": "F001",
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/america/agencias/2026/12/02/grupos-piden-al-supremo-de-eeuu-que-haga-lo-correcto-en-caso-de-rifles-semiautomaticos/",
+          "titulo": "Grupos piden al Supremo de EEUU que \"haga lo correcto\" en caso de rifles semiautomáticos",
+          "publicado": "2026-12-02T16:30:33+00:00"
+        },
+        {
+          "id": "F039",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/national/2026/12/supreme-court-weighs-assault-weapons-bans-in-a-major-second-amendment-showdown/",
+          "titulo": "Supreme Court weighs assault weapons bans in a major Second Amendment showdown",
+          "publicado": "2026-12-02T16:06:14+00:00"
+        },
+        {
+          "id": "F057",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/national/2026/12/the-latest-supreme-court-will-hear-assault-weapons-ban-case/",
+          "titulo": "The Latest: Supreme Court hearing assault weapons ban case",
+          "publicado": "2026-12-02T15:49:27+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Seal_of_the_United_States_Supreme_Court.svg/1920px-Seal_of_the_United_States_Supreme_Court.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ancho": 1400,
+        "alto": 1400,
+        "descripcion": "Seal of the Supreme Court of the United States",
+        "articulo_wikipedia": "Supreme Court of the United States",
+        "autor": "Original: Optimager Vector: Ipankonin",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:Seal_of_the_United_States_Supreme_Court.svg",
+        "fecha_original": "2008-01-21",
+        "es_archivo": true
+      }
+    },
+    {
+      "categoria": "Economía y Finanzas",
+      "antetitulo": "Luto en Wall Street",
+      "titular": "Fallece a los 96 años Warren Buffett, el legendario inversor y filántropo conocido como el 'Oráculo de Omaha'",
+      "bajada": "El consejero delegado de Berkshire Hathaway deja un legado histórico basado en la inversión a valor y la donación masiva de su fortuna.",
+      "que_paso": "Warren Buffett falleció pacíficamente este martes a la edad de 96 años, según confirmó Berkshire Hathaway. El magnate se había consolidado como uno de los inversores más influyentes del mundo tras dirigir el conglomerado durante más de seis décadas.",
+      "por_que": "Buffett se distinguió en la comunidad financiera internacional por su filosofía contracultural de 'value investing', priorizando la adquisición de acciones de empresas con fundamentos sólidos a largo plazo frente a la especulación cortoplacista.",
+      "antecedentes": "Nacido en Omaha en 1930, comenzó a invertir a los 11 años y transformó a Berkshire Hathaway en un imperio global, promoviendo además la iniciativa 'Giving Pledge' junto a Bill Gates para donar la mayor parte de su patrimonio.",
+      "actores": "Los directivos de Berkshire Hathaway, líderes empresariales mundiales y millones de inversores influenciados por su legado metodológico.",
+      "importancia": "Su muerte marca el fin de una era para el capitalismo bursátil tradicional, dejando vacante el referente ético y estratégico más respetado de los mercados financieros.",
+      "consecuencias": "Se abre un interrogante sobre la gestión futura de los activos de Berkshire Hathaway y el impacto permanente de sus principios filantrópicos en las nuevas generaciones de inversores.",
+      "que_observar": "Los homenajes institucionales y las decisiones corporativas internas en Berkshire Hathaway tras la desaparición de su histórico líder.",
+      "seguimiento": {
+        "proceso_id": "fallecimiento-warren-buffett",
+        "es_continuacion": false,
+        "antes_sabiamos": "",
+        "novedad": "El anuncio oficial del fallecimiento del inversor a los 96 años.",
+        "que_cambio": "La transición definitiva de la dirección histórica de Berkshire Hathaway.",
+        "incierto": "La reacción de los mercados bursátiles ante la ausencia definitiva de su principal referente a largo plazo.",
+        "proximo_hito": "La implementación formal de los planes de sucesión patrimonial y corporativa."
+      },
+      "fuentes": [
+        {
+          "id": "F024",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/el-legado-de-warren-buffett-el-oráculo-de-omaha/a-80121470?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "El legado de Warren Buffett, el \"oráculo de Omaha\"",
+          "publicado": "2026-12-02T16:21:00+00:00"
+        },
+        {
+          "id": "F073",
+          "nombre": "BBC News (Business)",
+          "url": "https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo?at_medium=RSS&at_campaign=rss",
+          "titulo": "Inside billionaire Buffett's frugal lifestyle - from McDonald's breakfasts to modest cars",
+          "publicado": "2026-12-02T15:15:51+00:00"
+        },
+        {
+          "id": "F092",
+          "nombre": "BBC Mundo",
+          "url": "https://www.bbc.com/mundo/articles/cm0rk94lpqv2o?at_medium=RSS&at_campaign=rss",
+          "titulo": "Cómo el fallecido magnate Warren Buffett se convirtió en el \"inversor más exitoso del mundo\"",
+          "publicado": "2026-12-02T14:49:39+00:00"
+        },
+        {
+          "id": "F131",
+          "nombre": "BBC News (Business)",
+          "url": "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss",
+          "titulo": "Where will Warren Buffett's billions go?",
+          "publicado": "2026-12-02T13:11:25+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "ancho": 1400,
+        "alto": 1866,
+        "descripcion": "Warren Buffett at the 2015 SelectUSA Investment Summit",
+        "articulo_wikipedia": "Warren Buffett",
+        "autor": "USA International Trade Administration",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_(cropped).jpg",
+        "fecha_original": "2015-04-17",
+        "es_archivo": true
+      }
+    }
+  ],
+  "otras_noticias": [
+    {
+      "categoria": "Geopolítica",
+      "titular": "La UE aborda por primera vez en el mar Arábigo un petrolero de la flota fantasma rusa",
+      "explicacion": "La misión naval europea Atalanta interceptó un buque sospechoso que navegaba sin bandera en el mar Arábigo. La jefa de la diplomacia comunitaria, Kaja Kallas, destacó que la operación busca cerrar el cerco sobre las redes empleadas por Moscú para evadir las sanciones petroleras internacionales.",
+      "proceso_id": "operacion-atalanta-flota-fantasma",
+      "fuentes": [
+        {
+          "id": "F010",
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/america/mundo/2026/12/02/operacion-atalanta-en-el-mar-arabigo-asi-fue-el-primer-abordaje-de-la-ue-a-un-petrolero-de-la-flota-fantasma-rusa/",
+          "titulo": "Operación Atalanta en el mar Arábigo: así fue el primer abordaje de la UE a un petrolero de la flota fantasma rusa",
+          "publicado": "2026-12-02T16:28:20+00:00"
+        },
+        {
+          "id": "F118",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss",
+          "titulo": "EU force boards suspected Russian 'shadow fleet' ship in Arabian Sea",
+          "publicado": "2026-12-02T13:50:57+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Economía",
+      "titular": "La contratación privada en Estados Unidos sube en noviembre con 76.000 nuevos empleos",
+      "explicacion": "El informe elaborado por ADP indicó que la creación de empleo privado en Estados Unidos se mantuvo sólida en noviembre con 76.000 puestos adicionales, aunque los salarios promedio crecieron un 3,3%, situándose por debajo de la tasa inflacionaria.",
+      "proceso_id": "empleo-privado-eeuu-noviembre",
+      "fuentes": [
+        {
+          "id": "F105",
+          "nombre": "Clarín (Lo último)",
+          "url": "https://www.clarin.com/estados-unidos/creacion-de-empleo-en-el-sector-privado-de-eeuu-se-acelera-en-noviembre_0_Gf0AKBBtyU.html",
+          "titulo": "Creación de empleo en el sector privado de EEUU se acelera en noviembre",
+          "publicado": "2026-12-02T14:30:16+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Política Internacional",
+      "titular": "El Parlamento de la India aprueba una reforma constitucional para ampliar la cámara baja",
+      "explicacion": "La cámara baja de la India aprobó una enmienda constitucional para elevar de 543 a un estimado de 824 escaños el tamaño del Parlamento mediante la redibujación de circunscripciones basada en el censo de 2011, incorporando además una reserva del 33% de los asientos para mujeres.",
+      "proceso_id": "reforma-parlamentaria-india",
+      "fuentes": [
+        {
+          "id": "F101",
+          "nombre": "DW (English)",
+          "url": "https://www.dw.com/en/will-india-s-election-map-reform-tilt-the-political-playing-field/a-80118942?maca=en-rss-en-all-1573-rdf",
+          "titulo": "Will India's election map reform tilt the political playing field?",
+          "publicado": "2026-12-02T14:35:00+00:00"
+        },
+        {
+          "id": "F137",
+          "nombre": "NPR (World)",
+          "url": "https://www.npr.org/2026/12/02/g-s1-156571/a-bigger-parliament-redrawn-districts-what-modis-plan-could-mean-for-india",
+          "titulo": "A bigger Parliament, redrawn districts: What Modi's plan could mean for India",
+          "publicado": "2026-12-02T12:59:13+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Instituciones",
+      "titular": "Martín Menem es reelegido por cuarto mandato al frente de la Cámara de Diputados en Argentina",
+      "explicacion": "Martín Menem asumió su cuarto periodo consecutivo como presidente de la Cámara de Diputados argentina en una sesión preparatoria donde ponderó los acuerdos legislativos y reconoció la persistencia de dificultades económicas para la ciudadanía.",
+      "proceso_id": "martin-menem-diputados-argentina",
+      "fuentes": [
+        {
+          "id": "F021",
+          "nombre": "La Nación (Argentina)",
+          "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-gobierno-cerro-un-nuevo-acuerdo-con-el-bid-y-avanza-con-la-nid02122026/",
+          "titulo": "Javier Milei y sus medidas, en vivo: el Presidente aseguró que no va a “defaultear” la economía",
+          "publicado": "2026-12-02T16:22:00+00:00"
+        },
+        {
+          "id": "F050",
+          "nombre": "La Nación (Argentina)",
+          "url": "https://www.lanacion.com.ar/politica/menem-fue-reelegido-al-frente-de-diputados-pondero-a-karina-milei-y-reconocio-las-dificultades-nid02122026/",
+          "titulo": "Menem fue reelegido al frente de Diputados, ponderó a Karina Milei y reconoció las dificultades económicas: “Queda mucho por hacer”",
+          "publicado": "2026-12-02T15:56:46+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Latinoamérica",
+      "titular": "Detienen en Paraguay a la ex primera dama Leticia Ocampos en el marco de la crisis bancaria",
+      "explicacion": "Leticia Ocampos, esposa del destituido expresidente Santiago Peña, fue detenida en Asunción bajo sospechas de enriquecimiento ilícito y lavado de dinero vinculados al colapso financiero de la entidad Ueno bank.",
+      "proceso_id": "crisis-bancaria-paraguay-ocampos",
+      "fuentes": [
+        {
+          "id": "F069",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss",
+          "titulo": "Paraguay's ex-first lady arrested in wake of bank collapse",
+          "publicado": "2026-12-02T15:24:09+00:00"
+        }
+      ]
+    }
+  ],
+  "el_mundo_conectado": {
+    "titulo": "La disrupción energética en Europa y su impacto en la estabilidad fiscal global",
+    "hechos": [
+      "Los ataques rusos contra infraestructuras energéticas en Cherníhiv dejaron sin electricidad a más de 200.000 personas en zonas con temperaturas de -6°C.",
+      "El Banco Central Europeo señala que la inflación en la eurozona se sitúa cerca del 4%, impulsada en gran parte por el incremento del 21% en los precios energéticos.",
+      "La Unión Europea intensifica la presión sobre la flota fantasma rusa mediante abordajes navales en el mar Arábigo para frenar la evasión de sanciones."
+    ],
+    "analisis": [
+      "La persistencia del conflicto en Europa del Este continúa ejerciendo una presión severa sobre las cadenas de suministro energético, trasladando costos extraordinarios hacia los hogares y las cuentas públicas europeas. La destrucción sistemática de centrales eléctricas ucranianas no solo agrava la crisis humanitaria local, sino que repercute directamente en la volatilidad de los precios del gas y el petróleo en los mercados internacionales.",
+      "Esta perturbación energética actúa como un multiplicador inflacionario que complica la labor de los bancos centrales. Mientras la autoridad monetaria europea intenta estabilizar la inflación hacia la meta del 2%, el desvío de recursos fiscales hacia la seguridad y los subsidios de emergencia limita el margen de maniobra de los gobiernos para acometer inversiones estructurales a largo plazo."
+    ],
+    "escenarios": [
+      "Si la campaña de bombardeos rusos contra la red eléctrica ucraniana se prolonga durante todo el invierno, se registrarán nuevos flujos masivos de refugiados hacia la Unión Europea, incrementando el gasto social en los países vecinos.",
+      "Una intensificación de los bloqueos navales occidentales contra el petróleo ruso podría desencadenar represalias en los mercados de materias primas, elevando temporalmente los precios del crudo y presionando al alza las tasas de interés globales."
+    ]
+  },
+  "que_hay_que_seguir": [
+    {
+      "fecha": "Sin fecha confirmada",
+      "evento": "Comparecencia del consejero general de Nvidia, Tim Teter, ante comités de la Cámara de Representantes en Washington.",
+      "relevancia": "Permitirá esclarecer el alcance de los controles de exportación de tecnología de inteligencia artificial hacia China y el impacto regulatorio en el sector tecnológico.",
+      "fuentes": [
+        {
+          "id": "F033",
+          "nombre": "BBC News (Business)",
+          "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+          "titulo": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+          "publicado": "2026-12-02T16:12:07+00:00"
+        },
+        {
+          "id": "F053",
+          "nombre": "CNBC (World)",
+          "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
+          "titulo": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
+          "publicado": "2026-12-02T15:53:38+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "Sin fecha confirmada",
+      "evento": "Votación en la cámara alta de la India (Rajya Sabha) sobre la reforma de ampliación parlamentaria.",
+      "relevancia": "Definirá la modificación del mapa electoral y la representación institucional en el país más poblado del mundo.",
+      "fuentes": [
+        {
+          "id": "F101",
+          "nombre": "DW (English)",
+          "url": "https://www.dw.com/en/will-india-s-election-map-reform-tilt-the-political-playing-field/a-80118942?maca=en-rss-en-all-1573-rdf",
+          "titulo": "Will India's election map reform tilt the political playing field?",
+          "publicado": "2026-12-02T14:35:00+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-06",
+      "evento": "Encuentro de ida de las semifinales del Torneo Clausura entre River Plate e Independiente en el estadio Monumental.",
+      "relevancia": "Define el acceso a la final del fútbol argentino en un clásico histórico de alto voltaje deportivo.",
+      "fuentes": [
+        {
+          "id": "F223",
+          "nombre": "Infobae (Deportes)",
+          "url": "https://www.infobae.com/deportes/2026/12/01/se-confirmo-el-cronograma-de-las-semifinales-del-torneo-clausura-entre-river-plate-independiente-y-rosario-central-boca-juniors-dias-horarios-y-arbitros/",
+          "titulo": "Se confirmó el cronograma de las semifinales del Torneo Clausura entre River Plate-Independiente y Rosario Central-Boca Juniors: días, horarios y árbitros",
+          "publicado": "2026-12-01T17:20:08+00:00"
+        }
+      ]
+    }
+  ],
+  "washington_y_alrededores": {
+    "noticias_dmv": [
+      {
+        "tema": "Gobierno local",
+        "titular": "El Concejo del condado de Montgomery aprueba el incremento de cargos directivos ejecutivos",
+        "resumen": "El Concejo de Montgomery approved una legislación patrocinada por Will Jawando para aumentar de cuatro a seis los puestos de asistentes del jefe administrativo en el poder ejecutivo.",
+        "fuentes": [
+          {
+            "id": "F003",
+            "nombre": "Bethesda Today",
+            "url": "https://bethesdamagazine.com/2026/12/02/jawando-converting-merit-positions-appointed-roles/",
+            "titulo": "Jawando mostly succeeds in converting merit positions to appointed roles",
+            "publicado": "2026-12-02T16:30:31+00:00"
+          }
+        ]
+      },
+      {
+        "tema": "Seguridad federal",
+        "titular": "El Servicio Secreto extiende cierres temporales en torno a la Casa Blanca hasta fin de año",
+        "resumen": "El Servicio Secreto citó inteligencia sensible para mantener restricciones de acceso y perímetros de seguridad reforzados en varias áreas de President's Park hasta fin de año.",
+        "fuentes": [
+          {
+            "id": "F027",
+            "nombre": "WTOP",
+            "url": "https://wtop.com/dc/2026/12/secret-service-cites-sensitive-intelligence-in-monthlong-closures-around-white-house/",
+            "titulo": "Secret Service cites ‘sensitive intelligence’ in monthlong closures around White House",
+            "publicado": "2026-12-02T16:18:57+00:00"
+          }
+        ]
+      },
+      {
+        "tema": "Infraestructura",
+        "titular": "El Concejo de D.C. rechaza de forma indefinida el proyecto de ley para legalizar casinos en línea",
+        "resumen": "Con un voto de aplazamiento indefinido impulsado por el concejal Matt Frumin, el Concejo de Washington D.C. descartó la legislación que pretendía autorizar juegos de azar digitales en la capital.",
+        "fuentes": [
+          {
+            "id": "F063",
+            "nombre": "Washington City Paper",
+            "url": "https://washingtoncitypaper.com/article/797456/council-isnt-playing-its-hand-on-pocket-casinos-but-bets-big-on-utility-reform/",
+            "titulo": "Council Isn’t Playing Its Hand on Pocket Casinos But Bets Big on Utility Reform",
+            "publicado": "2026-12-02T15:34:33+00:00"
+          },
+          {
+            "id": "F168",
+            "nombre": "WTOP (Local)",
+            "url": "https://wtop.com/dc/2026/12/d-c-council-folds-on-online-casino-bill/",
+            "titulo": "DC Council folds on online casino bill",
+            "publicado": "2026-12-02T09:12:24+00:00"
+          }
+        ]
+      }
+    ],
+    "en_el_barrio": [
+      {
+        "zona": "Chevy Chase",
+        "detalle": "La zona forma parte del recorrido del programa anual de compras locales impulsado en establecimientos comerciales de los vecindarios del noroeste sin reportar cierres de negocios.",
+        "fuentes": [
+          {
+            "id": "F034",
+            "nombre": "Forest Hills Connection (Upper NW)",
+            "url": "https://foresthillsconnection.com/business-in-brief-introducing-bucks-wine-bar-new-neighborhood-collab-cocktail-week/",
+            "titulo": "Business in Brief: Introducing Buck’s Wine Bar, new neighborhood collab, Cocktail Week",
+            "publicado": "2026-12-02T16:12:04+00:00"
+          }
+        ]
+      },
+      {
+        "zona": "Tenleytown",
+        "detalle": "Vecindarios como Tenleytown participan en las iniciativas de dinamización comercial navideña y recorridos peatonales de compras locales organizados en el noroeste de D.C.",
+        "fuentes": [
+          {
+            "id": "F034",
+            "nombre": "Forest Hills Connection (Upper NW)",
+            "url": "https://foresthillsconnection.com/business-in-brief-introducing-bucks-wine-bar-new-neighborhood-collab-cocktail-week/",
+            "titulo": "Business in Brief: Introducing Buck’s Wine Bar, new neighborhood collab, Cocktail Week",
+            "publicado": "2026-12-02T16:12:04+00:00"
+          }
+        ]
+      }
+    ]
+  },
+  "rincon_millonario": {
+    "resumen": "River Plate ajusta los últimos detalles tácticos y físicos de su plantel bajo la conducción de Leonardo Ponzio de cara al clásico semifinal del Torneo Clausura frente a Independiente en el estadio Monumental, mientras se confirman novedades sobre la recuperación de futbolistas lesionados y el futuro contractual de algunos jugadores.",
+    "items": [
+      {
+        "protagonista": "Lucas Beltrán",
+        "estado": "Confirmado",
+        "titular": "El Vikingo trabaja a la par del grupo y se perfila para ser titular ante Independiente",
+        "detalle": "Tras reducir cargas por precaución debido a un traumatismo en el tobillo derecho, el delantero completó la práctica sin inconvenientes y estará desde el arranque en el Monumental.",
+        "fuentes": [
+          {
+            "id": "F054",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-plate-driussi-beltran-independiente-clausura_0_z0r8ChqgaH.html",
+            "titulo": "Ponzio respira por Beltrán y sigue alerta por Driussi: cómo están los delanteros de River antes de Independiente",
+            "publicado": "2026-12-02T15:52:00+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Sebastián Driussi",
+        "estado": "Especulación",
+        "titular": "Expectativa por la evolución física del máximo artillero del año en River",
+        "detalle": "El delantero, autor de nueve tantos en la temporada, realiza trabajos de campo diferenciados y mantiene el deseo de reaparecer en la ofensiva del equipo de Ponzio.",
+        "fuentes": [
+          {
+            "id": "F054",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-plate-driussi-beltran-independiente-clausura_0_z0r8ChqgaH.html",
+            "titulo": "Ponzio respira por Beltrán y sigue alerta por Driussi: cómo están los delanteros de River antes de Independiente",
+            "publicado": "2026-12-02T15:52:00+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Agustín Ruberto",
+        "estado": "Confirmado",
+        "titular": "Paso clave en la recuperación de su lesión ligamentosa",
+        "detalle": "El delantero de 20 años, marginado desde mayo tras una intervención en la rodilla izquierda, logró realizar algunos ejercicios junto al resto de sus compañeros en el River Camp con vistas al 2027.",
+        "fuentes": [
+          {
+            "id": "F218",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-agustin-ruberto-lesion-recuperacion-rodilla-ligamento_0_zjvqJW4LdQ.html",
+            "titulo": "No juega desde mayo en River y dio un paso clave en su recuperación",
+            "publicado": "2026-12-01T20:37:24+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Matías Galarza Fonda",
+        "estado": "Confirmado",
+        "titular": "Inter Miami no hará uso de la opción de compra y el volante regresará a River",
+        "detalle": "Tras una cesión trimestral en la MLS donde disputó 12 partidos junto a Lionel Messi, la franquicia norteamericana decidió no adquirir su ficha, por lo que el jugador deberá retornar a Núñez en enero.",
+        "fuentes": [
+          {
+            "id": "F109",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-plate-matias-galarza-regreso-inter-miami-contrato_0_EvHcyiKziv.html",
+            "titulo": "El borrado que deberá volver a River tras su breve ciclo junto a Messi",
+            "publicado": "2026-12-02T14:20:00+00:00"
+          }
+        ]
+      }
+    ]
+  },
+  "diccionario_contextual": [
+    {
+      "termino": "Banco Central Europeo",
+      "categoria": "Institución",
+      "definicion": "Institución monetaria supranacional de la eurozona responsable de mantener la estabilidad de precios y fijar los tipos de interés directores para los países que comparten la moneda única."
+    },
+    {
+      "termino": "Tribunal Supremo",
+      "categoria": "Institución",
+      "definicion": "Máximo órgano judicial en el sistema legal de Estados Unidos, facultado para interpretar la Constitución y resolver disputas legales de trascendencia federal."
+    },
+    {
+      "termino": "Segunda Enmienda",
+      "categoria": "Concepto Jurídico",
+      "definicion": "Disposición de la Constitución de los Estados Unidos que protege el derecho de los ciudadanos a poseer y portar armas de fuego, constituyendo el eje central de los litigios sobre control armamentista."
+    },
+    {
+      "termino": "Flota fantasma",
+      "categoria": "Término Geopolítico",
+      "definicion": "Conjunto de embarcaciones comerciales que operan eludiendo normativas internacionales, frecuentemente empleadas para transportar petróleo sancionado mediante la ocultación de banderas y señales de seguimiento."
+    },
+    {
+      "termino": "Value investing",
+      "categoria": "Concepto Financiero",
+      "definicion": "Estrategia de inversión bursátil centrada en adquirir acciones de empresas con un valor intrínseco sólido a precios infravalorados, manteniendo una perspectiva orientada al largo plazo."
+    }
+  ],
+  "control_calidad": {
+    "modelo": "gemini-3.5-flash",
+    "rondas": [
+      {
+        "ronda": 0,
+        "modelo": "gemini-3.5-flash-lite",
+        "errores": 2
+      },
+      {
+        "ronda": 1,
+        "modelo": "gemini-3.5-flash",
+        "errores": 0
+      }
+    ],
+    "avisos": [
+      "Edición extensa: 2322 palabras (objetivo 1.200–1.500).",
+      "Diccionario reducido: 5 términos."
+    ],
+    "elementos_retirados": [],
+    "noticias_en_lote": 230,
+    "fuentes_rss_ok": 33
+  },
+  "correcciones": []
+}

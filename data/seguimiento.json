@@ -101,7 +101,157 @@
           ]
         }
       ]
+    },
+    "escalada-rusia-ucrania-2026": {
+      "titulo": "Ataques rusos contra infraestructuras en Kiev y Cherníhiv dejan al menos 14 muertos y agravan la crisis humanitaria",
+      "primera_fecha": "2026-12-02",
+      "estado": "activo",
+      "historial": [
+        {
+          "fecha": "2026-12-02",
+          "edicion": 2,
+          "titular": "Ataques rusos contra infraestructuras en Kiev y Cherníhiv dejan al menos 14 muertos y agravan la crisis humanitaria",
+          "resumen": "La afectación directa a misiones diplomáticas en el centro de Kiev y el saldo de 14 muertos en un solo día en Kiev y Cherníhiv.",
+          "fuentes": [
+            "https://www.infobae.com/america/mundo/2026/12/02/un-ataque-ruso-dejo-sin-electricidad-a-los-mas-de-200000-habitantes-de-la-ciudad-ucraniana-de-chernihiv/",
+            "https://wtop.com/world/2026/12/ukrainian-authorities-say-at-least-6-killed-12-injured-in-russian-strike-on-bus-station-in-kharkiv/",
+            "https://www.dw.com/en/ukraine-drone-strike-sparks-fire-near-german-embassy-in-kyiv/a-80116890?maca=en-rss-en-all-1573-rdf",
+            "https://www.dw.com/es/marco-rubio-la-guerra-de-ucrania-puede-metastatizarse/a-80118984?maca=spa-rss-sp-all-1122-xml-mrss"
+          ]
+        }
+      ],
+      "ultima_fecha": "2026-12-02",
+      "proximo_hito": "Las conclusiones de la cumbre de la OTAN en Bruselas sobre la contención de la expansión del conflicto."
+    },
+    "supremo-eeuu-segunda-enmienda": {
+      "titulo": "El Tribunal Supremo de Estados Unidos evalúa la constitucionalidad de las prohibiciones a los fusiles semiautomáticos",
+      "primera_fecha": "2026-12-02",
+      "estado": "activo",
+      "historial": [
+        {
+          "fecha": "2026-12-02",
+          "edicion": 2,
+          "titular": "El Tribunal Supremo de Estados Unidos evalúa la constitucionalidad de las prohibiciones a los fusiles semiautomáticos",
+          "resumen": "El inicio de las audiencias orales en el Tribunal Supremo sobre las prohibiciones estatales de fusiles semiautomáticos.",
+          "fuentes": [
+            "https://www.infobae.com/america/agencias/2026/12/02/grupos-piden-al-supremo-de-eeuu-que-haga-lo-correcto-en-caso-de-rifles-semiautomaticos/",
+            "https://wtop.com/national/2026/12/supreme-court-weighs-assault-weapons-bans-in-a-major-second-amendment-showdown/",
+            "https://wtop.com/national/2026/12/the-latest-supreme-court-will-hear-assault-weapons-ban-case/"
+          ]
+        }
+      ],
+      "ultima_fecha": "2026-12-02",
+      "proximo_hito": "La publicación de la sentencia definitiva del Tribunal Supremo sobre el caso."
+    },
+    "fallecimiento-warren-buffett": {
+      "titulo": "Fallece a los 96 años Warren Buffett, el legendario inversor y filántropo conocido como el 'Oráculo de Omaha'",
+      "primera_fecha": "2026-12-02",
+      "estado": "activo",
+      "historial": [
+        {
+          "fecha": "2026-12-02",
+          "edicion": 2,
+          "titular": "Fallece a los 96 años Warren Buffett, el legendario inversor y filántropo conocido como el 'Oráculo de Omaha'",
+          "resumen": "El anuncio oficial del fallecimiento del inversor a los 96 años.",
+          "fuentes": [
+            "https://www.dw.com/es/el-legado-de-warren-buffett-el-oráculo-de-omaha/a-80121470?maca=spa-rss-sp-all-1122-xml-mrss",
+            "https://www.bbc.co.uk/news/articles/c5y4jxy0lj0jo?at_medium=RSS&at_campaign=rss",
+            "https://www.bbc.com/mundo/articles/cm0rk94lpqv2o?at_medium=RSS&at_campaign=rss",
+            "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss"
+          ]
+        }
+      ],
+      "ultima_fecha": "2026-12-02",
+      "proximo_hito": "La implementación formal de los planes de sucesión patrimonial y corporativa."
+    },
+    "operacion-atalanta-flota-fantasma": {
+      "titulo": "La UE aborda por primera vez en el mar Arábigo un petrolero de la flota fantasma rusa",
+      "primera_fecha": "2026-12-02",
+      "estado": "activo",
+      "historial": [
+        {
+          "fecha": "2026-12-02",
+          "edicion": 2,
+          "titular": "La UE aborda por primera vez en el mar Arábigo un petrolero de la flota fantasma rusa",
+          "resumen": "La misión naval europea Atalanta interceptó un buque sospechoso que navegaba sin bandera en el mar Arábigo. La jefa de la diplomacia comunitaria, Kaja Kallas, destacó que la operación busca cerrar el cerco sobre las redes empleadas por Moscú para evadir las sanciones petroleras internacionales.",
+          "fuentes": [
+            "https://www.infobae.com/america/mundo/2026/12/02/operacion-atalanta-en-el-mar-arabigo-asi-fue-el-primer-abordaje-de-la-ue-a-un-petrolero-de-la-flota-fantasma-rusa/",
+            "https://www.bbc.co.uk/news/articles/ckvg2j1ze5xzo?at_medium=RSS&at_campaign=rss"
+          ]
+        }
+      ],
+      "ultima_fecha": "2026-12-02"
+    },
+    "empleo-privado-eeuu-noviembre": {
+      "titulo": "La contratación privada en Estados Unidos sube en noviembre con 76.000 nuevos empleos",
+      "primera_fecha": "2026-12-02",
+      "estado": "activo",
+      "historial": [
+        {
+          "fecha": "2026-12-02",
+          "edicion": 2,
+          "titular": "La contratación privada en Estados Unidos sube en noviembre con 76.000 nuevos empleos",
+          "resumen": "El informe elaborado por ADP indicó que la creación de empleo privado en Estados Unidos se mantuvo sólida en noviembre con 76.000 puestos adicionales, aunque los salarios promedio crecieron un 3,3%, situándose por debajo de la tasa inflacionaria.",
+          "fuentes": [
+            "https://www.clarin.com/estados-unidos/creacion-de-empleo-en-el-sector-privado-de-eeuu-se-acelera-en-noviembre_0_Gf0AKBBtyU.html"
+          ]
+        }
+      ],
+      "ultima_fecha": "2026-12-02"
+    },
+    "reforma-parlamentaria-india": {
+      "titulo": "El Parlamento de la India aprueba una reforma constitucional para ampliar la cámara baja",
+      "primera_fecha": "2026-12-02",
+      "estado": "activo",
+      "historial": [
+        {
+          "fecha": "2026-12-02",
+          "edicion": 2,
+          "titular": "El Parlamento de la India aprueba una reforma constitucional para ampliar la cámara baja",
+          "resumen": "La cámara baja de la India aprobó una enmienda constitucional para elevar de 543 a un estimado de 824 escaños el tamaño del Parlamento mediante la redibujación de circunscripciones basada en el censo de 2011, incorporando además una reserva del 33% de los asientos para mujeres.",
+          "fuentes": [
+            "https://www.dw.com/en/will-india-s-election-map-reform-tilt-the-political-playing-field/a-80118942?maca=en-rss-en-all-1573-rdf",
+            "https://www.npr.org/2026/12/02/g-s1-156571/a-bigger-parliament-redrawn-districts-what-modis-plan-could-mean-for-india"
+          ]
+        }
+      ],
+      "ultima_fecha": "2026-12-02"
+    },
+    "martin-menem-diputados-argentina": {
+      "titulo": "Martín Menem es reelegido por cuarto mandato al frente de la Cámara de Diputados en Argentina",
+      "primera_fecha": "2026-12-02",
+      "estado": "activo",
+      "historial": [
+        {
+          "fecha": "2026-12-02",
+          "edicion": 2,
+          "titular": "Martín Menem es reelegido por cuarto mandato al frente de la Cámara de Diputados en Argentina",
+          "resumen": "Martín Menem asumió su cuarto periodo consecutivo como presidente de la Cámara de Diputados argentina en una sesión preparatoria donde ponderó los acuerdos legislativos y reconoció la persistencia de dificultades económicas para la ciudadanía.",
+          "fuentes": [
+            "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-gobierno-cerro-un-nuevo-acuerdo-con-el-bid-y-avanza-con-la-nid02122026/",
+            "https://www.lanacion.com.ar/politica/menem-fue-reelegido-al-frente-de-diputados-pondero-a-karina-milei-y-reconocio-las-dificultades-nid02122026/"
+          ]
+        }
+      ],
+      "ultima_fecha": "2026-12-02"
+    },
+    "crisis-bancaria-paraguay-ocampos": {
+      "titulo": "Detienen en Paraguay a la ex primera dama Leticia Ocampos en el marco de la crisis bancaria",
+      "primera_fecha": "2026-12-02",
+      "estado": "activo",
+      "historial": [
+        {
+          "fecha": "2026-12-02",
+          "edicion": 2,
+          "titular": "Detienen en Paraguay a la ex primera dama Leticia Ocampos en el marco de la crisis bancaria",
+          "resumen": "Leticia Ocampos, esposa del destituido expresidente Santiago Peña, fue detenida en Asunción bajo sospechas de enriquecimiento ilícito y lavado de dinero vinculados al colapso financiero de la entidad Ueno bank.",
+          "fuentes": [
+            "https://www.bbc.co.uk/news/articles/c62058qv7nx9o?at_medium=RSS&at_campaign=rss"
+          ]
+        }
+      ],
+      "ultima_fecha": "2026-12-02"
     }
   },
-  "ultima_actualizacion": "2026-11-30"
+  "ultima_actualizacion": "2026-12-02"
 }
