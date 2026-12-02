@@ -1,6 +1,6 @@
 {
   "intentos": {
-    "2026-12-02": 1
+    "2026-12-02": 2
   },
   "historial": [
     {
@@ -231,8 +231,141 @@
           "detalle": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
         }
       ]
+    },
+    {
+      "momento": "2026-12-02T11:31:35-05:00",
+      "fecha_edicion": "2026-12-02",
+      "resultado": "error",
+      "detalle": "Edición no publicada: La edición no superó el control de calidad: La edición tiene 2169 palabras; el máximo es 2.000. Condensa.",
+      "rss": {
+        "noticias": 230,
+        "fuentes_ok": 32,
+        "fuentes_caidas": [
+          {
+            "fuente": "France 24 (Español)",
+            "error": "403 Client Error: Forbidden for url: https://www.france24.com/es/rss"
+          },
+          {
+            "fuente": "TyC Sports",
+            "error": "404 Client Error: Not Found for url: https://www.tycsports.com/rss.xml"
+          }
+        ],
+        "fuentes_vacias": [
+          "PoPville"
+        ]
+      },
+      "modelos": [
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "error_temporal",
+          "detalle": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "error_temporal",
+          "detalle": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "limite_por_minuto",
+          "detalle": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g"
+        },
+        {
+          "modelo": "gemini-3.5-flash",
+          "resultado": "error_temporal",
+          "detalle": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+        },
+        {
+          "modelo": "gemini-3.5-flash",
+          "resultado": "error_temporal",
+          "detalle": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+        },
+        {
+          "modelo": "gemini-3.5-flash",
+          "resultado": "limite_por_minuto",
+          "detalle": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g"
+        },
+        {
+          "modelo": "gemini-3.5-flash-lite",
+          "resultado": "ok",
+          "segundos": 24,
+          "tokens_entrada": 93435,
+          "tokens_salida": 6575
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "error_temporal",
+          "detalle": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "error_temporal",
+          "detalle": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "error_temporal",
+          "detalle": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+        },
+        {
+          "modelo": "gemini-3.5-flash",
+          "resultado": "ok",
+          "segundos": 63,
+          "tokens_entrada": 100256,
+          "tokens_salida": 5983
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "error_temporal",
+          "detalle": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "error_temporal",
+          "detalle": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "error_temporal",
+          "detalle": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+        },
+        {
+          "modelo": "gemini-3.5-flash",
+          "resultado": "cuota_diaria_agotada",
+          "detalle": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g"
+        },
+        {
+          "modelo": "gemini-3.5-flash-lite",
+          "resultado": "error_temporal",
+          "detalle": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+        },
+        {
+          "modelo": "gemini-3.5-flash-lite",
+          "resultado": "error_temporal",
+          "detalle": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+        },
+        {
+          "modelo": "gemini-3.5-flash-lite",
+          "resultado": "ok",
+          "segundos": 28,
+          "tokens_entrada": 106350,
+          "tokens_salida": 5420
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "cuota_diaria_agotada",
+          "detalle": "429 RESOURCE_EXHAUSTED. {'error': {'code': 429, 'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, head to: https://aistudio.g"
+        },
+        {
+          "modelo": "gemini-3.5-flash-lite",
+          "resultado": "ok",
+          "segundos": 37,
+          "tokens_entrada": 111981,
+          "tokens_salida": 5787
+        }
+      ]
     }
   ],
-  "ultima_ejecucion": "2026-12-02T11:12:28-05:00",
+  "ultima_ejecucion": "2026-12-02T11:31:35-05:00",
   "ultimo_resultado": "error"
 }
