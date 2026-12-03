@@ -32,7 +32,7 @@ def lote_falso():
     lote = []
     for i in range(70):
         f, c, t, r = base[i % len(base)]
-        lote.append({"id": f"F{i + 1:03d}", "fuente": f, "categoria": c, "idioma": "es", "publicado": "2026-12-03T10:00:00+00:00",
+        lote.append({"id": f"F{i + 1:03d}", "fuente": f, "categoria": c, "idioma": "es", "publicado": f"{FECHA}T10:00:00+00:00",
                      "titulo": t, "resumen": r, "url": f"https://example.org/n{i}", "texto_publico": r})
     return lote
 
@@ -63,19 +63,44 @@ def edicion_falsa():
     return ed
 
 
+# Datos de prueba totalmente sintéticos: una fecha ficticia que no coincide con ninguna edición real y un
+# directorio de datos vacío creado en cada prueba. Las pruebas nunca leen ni escriben data/ de producción,
+# de modo que publicar una edición real no puede alterar su resultado.
+FECHA = "2031-01-15"                       # miércoles, horario estándar (EST)
+ANTERIOR = "2031-01-14"
+AHORA = f"{FECHA}T07:40:00-05:00"
+EXCLUIR = shutil.ignore_patterns(".git", "_site", "__pycache__", "tests", "data", "respaldo", ".pytest_cache")
+
+
+def huella(directorio: Path) -> dict:
+    return {str(p.relative_to(directorio)): p.stat().st_mtime_ns for p in directorio.rglob("*") if p.is_file()}
+
+
+@pytest.fixture(autouse=True)
+def produccion_intacta():
+    """Garantía: ninguna prueba modifica los datos reales del repositorio."""
+    antes = huella(RAIZ / "data")
+    yield
+    assert huella(RAIZ / "data") == antes, "una prueba modificó data/ de producción"
+
+
 @pytest.fixture
 def repo(tmp_path, monkeypatch):
     destino = tmp_path / "repo"
-    shutil.copytree(RAIZ, destino, ignore=shutil.ignore_patterns(".git", "_site", "__pycache__", "tests"))
+    shutil.copytree(RAIZ, destino, ignore=EXCLUIR)
+    datos = destino / "data"
+    (datos / "ediciones").mkdir(parents=True)
+    (datos / "correcciones.json").write_text('{"correcciones": []}\n')
     monkeypatch.chdir(destino)
-    monkeypatch.setenv("OBSERVADOR_AHORA", "2026-12-03T07:40:00-05:00")
+    monkeypatch.setenv("OBSERVADOR_DATA_DIR", str(datos))
+    monkeypatch.setenv("OBSERVADOR_AHORA", AHORA)
     monkeypatch.setenv("GEMINI_API_KEY", "clave-de-prueba")
-    for m in [m for m in sys.modules if m.startswith("observador") or m == "generar_edicion"]:
+    for m in [m for m in sys.modules if m.startswith("observador") or m in ("generar_edicion", "construir_sitio")]:
         del sys.modules[m]
     sys.path.insert(0, str(destino))
     yield destino
     sys.path.remove(str(destino))
-    for m in [m for m in sys.modules if m.startswith("observador") or m == "generar_edicion"]:
+    for m in [m for m in sys.modules if m.startswith("observador") or m in ("generar_edicion", "construir_sitio")]:
         del sys.modules[m]
 
 
@@ -126,31 +151,38 @@ def de(llamadas, bloque):
 
 
 def test_publica_edicion_valida_y_construye_sitio(repo, monkeypatch):
-    previas = json.loads((repo / "data/indice_ediciones.json").read_text())["total_ediciones"]
     g, llamadas = preparar(monkeypatch, [edicion_falsa()])
     sys.argv = ["generar_edicion.py", "--programado"]
+    # Día anterior: primera edición del archivo sintético.
+    monkeypatch.setenv("OBSERVADOR_AHORA", f"{ANTERIOR}T07:40:00-05:00")
+    assert g.main() == 0
+    monkeypatch.setenv("OBSERVADOR_AHORA", AHORA)
+    llamadas.clear()
     assert g.main() == 0
     assert [b for b, _ in llamadas].count("grandes") == 1 and len(llamadas) <= 8
-    ed = json.loads((repo / "data/ediciones/2026-12-03.json").read_text())
-    assert ed["numero_edicion"] == previas + 1 and ed["version_esquema"] == 2
+    ed = json.loads((repo / f"data/ediciones/{FECHA}.json").read_text())
+    assert ed["numero_edicion"] == 2 and ed["version_esquema"] == 2
     assert ed["tres_grandes_noticias"][0]["fuentes"][0]["url"].startswith("https://example.org/")
     assert ed["tres_grandes_noticias"][0]["imagen"]["licencia"] == "CC BY-SA 4.0"
     assert "Inexistente" not in [d["termino"] for d in ed["diccionario_contextual"]]
     indice = json.loads((repo / "data/indice_ediciones.json").read_text())
-    assert indice["ultima_edicion"] == "2026-12-03" and indice["total_ediciones"] == previas + 1
+    assert indice["ultima_edicion"] == FECHA and indice["total_ediciones"] == 2
     assert "proceso-x" in json.loads((repo / "data/seguimiento.json").read_text())["procesos"]
     assert json.loads((repo / "data/estado_sistema.json").read_text())["ultimo_resultado"] == "publicada"
     # Segunda ejecución el mismo día: no duplica ni sobrescribe.
-    antes = (repo / "data/ediciones/2026-12-03.json").read_text()
+    antes = (repo / f"data/ediciones/{FECHA}.json").read_text()
     n_llamadas = len(llamadas)
     assert g.main() == 0 and len(llamadas) == n_llamadas
-    assert (repo / "data/ediciones/2026-12-03.json").read_text() == antes
-    # Construcción y verificación de todas las versiones.
+    assert (repo / f"data/ediciones/{FECHA}.json").read_text() == antes
+    # Construcción y verificación de todas las versiones, con una fe de erratas sobre la edición anterior.
+    (repo / "data/correcciones.json").write_text(json.dumps({"correcciones": [
+        {"edicion": ANTERIOR, "fecha": FECHA, "elemento": "Gran noticia 1", "descripcion": "Corrección de prueba visible."}]}))
     r = subprocess.run([sys.executable, "construir_sitio.py", "_site"], capture_output=True, text=True)
     assert r.returncode == 0, r.stdout + r.stderr
-    lectura = (repo / "_site/lectura/2026-12-03.html").read_text()
-    assert "<script" not in lectura and "G. Rincón Millonario" in lectura and "glosario/2026-12-03.html#t-federal-reserve" in lectura
-    assert (repo / "_site/ediciones/2026-11-30/index.html").exists()
+    lectura = (repo / f"_site/lectura/{FECHA}.html").read_text()
+    assert "<script" not in lectura and "G. Rincón Millonario" in lectura and f"glosario/{FECHA}.html#t-federal-reserve" in lectura
+    assert (repo / f"_site/ediciones/{ANTERIOR}/index.html").exists()
+    assert "Corrección de prueba visible." in (repo / f"_site/ediciones/{ANTERIOR}/index.html").read_text()
 
 
 def test_cifra_sin_respaldo_en_gran_noticia_se_corrige(repo, monkeypatch):
@@ -170,7 +202,7 @@ def test_elemento_secundario_se_retira_sin_regenerar(repo, monkeypatch):
     g, llamadas = preparar(monkeypatch, [mala])
     sys.argv = ["generar_edicion.py", "--programado"]
     assert g.main() == 0
-    ed = json.loads((repo / "data/ediciones/2026-12-03.json").read_text())
+    ed = json.loads((repo / f"data/ediciones/{FECHA}.json").read_text())
     assert ed["otras_noticias"] == [] and ed["washington_y_alrededores"]["en_el_barrio"] == []
     assert len(ed["control_calidad"]["elementos_retirados"]) == 2
     assert len(de(llamadas, "otras")) == 1 and len(de(llamadas, "local")) == 1
@@ -182,7 +214,7 @@ def test_gran_noticia_irrecuperable_se_retira_y_se_publica_con_dos(repo, monkeyp
     g, llamadas = preparar(monkeypatch, [mala])
     sys.argv = ["generar_edicion.py", "--programado"]
     assert g.main() == 0
-    ed = json.loads((repo / "data/ediciones/2026-12-03.json").read_text())
+    ed = json.loads((repo / f"data/ediciones/{FECHA}.json").read_text())
     assert len(ed["tres_grandes_noticias"]) == 2
     assert len(de(llamadas, "grandes")) == 1 + g.CORRECCIONES_POR_BLOQUE_DIA
 
@@ -191,14 +223,14 @@ def test_reanuda_desde_el_bloque_que_fallo(repo, monkeypatch):
     g, llamadas = preparar(monkeypatch, [edicion_falsa()], fallar={"sintesis"})
     sys.argv = ["generar_edicion.py", "--programado"]
     assert g.main() == 1  # falla la síntesis (sobrecarga simulada)
-    prog = json.loads((repo / "data/borradores/2026-12-03/progreso.json").read_text())
+    prog = json.loads((repo / f"data/borradores/{FECHA}/progreso.json").read_text())
     assert {b: v["estado"] for b, v in prog["bloques"].items() if v["estado"] == "aprobado"} == {"grandes": "aprobado", "otras": "aprobado", "local": "aprobado"}
     antes = len(llamadas)
     assert g.main() == 0  # segunda ejecución: sólo redacta la síntesis
     nuevas = [b for b, _ in llamadas[antes:]]
     assert "grandes" not in nuevas and "otras" not in nuevas and "local" not in nuevas and "sintesis" in nuevas
-    assert not (repo / "data/borradores/2026-12-03").exists()
-    assert (repo / "data/ediciones/2026-12-03.json").exists()
+    assert not (repo / f"data/borradores/{FECHA}").exists()
+    assert (repo / f"data/ediciones/{FECHA}.json").exists()
 
 
 def test_presupuesto_de_llamadas(repo, monkeypatch):
@@ -221,15 +253,15 @@ def test_edicion_breve_rechazada(repo, monkeypatch):
     g, _ = preparar(monkeypatch, [corta])
     sys.argv = ["generar_edicion.py", "--programado"]
     assert g.main() == 1
-    assert not (repo / "data/ediciones/2026-12-03.json").exists()
+    assert not (repo / f"data/ediciones/{FECHA}.json").exists()
 
 
 def test_ventana_horaria(repo, monkeypatch):
-    monkeypatch.setenv("OBSERVADOR_AHORA", "2026-12-03T06:50:00-05:00")
+    monkeypatch.setenv("OBSERVADOR_AHORA", f"{FECHA}T06:50:00-05:00")
     g, llamadas = preparar(monkeypatch, [edicion_falsa()])
     sys.argv = ["generar_edicion.py", "--programado"]
     assert g.main() == 0 and not llamadas
-    monkeypatch.setenv("OBSERVADOR_AHORA", "2026-07-01T11:20:00+00:00")  # 07:20 EDT, horario de verano
+    monkeypatch.setenv("OBSERVADOR_AHORA", "2031-07-02T11:20:00+00:00")  # 07:20 EDT, horario de verano
     assert g.main() == 0 and de(llamadas, "grandes")
 
 

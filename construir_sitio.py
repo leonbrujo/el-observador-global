@@ -16,7 +16,7 @@ import sys
 from pathlib import Path
 
 from observador import paginas
-from observador.comun import BASE_DIR, FECHA_RE, leer_json
+from observador.comun import BASE_DIR, DATA_DIR, FECHA_RE, leer_json
 from observador.vista import normalizar, textos_obligatorios
 
 SECCIONES = ["El mundo hoy", "Las tres grandes noticias", "Otras noticias importantes", "El mundo conectado",
@@ -51,12 +51,12 @@ def construir(destino: Path) -> int:
         shutil.rmtree(destino)
     destino.mkdir(parents=True)
     shutil.copytree(BASE_DIR / "assets", destino / "assets")
-    shutil.copytree(BASE_DIR / "data", destino / "data")
+    shutil.copytree(DATA_DIR, destino / "data")
 
-    indice = leer_json(BASE_DIR / "data" / "indice_ediciones.json", {"ediciones": []})
-    archivos = sorted((p for p in (BASE_DIR / "data" / "ediciones").glob("*.json") if FECHA_RE.match(p.stem)), reverse=True)
+    indice = leer_json(DATA_DIR / "indice_ediciones.json", {"ediciones": []})
+    archivos = sorted((p for p in (DATA_DIR / "ediciones").glob("*.json") if FECHA_RE.match(p.stem)), reverse=True)
     vistas = [normalizar(json.loads(p.read_text(encoding="utf-8"))) for p in archivos]
-    registro = leer_json(BASE_DIR / "data" / "correcciones.json", {}).get("correcciones", [])
+    registro = leer_json(DATA_DIR / "correcciones.json", {}).get("correcciones", [])
     for v in vistas:  # correcciones registradas aparte: la edición original nunca se reescribe
         v["correcciones"] = v["correcciones"] + [c for c in registro if c.get("edicion") == v["fecha"]]
     problemas = []
@@ -108,7 +108,7 @@ def construir(destino: Path) -> int:
     if not vistas:
         escribir("index.html", paginas.redireccion("estado/"))
     escribir("archivo/index.html", paginas.archivo(vistas, "../"))
-    escribir("estado/index.html", paginas.estado(leer_json(BASE_DIR / "data" / "estado_sistema.json", {}), indice, "../"))
+    escribir("estado/index.html", paginas.estado(leer_json(DATA_DIR / "estado_sistema.json", {}), indice, "../"))
     escribir("data/busqueda.json", json.dumps(busqueda, ensure_ascii=False, separators=(",", ":")))
     escribir("404.html", paginas.redireccion("/el-observador-global/"))
     escribir(".nojekyll", "")
