@@ -1,7 +1,20 @@
 {
-  "ultima_edicion": "2026-12-02",
-  "total_ediciones": 2,
+  "ultima_edicion": "2026-12-03",
+  "total_ediciones": 3,
   "ediciones": [
+    {
+      "fecha": "2026-12-03",
+      "fecha_legible": "Jueves, 3 de diciembre de 2026",
+      "numero_edicion": 3,
+      "publicado": "2026-12-03T09:15:58-05:00",
+      "titular_principal": "Alemania convoca al embajador ruso tras los daños causados a su sede diplomática en Kiev",
+      "titulares": [
+        "Alemania convoca al embajador ruso tras los daños causados a su sede diplomática en Kiev",
+        "Grandes tecnológicas y EE. UU. advierten del riesgo de la IA para la encriptación global",
+        "La OMM advierte que El Niño 2026/2027 es el más intenso jamás registrado y durará hasta mayo"
+      ],
+      "archivo": "data/ediciones/2026-12-03.json"
+    },
     {
       "fecha": "2026-12-02",
       "fecha_legible": "Miércoles, 2 de diciembre de 2026",

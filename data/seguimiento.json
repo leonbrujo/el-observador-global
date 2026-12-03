@@ -3,7 +3,7 @@
     "la-derecha-alcanza-la-mayoria-absoluta-y-provoca-l": {
       "titulo": "La derecha alcanza la mayoría absoluta y provoca la dimisión de Pedro Sánchez",
       "primera_fecha": "2026-11-30",
-      "ultima_fecha": "2026-11-30",
+      "ultima_fecha": "2026-12-03",
       "estado": "activo",
       "historial": [
         {
@@ -13,6 +13,16 @@
           "resumen": "El conservador Partido Popular (PP), liderado por Alberto Núñez Feijóo, se impuso en las elecciones generales anticipadas celebradas este domingo en España, abriendo la puerta a que la formación de extrema derecha Vox participe en el gobierno por primera vez en más de medio siglo.",
           "fuentes": [
             "https://www.bbc.co.uk/news/articles/cmly52nyq0ldo?at_medium=RSS&at_campaign=rss"
+          ]
+        },
+        {
+          "fecha": "2026-12-03",
+          "edicion": 3,
+          "titular": "El PP y Vox inician en Madrid las negociaciones formales para estructurar un nuevo Gobierno",
+          "resumen": "Los líderes del Partido Popular y de Vox mantuvieron un encuentro en un hotel de la capital española para conformar un equipo de trabajo conjunto y perfilar las bases programáticas orientadas a formar un Ejecutivo tras alcanzar la mayoría absoluta en los recientes comicios generales.",
+          "fuentes": [
+            "https://www.lanacion.com.ar/el-mundo/nunez-feijoo-y-abascal-se-reunieron-por-primera-vez-para-formar-gobierno-lo-mas-pronto-posible-nid03122026/",
+            "https://www.france24.com/es/europa/20261203-el-pp-y-vox-abren-las-negociaciones-para-formar-gobierno-en-espa%C3%B1a-tras-su-mayor%C3%ADa-parlamentaria"
           ]
         }
       ]
@@ -88,7 +98,7 @@
     "el-canciller-britanico-aconseja-congelar-tarifas-e": {
       "titulo": "El canciller británico aconseja congelar tarifas energéticas ante alza prevista",
       "primera_fecha": "2026-11-30",
-      "ultima_fecha": "2026-11-30",
+      "ultima_fecha": "2026-12-03",
       "estado": "activo",
       "historial": [
         {
@@ -98,6 +108,16 @@
           "resumen": "John Healey instará a los hogares del Reino Unido a fijar sus tarifas de gas y electricidad para mitigar el impacto del incremento del 26% impulsado por los efectos de la guerra en Irán.",
           "fuentes": [
             "https://www.bbc.co.uk/news/articles/cm4gnp924ed8o?at_medium=RSS&at_campaign=rss"
+          ]
+        },
+        {
+          "fecha": "2026-12-03",
+          "edicion": 3,
+          "titular": "Un alto general sirio es entregado a la justicia francesa por el ataque químico de 2013",
+          "resumen": "El exgeneral sirio Bassam el Hasan, vinculado al régimen de Bashar al Asad, fue extraditado a París desde el Líbano para responder ante los tribunales antiterroristas franceses por su presunta complicidad en el ataque con armas químicas perpetrado en el verano de 2013 que dejó cientos de víctimas mortales.",
+          "fuentes": [
+            "https://wtop.com/world/2026/12/a-former-assad-aide-detained-in-france-over-2013-chemical-attack-that-killed-hundreds-in-syria/",
+            "https://elpais.com/internacional/2026-12-03/el-exgeneral-sirio-bassam-el-hasan-detenido-en-francia-por-crimenes-de-guerra-y-contra-la-humanidad.html"
           ]
         }
       ]
@@ -118,10 +138,22 @@
             "https://www.dw.com/en/ukraine-drone-strike-sparks-fire-near-german-embassy-in-kyiv/a-80116890?maca=en-rss-en-all-1573-rdf",
             "https://www.dw.com/es/marco-rubio-la-guerra-de-ucrania-puede-metastatizarse/a-80118984?maca=spa-rss-sp-all-1122-xml-mrss"
           ]
+        },
+        {
+          "fecha": "2026-12-03",
+          "edicion": 3,
+          "titular": "Alemania convoca al embajador ruso tras los daños causados a su sede diplomática en Kiev",
+          "resumen": "Alemania convocó al embajador ruso en Berlín tras sufrir daños su embajada por un dron en Kiev, donde un ataque contra un centro comercial dejó al menos cuatro muertos.",
+          "fuentes": [
+            "https://elpais.com/internacional/2026-12-03/alemania-convoca-al-embajador-ruso-tras-el-ataque-que-dano-su-sede-diplomatica-en-kiev.html",
+            "https://wtop.com/world/2026/12/a-third-straight-day-of-russian-daylight-strikes-kills-4-in-kyiv/",
+            "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+            "https://www.dw.com/es/berlín-convoca-a-embajador-ruso-por-daños-a-embajada-alemana-en-kiev/a-80127084?maca=spa-rss-sp-all-1122-xml-mrss"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-02",
-      "proximo_hito": "Las conclusiones de la cumbre de la OTAN en Bruselas sobre la contención de la expansión del conflicto."
+      "ultima_fecha": "2026-12-03",
+      "proximo_hito": "Las reuniones bilaterales y de la OTAN sobre la contención de la expansión del conflicto y la protección consular."
     },
     "supremo-eeuu-segunda-enmienda": {
       "titulo": "El Tribunal Supremo de Estados Unidos evalúa la constitucionalidad de las prohibiciones a los fusiles semiautomáticos",
@@ -251,7 +283,48 @@
         }
       ],
       "ultima_fecha": "2026-12-02"
+    },
+    "amenaza-criptografia-ia-nsa": {
+      "titulo": "Grandes tecnológicas y EE. UU. advierten del riesgo de la IA para la encriptación global",
+      "primera_fecha": "2026-12-03",
+      "estado": "activo",
+      "historial": [
+        {
+          "fecha": "2026-12-03",
+          "edicion": 3,
+          "titular": "Grandes tecnológicas y EE. UU. advierten del riesgo de la IA para la encriptación global",
+          "resumen": "Ocho grandes empresas tecnológicas y la Agencia de Seguridad Nacional de Estados Unidos instaron a acelerar la migración hacia la criptografía postcuántica tras advertir sobre nuevas amenazas derivadas de los avances en inteligencia artificial.",
+          "fuentes": [
+            "https://wtop.com/national/2026/12/tech-companies-back-us-call-to-upgrade-encryption-systems-as-cybersecurity-fears-mount/",
+            "https://www.dw.com/es/tecnológicas-piden-adoptar-criptografía-postcuántica-frente-a-la-ia/a-80129242?maca=spa-rss-sp-all-1122-xml-mrss",
+            "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss"
+          ]
+        }
+      ],
+      "ultima_fecha": "2026-12-03",
+      "proximo_hito": "La publicación de nuevos estándares operativos por parte del NIST y los planes de adopción en infraestructuras críticas estatales y corporativas."
+    },
+    "el-nino-record-2026-2027": {
+      "titulo": "La OMM advierte que El Niño 2026/2027 es el más intenso jamás registrado y durará hasta mayo",
+      "primera_fecha": "2026-12-03",
+      "estado": "activo",
+      "historial": [
+        {
+          "fecha": "2026-12-03",
+          "edicion": 3,
+          "titular": "La OMM advierte que El Niño 2026/2027 es el más intenso jamás registrado y durará hasta mayo",
+          "resumen": "La Organización Meteorológica Mundial confirmó que el actual evento de El Niño es el más fuerte desde que existen registros modernos en 1950 y alcanzará su pico entre diciembre y enero, extendiendo sus efectos hasta mayo de 2027.",
+          "fuentes": [
+            "https://www.infobae.com/america/medio-ambiente/2026/12/03/una-olla-de-presion-planetaria-el-nino-mas-intenso-jamas-registrado-podria-extenderse-hasta-mayo-de-2027/",
+            "https://www.dw.com/en/record-breaking-el-nino-to-last-through-march-2027/a-80127028?maca=en-rss-en-all-1573-rdf",
+            "https://www.aljazeera.com/news/2026/12/3/strongest-el-nino-on-record-to-peak-in-december-and-january-un-warns?traffic_source=rss",
+            "https://elpais.com/clima-y-medio-ambiente/2026-12-03/el-nino-mas-fuerte-jamas-registrado-se-extendera-hasta-mayo-ampliando-su-rastro-devastador.html"
+          ]
+        }
+      ],
+      "ultima_fecha": "2026-12-03",
+      "proximo_hito": "El informe de actualización sobre temperaturas globales que emitirá la OMM al término del trimestre de máximo pico en febrero de 2027."
     }
   },
-  "ultima_actualizacion": "2026-12-02"
+  "ultima_actualizacion": "2026-12-03"
 }

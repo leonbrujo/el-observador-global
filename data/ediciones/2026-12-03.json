@@ -1,0 +1,560 @@
+{
+  "version_esquema": 2,
+  "fecha": "2026-12-03",
+  "fecha_legible": "Jueves, 3 de diciembre de 2026",
+  "numero_edicion": 3,
+  "publicado": "2026-12-03T09:15:58-05:00",
+  "cierre_informativo": "2026-12-03T08:46-05:00",
+  "palabras": 2389,
+  "tiempo_lectura_min": 12,
+  "el_mundo_hoy": {
+    "resumen_ejecutivo": "La jornada de este jueves 3 de diciembre de 2026 viene marcada por una fuerte escalada de la tensión internacional en Ucrania, donde un ataque aéreo ruso contra un centro comercial en Kiev ha dejado al menos cuatro muertos y daños en la embajada alemana, motivando la convocatoria del embajador ruso en Berlín. Paralelamente, la Organización Meteorológica Mundial advierte que el actual episodio de El Niño es el más intenso desde 1950 y se prolongará hasta mayo de 2027. En el ámbito tecnológico y financiero, los gigantes del sector y la NSA instan a adoptar con urgencia la criptografía postcuántica, mientras el consejero delegado de Nvidia, Jensen Huang, comparece en el Congreso estadounidense.",
+    "puntos_clave": [
+      "Alemania convocó al embajador ruso tras los daños sufridos en su embajada en Kiev por el impacto de un dron.",
+      "Un ataque ruso contra un centro comercial en el distrito de Obolon en Kiev causó la muerte de al menos cuatro personas.",
+      "La Organización Meteorológica Mundial alertó que el fenómeno de El Niño 2026/2027 es el más fuerte desde 1950 y durará hasta mayo.",
+      "Grandes tecnológicas respaldaron a la NSA en su llamado a adoptar criptografía postcuántica ante riesgos de inteligencia artificial.",
+      "Jensen Huang, consejero delegado de Nvidia, afronta audiencias públicas y cuestionamientos en el Congreso de los Estados Unidos."
+    ]
+  },
+  "tres_grandes_noticias": [
+    {
+      "categoria": "Geopolítica y Defensa",
+      "antetitulo": "ESCALADA EN UCRANIA",
+      "titular": "Alemania convoca al embajador ruso tras los daños causados a su sede diplomática en Kiev",
+      "bajada": "El impacto de un dron en las inmediaciones del consulado germano y un ataque contra un centro comercial elevan la tensión entre Berlín y Moscú.",
+      "que_paso": "El Gobierno de Alemania convocó al embajador ruso en Berlín, Serguéi Necháyev, tras los daños materiales sufridos en su embajada en Kiev debido a la explosión cercana de un dron. De forma paralela, un ataque aéreo ruso contra un centro comercial en el distrito de Obolon causó la muerte de al menos cuatro personas y dejó doce heridos en la capital ucraniana.",
+      "por_que": "Moscú ha intensificado las incursiones aéreas contra infraestructuras urbanas y energéticas con el inicio del invierno, intentando mermar la logística y la moral civil ucraniana ante la parálisis de los combates en el frente terrestre.",
+      "antecedentes": "Los bombardeos sobre el centro de Kiev se han multiplicado recientemente, afectando con anterioridad a otras sedes diplomáticas occidentales, como la residencia consular británica y la embajada de Austria.",
+      "actores": "El canciller germano Friedrich Merz y su Cancillería dirigieron la protesta diplomática, mientras el presidente Volodymyr Zelenskyy insiste en la necesidad urgente de recibir armamento defensivo.",
+      "importancia": "El deterioro de la seguridad consular eleva la tensión directa entre Alemania y la Federación Rusa, desafiando la estabilidad diplomática de las misiones internacionales en la zona.",
+      "consecuencias": "El suceso reaviva las demandas de Kiev a sus aliados europeos para acelerar el suministro de baterías antiaéreas y garantizar la operatividad de sus centros urbanos frente al acoso aéreo.",
+      "que_observar": "Conviene vigilar la respuesta formal del Kremlin a las protestas alemanas y los compromisos de defensa que la Unión Europea pueda adoptar en sus próximas reuniones.",
+      "seguimiento": {
+        "proceso_id": "escalada-rusia-ucrania-2026",
+        "es_continuacion": true,
+        "antes_sabiamos": "Ataques rusos contra misiones diplomáticas e infraestructuras en Kiev y Cherníhiv habían dejado al menos 14 muertos.",
+        "novedad": "Alemania convocó al embajador ruso en Berlín tras sufrir daños su embajada por un dron en Kiev, donde un ataque contra un centro comercial dejó al menos cuatro muertos.",
+        "que_cambio": "La presión diplomática europea escala al afectar directamente a instalaciones e intereses diplomáticos occidentales en la capital ucraniana.",
+        "incierto": "La extensión del conflicto hacia representantes diplomáticos y la respuesta formal que coordinará la OTAN o la Unión Europea.",
+        "proximo_hito": "Las reuniones bilaterales y de la OTAN sobre la contención de la expansión del conflicto y la protección consular."
+      },
+      "fuentes": [
+        {
+          "id": "F023",
+          "nombre": "El País (Internacional)",
+          "url": "https://elpais.com/internacional/2026-12-03/alemania-convoca-al-embajador-ruso-tras-el-ataque-que-dano-su-sede-diplomatica-en-kiev.html",
+          "titulo": "Alemania convoca al embajador ruso tras el ataque que dañó su sede diplomática en Kiev",
+          "publicado": "2026-12-03T13:36:05+00:00"
+        },
+        {
+          "id": "F060",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/world/2026/12/a-third-straight-day-of-russian-daylight-strikes-kills-4-in-kyiv/",
+          "titulo": "4 killed as Kyiv mall takes a direct Russian hit in third straight day of daytime strikes",
+          "publicado": "2026-12-03T12:49:45+00:00"
+        },
+        {
+          "id": "F072",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
+          "titulo": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
+          "publicado": "2026-12-03T12:24:39+00:00"
+        },
+        {
+          "id": "F125",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/berlín-convoca-a-embajador-ruso-por-daños-a-embajada-alemana-en-kiev/a-80127084?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Berlín convoca a embajador ruso por daños a embajada alemana en Kiev",
+          "publicado": "2026-12-03T10:38:00+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg/1920px-%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ancho": 1400,
+        "alto": 933,
+        "descripcion": "Будинок житловий , Київ , Банкова вул. , 10",
+        "articulo_wikipedia": "Kyiv",
+        "autor": "Larmarphoto",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8,_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
+        "fecha_original": "2020-08-22 13:18:10",
+        "es_archivo": true
+      }
+    },
+    {
+      "categoria": "Ciberseguridad y Tecnología",
+      "antetitulo": "ALERTAS TECNOLÓGICAS",
+      "titular": "Grandes tecnológicas y EE. UU. advierten del riesgo de la IA para la encriptación global",
+      "bajada": "Empresas como Google, OpenAI y Microsoft respaldan a la NSA en su llamado a adoptar la criptografía postcuántica sin demora.",
+      "que_paso": "Gigantes tecnológicos como OpenAI, Google, Microsoft, Apple y Amazon emitieron una declaración conjunta respaldando las recomendaciones de la Agencia de Seguridad Nacional (NSA) de Estados Unidos para acelerar la adopción de algoritmos de criptografía postcuántica. La advertencia surge tras identificarse que los avances recientes en inteligencia artificial suponen una amenaza significativa para los sistemas de cifrado que protegen datos bancarios e infraestructuras digitales.",
+      "por_que": "Los métodos de cifrado tradicionales podrían ser vulnerados con mayor rapidez mediante algoritmos optimizados con inteligencia artificial o informática cuántica, lo que permitiría a actores hostiles interceptar y desencriptar información sensible.",
+      "antecedentes": "Durante años se consideraba que el riesgo cuántico era una perspectiva lejana, pero el despliegue acelerado de modelos de inteligencia artificial ha recortado los plazos previstos para la obsolescencia de los estándares de ciberseguridad actuales.",
+      "actores": "Las principales multinacionales de software e infraestructura en la nube apoyan las directrices emitidas por la NSA, la CISA y el Instituto Nacional de Estándares y Tecnología (NIST) de Estados Unidos.",
+      "importancia": "Garantizar la solidez criptográfica resulta indispensable para mantener la confianza en el sistema financiero global, el comercio electrónico y el resguardo de secretos de Estado.",
+      "consecuencias": "Las organizaciones públicas y privadas se verán obligadas a emprender costosas reestructuraciones informáticas para migrar su arquitectura de datos hacia la nueva criptografía resistente.",
+      "que_observar": "Habrá que monitorear el ritmo de implementación de las directrices del NIST por parte de entidades financieras y los requerimientos regulatorios que puedan promulgar los gobiernos europeos y estadounidense.",
+      "seguimiento": {
+        "proceso_id": "amenaza-criptografia-ia-nsa",
+        "es_continuacion": false,
+        "antes_sabiamos": "",
+        "novedad": "Ocho grandes empresas tecnológicas y la Agencia de Seguridad Nacional de Estados Unidos instaron a acelerar la migración hacia la criptografía postcuántica tras advertir sobre nuevas amenazas derivadas de los avances en inteligencia artificial.",
+        "que_cambio": "El sector tecnológico y las agencias de ciberseguridad unifican su postura ante los riesgos que la inteligencia artificial representa para los sistemas de cifrado vigentes.",
+        "incierto": "El plazo exacto en el que estas tecnologías avanzadas podrían llegar a vulnerar de forma masiva los estándares globales de encriptación.",
+        "proximo_hito": "La publicación de nuevos estándares operativos por parte del NIST y los planes de adopción en infraestructuras críticas estatales y corporativas."
+      },
+      "fuentes": [
+        {
+          "id": "F032",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/national/2026/12/tech-companies-back-us-call-to-upgrade-encryption-systems-as-cybersecurity-fears-mount/",
+          "titulo": "Tech companies back US call to upgrade encryption systems as cybersecurity fears mount",
+          "publicado": "2026-12-03T13:26:12+00:00"
+        },
+        {
+          "id": "F059",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/tecnológicas-piden-adoptar-criptografía-postcuántica-frente-a-la-ia/a-80129242?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Tecnológicas piden adoptar criptografía postcuántica frente a la IA",
+          "publicado": "2026-12-03T12:50:00+00:00"
+        },
+        {
+          "id": "F115",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
+          "titulo": "Tech companies issue urgent call for advanced security over AI threat",
+          "publicado": "2026-12-03T10:52:23+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Seal_of_the_U.S._National_Security_Agency.svg/1920px-Seal_of_the_U.S._National_Security_Agency.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ancho": 1400,
+        "alto": 1400,
+        "descripcion": "The seal of the U.S. National Security Agency . The first use was in September 1966, replacing an older seal which was used briefly. For more information, see here and here .",
+        "articulo_wikipedia": "National Security Agency",
+        "autor": "U.S. government",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:Seal_of_the_U.S._National_Security_Agency.svg",
+        "fecha_original": "circa September 1966 date QS:P,+1966-09-",
+        "es_archivo": true
+      }
+    },
+    {
+      "categoria": "Medio Ambiente y Clima",
+      "antetitulo": "RIESGOS CLIMÁTICOS GLOBALES",
+      "titular": "La OMM advierte que El Niño 2026/2027 es el más intenso jamás registrado y durará hasta mayo",
+      "bajada": "Naciones Unidas señala que el fenómeno meteorológico mantendrá su impacto destructivo en la economía e infraestructuras durante 2027.",
+      "que_paso": "La Organización Meteorológica Mundial (OMM) advirtió que el presente episodio de El Niño se convertirá en el más intenso desde el comienzo de los registros modernos en 1950. Según la agencia de las Naciones Unidas, la anomalía climática alcanzará su punto máximo entre diciembre y enero en el Pacífico ecuatorial, manteniendo una probabilidad del 80% de extender sus alteraciones meteorológicas hasta mayo de 2027.",
+      "por_que": "El calentamiento excepcional de las aguas superficiales y profundas del océano Pacífico, combinado con el aumento global de las temperaturas por el cambio climático, ha desbordado los parámetros tradicionales de intensidad de este fenómeno.",
+      "antecedentes": "El Niño es un patrón climático cíclico que altera las precipitaciones y temperaturas globales. Las mediciones previas más severas correspondían al periodo 2015-2016, pero los datos actuales superan sustancialmente dichos umbrales.",
+      "actores": "La secretaria general de la OMM, Celeste Saulo, y el secretario general de la ONU, António Guterres, lideran los llamamientos para adoptar medidas urgentes de mitigación climática y protección civil.",
+      "importancia": "El evento agrava la vulnerabilidad fiscal de múltiples naciones al amenazar la producción agrícola, la generación hidroeléctrica y el suministro alimentario en diversas regiones del planeta.",
+      "consecuencias": "El impacto prolongado se traducirá en mayores episodios de sequías e inundaciones extremas, presionando el gasto público en subsidios de emergencia, seguros agrícolas e infraestructura resiliente.",
+      "que_observar": "Conviene seguir la evolución del impacto macroeconómico en las materias primas agrícolas y la respuesta de las agencias internacionales de ayuda ante desastres climáticos.",
+      "seguimiento": {
+        "proceso_id": "el-nino-record-2026-2027",
+        "es_continuacion": false,
+        "antes_sabiamos": "",
+        "novedad": "La Organización Meteorológica Mundial confirmó que el actual evento de El Niño es el más fuerte desde que existen registros modernos en 1950 y alcanzará su pico entre diciembre y enero, extendiendo sus efectos hasta mayo de 2027.",
+        "que_cambio": "Las proyecciones oficiales confirman un fenómeno climático de magnitud inédita que amplificará las distorsiones térmicas y pluviales durante el próximo año.",
+        "incierto": "La severidad de los daños acumulados en la infraestructura productiva y la recuperación de las cuencas hídricas en las regiones más expuestas.",
+        "proximo_hito": "El informe de actualización sobre temperaturas globales que emitirá la OMM al término del trimestre de máximo pico en febrero de 2027."
+      },
+      "fuentes": [
+        {
+          "id": "F007",
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/america/medio-ambiente/2026/12/03/una-olla-de-presion-planetaria-el-nino-mas-intenso-jamas-registrado-podria-extenderse-hasta-mayo-de-2027/",
+          "titulo": "“Una olla a presión planetaria”: El Niño más intenso jamás registrado podría extenderse hasta mayo de 2027",
+          "publicado": "2026-12-03T13:41:35+00:00"
+        },
+        {
+          "id": "F071",
+          "nombre": "DW (English)",
+          "url": "https://www.dw.com/en/record-breaking-el-nino-to-last-through-march-2027/a-80127028?maca=en-rss-en-all-1573-rdf",
+          "titulo": "Record-breaking El Nino to last through March 2027",
+          "publicado": "2026-12-03T12:25:00+00:00"
+        },
+        {
+          "id": "F084",
+          "nombre": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/3/strongest-el-nino-on-record-to-peak-in-december-and-january-un-warns?traffic_source=rss",
+          "titulo": "‘Strongest El Nino on record’ to peak in December-January, UN warns",
+          "publicado": "2026-12-03T12:01:23+00:00"
+        },
+        {
+          "id": "F160",
+          "nombre": "El País (América)",
+          "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-03/el-nino-mas-fuerte-jamas-registrado-se-extendera-hasta-mayo-ampliando-su-rastro-devastador.html",
+          "titulo": "El Niño más fuerte jamás registrado se extenderá hasta mayo ampliando su rastro devastador",
+          "publicado": "2026-12-03T07:00:00+00:00"
+        }
+      ]
+    }
+  ],
+  "otras_noticias": [
+    {
+      "categoria": "Geopolítica y Conflictos",
+      "titular": "Un alto general sirio es entregado a la justicia francesa por el ataque químico de 2013",
+      "explicacion": "El exgeneral sirio Bassam el Hasan, vinculado al régimen de Bashar al Asad, fue extraditado a París desde el Líbano para responder ante los tribunales antiterroristas franceses por su presunta complicidad en el ataque con armas químicas perpetrado en el verano de 2013 que dejó cientos de víctimas mortales.",
+      "proceso_id": "el-canciller-britanico-aconseja-congelar-tarifas-e",
+      "fuentes": [
+        {
+          "id": "F011",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/world/2026/12/a-former-assad-aide-detained-in-france-over-2013-chemical-attack-that-killed-hundreds-in-syria/",
+          "titulo": "A former Assad aide detained in France over 2013 chemical attack that killed hundreds in Syria",
+          "publicado": "2026-12-03T13:40:48+00:00"
+        },
+        {
+          "id": "F102",
+          "nombre": "El País (Internacional)",
+          "url": "https://elpais.com/internacional/2026-12-03/el-exgeneral-sirio-bassam-el-hasan-detenido-en-francia-por-crimenes-de-guerra-y-contra-la-humanidad.html",
+          "titulo": "Líbano entrega a Francia a un exgeneral sirio acusado de ataques con arsenal químico",
+          "publicado": "2026-12-03T11:33:55+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Política Internacional",
+      "titular": "El PP y Vox inician en Madrid las negociaciones formales para estructurar un nuevo Gobierno",
+      "explicacion": "Los líderes del Partido Popular y de Vox mantuvieron un encuentro en un hotel de la capital española para conformar un equipo de trabajo conjunto y perfilar las bases programáticas orientadas a formar un Ejecutivo tras alcanzar la mayoría absoluta en los recientes comicios generales.",
+      "proceso_id": "la-derecha-alcanza-la-mayoria-absoluta-y-provoca-l",
+      "fuentes": [
+        {
+          "id": "F041",
+          "nombre": "La Nación (Argentina)",
+          "url": "https://www.lanacion.com.ar/el-mundo/nunez-feijoo-y-abascal-se-reunieron-por-primera-vez-para-formar-gobierno-lo-mas-pronto-posible-nid03122026/",
+          "titulo": "Núñez Feijóo y Abascal se reunieron por primera vez para formar gobierno “lo más pronto posible”",
+          "publicado": "2026-12-03T13:15:27+00:00"
+        },
+        {
+          "id": "F058",
+          "nombre": "France 24 (Español)",
+          "url": "https://www.france24.com/es/europa/20261203-el-pp-y-vox-abren-las-negociaciones-para-formar-gobierno-en-espa%C3%B1a-tras-su-mayor%C3%ADa-parlamentaria",
+          "titulo": "El PP y Vox abren las negociaciones para formar Gobierno en España tras su mayoría parlamentaria",
+          "publicado": "2026-12-03T12:57:12+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Latinoamérica",
+      "titular": "Un tribunal boliviano condena a 15 años de prisión al exjefe militar Juan José Zúñiga",
+      "explicacion": "La justicia de Bolivia dictó sentencia contra el general retirado por su responsabilidad en el alzamiento armado perpetrado en junio de 2024, tras hallarlo culpable de los delitos imputados en el marco del proceso judicial por la intentona golpiza en el país.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F063",
+          "nombre": "BBC News (Latin America)",
+          "url": "https://www.bbc.co.uk/news/articles/cmzxv1dq970ro?at_medium=RSS&at_campaign=rss",
+          "titulo": "Bolivian ex-army chief found guilty of armed uprising in 2024",
+          "publicado": "2026-12-03T12:44:57+00:00"
+        }
+      ]
+    }
+  ],
+  "el_mundo_conectado": {
+    "titulo": "La convergencia de vulnerabilidades tecnológicas y climáticas en la economía global",
+    "hechos": [
+      "Las principales empresas tecnológicas y la NSA advirtieron sobre los riesgos de la inteligencia artificial para los sistemas de encriptación globales.",
+      "La Organización Meteorológica Mundial confirmó que El Niño 2026/2027 será el más intenso registrado desde 1950 y se extenderá hasta mayo."
+    ],
+    "analisis": [
+      "La aceleración de los riesgos tecnológicos y las anomalías climáticas extremas imponen presiones estructurales de gran envergadura sobre las finanzas públicas globales y los marcos regulatorios. Por un lado, la advertencia sobre la vulnerabilidad de la criptografía actual frente a los avances de la inteligencia artificial obliga a las administraciones públicas y al sector financiero a planificar costosas migraciones hacia estándares postcuánticos para salvaguardar infraestructuras críticas y la estabilidad monetaria.",
+      "Por otro lado, la confirmación por parte de la Organización Meteorológica Mundial de un fenómeno de El Niño sin precedentes modernos amenaza con perturbar severamente la producción agrícola y los suministros energéticos, elevando el riesgo inflacionario a través de las materias primas. Esta combinación de amenazas digitales y climáticas desborda los recursos presupuestarios habituales, obligando a los Estados a reorientar fondos hacia la resiliencia operativa y los subsidios de emergencia."
+    ],
+    "escenarios": [
+      "La intensificación de las alertas sobre ciberseguridad podría acelerar la aprobación de normativas de gasto tecnológico obligatorio para entidades financieras, incrementando los costes operativos a corto plazo pero reduciendo el riesgo sistémico a largo plazo.",
+      "Los estragos económicos derivados de un episodio prolongado de El Niño hasta 2027 podrían forzar a los gobiernos a incurrir en un mayor endeudamiento fiscal para sufragar ayudas de emergencia y reconstrucción de infraestructuras afectadas."
+    ]
+  },
+  "que_hay_que_seguir": [
+    {
+      "fecha": "2027-02-28",
+      "evento": "Informe de actualización sobre temperaturas globales y el impacto de El Niño emitido por la OMM al término del trimestre de máximo pico.",
+      "relevancia": "Permitirá calibrar la magnitud definitiva de los daños climáticos sobre la producción agrícola y los presupuestos de mitigación de los países afectados.",
+      "fuentes": [
+        {
+          "id": "F007",
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/america/medio-ambiente/2026/12/03/una-olla-de-presion-planetaria-el-nino-mas-intenso-jamas-registrado-podria-extenderse-hasta-mayo-de-2027/",
+          "titulo": "“Una olla a presión planetaria”: El Niño más intenso jamás registrado podría extenderse hasta mayo de 2027",
+          "publicado": "2026-12-03T13:41:35+00:00"
+        },
+        {
+          "id": "F084",
+          "nombre": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/3/strongest-el-nino-on-record-to-peak-in-december-and-january-un-warns?traffic_source=rss",
+          "titulo": "‘Strongest El Nino on record’ to peak in December-January, UN warns",
+          "publicado": "2026-12-03T12:01:23+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "Sin fecha confirmada",
+      "evento": "Publicación de nuevos estándares operativos y planes de adopción de criptografía postcuántica por parte del NIST y agencias de seguridad.",
+      "relevancia": "Determinará los plazos y costes de cumplimiento normativo y tecnológico que las entidades financieras y críticas deberán asumir obligatoriamente.",
+      "fuentes": [
+        {
+          "id": "F032",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/national/2026/12/tech-companies-back-us-call-to-upgrade-encryption-systems-as-cybersecurity-fears-mount/",
+          "titulo": "Tech companies back US call to upgrade encryption systems as cybersecurity fears mount",
+          "publicado": "2026-12-03T13:26:12+00:00"
+        },
+        {
+          "id": "F059",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/tecnológicas-piden-adoptar-criptografía-postcuántica-frente-a-la-ia/a-80129242?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Tecnológicas piden adoptar criptografía postcuántica frente a la IA",
+          "publicado": "2026-12-03T12:50:00+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "Sin fecha confirmada",
+      "evento": "Evolución de las negociaciones políticas entre el Partido Popular y Vox en España para conformar un nuevo Gobierno.",
+      "relevancia": "Definirá la estabilidad institucional y la orientación de la política presupuestaria y fiscal de la cuarta economía de la eurozona.",
+      "fuentes": [
+        {
+          "id": "F041",
+          "nombre": "La Nación (Argentina)",
+          "url": "https://www.lanacion.com.ar/el-mundo/nunez-feijoo-y-abascal-se-reunieron-por-primera-vez-para-formar-gobierno-lo-mas-pronto-posible-nid03122026/",
+          "titulo": "Núñez Feijóo y Abascal se reunieron por primera vez para formar gobierno “lo más pronto posible”",
+          "publicado": "2026-12-03T13:15:27+00:00"
+        },
+        {
+          "id": "F058",
+          "nombre": "France 24 (Español)",
+          "url": "https://www.france24.com/es/europa/20261203-el-pp-y-vox-abren-las-negociaciones-para-formar-gobierno-en-espa%C3%B1a-tras-su-mayor%C3%ADa-parlamentaria",
+          "titulo": "El PP y Vox abren las negociaciones para formar Gobierno en España tras su mayoría parlamentaria",
+          "publicado": "2026-12-03T12:57:12+00:00"
+        }
+      ]
+    }
+  ],
+  "washington_y_alrededores": {
+    "noticias_dmv": [
+      {
+        "tema": "Educación y familia",
+        "titular": "Montgomery amplía los subsidios para cuidado infantil",
+        "resumen": "A partir del primero de enero, cientos de familias adicionales en el condado de Montgomery accederán a subsidios de guardería. El Concejo del Condado aprobó modificar el Programa de Asistencia para Padres Trabajadores para elevar el tope de ingresos y flexibilizar los requisitos de acceso al beneficio.",
+        "fuentes": [
+          {
+            "id": "F112",
+            "nombre": "Bethesda Today",
+            "url": "https://bethesdamagazine.com/2026/12/03/moco-expand-child-care-subsidies-working-families/",
+            "titulo": "MoCo to expand child care subsidies for working families in 2027",
+            "publicado": "2026-12-03T11:00:00+00:00"
+          }
+        ]
+      },
+      {
+        "tema": "Vivienda",
+        "titular": "Se modera la competencia por alquileres en Washington",
+        "resumen": "Washington registró la quinta mayor caída del país en competitividad de alquileres, según RentCafe. La competencia bajó de 10 a 7 aspirantes por vivienda disponible, el periodo promedio de desocupación aumentó a 46 días y la ocupación descendió al 92%, otorgando mayor margen de negociación a los inquilinos.",
+        "fuentes": [
+          {
+            "id": "F128",
+            "nombre": "WTOP (Local)",
+            "url": "https://wtop.com/dc/2026/12/looking-for-an-apartment-in-d-c-you-may-have-more-room-to-negotiate/",
+            "titulo": "Looking for an apartment in DC? You may have more room to negotiate",
+            "publicado": "2026-12-03T10:35:41+00:00"
+          }
+        ]
+      },
+      {
+        "tema": "Servicios públicos",
+        "titular": "El Concejo de D.C. aprueba la Ley GRID contra el alza energética",
+        "resumen": "El Concejo del Distrito aprobó por unanimidad la Ley de Enmienda GRID de 2026 para contener las elevadas facturas energéticas. La normativa procura abaratar costes facilitando medidas residenciales como la energía solar y restringiendo la rentabilidad de las empresas de servicios públicos asociada a proyectos como centros de datos.",
+        "fuentes": [
+          {
+            "id": "F213",
+            "nombre": "Washington City Paper",
+            "url": "https://washingtoncitypaper.com/article/797493/grid-locked/",
+            "titulo": "GRID Locked",
+            "publicado": "2026-12-02T17:00:31+00:00"
+          }
+        ]
+      }
+    ],
+    "en_el_barrio": [
+      {
+        "zona": "Noroeste de Washington (5100 Wisconsin Ave NW)",
+        "detalle": "Nueva cartelería en el 5100 de Wisconsin Ave NW anuncia la próxima llegada de BEE Sports & Social Club al antiguo espacio de Crunch, en las inmediaciones de Rodman's. El emprendimiento deportivo dispondrá de pistas de squash, área de gimnasio y una cafetería de recuperación.",
+        "fuentes": [
+          {
+            "id": "F203",
+            "nombre": "PoPville",
+            "url": "https://www.popville.com/2026/12/bee-sports-social-club-coming-dc-former-crunch-space-near-rodmans/",
+            "titulo": "BEE Sports & Social Club coming to the former Crunch space near Rodman’s!!",
+            "publicado": "2026-12-02T18:15:59+00:00"
+          }
+        ]
+      }
+    ]
+  },
+  "rincon_millonario": {
+    "resumen": "River Plate alista la semifinal del Clausura ante Independiente con la recuperación de Lucas Beltrán y el blindaje contractual de Santiago Beltrán. En el ámbito internacional, Matías Biscay asume como director técnico de Huracán y Enzo Fernández aportó un tanto clave en la victoria del Manchester City.",
+    "items": [
+      {
+        "protagonista": "Matías Biscay",
+        "estado": "Confirmado",
+        "titular": "Matías Biscay asume como director técnico de Huracán",
+        "detalle": "El histórico ayudante de campo de Marcelo Gallardo acordó su incorporación como nuevo entrenador de Huracán en reemplazo de Diego Martínez. Tras resolver pautas contractuales y económicas, el exdefensor surgido en River Plate cerrará más de una década como asistente para iniciar su ciclo como técnico principal.",
+        "fuentes": [
+          {
+            "id": "F153",
+            "nombre": "Clarín (Deportes)",
+            "url": "https://www.clarin.com/deportes/matias-biscay-futbolista-river-huracan-mano-derecha-gallardo-historia-hombre-vuelve-globo-dt_0_3s0XYuFqhc.html",
+            "titulo": "Matías Biscay, de futbolista de River y Huracán a la mano derecha de Gallardo: la historia del hombre que vuelve al Globo como DT",
+            "publicado": "2026-12-03T09:01:56+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Lucas Beltrán",
+        "estado": "Confirmado",
+        "titular": "Lucas Beltrán se recupera a tiempo para la semifinal",
+        "detalle": "El delantero entrenó con normalidad junto al plantel de River Plate tras superar un traumatismo en el tobillo derecho sufrido ante Lanús. El cuerpo técnico encabezado por Leonardo Ponzio perfila al atacante como titular para la semifinal del Torneo Clausura frente a Independiente en el Monumental.",
+        "fuentes": [
+          {
+            "id": "F201",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-leonardoponzio-lucasbeltran-independiente-sebastiandriussi_0_qPIdaC0vb3.html",
+            "titulo": "Ponzio confía en sus atacantes: la misión goleadora de River para las semis",
+            "publicado": "2026-12-02T18:51:53+00:00"
+          },
+          {
+            "id": "F217",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-plate-driussi-beltran-independiente-clausura_0_z0r8ChqgaH.html",
+            "titulo": "Ponzio respira por Beltrán y sigue alerta por Driussi: cómo están los delanteros de River antes de Independiente",
+            "publicado": "2026-12-02T15:52:00+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Enzo Fernández",
+        "estado": "Confirmado",
+        "titular": "Gol de Enzo Fernández en el triunfo de Manchester City",
+        "detalle": "El mediocampista formado en River Plate convirtió el primer tanto del Manchester City en la victoria 2-0 sobre Leeds United por la Premier League inglesa. El volante definió al segundo palo tras una asistencia de Jeremy Doku antes del tanto definitivo de Erling Haaland.",
+        "fuentes": [
+          {
+            "id": "F187",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/02/aparicion-en-el-area-definicion-de-delantero-y-tierna-dedicatoria-el-gol-de-enzo-fernandez-para-manchester-city/",
+            "titulo": "Aparición en el área, definición de delantero y tierna dedicatoria: el gol de Enzo Fernández para el triunfo del Manchester City",
+            "publicado": "2026-12-02T22:08:33+00:00"
+          }
+        ]
+      }
+    ]
+  },
+  "diccionario_contextual": [
+    {
+      "termino": "NSA",
+      "categoria": "Organización gubernamental",
+      "definicion": "Agencia de Seguridad Nacional de Estados Unidos encargada de la inteligencia y seguridad de las comunicaciones, que advierte sobre los riesgos de la inteligencia artificial en la criptografía."
+    },
+    {
+      "termino": "Organización Meteorológica Mundial",
+      "categoria": "Organización internacional",
+      "definicion": "Agencia especializada de la Organización de las Naciones Unidas responsable de coordinar el seguimiento del clima global, que advirtió sobre la intensidad histórica del fenómeno de El Niño."
+    },
+    {
+      "termino": "criptografía postcuántica",
+      "categoria": "Concepto tecnológico",
+      "definicion": "Nuevos algoritmos de cifrado diseñados para resistir la capacidad de cálculo de futuros ordenadores cuánticos avanzados y proteger la información digital frente a ciberataques impulsados por inteligencia artificial."
+    },
+    {
+      "termino": "Nvidia",
+      "categoria": "Empresa tecnológica",
+      "definicion": "Empresa multinacional estadounidense especializada en el desarrollo de unidades de procesamiento gráfico y semiconductores, cuyo consejero delegado comparece en el Congreso estadounidense en el contexto de los avances en inteligencia artificial."
+    },
+    {
+      "termino": "Obolon",
+      "categoria": "Región geográfica",
+      "definicion": "Distrito urbano situado en la ciudad de Kiev, capital de Ucrania, que fue blanco de un ataque aéreo ruso contra un centro comercial durante la escalada del conflicto internacional."
+    },
+    {
+      "termino": "NIST",
+      "categoria": "Institución gubernamental",
+      "definicion": "Instituto Nacional de Estándares y Tecnología de Estados Unidos, organismo que emite directrices técnicas y estándares operativos de ciberseguridad a los que deben adaptarse las entidades financieras y corporativas."
+    },
+    {
+      "termino": "CISA",
+      "categoria": "Agencia gubernamental",
+      "definicion": "Agencia de Ciberseguridad y Seguridad de Infraestructuras de Estados Unidos que emite recomendaciones técnicas para mitigar las vulnerabilidades digitales frente a las nuevas amenazas tecnológicas."
+    },
+    {
+      "termino": "El Niño",
+      "categoria": "Fenómeno climático",
+      "definicion": "Patrón climático cíclico caracterizado por el calentamiento de las aguas del océano Pacífico ecuatorial que altera drásticamente las temperaturas y precipitaciones globales, afectando a la economía y a la producción agrícola."
+    },
+    {
+      "termino": "Partido Popular",
+      "categoria": "Organización política",
+      "definicion": "Partido político de España que inició negociaciones formales en Madrid para conformar un nuevo Gobierno tras lograr una mayoría absoluta en comicios recientes."
+    },
+    {
+      "termino": "Vox",
+      "categoria": "Organización política",
+      "definicion": "Formación política española que mantiene conversaciones con el Partido Popular para estructurar las bases de un nuevo Ejecutivo en la cuarta economía de la eurozona."
+    },
+    {
+      "termino": "RentCafe",
+      "categoria": "Empresa tecnológica",
+      "definicion": "Plataforma de mercado inmobiliario y alquileres en Estados Unidos que elabora estadísticas sobre la competitividad de viviendas y la evolución de la ocupación residencial en ciudades como Washington."
+    },
+    {
+      "termino": "Premier League",
+      "categoria": "Término deportivo",
+      "definicion": "Máxima categoría del sistema de ligas de fútbol profesional en Inglaterra, competición donde participan clubes destacados como el Manchester City."
+    }
+  ],
+  "control_calidad": {
+    "modelo": "gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.8-flash",
+    "bloques": {
+      "grandes": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.5-flash",
+        "aprobado": "2026-12-03T08:54:07-05:00"
+      },
+      "otras": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.5-flash-lite",
+        "aprobado": "2026-12-03T09:06:43-05:00"
+      },
+      "local": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-03T09:12:17-05:00"
+      },
+      "sintesis": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.5-flash-lite",
+        "aprobado": "2026-12-03T09:15:55-05:00"
+      }
+    },
+    "llamadas_gemini": 8,
+    "ejecuciones": 1,
+    "avisos": [
+      "Edición extensa: 2396 palabras (objetivo 1.200–1.500). Condensa C, F y G y acorta frases sin perder hechos.",
+      "Sin fotografía libre y pertinente para «La OMM advierte que El Niño 2026/2027 es el más intenso jamá»."
+    ],
+    "elementos_retirados": [
+      "otras_noticias[1] «El bitcoin sufre una caída del 13 % ante los crecientes temores sobre »: el texto no coincide con las fuentes citadas ['F001', 'F051'] (no comparten nombres propios suficientes). Cita las fuentes correctas o corrige el texto.",
+      "rincon_millonario[2] «River encamina la extensión contractual de Santiago Beltrán»: cifras no presentes en las fuentes citadas: ['22']. Elimínalas o cita la fuente que las contiene."
+    ],
+    "noticias_en_lote": 230,
+    "verificacion": "mecánica + verificador independiente por afirmación"
+  },
+  "correcciones": []
+}
