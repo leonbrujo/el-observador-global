@@ -5,7 +5,7 @@ name: Publicar El Observador Global
 # 11:10 UTC = 06:10 EST / 07:10 EDT; las ejecuciones continúan hasta las 03:40 UTC del día siguiente
 # para recuperar fallos. Si la edición del día ya existe, la ejecución sólo comprueba el despliegue.
 on:
-    schedule:
+  schedule:
     - cron: '12,42 11-23 * * *'
     - cron: '12,42 0-3 * * *'
   workflow_dispatch:
