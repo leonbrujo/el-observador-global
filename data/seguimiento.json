@@ -324,7 +324,66 @@
       ],
       "ultima_fecha": "2026-12-03",
       "proximo_hito": "El informe de actualización sobre temperaturas globales que emitirá la OMM al término del trimestre de máximo pico en febrero de 2027."
+    },
+    "explosion-centro-nuclear-sarov": {
+      "titulo": "Una explosión en el centro nuclear ruso de Sarov deja cinco muertos",
+      "primera_fecha": "2026-12-04",
+      "estado": "activo",
+      "historial": [
+        {
+          "fecha": "2026-12-04",
+          "edicion": 4,
+          "titular": "Una explosión en el centro nuclear ruso de Sarov deja cinco muertos",
+          "resumen": "Cinco trabajadores murieron en el centro nuclear de Sarov tras la detonación accidental de una carga de pólvora.",
+          "fuentes": [
+            "https://www.dw.com/en/explosion-at-russian-nuclear-research-center-kills-5-employees/a-80138476?maca=en-rss-en-all-1573-rdf",
+            "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+            "https://www.dw.com/es/centro-nuclear-ruso-informa-de-emergencia-con-consecuencias-graves/a-80138278?maca=spa-rss-sp-all-1122-xml-mrss"
+          ]
+        }
+      ],
+      "ultima_fecha": "2026-12-04",
+      "proximo_hito": "El dictamen final de la comisión de investigación de Rosatom."
+    },
+    "contrabando-chips-nvidia-china": {
+      "titulo": "El CEO de Nvidia admite ante el Senado el contrabando de sus chips a China",
+      "primera_fecha": "2026-12-04",
+      "estado": "activo",
+      "historial": [
+        {
+          "fecha": "2026-12-04",
+          "edicion": 4,
+          "titular": "El CEO de Nvidia admite ante el Senado el contrabando de sus chips a China",
+          "resumen": "El CEO de Nvidia reconoció en el Senado estadounidense que chips de IA de la firma se filtraron a China mediante clientes.",
+          "fuentes": [
+            "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+            "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
+            "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony"
+          ]
+        }
+      ],
+      "ultima_fecha": "2026-12-04",
+      "proximo_hito": "La declaración programada del secretario de Comercio Howard Lutnick el 17 de diciembre."
+    },
+    "tensiones-mercosur-cumbre-montevideo": {
+      "titulo": "Milei asume la presidencia del Mercosur bajo duras advertencias comerciales de Brasil",
+      "primera_fecha": "2026-12-04",
+      "estado": "activo",
+      "historial": [
+        {
+          "fecha": "2026-12-04",
+          "edicion": 4,
+          "titular": "Milei asume la presidencia del Mercosur bajo duras advertencias comerciales de Brasil",
+          "resumen": "Argentina asumió la presidencia del Mercosur en Montevideo bajo la advertencia de Brasil sobre revisar los principios del comercio intrazona.",
+          "fuentes": [
+            "https://www.infobae.com/politica/2026/12/04/cumbre-del-mercosur-en-vivo-milei-asume-la-presidencia-del-bloque-en-un-contexto-de-maxima-tension-con-brasil/",
+            "https://www.lanacion.com.ar/politica/el-presidente-javier-milei-llego-a-uruguay-para-participar-de-una-cumbre-del-mercosur-cruzada-por-nid04122026/"
+          ]
+        }
+      ],
+      "ultima_fecha": "2026-12-04",
+      "proximo_hito": "El desarrollo de los debates técnicos bajo la conducción semestral argentina."
     }
   },
-  "ultima_actualizacion": "2026-12-03"
+  "ultima_actualizacion": "2026-12-04"
 }

@@ -1,0 +1,596 @@
+{
+  "version_esquema": 2,
+  "fecha": "2026-12-04",
+  "fecha_legible": "Viernes, 4 de diciembre de 2026",
+  "numero_edicion": 4,
+  "publicado": "2026-12-04T09:13:55-05:00",
+  "cierre_informativo": "2026-12-04T08:26-05:00",
+  "palabras": 2252,
+  "tiempo_lectura_min": 11,
+  "el_mundo_hoy": {
+    "resumen_ejecutivo": "La jornada internacional se caracteriza por crecientes tensiones geopolíticas e industriales. En la cumbre del Mercosur en Montevideo, Javier Milei asumió la presidencia pro tempore en medio de severas advertencias de Brasil sobre revisar los principios del comercio intrazona si prosiguen los acuerdos bilaterales extrazona. En Washington, el CEO de Nvidia, Jensen Huang, admitió ante el Senado la filtración de sus chips de inteligencia artificial hacia China. Asimismo, una explosión en el centro nuclear de Sarov dejó cinco muertos en una planta de municiones convencionales.",
+    "puntos_clave": [
+      "Javier Milei asumió la presidencia del Mercosur mientras Brasil amenazó con revisar el comercio intrazona.",
+      "El CEO de Nvidia reconoció ante el Senado de EE. UU. el contrabando de microprocesadores de IA a China.",
+      "Una explosión en una planta de munición convencional en Sarov causó la muerte de cinco trabajadores de Rosatom.",
+      "Irán informó de tres petroleros dañados por minas en el estratégico estrecho de Ormuz.",
+      "El Banco Central de la India elevó sus tasas 50 puntos básicos ante una inflación que alcanzó el 6,09 %."
+    ]
+  },
+  "tres_grandes_noticias": [
+    {
+      "categoria": "Seguridad e Industria de Defensa",
+      "antetitulo": "ACCIDENTE EN INSTALACIÓN DE ROSATOM",
+      "titular": "Una explosión en el centro nuclear ruso de Sarov deja cinco muertos",
+      "bajada": "Las autoridades aclararon que el siniestro ocurrió en una planta de munición convencional sin afectar materiales fisibles ni emitir radiación.",
+      "que_paso": "Cinco personas murieron a causa de una explosión en el Centro Nuclear Federal de Rusia, ubicado en la ciudad cerrada de Sarov, región de Nizhni Nóvgorod. Según informaron las autoridades, el siniestro se produjo por la detonación espontánea de una carga de pólvora en un taller experimental de municiones convencionales durante labores de mantenimiento programadas.",
+      "por_que": "La emergencia cobró notoriedad por ubicarse en un centro estratégico, aunque el Ministerio de Situaciones de Emergencia y Rosatom afirmaron que no había materiales fisibles involucrados y que los niveles de radiación permanecieron normales.",
+      "antecedentes": "Fundado a mediados de los años cuarenta como Arzamas-16, el Instituto de Investigación Científica de Física Experimental (VNIIEF) en Sarov fue la cuna de la primera bomba atómica de la Unión Soviética y sigue siendo el principal núcleo nuclear militar de Rusia.",
+      "actores": "La corporación estatal Rosatom gestiona el complejo. El portavoz del Kremlin, Dmitri Peskov, confirmó la muerte de los cinco empleados y señaló que el Estado se enfocará en apoyar a las familias de las víctimas.",
+      "importancia": "El suceso expone los riesgos laborales y la presión industrial sobre las instalaciones de defensa rusas en un enclave de acceso restringido.",
+      "consecuencias": "La explosión causó daños localizados en el área de montaje sin comprometer el inventario fisible ni generar impactos ecológicos según los informes oficiales.",
+      "que_observar": "Las conclusiones finales de la comisión técnica encargada de determinar los factores del estallido en la planta de municiones.",
+      "seguimiento": {
+        "proceso_id": "explosion-centro-nuclear-sarov",
+        "es_continuacion": false,
+        "antes_sabiamos": "",
+        "novedad": "Cinco trabajadores murieron en el centro nuclear de Sarov tras la detonación accidental de una carga de pólvora.",
+        "que_cambio": "Se descartó contaminación radiactiva o afectación del ciclo nuclear tras la explosión en el área convencional.",
+        "incierto": "Los factores técnicos que provocaron la ignición espontánea de la carga en la planta de ensayo.",
+        "proximo_hito": "El dictamen final de la comisión de investigación de Rosatom."
+      },
+      "fuentes": [
+        {
+          "id": "F066",
+          "nombre": "DW (English)",
+          "url": "https://www.dw.com/en/explosion-at-russian-nuclear-research-center-kills-5-employees/a-80138476?maca=en-rss-en-all-1573-rdf",
+          "titulo": "Explosion at Russian nuclear research center kills 5 employees",
+          "publicado": "2026-12-04T12:17:00+00:00"
+        },
+        {
+          "id": "F139",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+          "titulo": "Five killed in explosives accident at Russian nuclear centre, officials say",
+          "publicado": "2026-12-04T09:21:24+00:00"
+        },
+        {
+          "id": "F147",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/centro-nuclear-ruso-informa-de-emergencia-con-consecuencias-graves/a-80138278?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Centro Nuclear ruso informa de emergencia con \"consecuencias graves\"",
+          "publicado": "2026-12-04T08:16:00+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/%D0%9A%D0%BE%D0%BB%D0%BE%D0%BA%D0%BE%D0%BB%D1%8C%D0%BD%D1%8F_%D0%A1%D0%B2%D1%8F%D1%82%D0%BE-%D0%A3%D1%81%D0%BF%D0%B5%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BC%D1%83%D0%B6%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BC%D0%BE%D0%BD%D0%B0%D1%81%D1%82%D1%8B%D1%80%D1%8F_%D0%A1%D0%B0%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F_%D0%9F%D1%83%D1%81%D1%82%D1%8B%D0%BD%D1%8C._%D0%93%D0%BE%D1%80%D0%BE%D0%B4_%D0%A1%D0%B0%D1%80%D0%BE%D0%B2%2C_%D0%9D%D0%B8%D0%B6%D0%B5%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D1%8F_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C.jpg/1920px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ancho": 1400,
+        "alto": 1846,
+        "descripcion": "Belfry of Holy Dormition man's monastery Sarovskaya Pustyn'. Entry to the monastery. Orthodox holy places in Nizhny Novgorod region",
+        "articulo_wikipedia": "Sarov",
+        "autor": "Воропинова Наталья",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BB%D0%BE%D0%BA%D0%BE%D0%BB%D1%8C%D0%BD%D1%8F_%D0%A1%D0%B2%D1%8F%D1%82%D0%BE-%D0%A3%D1%81%D0%BF%D0%B5%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BC%D1%83%D0%B6%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BC%D0%BE%D0%BD%D0%B0%D1%81%D1%82%D1%8B%D1%80%D1%8F_%D0%A1%D0%B0%D1%80%D0%BE%D0%B2%D1%81%D0%BA%D0%B0%D1%8F_%D0%9F%D1%83%D1%81%D1%82%D1%8B%D0%BD%D1%8C._%D0%93%D0%BE%D1%80%D0%BE%D0%B4_%D0%A1%D0%B0%D1%80%D0%BE%D0%B2,_%D0%9D%D0%B8%D0%B6%D0%B5%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D1%81%D0%BA%D0%B0%D1%8F_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C.jpg",
+        "fecha_original": "2016-08-25 11:31:48",
+        "es_archivo": true
+      }
+    },
+    {
+      "categoria": "Tecnología y Geopolítica",
+      "antetitulo": "ESCRUTINIO LEGISLATIVO EN WASHINGTON",
+      "titular": "El CEO de Nvidia admite ante el Senado el contrabando de sus chips a China",
+      "bajada": "Jensen Huang afrontó una intensa audiencia donde la cámara alta anunció citaciones a la junta directiva y al Ejecutivo de EE. UU.",
+      "que_paso": "El consejero delegado de Nvidia, Jensen Huang, admitió ante el Comité Bancario del Senado de Estados Unidos que procesadores avanzados de inteligencia artificial fabricados por su empresa fueron introducidos de contrabando en China mediante clientes intermediarios, tras negar durante meses tales desvíos.",
+      "por_que": "Durante una extensa audiencia de tres horas en el Capitolio, legisladores demócratas y republicanos interrogaron al directivo por las fallas en los controles de venta y por sus vínculos con ejecutivas de compañías investigadas por tráfico de chips y presuntos lazos de espionaje con Pekín.",
+      "antecedentes": "Desde 2022, el Gobierno de Estados Unidos prohíbe el envío a China de semiconductores de última generación con el fin de evitar que alimenten la modernización militar y tecnológica del país asiático.",
+      "actores": "Legisladores de ambos partidos manifestaron su desconfianza ante las explicaciones de Huang. Tras la sesión, el comité anunció citaciones para interrogar a los miembros de la junta directiva de Nvidia y al secretario de Comercio, Howard Lutnick.",
+      "importancia": "La mayor fabricante mundial de chips queda bajo un riguroso cerco regulatorio en Washington, amenazando su credibilidad institucional en el centro del debate tecnológico global.",
+      "consecuencias": "El caso abre el camino a sanciones federales más duras y controles estrictos sobre distribuidores de microprocesadores, aumentando la tensión en los mercados financieros internacionales.",
+      "que_observar": "La declaración bajo juramento de Howard Lutnick prevista para el 17 de diciembre y las comparecencias de la junta corporativa.",
+      "seguimiento": {
+        "proceso_id": "contrabando-chips-nvidia-china",
+        "es_continuacion": false,
+        "antes_sabiamos": "",
+        "novedad": "El CEO de Nvidia reconoció en el Senado estadounidense que chips de IA de la firma se filtraron a China mediante clientes.",
+        "que_cambio": "El Congreso estadounidense decidió citar formalmente a los directivos de la empresa y a los funcionarios a cargo del control de exportaciones.",
+        "incierto": "El alcance de las sanciones o medidas punitivas que la administración federal aplique a la compañía.",
+        "proximo_hito": "La declaración programada del secretario de Comercio Howard Lutnick el 17 de diciembre."
+      },
+      "fuentes": [
+        {
+          "id": "F048",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+          "titulo": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+          "publicado": "2026-12-04T12:41:08+00:00"
+        },
+        {
+          "id": "F092",
+          "nombre": "NPR (World)",
+          "url": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
+          "titulo": "Senators subpoena Nvidia's board. And, the Gulf war could expand after recent strikes",
+          "publicado": "2026-12-04T11:40:42+00:00"
+        },
+        {
+          "id": "F199",
+          "nombre": "NPR (Politics)",
+          "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
+          "titulo": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
+          "publicado": "2026-12-03T19:17:02+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "ancho": 1400,
+        "alto": 1865,
+        "descripcion": "Jensen Huang, founder and CEO of Nvidia, during a fireside chat in Stanford University's CS 153 course on April 30, 2026.",
+        "articulo_wikipedia": "Jensen Huang",
+        "autor": "Anderseidesvik",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg",
+        "fecha_original": "2026-04-30",
+        "es_archivo": true
+      }
+    },
+    {
+      "categoria": "Economía Internacional y Comercio",
+      "antetitulo": "TENSIONES EN EL BLOQUE SURAMERICANO",
+      "titular": "Milei asume la presidencia del Mercosur bajo duras advertencias comerciales de Brasil",
+      "bajada": "Brasilia advirtió que revisará los principios del comercio intrazona si Argentina y Uruguay continúan pactando por fuera del bloque regional.",
+      "que_paso": "Javier Milei asumió la presidencia pro tempore del Mercosur durante la 69ª cumbre de jefes de Estado celebrada en Montevideo, en un escenario de elevada tensión marcado por las advertencias comerciales expresadas por el Gobierno de Brasil.",
+      "por_que": "El canciller brasileño Mauro Vieira advirtió que Brasilia se reserva el derecho de negociar de forma independiente y revisará los principios del comercio intrazona si Argentina y Uruguay insisten en acuerdos bilaterales extrazona, como el pacto firmado por Argentina con Estados Unidos o los acercamientos de Uruguay al CPTPP.",
+      "antecedentes": "La relación diplomática entre Buenos Aires y Brasilia pasa por su momento más delicado desde el regreso democrático; ambas embajadas operan con encargados de negocios desde agosto, y el Gobierno argentino evitó felicitar expresamente a Lula da Silva tras su reelección en octubre.",
+      "actores": "Milei coincidió formalmente con Lula da Silva bajo la recepción del anfitrión uruguayo Yamandú Orsi, descartándose reuniones bilaterales. El canciller argentino Pablo Quirno replicó que el país continuará con su apertura comercial cuando las circunstancias lo ameriten.",
+      "importancia": "La divergencia entre aperturismo unilateral y proteccionismo aduanero conjunto cuestiona la estructura fundacional del bloque sudamericano y amenaza la estabilidad de los consensos multilaterales.",
+      "consecuencias": "La advertencia sobre el comercio intrazona podría alterar flujos comerciales preferenciales e impactar negativamente en las finanzas de las industrias exportadoras regionales que dependen del mercado vecinal.",
+      "que_observar": "Los mecanismos institucionales que empleará Argentina durante su presidencia semestral para intentar flexibilizar el marco normativo del Mercosur.",
+      "seguimiento": {
+        "proceso_id": "tensiones-mercosur-cumbre-montevideo",
+        "es_continuacion": false,
+        "antes_sabiamos": "",
+        "novedad": "Argentina asumió la presidencia del Mercosur en Montevideo bajo la advertencia de Brasil sobre revisar los principios del comercio intrazona.",
+        "que_cambio": "Brasil advirtió formalmente que explorará acuerdos bilaterales y revisará los principios del comercio intrazona si persisten las negociaciones extrazona.",
+        "incierto": "La viabilidad técnica y política de modificar las normativas comerciales compartidas del bloque regional.",
+        "proximo_hito": "El desarrollo de los debates técnicos bajo la conducción semestral argentina."
+      },
+      "fuentes": [
+        {
+          "id": "F014",
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/politica/2026/12/04/cumbre-del-mercosur-en-vivo-milei-asume-la-presidencia-del-bloque-en-un-contexto-de-maxima-tension-con-brasil/",
+          "titulo": "Milei llegó a la cumbre del MERCOSUR y asume la presidencia del bloque en un contexto de máxima tensión con Brasil",
+          "publicado": "2026-12-04T13:20:42+00:00"
+        },
+        {
+          "id": "F019",
+          "nombre": "La Nación (Argentina)",
+          "url": "https://www.lanacion.com.ar/politica/el-presidente-javier-milei-llego-a-uruguay-para-participar-de-una-cumbre-del-mercosur-cruzada-por-nid04122026/",
+          "titulo": "Javier Milei llegó a Uruguay para participar de una cumbre del Mercosur cruzada por sus choques con Lula da Silva",
+          "publicado": "2026-12-04T13:14:07+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Mercosur_%28orthographic_projection_without_observers%29.svg/1920px-Mercosur_%28orthographic_projection_without_observers%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ancho": 1400,
+        "alto": 1400,
+        "descripcion": "Orthographic projection of Mercosur without observer states",
+        "articulo_wikipedia": "Mercosur",
+        "autor": "MapNerd777",
+        "licencia": "CC0",
+        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:Mercosur_(orthographic_projection_without_observers).svg",
+        "fecha_original": "2026-04-20",
+        "es_archivo": true
+      }
+    }
+  ],
+  "otras_noticias": [
+    {
+      "categoria": "Oriente Medio",
+      "titular": "Tres petroleros sufren explosiones por minas en el estrecho de Ormuz",
+      "explicacion": "La marina de la Guardia Revolucionaria de Irán confirmó que tres petroleros chocaron con minas mientras transitaban por el estrecho de Ormuz, provocando explosiones e incendios a bordo. El incidente recrudece la confrontación en el paso marítimo estratégico, en un contexto marcado por el bloqueo comercial de Estados Unidos.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F072",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/national/2026/12/iran-says-3-tankers-have-struck-mines-in-strait-of-hormuz-and-other-mideast-news/",
+          "titulo": "Iran says 3 tankers struck mines in Strait of Hormuz, and other Mideast news",
+          "publicado": "2026-12-04T12:07:39+00:00"
+        },
+        {
+          "id": "F077",
+          "nombre": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/4/why-are-attacks-intensifying-in-the-strait-of-hormuz-and-whats-next?traffic_source=rss",
+          "titulo": "Why are attacks intensifying in the Strait of Hormuz and what’s next?",
+          "publicado": "2026-12-04T12:02:10+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Economía Internacional",
+      "titular": "El banco central de la India sube las tasas 50 puntos básicos por la inflación",
+      "explicacion": "El Banco Central de la India elevó sus tipos de interés en 50 puntos básicos, un incremento mayor al proyectado por el mercado, frente a las tensiones inflacionarias. La inflación minorista del país llegó al 6,09 % en octubre, y los analistas proyectan que continuará elevada hasta mediados de 2027.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F156",
+          "nombre": "CNBC (World)",
+          "url": "https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html",
+          "titulo": "India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise",
+          "publicado": "2026-12-04T06:03:37+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Europa y Geopolítica",
+      "titular": "Rusia convoca a los enviados de París y Londres por una supuesta llamada filtrada",
+      "explicacion": "Rusia convocó a los embajadores de Francia y el Reino Unido tras difundir una supuesta conversación entre sus líderes sobre la guerra en Ucrania. Londres y París calificaron el material de burda falsificación y maniobra propagandística rusa destinada a desviar la atención internacional del conflicto en territorio ucraniano.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F050",
+          "nombre": "France 24 (Español)",
+          "url": "https://www.france24.com/es/europa/20261204-la-comisi%C3%B3n-europea-acusa-a-rusia-de-usar-propaganda-para-desviar-la-atenci%C3%B3n-de-la-guerra-en-ucrania",
+          "titulo": "La Comisión Europea acusa a Rusia de usar propaganda para desviar la atención de la guerra en Ucrania",
+          "publicado": "2026-12-04T12:39:04+00:00"
+        },
+        {
+          "id": "F118",
+          "nombre": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/4/uk-france-ambassadors-summoned-by-russia-after-fake-call-what-we-know?traffic_source=rss",
+          "titulo": "UK, France ambassadors summoned by Russia after ‘fake’ call: What we know",
+          "publicado": "2026-12-04T10:24:28+00:00"
+        },
+        {
+          "id": "F120",
+          "nombre": "El País (Internacional)",
+          "url": "https://elpais.com/internacional/2026-12-04/francia-y-el-reino-unido-tachan-de-disparate-y-burda-falsificacion-el-supuesto-plan-de-las-potencias-europeas-para-atacar-territorio-ruso.html",
+          "titulo": "Francia y el Reino Unido tachan de “disparate” y “burda falsificación” el supuesto plan de las potencias europeas para atacar territorio ruso",
+          "publicado": "2026-12-04T10:18:00+00:00"
+        }
+      ]
+    }
+  ],
+  "el_mundo_conectado": {
+    "titulo": "Fricciones comerciales, escrutinio tecnológico y vulnerabilidad en los mercados globales",
+    "hechos": [
+      "Javier Milei asumió la presidencia pro tempore del Mercosur en Montevideo bajo advertencias comerciales de Brasil.",
+      "Nvidia admitió en el Senado de Estados Unidos la filtración de sus chips de inteligencia artificial a China mediante intermediarios.",
+      "Tres petroleros sufrieron explosiones tras colisionar con minas marítimas en el estrecho de Ormuz.",
+      "El Banco Central de la India aumentó su tasa de interés en 50 puntos básicos tras registrar una inflación del 6,09 % en octubre."
+    ],
+    "analisis": [
+      "La convergencia entre la fragmentación de los bloques regionales de comercio y los mayores controles a las cadenas globales de suministros genera presiones adicionales sobre los equilibrios fiscales e inflacionarios. En Sudamérica, la amenaza de Brasil de revisar las preferencias arancelarias intrazona si prevalecen los acuerdos bilaterales unilaterales introduce incertidumbre sobre los ingresos de exportación de la región. Esta fricción institucional cuestiona la efectividad del marco aduanero común en un entorno donde las economías de la zona buscan dinamizar su comercio externo.",
+      "Al mismo tiempo, la intensificación de las medidas punitivas y los controles a las tecnologías avanzadas de uso dual en Washington acentúa la desconfianza en los mercados de capitales. La revelación sobre el desvío indirecto de microprocesadores hacia el mercado chino expone los límites operacionales del estricto régimen de sanciones y eleva el escrutinio regulatorio sobre las corporaciones tecnológicas, acelerando decisiones monetarias más restrictivas en economías emergentes sometidas al impacto de las tensiones energéticas globales."
+    ],
+    "escenarios": [
+      "Un eventual endurecimiento de los controles unilaterales dentro del Mercosur podría derivar en la reestructuración de los esquemas arancelarios intrazona y alterar los flujos de divisas comerciales en el Cono Sur.",
+      "La imposición de mayores sanciones regulatorias sobre los distribuidores de semiconductores en Estados Unidos podría encarecer las operaciones de la industria de inteligencia artificial y modificar las valuaciones bursátiles globales.",
+      "La prolongación del endurecimiento monetario en economías emergentes ante perturbaciones en el estrecho de Ormuz podría acrecentar el costo del endeudamiento soberano y complicar la consolidación fiscal."
+    ]
+  },
+  "que_hay_que_seguir": [
+    {
+      "fecha": "2026-12-17",
+      "evento": "Declaración del secretario de Comercio de EE. UU. ante el Senado por el caso Nvidia",
+      "relevancia": "Permitirá evaluar eventuales sanciones federales y la rigurosidad del control de exportación de semiconductores de alta tecnología hacia China.",
+      "fuentes": [
+        {
+          "id": "F060",
+          "nombre": "CNBC (World)",
+          "url": "https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html",
+          "titulo": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
+          "publicado": "2026-12-04T12:26:31+00:00"
+        },
+        {
+          "id": "F092",
+          "nombre": "NPR (World)",
+          "url": "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
+          "titulo": "Senators subpoena Nvidia's board. And, the Gulf war could expand after recent strikes",
+          "publicado": "2026-12-04T11:40:42+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "Sin fecha confirmada",
+      "evento": "Semifinal del Torneo Clausura entre River Plate e Independiente",
+      "relevancia": "Definirá el acceso a la final del torneo y las aspiraciones de clasificación de River Plate a la Copa Libertadores 2027.",
+      "fuentes": [
+        {
+          "id": "F058",
+          "nombre": "Olé (River Plate)",
+          "url": "https://www.ole.com.ar/river-plate/river-plate-vivo-viernes-4-diciembre-ultimas-noticias-clausura-independiente_0_2S8VlDScE1.html",
+          "titulo": "River, hoy EN VIVO: el plan de Ponzio vs. Independiente y más noticias de este viernes 4 de diciembre",
+          "publicado": "2026-12-04T12:29:51+00:00"
+        },
+        {
+          "id": "F144",
+          "nombre": "Clarín (Deportes)",
+          "url": "https://www.clarin.com/deportes/boca-river-chance-final-puede-paraiso-infierno_0_lsaLkuQp0t.html",
+          "titulo": "Boca y River, ante la chance de una final que puede ser el paraíso o el infierno",
+          "publicado": "2026-12-04T09:01:52+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "Sin fecha confirmada",
+      "evento": "Dictamen final de la comisión técnica sobre la explosión en el centro nuclear de Sarov",
+      "relevancia": "Determinará las causas operacionales de la detonación accidental de pólvora en las instalaciones militares rusas de Nizhni Nóvgorod.",
+      "fuentes": [
+        {
+          "id": "F066",
+          "nombre": "DW (English)",
+          "url": "https://www.dw.com/en/explosion-at-russian-nuclear-research-center-kills-5-employees/a-80138476?maca=en-rss-en-all-1573-rdf",
+          "titulo": "Explosion at Russian nuclear research center kills 5 employees",
+          "publicado": "2026-12-04T12:17:00+00:00"
+        },
+        {
+          "id": "F147",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/centro-nuclear-ruso-informa-de-emergencia-con-consecuencias-graves/a-80138278?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Centro Nuclear ruso informa de emergencia con \"consecuencias graves\"",
+          "publicado": "2026-12-04T08:16:00+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "Sin fecha confirmada",
+      "evento": "Reunión del Comité Federal del PSOE para ratificar su gestora interina",
+      "relevancia": "Establecerá la conducción política temporal del partido español mediante la confirmación de dirigentes territoriales en la junta ejecutiva.",
+      "fuentes": [
+        {
+          "id": "F089",
+          "nombre": "El País (América)",
+          "url": "https://elpais.com/espana/elecciones-generales/2026-12-04/los-lideres-territoriales-del-psoe-proponen-a-cargos-de-su-total-confianza-para-la-gestora-que-pilotara-el-partido.html",
+          "titulo": "Los líderes territoriales del PSOE proponen a cargos de su total confianza para la gestora que pilotará el partido",
+          "publicado": "2026-12-04T11:48:40+00:00"
+        }
+      ]
+    }
+  ],
+  "washington_y_alrededores": {
+    "noticias_dmv": [
+      {
+        "tema": "Comercios y gastronomía",
+        "titular": "King Arthur Baking abre tienda y escuela de cocina en Alexandria",
+        "resumen": "La compañía inauguró en el 617 de King Street, en Old Town Alexandria, su primera expansión permanente fuera de Vermont. El establecimiento incluye una escuela con clases presenciales y virtuales, además de venta de harinas e ingredientes especializados.",
+        "fuentes": [
+          {
+            "id": "F140",
+            "nombre": "WTOP (Local)",
+            "url": "https://wtop.com/virginia/2026/12/king-arthur-baking-company-opens-school-inside-northern-virginia-store/",
+            "titulo": "King Arthur Baking Company opens school inside Northern Virginia store",
+            "publicado": "2026-12-04T09:15:46+00:00"
+          }
+        ]
+      },
+      {
+        "tema": "Transporte e infraestructura",
+        "titular": "La apertura de la Línea Morada podría postergarse hasta mediados de 2028",
+        "resumen": "El tranvía que conectará Bethesda y New Carrollton afronta un nuevo retraso. Aunque la Autoridad de Tránsito de Maryland evaluaba 2027, la empresa concesionaria Purple Line Transit Partners proyecta inaugurar el servicio a finales de mayo de 2028.",
+        "fuentes": [
+          {
+            "id": "F213",
+            "nombre": "Bethesda Today",
+            "url": "https://bethesdamagazine.com/2026/12/03/mid-2028-purple-line/",
+            "titulo": "Vendor targets mid-2028 for Purple Line opening",
+            "publicado": "2026-12-03T16:47:32+00:00"
+          }
+        ]
+      }
+    ],
+    "en_el_barrio": [
+      {
+        "zona": "Noroeste de Washington",
+        "detalle": "Un agente de la Policía de Parques de EE. UU. disparó contra un vehículo robado que lo embistió durante un control de tráfico en la intersección de la Calle 16 y la Avenida Florida NW. La persecución concluyó cerca de la estación Union Station.",
+        "fuentes": [
+          {
+            "id": "F123",
+            "nombre": "WTOP (Local)",
+            "url": "https://wtop.com/dc/2026/12/us-park-police-open-fire-on-stolen-car-after-driver-hits-officer-in-dc-while-fleeing/",
+            "titulo": "US Park Police open fire on stolen car after driver hits officer in DC while fleeing",
+            "publicado": "2026-12-04T10:08:20+00:00"
+          },
+          {
+            "id": "F177",
+            "nombre": "The Washington Post (Local)",
+            "url": "https://www.washingtonpost.com/dc-md-va/2026/12/03/federal-officer-hit-by-vehicle-sparking-police-chase-through-city-streets/",
+            "titulo": "Federal officer hit by vehicle, sparking police chase through D.C. streets",
+            "publicado": "2026-12-04T03:14:50+00:00"
+          }
+        ]
+      }
+    ]
+  },
+  "rincon_millonario": {
+    "resumen": "River Plate prepara el cruce de semifinales del Torneo Clausura contra Independiente en el Estadio Monumental, con incógnitas tácticas en el esquema titular y un destacado papel de sus canteranos en la Selección Argentina Sub-17.",
+    "items": [
+      {
+        "protagonista": "Leo Ponzio",
+        "estado": "Confirmado",
+        "titular": "Ponzio evalúa la titularidad en el lateral izquierdo para la semifinal",
+        "detalle": "El entrenador de River Plate debe decidir la formación titular en el lateral izquierdo antes del partido de este domingo ante Independiente. Las opciones para ocupar el puesto son Marcos Acuña, quien viene de recuperarse de una molestia, y Francisco Ortega.",
+        "fuentes": [
+          {
+            "id": "F058",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-plate-vivo-viernes-4-diciembre-ultimas-noticias-clausura-independiente_0_2S8VlDScE1.html",
+            "titulo": "River, hoy EN VIVO: el plan de Ponzio vs. Independiente y más noticias de este viernes 4 de diciembre",
+            "publicado": "2026-12-04T12:29:51+00:00"
+          },
+          {
+            "id": "F191",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-leoponzio-marcosacuna-franciscoortega-independiente_0_j3V4jGNUZ8.html",
+            "titulo": "El puesto que cambió de dueño en los playoff y abre una duda en River",
+            "publicado": "2026-12-03T21:44:46+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Rafael Santos Borré",
+        "estado": "Confirmado",
+        "titular": "Santos Borré, el único futbolista del plantel con goles a Independiente",
+        "detalle": "El delantero colombiano es el único jugador del plantel actual de River Plate que le ha convertido tantos a Independiente vistiendo la camiseta del club de Núñez. Registra tres goles frente al rival de las semifinales del Torneo Clausura.",
+        "fuentes": [
+          {
+            "id": "F195",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-rafaelsantosborre-leonardoponzio-lucasbeltran-sebastiandriussi-torneoclausura_0_BGLl7s8x70.html",
+            "titulo": "Fue refuerzo, está rezagado y es el único que le hizo goles a Independiente con la camiseta de River",
+            "publicado": "2026-12-03T20:11:01+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Tobías Goytía",
+        "estado": "Confirmado",
+        "titular": "Juveniles de River avanzan a cuartos de final en el Mundial Sub-17",
+        "detalle": "La Selección Argentina Sub-17 derrotó a Croacia y clasificó a los cuartos de final del Mundial en Catar, donde enfrentará a España. El plantel cuenta con tres juveniles de las inferiores millonarias: Tobías Goytía, Galo Escobar y Bautista Giménez.",
+        "fuentes": [
+          {
+            "id": "F193",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-goytia-gimenez-escobar-seleccion-sub-17-argentina_0_9tydq1KRS7.html",
+            "titulo": "Quiénes son los pibes de River que se metieron en cuartos del Sub 17",
+            "publicado": "2026-12-03T21:01:38+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Ángel Correa",
+        "estado": "Confirmado",
+        "titular": "Correa se enfoca en la semifinal frente a Independiente en el Monumental",
+        "detalle": "El atacante de River Plate disputará este domingo la semifinal del Torneo Clausura frente a Independiente en el Estadio Monumental. El delantero, que llegó a Núñez a mitad de año, buscará la clasificación a la final de la competencia.",
+        "fuentes": [
+          {
+            "id": "F049",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-plate-angel-correa-independiente-clausura_0_UZYDIoekTl.html",
+            "titulo": "La \"revancha\" detrás del cruce de Ángel Correa contra Independiente",
+            "publicado": "2026-12-04T12:40:00+00:00"
+          },
+          {
+            "id": "F144",
+            "nombre": "Clarín (Deportes)",
+            "url": "https://www.clarin.com/deportes/boca-river-chance-final-puede-paraiso-infierno_0_lsaLkuQp0t.html",
+            "titulo": "Boca y River, ante la chance de una final que puede ser el paraíso o el infierno",
+            "publicado": "2026-12-04T09:01:52+00:00"
+          }
+        ]
+      }
+    ]
+  },
+  "diccionario_contextual": [
+    {
+      "termino": "Mercosur",
+      "categoria": "Institución",
+      "definicion": "Bloque de integración regional sudamericano compuesto por Argentina, Brasil, Paraguay y Uruguay, cuyo objetivo es promover el libre movimiento de bienes, servicios y factores productivos entre sus países miembros mediante una política comercial común."
+    },
+    {
+      "termino": "presidencia pro tempore",
+      "categoria": "Concepto jurídico",
+      "definicion": "Cargo rotativo que ejerce un Estado miembro de una organización internacional por un periodo determinado, encargado de coordinar las reuniones, representar al bloque y liderar la agenda política y administrativa durante su mandato semestral."
+    },
+    {
+      "termino": "comercio intrazona",
+      "categoria": "Concepto económico",
+      "definicion": "Intercambio de bienes y servicios que se realiza exclusivamente entre los países que integran un mismo bloque comercial, beneficiándose generalmente de aranceles reducidos o nulos y normativas aduaneras compartidas para fomentar la integración económica."
+    },
+    {
+      "termino": "extrazona",
+      "categoria": "Concepto económico",
+      "definicion": "Se refiere a las relaciones comerciales o acuerdos bilaterales que un país miembro de un bloque realiza con naciones o entidades externas al grupo, lo cual suele generar tensiones si contraviene las normas de unidad arancelaria."
+    },
+    {
+      "termino": "inteligencia artificial",
+      "categoria": "Concepto tecnológico",
+      "definicion": "Campo de la informática que desarrolla sistemas capaces de realizar tareas que requieren inteligencia humana, como el aprendizaje, el razonamiento y la toma de decisiones, fundamentales para el avance tecnológico y militar moderno."
+    },
+    {
+      "termino": "materiales fisibles",
+      "categoria": "Concepto técnico",
+      "definicion": "Sustancias, como ciertos isótopos de uranio o plutonio, capaces de sostener una reacción en cadena de fisión nuclear, esenciales para la fabricación de armas atómicas y el funcionamiento de reactores nucleares de energía."
+    },
+    {
+      "termino": "Rosatom",
+      "categoria": "Institución",
+      "definicion": "Corporación estatal rusa responsable de la gestión de todas las instalaciones nucleares del país, incluyendo la investigación científica, la producción de energía atómica y el mantenimiento de complejos militares estratégicos bajo control gubernamental."
+    },
+    {
+      "termino": "semiconductores",
+      "categoria": "Concepto económico",
+      "definicion": "Materiales, generalmente silicio, utilizados para fabricar microchips que actúan como el cerebro de dispositivos electrónicos. Son componentes críticos para la industria tecnológica, la defensa y el desarrollo de sistemas de inteligencia artificial avanzada."
+    },
+    {
+      "termino": "uso dual",
+      "categoria": "Concepto jurídico",
+      "definicion": "Tecnologías, bienes o software que tienen aplicaciones tanto civiles como militares. Debido a su potencial estratégico, su exportación suele estar estrictamente regulada por los gobiernos para evitar que alimenten capacidades bélicas de potencias rivales."
+    },
+    {
+      "termino": "puntos básicos",
+      "categoria": "Concepto económico",
+      "definicion": "Unidad de medida utilizada en finanzas para describir cambios en las tasas de interés. Un punto básico equivale a una centésima parte de un punto porcentual (0,01 %), siendo fundamental para ajustar la política monetaria."
+    },
+    {
+      "termino": "CPTPP",
+      "categoria": "Tratado",
+      "definicion": "Tratado Integral y Progresista de Asociación Transpacífico, un acuerdo de libre comercio entre varios países de la cuenca del Pacífico que busca reducir barreras comerciales y establecer estándares comunes para la inversión y el intercambio."
+    },
+    {
+      "termino": "inflación minorista",
+      "categoria": "Concepto económico",
+      "definicion": "Indicador que mide la variación de los precios de una canasta de bienes y servicios de consumo final adquiridos por los hogares, reflejando el costo de vida y la pérdida de poder adquisitivo de la moneda."
+    },
+    {
+      "termino": "endeudamiento soberano",
+      "categoria": "Concepto económico",
+      "definicion": "Deuda contraída por un Estado con acreedores nacionales o extranjeros. El costo de este endeudamiento depende de las tasas de interés globales y la estabilidad económica, afectando la capacidad fiscal de los gobiernos para financiar gastos."
+    }
+  ],
+  "control_calidad": {
+    "modelo": "gemini-3.5-flash, gemini-3.8-flash",
+    "bloques": {
+      "grandes": {
+        "correcciones": 1,
+        "intentos": 2,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-04T08:47:45-05:00"
+      },
+      "otras": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-04T08:50:06-05:00"
+      },
+      "local": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.5-flash",
+        "aprobado": "2026-12-04T09:09:48-05:00"
+      },
+      "sintesis": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.5-flash",
+        "aprobado": "2026-12-04T09:11:37-05:00"
+      }
+    },
+    "llamadas_gemini": 10,
+    "ejecuciones": 1,
+    "avisos": [
+      "Edición extensa: 2256 palabras (objetivo 1.200–1.500). Condensa C, F y G y acorta frases sin perder hechos."
+    ],
+    "elementos_retirados": [
+      "otras_noticias[0] «El bitcóin cae a mínimos de dos años arrastrado por temores de criptog»: cifras no presentes en las fuentes citadas: ['4000']. Elimínalas o cita la fuente que las contiene.",
+      "Verificación de datos — otras_noticias[3]: «El dictamen judicial pone punto final al juicio contra el excomandante militar» → La fuente F220 señala que el abogado de Zúñiga apelará la sentencia, por lo que el dictamen no pone fin al proceso judicial. (contradicha). Corrige según las fuentes citadas o elimina la afirmación.",
+      "noticias_dmv[2] «La policía de Arlington organiza recolección de juguetes este sábado»: cifras no presentes en las fuentes citadas: ['0', '16']. Elimínalas o cita la fuente que las contiene."
+    ],
+    "noticias_en_lote": 230,
+    "verificacion": "mecánica + verificador independiente por afirmación"
+  },
+  "correcciones": []
+}

@@ -1,7 +1,20 @@
 {
-  "ultima_edicion": "2026-12-03",
-  "total_ediciones": 3,
+  "ultima_edicion": "2026-12-04",
+  "total_ediciones": 4,
   "ediciones": [
+    {
+      "fecha": "2026-12-04",
+      "fecha_legible": "Viernes, 4 de diciembre de 2026",
+      "numero_edicion": 4,
+      "publicado": "2026-12-04T09:13:55-05:00",
+      "titular_principal": "Una explosión en el centro nuclear ruso de Sarov deja cinco muertos",
+      "titulares": [
+        "Una explosión en el centro nuclear ruso de Sarov deja cinco muertos",
+        "El CEO de Nvidia admite ante el Senado el contrabando de sus chips a China",
+        "Milei asume la presidencia del Mercosur bajo duras advertencias comerciales de Brasil"
+      ],
+      "archivo": "data/ediciones/2026-12-04.json"
+    },
     {
       "fecha": "2026-12-03",
       "fecha_legible": "Jueves, 3 de diciembre de 2026",
