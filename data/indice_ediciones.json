@@ -1,7 +1,20 @@
 {
-  "ultima_edicion": "2026-12-04",
-  "total_ediciones": 4,
+  "ultima_edicion": "2026-12-05",
+  "total_ediciones": 5,
   "ediciones": [
+    {
+      "fecha": "2026-12-05",
+      "fecha_legible": "Sábado, 5 de diciembre de 2026",
+      "numero_edicion": 5,
+      "publicado": "2026-12-05T10:16:39-05:00",
+      "titular_principal": "Un F-16 estadounidense cae cerca de Ormuz en medio de acusaciones de fuego amigo",
+      "titulares": [
+        "Un F-16 estadounidense cae cerca de Ormuz en medio de acusaciones de fuego amigo",
+        "Un asalto separatista a una mina en Pakistán deja cinco muertos y rehenes internacionales",
+        "Nvidia retrasa su balance ante la SEC mientras Trump sale en defensa de Jensen Huang"
+      ],
+      "archivo": "data/ediciones/2026-12-05.json"
+    },
     {
       "fecha": "2026-12-04",
       "fecha_legible": "Viernes, 4 de diciembre de 2026",

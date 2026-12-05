@@ -1,0 +1,572 @@
+{
+  "version_esquema": 2,
+  "fecha": "2026-12-05",
+  "fecha_legible": "Sábado, 5 de diciembre de 2026",
+  "numero_edicion": 5,
+  "publicado": "2026-12-05T10:16:39-05:00",
+  "cierre_informativo": "2026-12-05T09:51-05:00",
+  "palabras": 2365,
+  "tiempo_lectura_min": 12,
+  "el_mundo_hoy": {
+    "resumen_ejecutivo": "La jornada internacional combina tensiones militares y volatilidad económica. En el estrecho de Ormuz, un caza F-16 estadounidense cayó al mar en un incidente que Teherán atribuyó a fuego amigo, mientras Washington investiga lo ocurrido y rescató ileso a su piloto. Simultáneamente, la insurgencia baluche asaltó el megayacimiento Reko Diq en Pakistán, dejando cinco muertos y rehenes internacionales. En el plano financiero, Nvidia postergó la entrega de su balance trimestral ante la SEC debido a pesquisas por desvío de tecnología hacia China, provocando un retroceso bursátil global a pesar del explícito respaldo de Donald Trump.",
+    "puntos_clave": [
+      "Un avión de combate F-16 estadounidense cayó en aguas cercanas a Ormuz; el piloto fue rescatado ileso e Irán sostiene que fue derribado por fuego amigo.",
+      "Cinco muertos y una veintena de rehenes tras un ataque separatista del Frente de Liberación de Baluchistán contra el proyecto minero Reko Diq en Pakistán.",
+      "Nvidia aplazó la presentación de sus estados contables ante la SEC por una auditoría sobre exportaciones de semiconductores a China, arrastrando a Wall Street.",
+      "Donald Trump nombró al embajador ante la ONU Mike Waltz como nuevo secretario de prensa de la Casa Blanca a partir del 1 de enero de 2027.",
+      "Arabia Saudita denunció el impacto de un misil balístico hutí contra un camión en el puerto de Farasán mientras prosiguen los bombardeos sobre Saná."
+    ]
+  },
+  "tres_grandes_noticias": [
+    {
+      "categoria": "Geopolítica",
+      "antetitulo": "Crisis de seguridad en el golfo Pérsico",
+      "titular": "Un F-16 estadounidense cae cerca de Ormuz en medio de acusaciones de fuego amigo",
+      "bajada": "El piloto fue rescatado ileso frente a las costas de Omán mientras Teherán atribuye el suceso a un error de identificación militar norteamericano.",
+      "que_paso": "Un avión de combate F-16 de la Fuerza Aérea de Estados Unidos se precipitó al mar en las inmediaciones del estratégico estrecho de Ormuz tras eyectarse de emergencia su piloto, quien fue rescatado ileso frente a las costas de Omán por una embarcación no tripulada. Las autoridades militares de Irán atribuyeron el siniestro a fuego amigo provocado por otro aparato estadounidense debido a un error de identificación, mientras el Pentágono investiga la causa exacta.",
+      "por_que": "El siniestro ocurrió en medio de intensas patrullas militares destinadas a contener el minado naval iraní y garantizar la custodia de cargueros, en un entorno de saturación operativa y guerra electrónica.",
+      "antecedentes": "Las hostilidades entre Washington y Teherán comenzaron a finales de febrero de 2026. Aunque pactos provisionales atenuaron los combates directos, el pulso bélico por el control naval del estrecho persiste con ataques periódicos contra petroleros.",
+      "actores": "El Comando Central estadounidense (CENTCOM) y Donald Trump buscan proyectar control operativo; las fuerzas armadas iraníes procuran exhibir fallos de coordinación en las fuerzas norteamericanas.",
+      "importancia": "La presencia militar en Ormuz es vital para el tránsito de hidrocarburos; un error de cálculo o un derribo eleva de inmediato el riesgo de confrontación a gran escala.",
+      "consecuencias": "El episodio encarece el transporte comercial, aumenta las primas de seguros marítimos y entorpece las mediaciones diplomáticas gestionadas en foros como el de Doha.",
+      "que_observar": "El dictamen final de la investigación técnica del CENTCOM y los movimientos de represalia o repliegue de unidades aéreas en el golfo Pérsico.",
+      "seguimiento": {
+        "proceso_id": "conflicto-eeuu-iran-ormuz",
+        "es_continuacion": false,
+        "antes_sabiamos": "",
+        "novedad": "Un F-16 de Estados Unidos cayó cerca de Ormuz; el piloto fue rescatado ileso mientras Irán afirma que se debió a fuego amigo.",
+        "que_cambio": "La tensión bélica en el estrecho suma el riesgo palpable de incidentes y derribos en un corredor marítimo saturado de operaciones ofensivas.",
+        "incierto": "La determinación concluyente sobre si la caída obedeció a un fallo mecánico, fuego amigo de otro caza o una intercepción antiaérea.",
+        "proximo_hito": "La publicación de las conclusiones de la investigación técnica que lleva adelante el Comando Central de Estados Unidos."
+      },
+      "fuentes": [
+        {
+          "id": "F035",
+          "nombre": "Clarín (Lo último)",
+          "url": "https://www.clarin.com/mundo/fuego-amigo-iran-apunto-estados-unidos-derribo-caza-f-16-estrecho-ormuz_0_xl6UoTEaYF.html",
+          "titulo": "\"Fuego amigo\", Irán apuntó a Estados Unidos por el derribo de un Caza F-16 sobre estrecho de Ormuz",
+          "publicado": "2026-12-05T14:11:02+00:00"
+        },
+        {
+          "id": "F083",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+          "titulo": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+          "publicado": "2026-12-05T12:28:39+00:00"
+        },
+        {
+          "id": "F101",
+          "nombre": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how?traffic_source=rss",
+          "titulo": "US F-16 aircraft downed near Hormuz: What happened and how?",
+          "publicado": "2026-12-05T11:29:30+00:00"
+        },
+        {
+          "id": "F115",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/irán-atribuye-a-fuego-amigo-derribo-de-f-16-de-ee-uu-cerca-de-ormuz/a-80148441?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Irán atribuye a fuego amigo derribo de F-16 de EE.UU. cerca de Ormuz",
+          "publicado": "2026-12-05T10:04:00+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg/1920px-Strait_of_Hormuz_and_Musandam_Peninsula_%28MODIS_2018-12-10%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ancho": 1400,
+        "alto": 1122,
+        "descripcion": "The rugged, barren mountains of the Musandam Peninsula jut into the Strait of Hormuz, the narrow throughway between Iran (north) and Oman and the United Arab Emirates (south) where the waters from the Gulf of Oman enter ",
+        "articulo_wikipedia": "Strait of Hormuz",
+        "autor": "MODIS Land Rapid Response Team, NASA GSFC",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz_and_Musandam_Peninsula_(MODIS_2018-12-10).jpg",
+        "fecha_original": "Taken on 6 December 2018",
+        "es_archivo": true
+      }
+    },
+    {
+      "categoria": "Seguridad internacional",
+      "antetitulo": "Insurgencia en el sur de Asia",
+      "titular": "Un asalto separatista a una mina en Pakistán deja cinco muertos y rehenes internacionales",
+      "bajada": "El Frente de Liberación de Baluchistán atacó el campamento del proyecto de cobre Reko Diq y retiene a más de veinte empleados, entre ellos extranjeros.",
+      "que_paso": "Un comando armado perteneciente al Frente de Liberación de Baluchistán (BLF) asaltó las instalaciones del gigantesco yacimiento minero Reko Diq, en el suroeste de Pakistán, provocando la muerte de cuatro civiles y de un efectivo de seguridad. Aunque las fuerzas del orden lograron evacuar y proteger a más de 950 personas del complejo, los insurgentes mantienen como rehenes a unas dos decenas de trabajadores, incluyendo a nacionales australianos y sudafricanos.",
+      "por_que": "La milicia separatista combate para expulsar a las corporaciones internacionales y frenar la extracción de recursos estratégicos en Baluchistán, denunciando marginación económica por parte del gobierno federal paquistaní.",
+      "antecedentes": "Reko Diq constituye una de las mayores reservas de cobre y oro vírgenes del planeta, desarrollada por la minera canadiense Barrick Mining en sociedad con entidades públicas. El ataque ocurre semanas después de que Islamabad prometiera protección militar a inversores.",
+      "actores": "El Frente de Liberación de Baluchistán amenaza con matar cautivos si las tropas avanzan; el primer ministro Shehbaz Sharif y autoridades provinciales priorizan el rescate de las víctimas.",
+      "importancia": "La agresión compromete el programa de estabilización económica paquistaní, que depende críticamente de la atracción de capitales foráneos hacia el sector de materias primas mineras.",
+      "consecuencias": "Deterioro del clima de negocios en Islamabad, incremento severo en pólizas de aseguramiento para proyectos de infraestructura extractiva y presiones diplomáticas desde Canberra y Pretoria sobre la seguridad de sus ciudadanos.",
+      "que_observar": "La culminación de la operación táctica de liberación de rehenes y la respuesta judicial o militar de Islamabad frente a la insurgencia baluche.",
+      "seguimiento": {
+        "proceso_id": "ataque-separatista-reko-diq",
+        "es_continuacion": false,
+        "antes_sabiamos": "",
+        "novedad": "Milicianos del BLF asaltaron el complejo minero Reko Diq en Baluchistán, matando a cinco personas y reteniendo a unos veinte rehenes.",
+        "que_cambio": "El esquema estatal paquistaní de protección armada a megaproyectos de extracción quedó directamente vulnerado por las guerrillas regionales.",
+        "incierto": "La suerte de la veintena de rehenes retenidos en el campamento minero y el impacto operacional sobre la continuidad de las obras.",
+        "proximo_hito": "El informe oficial del desenlace del operativo de rescate encabezado por las fuerzas de seguridad paquistaníes."
+      },
+      "fuentes": [
+        {
+          "id": "F094",
+          "nombre": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet?traffic_source=rss",
+          "titulo": "Five killed, foreign nationals seized: Can Pakistan protect its mines?",
+          "publicado": "2026-12-05T11:55:42+00:00"
+        },
+        {
+          "id": "F097",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+          "titulo": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+          "publicado": "2026-12-05T11:46:11+00:00"
+        },
+        {
+          "id": "F111",
+          "nombre": "NPR (World)",
+          "url": "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
+          "titulo": "Pakistani official says 5 killed in Balochistan mine camp attack and many held hostage",
+          "publicado": "2026-12-05T10:43:08+00:00"
+        },
+        {
+          "id": "F129",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/al-menos-5-muertos-y-14-heridos-en-ataque-a-mina-en-pakistán/a-80148170?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Al menos 5 muertos y 14 heridos en ataque a mina en Pakistán",
+          "publicado": "2026-12-05T08:52:00+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Economía y tecnología",
+      "antetitulo": "Guerra comercial e inteligencia artificial",
+      "titular": "Nvidia retrasa su balance ante la SEC mientras Trump sale en defensa de Jensen Huang",
+      "bajada": "La compañía frena su reporte contable por investigaciones sobre desvío de chips a China, lo que provocó fuertes retrocesos bursátiles en Wall Street.",
+      "que_paso": "Nvidia confirmó ante el regulador bursátil estadounidense (SEC) que aplazará la presentación de su informe financiero trimestral 10-Q debido a la investigación interna sobre el contrabando de semiconductores hacia China y vínculos comerciales irregulares. Paralelamente, el Congreso desclasificó transcripciones donde Jensen Huang eludió precisiones sobre sus contactos, mientras el presidente Donald Trump intervino públicamente para respaldar al ejecutivo, asegurando que no vio delito alguno.",
+      "por_que": "La demora financiera responde a las pesquisas de un comité independiente del directorio corporativo para verificar posibles violaciones a los controles de exportación y la relación con la empresa cliente Megaspeed.",
+      "antecedentes": "Huang afrontó duros interrogatorios parlamentarios tras revelarse la fuga de tecnología sensible hacia Pekín y su relación personal con Alice Huang, señalada como presunta espía china, lo que motivó reclamos bipartidistas en Washington.",
+      "actores": "Jensen Huang defiende su inocencia alegando complejidad logística global; Donald Trump busca proteger a Nvidia calificando sus procesadores como un activo militar vital; los legisladores exigen rendición de cuentas.",
+      "importancia": "La incertidumbre contable y regulatoria en el mayor fabricante mundial de procesadores de inteligencia artificial sacude las valoraciones tecnológicas y compromete la política industrial norteamericana.",
+      "consecuencias": "Las acciones de Nvidia cayeron casi un 8% arrastrando al índice Nasdaq a pérdidas del 2,4%, al tiempo que se extienden las caídas hacia otros fabricantes y empresas de centros de datos.",
+      "que_observar": "La presentación definitiva de los estados financieros ante la SEC y la próxima comparecencia de Huang prevista a puerta cerrada ante el Comité de Inteligencia.",
+      "seguimiento": {
+        "proceso_id": "contrabando-chips-nvidia-china",
+        "es_continuacion": true,
+        "antes_sabiamos": "El CEO de Nvidia reconoció en el Senado estadounidense que chips de IA de la firma se filtraron a China mediante clientes.",
+        "novedad": "Nvidia aplazó la entrega de su informe trimestral ante la SEC por una auditoría interna sobre exportaciones, mientras Trump lo respaldó en público.",
+        "que_cambio": "El escándalo por el desvío de tecnología trascendió la controversia política y alcanzó los reportes contables, detonando una fuerte corrección bursátil.",
+        "incierto": "El alcance de eventuales multas del gobierno federal y el impacto real que las irregularidades de ventas tendrán sobre la contabilidad de Nvidia.",
+        "proximo_hito": "La declaración a puerta cerrada de Jensen Huang ante el Comité de Inteligencia de la Cámara de Representantes el 10 de diciembre."
+      },
+      "fuentes": [
+        {
+          "id": "F162",
+          "nombre": "NPR (Politics)",
+          "url": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony",
+          "titulo": "Nvidia's Huang said 'I do not recall' 138 times when questioned by the House",
+          "publicado": "2026-12-05T03:49:54+00:00"
+        },
+        {
+          "id": "F165",
+          "nombre": "BBC News (Business)",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+          "titulo": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+          "publicado": "2026-12-05T02:34:15+00:00"
+        },
+        {
+          "id": "F172",
+          "nombre": "CNBC (World)",
+          "url": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+          "titulo": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
+          "publicado": "2026-12-05T00:09:30+00:00"
+        },
+        {
+          "id": "F189",
+          "nombre": "BBC News (Business)",
+          "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
+          "titulo": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
+          "publicado": "2026-12-04T21:14:42+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "ancho": 1400,
+        "alto": 1865,
+        "descripcion": "Jensen Huang, founder and CEO of Nvidia, during a fireside chat in Stanford University's CS 153 course on April 30, 2026.",
+        "articulo_wikipedia": "Jensen Huang",
+        "autor": "Anderseidesvik",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg",
+        "fecha_original": "2026-04-30",
+        "es_archivo": true
+      }
+    }
+  ],
+  "otras_noticias": [
+    {
+      "categoria": "Estados Unidos",
+      "titular": "Donald Trump designa a Mike Waltz como nuevo secretario de prensa de la Casa Blanca",
+      "explicacion": "El presidente Donald Trump nombró al actual embajador estadounidense ante la ONU y exasesor de seguridad nacional, Mike Waltz, como secretario de prensa de la Casa Blanca. Waltz asumirá el cargo el 1 de enero de 2027, tras meses de vacancia en el puesto de portavoz presidencial.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F039",
+          "nombre": "CNBC (World)",
+          "url": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
+          "titulo": "Trump names Michael Waltz as White House press secretary",
+          "publicado": "2026-12-05T14:05:32+00:00"
+        },
+        {
+          "id": "F042",
+          "nombre": "France 24 (Español)",
+          "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261205-trump-nombra-al-embajador-ante-la-onu-mike-waltz-como-secretario-de-prensa-de-la-casa-blanca",
+          "titulo": "Trump nombra al embajador ante la ONU Mike Waltz como secretario de prensa de la Casa Blanca",
+          "publicado": "2026-12-05T14:02:07+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "África",
+      "titular": "Adama Barrow busca un tercer mandato en las elecciones presidenciales de Gambia",
+      "explicacion": "Los ciudadanos gambianos acudieron a las urnas para elegir presidente mediante el tradicional sufragio con canicas en bidones metálicos. El mandatario Adama Barrow parte como favorito para renovar su mandato por tercera vez, en un contexto de malestar social por la inflación y fallas en el suministro eléctrico.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F050",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/world/2026/12/gambians-begin-voting-with-marbles-as-president-barrow-seeks-a-third-term/",
+          "titulo": "Gambians vote with marbles for the next president, with incumbent Barrow seeking a 3rd term",
+          "publicado": "2026-12-05T13:51:01+00:00"
+        },
+        {
+          "id": "F109",
+          "nombre": "DW (English)",
+          "url": "https://www.dw.com/en/barrow-seeking-third-term-in-gambia-s-presidential-election/a-80147951?maca=en-rss-en-all-1573-rdf",
+          "titulo": "Barrow seeking third term in Gambia's presidential election",
+          "publicado": "2026-12-05T10:56:00+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Oriente Próximo",
+      "titular": "Arabia Saudita denuncia un impacto con misil balístico hutí en el puerto de Farasán",
+      "explicacion": "Las fuerzas armadas de Arabia Saudita acusaron a los insurgentes hutíes de Yemen de atacar con un misil balístico las instalaciones del puerto de Farasán, en el suroeste del reino, donde impactó contra un camión en un muelle, en paralelo a bombardeos de la coalición sobre Saná.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F024",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/national/2026/12/saudi-arabia-accuses-houthis-of-port-attack-and-other-mideast-news/",
+          "titulo": "Saudi Arabia accuses Houthis of port attack, and other Mideast news",
+          "publicado": "2026-12-05T14:27:40+00:00"
+        },
+        {
+          "id": "F081",
+          "nombre": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/5/red-sea-port-targeted-by-houthis-as-fighting-continues-with-saudi-coalition?traffic_source=rss",
+          "titulo": "Yemen’s Houthis attack Saudi Arabia’s Red Sea port as coalition bombs Sanaa",
+          "publicado": "2026-12-05T12:31:31+00:00"
+        }
+      ]
+    }
+  ],
+  "el_mundo_conectado": {
+    "titulo": "Fricciones estratégicas: el impacto del riesgo operativo y tecnológico sobre las cuentas públicas",
+    "hechos": [
+      "La caída de un caza F-16 en Ormuz acentúa la incertidumbre operativa en el corredor marítimo de hidrocarburos.",
+      "El asalto insurgente a la mina de cobre Reko Diq compromete el flujo de materias primas críticas y la atracción de capitales en Pakistán.",
+      "El retraso contable de Nvidia ante la SEC y las restricciones tecnológicas hacia China generaron caídas en los mercados bursátiles."
+    ],
+    "analisis": [
+      "La fricción geopolítica y las barreras comerciales están convergiendo sobre la estructura de costes de la economía global. En Oriente Próximo, el siniestro de una aeronave militar en Ormuz incrementa de inmediato las primas de seguro naviero y las exigencias de custodia en el principal paso de hidrocarburos, amenazando con reactivar presiones sobre los precios de la energía justo cuando las autoridades fiscales buscan consolidar la desinflación.",
+      "Al mismo tiempo, la vulnerabilidad en las cadenas de valor físico y tecnológico profundiza la aversión al riesgo. El sabotaje a proyectos de cobre estratégico en Baluchistán debilita la balanza de pagos paquistaní y encarece el financiamiento para infraestructuras mineras críticas. Por su parte, la parálisis contable de Nvidia frente a los controles de exportación hacia Pekín evidencia que la fragmentación tecnológica ya erosiona los balances corporativos, drenando liquidez bursátil e impactando indirectamente en la recaudación fiscal por ganancias de capital en las economías avanzadas."
+    ],
+    "escenarios": [
+      "Una persistencia de incidentes en Ormuz podría encarecer el flete de combustibles y retrasar proyectos de gas, intensificando las presiones inflacionarias y la rigidez de los tipos de interés soberanos.",
+      "El endurecimiento regulatorio sobre semiconductores y clientes intermediarios podría derivar en mayores correcciones contables para las firmas tecnológicas, contrayendo la inversión corporativa en infraestructura de procesamiento digital.",
+      "Un deterioro sostenido de la seguridad en yacimientos como Reko Diq podría elevar el coste del servicio de la deuda externa en economías emergentes dependientes del flujo de inversiones extractivas."
+    ]
+  },
+  "que_hay_que_seguir": [
+    {
+      "fecha": "2026-12-10",
+      "evento": "Comparecencia de Jensen Huang ante el Comité de Inteligencia de la Cámara de Representantes de EE. UU.",
+      "relevancia": "El testimonio reservado del director ejecutivo de Nvidia definirá el curso legislativo sobre posibles sanciones por el desvío ilícito de procesadores avanzados hacia el mercado chino.",
+      "fuentes": [
+        {
+          "id": "F178",
+          "nombre": "CNBC (World)",
+          "url": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
+          "titulo": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
+          "publicado": "2026-12-04T22:49:55+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-21",
+      "evento": "Apertura del periodo de sesiones de invierno del Parlamento de la India",
+      "relevancia": "El legislativo indio abordará un proyecto de ampliación institucional en medio de fricciones políticas y turbulencias financieras en sectores clave de transporte aéreo.",
+      "fuentes": [
+        {
+          "id": "F133",
+          "nombre": "DW (English)",
+          "url": "https://www.dw.com/en/bland-times-for-india-s-spicejet-airline-halts-flights-over-cash-woes/live-80147575?maca=en-rss-en-all-1573-rdf",
+          "titulo": "Bland times for India's SpiceJet: Airline halts flights over cash woes",
+          "publicado": "2026-12-05T06:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "2027-01-01",
+      "evento": "Asunción de Mike Waltz como secretario de prensa de la Casa Blanca",
+      "relevancia": "La toma de posesión del actual embajador ante la ONU formalizará la vocería de la Administración Trump tras meses de vacancia y polémicas sobre manejo de seguridad nacional.",
+      "fuentes": [
+        {
+          "id": "F042",
+          "nombre": "France 24 (Español)",
+          "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261205-trump-nombra-al-embajador-ante-la-onu-mike-waltz-como-secretario-de-prensa-de-la-casa-blanca",
+          "titulo": "Trump nombra al embajador ante la ONU Mike Waltz como secretario de prensa de la Casa Blanca",
+          "publicado": "2026-12-05T14:02:07+00:00"
+        },
+        {
+          "id": "F135",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/mike-waltz-es-nombrado-nuevo-portavoz-de-la-casa-blanca/a-80147791?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Mike Waltz es nombrado nuevo portavoz de la Casa Blanca",
+          "publicado": "2026-12-05T06:16:00+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "Sin fecha confirmada",
+      "evento": "Semifinal del Torneo Clausura entre River Plate e Independiente",
+      "relevancia": "El cruce eliminatorio en el estadio Monumental definirá la continuidad de los entrenadores y pondrá a prueba la solidez deportiva de River en el certamen local.",
+      "fuentes": [
+        {
+          "id": "F023",
+          "nombre": "Infobae (Deportes)",
+          "url": "https://www.infobae.com/deportes/2026/12/05/las-formaciones-de-river-plate-independiente-y-boca-juniors-rosario-central-como-ver-en-vivo-las-semifinales-del-torneo-clausura/",
+          "titulo": "Las formaciones de River Plate-Independiente y Rosario Central-Boca Juniors: cómo ver en vivo las semifinales del Torneo Clausura",
+          "publicado": "2026-12-05T14:29:56+00:00"
+        },
+        {
+          "id": "F068",
+          "nombre": "Olé (River Plate)",
+          "url": "https://www.ole.com.ar/futbol-primera/river-vs-independiente-torneo-clausura-dia-hora-ver-tv-online-formaciones_0_XAIy9JueuF.html",
+          "titulo": "River vs. Independiente, por las semifinales del Torneo Clausura: posibles formaciones, horario y TV",
+          "publicado": "2026-12-05T12:59:08+00:00"
+        }
+      ]
+    }
+  ],
+  "washington_y_alrededores": {
+    "noticias_dmv": [
+      {
+        "tema": "Deportes y juventud",
+        "titular": "Inauguran ampliación de 23 millones de dólares en el centro de tenis del sureste",
+        "resumen": "La exprimera dama de Washington Cora Masters Barry celebró la apertura de un nuevo complejo en el Centro de Tenis y Aprendizaje del Sureste. La obra de 23 millones de dólares añade canchas cubiertas, pistas exteriores y canchas de pickleball orientadas al desarrollo deportivo infantil.",
+        "fuentes": [
+          {
+            "id": "F103",
+            "nombre": "WTOP (Local)",
+            "url": "https://wtop.com/dc/2026/12/cora-masters-barrys-23m-swan-song-southeast-dc-tennis-center-expands/",
+            "titulo": "Cora Masters Barry celebrates $23M expansion of Southeast DC tennis center",
+            "publicado": "2026-12-05T11:11:07+00:00"
+          }
+        ]
+      }
+    ],
+    "en_el_barrio": []
+  },
+  "rincon_millonario": {
+    "resumen": "River Plate aseguró la continuidad de su arquero titular Santiago Beltrán hasta fines de 2029 y concentra sus energías en la semifinal del Torneo Clausura ante Independiente en el Monumental, mientras la dirigencia avanza en gestiones de mercado para el armado del plantel de la próxima temporada.",
+    "items": [
+      {
+        "protagonista": "Santiago Beltrán",
+        "estado": "Confirmado",
+        "titular": "Extensión contractual y cláusula millonaria hasta 2029",
+        "detalle": "El arquero de veintidós años firmó la renovación de su vínculo con River Plate hasta diciembre de 2029 junto al presidente Stéfano Di Carlo. El nuevo acuerdo contempla una mejora salarial y establece una cláusula de rescisión de 100 millones de euros ante el seguimiento de clubes europeos.",
+        "fuentes": [
+          {
+            "id": "F051",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-plate-renovacion-santiago-beltran-comentario-prestianni-bebote_0_5QgdIusicL.html",
+            "titulo": "La divertida reacción de un jugador de la Argentina por la renovación de Santi Beltrán en River: \"Ahora sí, bebote\"",
+            "publicado": "2026-12-05T13:47:31+00:00"
+          },
+          {
+            "id": "F194",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/04/el-arquero-santiago-beltran-firmo-una-nueva-extension-de-su-contrato-con-river-plate/",
+            "titulo": "El arquero Santiago Beltrán firmó una nueva extensión de su contrato con River Plate",
+            "publicado": "2026-12-04T20:36:19+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Leonardo Ponzio",
+        "estado": "Confirmado",
+        "titular": "Dudas en el once titular para la semifinal ante Independiente",
+        "detalle": "River Plate definirá el pase a la final del Torneo Clausura este domingo frente a Independiente en Núñez. El entrenador Leonardo Ponzio mantiene dudas en el lateral izquierdo entre Marcos Acuña y Francisco Ortega, además de evaluar el estado físico de Sebastián Driussi en la línea de ataque.",
+        "fuentes": [
+          {
+            "id": "F023",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/05/las-formaciones-de-river-plate-independiente-y-boca-juniors-rosario-central-como-ver-en-vivo-las-semifinales-del-torneo-clausura/",
+            "titulo": "Las formaciones de River Plate-Independiente y Rosario Central-Boca Juniors: cómo ver en vivo las semifinales del Torneo Clausura",
+            "publicado": "2026-12-05T14:29:56+00:00"
+          },
+          {
+            "id": "F068",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/futbol-primera/river-vs-independiente-torneo-clausura-dia-hora-ver-tv-online-formaciones_0_XAIy9JueuF.html",
+            "titulo": "River vs. Independiente, por las semifinales del Torneo Clausura: posibles formaciones, horario y TV",
+            "publicado": "2026-12-05T12:59:08+00:00"
+          },
+          {
+            "id": "F196",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-independiente-leoponzio-monumental-marcosacuna-franciscoortega-angelcorrea-sebastiandriussi_0_17dDVJfUH6.html",
+            "titulo": "Con dos dudas, el probable equipo de River para la semifinal ante Independiente",
+            "publicado": "2026-12-04T20:05:50+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Mauro Coronel",
+        "estado": "Rumor",
+        "titular": "Negociaciones abiertas con Nacional de Paraguay por el defensor central",
+        "detalle": "River Plate inició gestiones para incorporar al defensor central de 18 años Mauro Coronel. Enrique Sánchez, presidente de Nacional de Paraguay, confirmó contactos formales con Stéfano Di Carlo, aunque remarcó que todavía no se formalizó una propuesta económica mientras evalúan el interés de equipos europeos.",
+        "fuentes": [
+          {
+            "id": "F177",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-plate-mauro-coronel-nacional-paraguay_0_1DRdnMZ2sf.html",
+            "titulo": "River avanza por Mauro Coronel, la joya paraguaya que quiere como refuerzo",
+            "publicado": "2026-12-04T23:06:49+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Lucas Martínez Quarta",
+        "estado": "Confirmado",
+        "titular": "Respaldo de su representante ante cuestionamientos sobre su continuidad",
+        "detalle": "Gustavo Goñi, representante de Lucas Martínez Quarta, respaldó el rendimiento del marcador central y valoró su compromiso institucional frente a las críticas recientes. Goñi señaló que el futbolista descartó opciones en España e Italia hace seis meses para mantenerse dentro del plantel del club de Núñez.",
+        "fuentes": [
+          {
+            "id": "F170",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-plate-lucas-martinez-quarta-gustavo-goni_0_InNr1fzmgu.html",
+            "titulo": "El representante de Beltrán y Martínez Quarta: sondeos por el arquero, la mente en River y la situación \"injusta\" del Chino",
+            "publicado": "2026-12-05T01:29:29+00:00"
+          }
+        ]
+      }
+    ]
+  },
+  "diccionario_contextual": [
+    {
+      "termino": "F-16",
+      "categoria": "instituciones",
+      "definicion": "Caza militar de combate monomotor fabricado en Estados Unidos, mencionado en la noticia tras caer al mar en el estrecho de Ormuz en un incidente bajo investigación por posible fuego amigo."
+    },
+    {
+      "termino": "SEC",
+      "categoria": "instituciones",
+      "definicion": "Comisión de Bolsa y Valores de Estados Unidos, organismo regulador ante el cual Nvidia debió postergar la presentación de su balance trimestral debido a auditorías e investigaciones internas."
+    },
+    {
+      "termino": "Donald Trump",
+      "categoria": "conceptos económicos o fiscales",
+      "definicion": "Presidente de Estados Unidos cuyo respaldo público a Nvidia y nombramientos oficiales influyen directamente en la estabilidad de los mercados financieros y la política internacional de la administración."
+    },
+    {
+      "termino": "Frente de Liberación de Baluchistán",
+      "categoria": "instituciones",
+      "definicion": "Milicia separatista armada en Pakistán que perpetró el asalto al yacimiento minero Reko Diq, causando muertes y tomando rehenes extranjeros para frenar la extracción de recursos en su región."
+    },
+    {
+      "termino": "Reko Diq",
+      "categoria": "regiones",
+      "definicion": "Gigantesco yacimiento minero de cobre y oro ubicado en el suroeste de Pakistán, foco de un ataque insurgente que compromete la estabilidad económica y la atracción de capitales extranjeros."
+    },
+    {
+      "termino": "Nvidia",
+      "categoria": "instituciones",
+      "definicion": "Mayor fabricante mundial de procesadores de inteligencia artificial, cuyas acciones sufrieron caídas bursátiles tras retrasar su informe contable por investigaciones sobre desvío de chips hacia China."
+    },
+    {
+      "termino": "Wall Street",
+      "categoria": "conceptos económicos o fiscales",
+      "definicion": "Principal mercado financiero bursátil de Estados Unidos que experimentó retrocesos y arrastres negativos generalizados a raíz de la postergación del balance trimestral de la empresa tecnológica Nvidia."
+    },
+    {
+      "termino": "Mike Waltz",
+      "categoria": "conceptos económicos o fiscales",
+      "definicion": "Funcionario estadounidense y exembajador ante la ONU designado como el próximo secretario de prensa de la Casa Blanca a partir de enero de 2027 en la administración de Donald Trump."
+    },
+    {
+      "termino": "Arabia Saudita",
+      "categoria": "regiones",
+      "definicion": "Monarquía de Oriente Próximo que denunció el impacto de un misil balístico hutí contra un camión en su puerto de Farasán en paralelo con operaciones militares de su coalición en Yemen."
+    },
+    {
+      "termino": "CENTCOM",
+      "categoria": "instituciones",
+      "definicion": "Comando Central de las Fuerzas Armadas de Estados Unidos encargado de liderar la investigación técnica sobre la caída del avión militar F-16 en las inmediaciones del estrecho de Ormuz."
+    },
+    {
+      "termino": "Barrick Mining",
+      "categoria": "instituciones",
+      "definicion": "Empresa minera canadiense socia en el desarrollo y explotación del proyecto de cobre y oro Reko Diq en Pakistán, afectada directamente por las acciones de grupos separatistas armados."
+    },
+    {
+      "termino": "Jensen Huang",
+      "categoria": "conceptos económicos o fiscales",
+      "definicion": "Director ejecutivo de Nvidia que enfrentó interrogatorios parlamentarios y escrutinio público en Estados Unidos tras revelarse la filtración de procesadores de inteligencia artificial hacia China."
+    }
+  ],
+  "control_calidad": {
+    "modelo": "gemini-3.8-flash",
+    "bloques": {
+      "grandes": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-05T10:01:33-05:00"
+      },
+      "otras": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-05T10:09:51-05:00"
+      },
+      "local": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-05T10:14:06-05:00"
+      },
+      "sintesis": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-05T10:16:35-05:00"
+      }
+    },
+    "llamadas_gemini": 8,
+    "ejecuciones": 1,
+    "avisos": [
+      "Edición extensa: 2373 palabras (objetivo 1.200–1.500). Condensa C, F y G y acorta frases sin perder hechos.",
+      "Sin fotografía libre y pertinente para «Un asalto separatista a una mina en Pakistán deja cinco muer»."
+    ],
+    "elementos_retirados": [
+      "otras_noticias[3] «El bitcóin cae por debajo de 42.000 dólares ante temores sobre segurid»: el texto no coincide con las fuentes citadas ['F049', 'F188'] (no comparten nombres propios suficientes). Cita las fuentes correctas o corrige el texto.",
+      "Verificación de datos — otras_noticias[1]: «El Ejército estadounidense ejecuta por fusilamiento al autor del tiroteo de Fort Hood» → El titular presenta la ejecución como un hecho ya consumado, pero las fuentes señalan que está programada para llevarse a cabo («is set to execute», «scheduled to be fired at 1 p.m.»). (contradicha). Corrige según las fuentes citadas o elimina la afirmación.",
+      "noticias_dmv[0] «D.C. se incorpora al nuevo programa federal de créditos para becas»: el texto no coincide con las fuentes citadas ['F100'] (no comparten nombres propios suficientes). Cita las fuentes correctas o corrige el texto.",
+      "Verificación de datos — noticias_dmv[0]: «basándose en informes técnicos actualizados sobre programación externa y seguridad edilicia» → La fuente F164 menciona informes detallados sobre los beneficios del cierre y planes de programación fuera de la sede, pero en ningún momento hace referencia a informes sobre seguridad edilicia. (no_respaldada). Corrige según las fuentes citadas o elimina la afirmación."
+    ],
+    "noticias_en_lote": 230,
+    "verificacion": "mecánica + verificador independiente por afirmación"
+  },
+  "correcciones": []
+}

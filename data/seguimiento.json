@@ -360,10 +360,22 @@
             "https://www.npr.org/2026/12/04/g-s1-157031/up-first-newsletter-jensen-huang-ai-encryption-syria-iran-us-israel-war",
             "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony"
           ]
+        },
+        {
+          "fecha": "2026-12-05",
+          "edicion": 5,
+          "titular": "Nvidia retrasa su balance ante la SEC mientras Trump sale en defensa de Jensen Huang",
+          "resumen": "Nvidia aplazó la entrega de su informe trimestral ante la SEC por una auditoría interna sobre exportaciones, mientras Trump lo respaldó en público.",
+          "fuentes": [
+            "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony",
+            "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+            "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+            "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-04",
-      "proximo_hito": "La declaración programada del secretario de Comercio Howard Lutnick el 17 de diciembre."
+      "ultima_fecha": "2026-12-05",
+      "proximo_hito": "La declaración a puerta cerrada de Jensen Huang ante el Comité de Inteligencia de la Cámara de Representantes el 10 de diciembre."
     },
     "tensiones-mercosur-cumbre-montevideo": {
       "titulo": "Milei asume la presidencia del Mercosur bajo duras advertencias comerciales de Brasil",
@@ -383,7 +395,49 @@
       ],
       "ultima_fecha": "2026-12-04",
       "proximo_hito": "El desarrollo de los debates técnicos bajo la conducción semestral argentina."
+    },
+    "conflicto-eeuu-iran-ormuz": {
+      "titulo": "Un F-16 estadounidense cae cerca de Ormuz en medio de acusaciones de fuego amigo",
+      "primera_fecha": "2026-12-05",
+      "estado": "activo",
+      "historial": [
+        {
+          "fecha": "2026-12-05",
+          "edicion": 5,
+          "titular": "Un F-16 estadounidense cae cerca de Ormuz en medio de acusaciones de fuego amigo",
+          "resumen": "Un F-16 de Estados Unidos cayó cerca de Ormuz; el piloto fue rescatado ileso mientras Irán afirma que se debió a fuego amigo.",
+          "fuentes": [
+            "https://www.clarin.com/mundo/fuego-amigo-iran-apunto-estados-unidos-derribo-caza-f-16-estrecho-ormuz_0_xl6UoTEaYF.html",
+            "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+            "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how?traffic_source=rss",
+            "https://www.dw.com/es/irán-atribuye-a-fuego-amigo-derribo-de-f-16-de-ee-uu-cerca-de-ormuz/a-80148441?maca=spa-rss-sp-all-1122-xml-mrss"
+          ]
+        }
+      ],
+      "ultima_fecha": "2026-12-05",
+      "proximo_hito": "La publicación de las conclusiones de la investigación técnica que lleva adelante el Comando Central de Estados Unidos."
+    },
+    "ataque-separatista-reko-diq": {
+      "titulo": "Un asalto separatista a una mina en Pakistán deja cinco muertos y rehenes internacionales",
+      "primera_fecha": "2026-12-05",
+      "estado": "activo",
+      "historial": [
+        {
+          "fecha": "2026-12-05",
+          "edicion": 5,
+          "titular": "Un asalto separatista a una mina en Pakistán deja cinco muertos y rehenes internacionales",
+          "resumen": "Milicianos del BLF asaltaron el complejo minero Reko Diq en Baluchistán, matando a cinco personas y reteniendo a unos veinte rehenes.",
+          "fuentes": [
+            "https://www.aljazeera.com/news-analysis/2026/12/5/reko-diq-attack-can-pakistan-protect-its-biggest-mining-bet?traffic_source=rss",
+            "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+            "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
+            "https://www.dw.com/es/al-menos-5-muertos-y-14-heridos-en-ataque-a-mina-en-pakistán/a-80148170?maca=spa-rss-sp-all-1122-xml-mrss"
+          ]
+        }
+      ],
+      "ultima_fecha": "2026-12-05",
+      "proximo_hito": "El informe oficial del desenlace del operativo de rescate encabezado por las fuerzas de seguridad paquistaníes."
     }
   },
-  "ultima_actualizacion": "2026-12-04"
+  "ultima_actualizacion": "2026-12-05"
 }
