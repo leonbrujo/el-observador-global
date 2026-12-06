@@ -412,10 +412,20 @@
             "https://www.aljazeera.com/news/2026/12/5/us-f-16-aircraft-downed-near-hormuz-what-happened-and-how?traffic_source=rss",
             "https://www.dw.com/es/irán-atribuye-a-fuego-amigo-derribo-de-f-16-de-ee-uu-cerca-de-ormuz/a-80148441?maca=spa-rss-sp-all-1122-xml-mrss"
           ]
+        },
+        {
+          "fecha": "2026-12-06",
+          "edicion": 6,
+          "titular": "Un rascacielos en Riad sufre daños tras un ataque con dron reivindicado por los hutíes",
+          "resumen": "Un dron hutí impactó directamente contra la torre Faisaliah en Riad provocando daños en el inmueble.",
+          "fuentes": [
+            "https://wtop.com/world/2026/12/a-skyscraper-in-saudi-arabias-capital-has-been-attacked-by-yemen-based-houthi-rebels-an-official-and-residents-say/",
+            "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-05",
-      "proximo_hito": "La publicación de las conclusiones de la investigación técnica que lleva adelante el Comando Central de Estados Unidos."
+      "ultima_fecha": "2026-12-06",
+      "proximo_hito": "La publicación de las evaluaciones de seguridad y las medidas de respuesta que adopte el mando de la coalición encabezada por Riad."
     },
     "ataque-separatista-reko-diq": {
       "titulo": "Un asalto separatista a una mina en Pakistán deja cinco muertos y rehenes internacionales",
@@ -433,11 +443,40 @@
             "https://www.npr.org/2026/12/05/g-s1-157664/pakistani-official-says-5-killed-in-balochistan-mine-camp-attack-and-many-held-hostage",
             "https://www.dw.com/es/al-menos-5-muertos-y-14-heridos-en-ataque-a-mina-en-pakistán/a-80148170?maca=spa-rss-sp-all-1122-xml-mrss"
           ]
+        },
+        {
+          "fecha": "2026-12-06",
+          "edicion": 6,
+          "titular": "Al menos ocho muertos en un ataque armado contra un complejo minero en Pakistán",
+          "resumen": "Barrick confirmó que el número total de víctimas ascendió a ocho personas y resolvió suspender de inmediato todas sus faenas operativas en el yacimiento.",
+          "fuentes": [
+            "https://wtop.com/national/2026/12/canadian-company-suspends-operations-at-pakistan-mining-project-after-militants-kill-8-hostages/",
+            "https://www.dw.com/es/minera-barrick-confirma-8-muertos-tras-ataque-al-proyecto-en-pakistán/a-80151891?maca=spa-rss-sp-all-1122-xml-mrss"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-05",
+      "ultima_fecha": "2026-12-06",
       "proximo_hito": "El informe oficial del desenlace del operativo de rescate encabezado por las fuerzas de seguridad paquistaníes."
+    },
+    "elecciones-gambia-barrow": {
+      "titulo": "Adama Barrow asegura un tercer mandato presidencial en Gambia tras unos comicios reñidos",
+      "primera_fecha": "2026-12-06",
+      "estado": "activo",
+      "historial": [
+        {
+          "fecha": "2026-12-06",
+          "edicion": 6,
+          "titular": "Adama Barrow asegura un tercer mandato presidencial en Gambia tras unos comicios reñidos",
+          "resumen": "La autoridad electoral oficializó el triunfo de Adama Barrow con alrededor del 39% de los sufragios, asegurando su permanencia por cinco años adicionales.",
+          "fuentes": [
+            "https://wtop.com/world/2026/12/president-barrow-secures-controversial-third-term-in-gambias-election/",
+            "https://www.dw.com/en/gambia-president-adama-barrow-wins-re-election/a-80153819?maca=en-rss-en-all-1573-rdf"
+          ]
+        }
+      ],
+      "ultima_fecha": "2026-12-06",
+      "proximo_hito": "La asunción de mando formal y el nombramiento del nuevo gabinete de ministros."
     }
   },
-  "ultima_actualizacion": "2026-12-05"
+  "ultima_actualizacion": "2026-12-06"
 }

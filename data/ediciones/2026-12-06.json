@@ -1,0 +1,556 @@
+{
+  "version_esquema": 2,
+  "fecha": "2026-12-06",
+  "fecha_legible": "Domingo, 6 de diciembre de 2026",
+  "numero_edicion": 6,
+  "publicado": "2026-12-06T14:50:24-05:00",
+  "cierre_informativo": "2026-12-06T14:15-05:00",
+  "palabras": 2306,
+  "tiempo_lectura_min": 12,
+  "el_mundo_hoy": {
+    "resumen_ejecutivo": "La jornada internacional queda marcada por el recrudecimiento del riesgo geopolítico en la península arábiga tras el impacto de un dron hutí en la torre Faisaliah de Riad, sin dejar víctimas pero afectando al corazón financiero saudí. En Pakistán, la multinacional Barrick suspendió indefinidamente sus operaciones en la mina Reko Diq tras un ataque separatista que causó ocho muertos. En el plano electoral, Adama Barrow aseguró un tercer mandato en Gambia con el 39% de los votos. Por último, en Israel vence el plazo para que Gadi Eisenkot forme Gobierno antes de medianoche.",
+    "puntos_clave": [
+      "Un ataque con dron de rebeldes hutíes causó daños materiales en la torre Faisaliah de Riad.",
+      "La minera Barrick suspendió de forma indefinida los trabajos en Reko Diq tras un atentado con ocho fallecidos.",
+      "Adama Barrow fue reelecto presidente de Gambia tras obtener cerca del 39% de los votos.",
+      "Gadi Eisenkot agota el plazo legal para intentar formar una coalición de gobierno en Israel.",
+      "Marine Le Pen y Giorgia Meloni mantuvieron un encuentro en Roma para coordinar alianzas de derecha en la UE."
+    ]
+  },
+  "tres_grandes_noticias": [
+    {
+      "categoria": "Geopolítica y Conflictos",
+      "antetitulo": "Escalada en Pakistán",
+      "titular": "Al menos ocho muertos en un ataque armado contra un complejo minero en Pakistán",
+      "bajada": "Un comando insurgente atacó el yacimiento de Reko Diq, lo que llevó a la minera canadiense Barrick a suspender temporalmente sus operaciones en la región.",
+      "que_paso": "Milicianos armados asaltaron el campamento minero de Reko Diq, en el distrito de Chagai, tras hacer estallar un vehículo cargado con explosivos y penetrar en el recinto a bordo de un segundo automóvil. Durante la incursión retuvieron a una veintena de personas como rehenes y grabaron vídeos de propaganda antes de asesinar a ocho de los cautivos, entre ellos un australiano y dos sudafricanos. La empresa Barrick confirmó que los fallecidos corresponden a cuatro empleados y cuatro contratistas de la firma.",
+      "por_que": "La acción violenta responde a la actividad insurgente del Frente de Liberación de Baluchistán, una organización armada separatista que combate activamente los proyectos de explotación de recursos en esta provincia del suroeste paquistaní.",
+      "antecedentes": "El yacimiento de Reko Diq constituye una de las mayores reservas inexplotadas de cobre y oro a nivel mundial, y hasta ahora las guerrillas baluchis se habían enfocado principalmente en rutas de transporte y minas menores.",
+      "actores": "El ministro del Interior de Pakistán, Mohsin Naqvi; la compañía minera canadiense Barrick Corporation; y los milicianos separatistas pertenecientes al Frente de Liberación de Baluchistán.",
+      "importancia": "El atentado marca un punto de inflexión en el conflicto regional al golpear directamente una de las infraestructuras estratégicas de mayor escala del país asiático.",
+      "consecuencias": "Barrick determinó paralizar de manera indefinida todos los trabajos en el yacimiento, una decisión que genera incertidumbre sobre la viabilidad de futuras inversiones internacionales en el sector extractivo nacional.",
+      "que_observar": "La revisión de los esquemas de protección perimetral en los complejos industriales remotos y el impacto económico sobre el cronograma del proyecto minero.",
+      "seguimiento": {
+        "proceso_id": "ataque-separatista-reko-diq",
+        "es_continuacion": true,
+        "antes_sabiamos": "Milicianos del BLF habían asaltado el complejo minero Reko Diq en Baluchistán, dejando cinco muertos iniciales y una veintena de rehenes.",
+        "novedad": "Barrick confirmó que el número total de víctimas ascendió a ocho personas y resolvió suspender de inmediato todas sus faenas operativas en el yacimiento.",
+        "que_cambio": "El incidente pasó de una crisis en desarrollo a la confirmación de ocho trabajadores muertos y el cierre formal de operaciones por parte de la multinacional.",
+        "incierto": "La repercusión que tendrá la paralización en el flujo sostenido de inversión extranjera directa para la minería de la región.",
+        "proximo_hito": "El informe oficial del desenlace del operativo de rescate encabezado por las fuerzas de seguridad paquistaníes."
+      },
+      "fuentes": [
+        {
+          "id": "F051",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/national/2026/12/canadian-company-suspends-operations-at-pakistan-mining-project-after-militants-kill-8-hostages/",
+          "titulo": "Pakistan accuses Indian spy agency of orchestrating deadly mine attack",
+          "publicado": "2026-12-06T18:13:50+00:00"
+        },
+        {
+          "id": "F162",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/minera-barrick-confirma-8-muertos-tras-ataque-al-proyecto-en-pakistán/a-80151891?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Minera Barrick confirma 8 muertos tras ataque al proyecto en Pakistán",
+          "publicado": "2026-12-06T09:01:00+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/Balochistan_%28orthographic_projection%29.svg/1920px-Balochistan_%28orthographic_projection%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ancho": 1400,
+        "alto": 1400,
+        "descripcion": "The region of Balochistan (shown in dark green) on the globe",
+        "articulo_wikipedia": "Balochistan",
+        "autor": "JohnGold6000",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:Balochistan_(orthographic_projection).svg",
+        "fecha_original": "2025-07-07",
+        "es_archivo": true
+      }
+    },
+    {
+      "categoria": "Política y Elecciones",
+      "antetitulo": "Elecciones en Gambia",
+      "titular": "Adama Barrow asegura un tercer mandato presidencial en Gambia tras unos comicios reñidos",
+      "bajada": "El actual mandatario se impuso con aproximadamente el 39% de los votos en una votación marcada por la fragmentación de la oposición.",
+      "que_paso": "El mandatario de Gambia, Adama Barrow, obtuvo la reelección para un tercer periodo consecutivo tras conseguir aproximadamente el 39% de los sufragios en los comicios presidenciales del fin de semana. Según los resultados oficiales anunciados por la Comisión Electoral Independiente, su principal contrincante y antiguo vicepresidente, Ousainou Darboe, representante del Partido Democrático Unido, quedó en segundo puesto con cerca del 34% de los votos.",
+      "por_que": "El resultado favorable al presidente se fundamentó en la fragmentación del voto opositor entre diversas candidaturas y en el reconocimiento popular a los proyectos estatales de ampliación de carreteras e infraestructura.",
+      "antecedentes": "Barrow alcanzó la jefatura del Estado en enero de 2017 al derrotar al gobernante autoritario Yahya Jammeh, quien encabezó el país durante veintidós años. A pesar de haberse comprometido a instaurar un límite de dos mandatos presidenciales, las iniciativas gubernamentales para reformar la carta magna de 1997 fueron rechazadas por el parlamento en 2020 y 2025.",
+      "actores": "El mandatario reelecto Adama Barrow, el dirigente opositor Ousainou Darboe y los miembros de la Comisión Electoral Independiente.",
+      "importancia": "La jornada electoral pone de relieve las complejidades institucionales en África Occidental respecto a la perpetuación en el mando y la demanda ciudadana de consolidación democrática.",
+      "consecuencias": "El nuevo mandato deberá encarar un severo cuadro socioeconómico marcado por el alza de alimentos, cortes eléctricos constantes y falta de trabajo juvenil, factores que fomentan el éxodo marítimo hacia Europa.",
+      "que_observar": "La viabilidad política de una futura reforma constitucional que introduzca límites al mandato presidencial y la contención de las demandas populares.",
+      "seguimiento": {
+        "proceso_id": "elecciones-gambia-barrow",
+        "es_continuacion": false,
+        "antes_sabiamos": "",
+        "novedad": "La autoridad electoral oficializó el triunfo de Adama Barrow con alrededor del 39% de los sufragios, asegurando su permanencia por cinco años adicionales.",
+        "que_cambio": "Se consumó la reelección del gobernante pese al malestar social por la economía y el debate pendiente en torno a los mandatos consecutivos.",
+        "incierto": "La posibilidad real de que el Ejecutivo promueva una nueva ley de reforma constitucional con respaldo parlamentario suficiente.",
+        "proximo_hito": "La asunción de mando formal y el nombramiento del nuevo gabinete de ministros."
+      },
+      "fuentes": [
+        {
+          "id": "F022",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/world/2026/12/president-barrow-secures-controversial-third-term-in-gambias-election/",
+          "titulo": "President Adama Barrow secures controversial third term in Gambia’s election",
+          "publicado": "2026-12-06T18:59:03+00:00"
+        },
+        {
+          "id": "F052",
+          "nombre": "DW (English)",
+          "url": "https://www.dw.com/en/gambia-president-adama-barrow-wins-re-election/a-80153819?maca=en-rss-en-all-1573-rdf",
+          "titulo": "Gambia: President Adama Barrow wins re-election",
+          "publicado": "2026-12-06T18:11:00+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Adama_Barrow_at_the_15th_OIC_Summit_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "ancho": 1400,
+        "alto": 1867,
+        "descripcion": "Рабочий визит Раиса Республики Татарстан Р.Н. Минниханова в Республику Гамбия",
+        "articulo_wikipedia": "Adama Barrow",
+        "autor": "Марсель Бадышкин",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:Adama_Barrow_at_the_15th_OIC_Summit_2.jpg",
+        "fecha_original": "Taken on 4 May 2024, 12:49:37",
+        "es_archivo": true
+      }
+    },
+    {
+      "categoria": "Política y Seguridad",
+      "antetitulo": "Tensión en Oriente Medio",
+      "titular": "Un rascacielos en Riad sufre daños tras un ataque con dron reivindicado por los hutíes",
+      "bajada": "El impacto sobre la torre Faisaliah eleva la tensión regional en el frente más reciente del conflicto vinculado a Irán.",
+      "que_paso": "Un avión no tripulado lanzado por los rebeldes hutíes de Yemen impactó contra la emblemática torre Faisaliah en el corazón financiero de Riad. El servicio de Defensa Civil saudí confirmó que el impacto causó daños materiales de alcance limitado en las instalaciones del rascacielos y que no se produjeron víctimas personales ni heridos entre el personal presente.",
+      "por_que": "El movimiento insurgente yemení, alineado con Irán, asumió la autoría del bombardeo como represalia inmediata frente a los ataques aéreos efectuados por la coalición saudí contra plataformas militares y de lanzamiento en Saná.",
+      "antecedentes": "La torre Faisaliah, el primer rascacielos construido en la historia de Arabia Saudita y sede de comercios, oficinas y un hotel, había sido señalada de forma explícita horas antes por el mando hutí junto a instalaciones de la petrolera estatal Aramco.",
+      "actores": "El portavoz de las fuerzas hutíes, Yahya Saree; la Defensa Civil y las autoridades militares de Arabia Saudita; y la dirección ejecutiva de la Fundación Rey Faisal, propietaria del inmueble.",
+      "importancia": "El suceso confirma la capacidad del grupo armado para vulnerar las defensas aéreas y alcanzar blancos de alto valor simbólico y corporativo en el centro urbano de la capital saudí.",
+      "consecuencias": "El incidente agrava la confrontación en el frente yemení, incrementa las primas de riesgo geopolítico sobre la infraestructura urbana del Golfo y reaviva la volatilidad en torno a la seguridad comercial regional.",
+      "que_observar": "La intensidad de las represalias que despliegue la coalición militar sobre territorio yemení y la activación de nuevos protocolos defensivos en los distritos financieros de la monarquía del Golfo.",
+      "seguimiento": {
+        "proceso_id": "conflicto-eeuu-iran-ormuz",
+        "es_continuacion": true,
+        "antes_sabiamos": "Un F-16 estadounidense cayó cerca del estrecho de Ormuz e Irán afirmó que el derribo obedeció a fuego amigo.",
+        "novedad": "Un dron hutí impactó directamente contra la torre Faisaliah en Riad provocando daños en el inmueble.",
+        "que_cambio": "El radio de acción de las hostilidades se extendió desde el espacio marítimo hasta la infraestructura civil y comercial en la capital saudí.",
+        "incierto": "La probabilidad de una réplica a gran escala por parte de la coalición y su repercusión en la infraestructura petrolera regional.",
+        "proximo_hito": "La publicación de las evaluaciones de seguridad y las medidas de respuesta que adopte el mando de la coalición encabezada por Riad."
+      },
+      "fuentes": [
+        {
+          "id": "F070",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/world/2026/12/a-skyscraper-in-saudi-arabias-capital-has-been-attacked-by-yemen-based-houthi-rebels-an-official-and-residents-say/",
+          "titulo": "A skyscraper in Saudi Arabia’s capital is hit in attack claimed by Iran-backed Houthis",
+          "publicado": "2026-12-06T17:27:58+00:00"
+        },
+        {
+          "id": "F075",
+          "nombre": "NPR (World)",
+          "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+          "titulo": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+          "publicado": "2026-12-06T17:13:38+00:00"
+        }
+      ]
+    }
+  ],
+  "otras_noticias": [
+    {
+      "categoria": "Estados Unidos",
+      "titular": "Chuck Schumer anuncia su retiro del Senado estadounidense en 2028",
+      "explicacion": "El veterano líder de los demócratas en el Senado, Charles Schumer, de 76 años, anunció que no buscará la reelección en 2028 tras más de cuatro décadas en el Congreso. Su decisión abrirá una puja sucesoria por su escaño por Nueva York y la conducción partidaria.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F076",
+          "nombre": "Financial Times (World)",
+          "url": "https://www.ft.com/content/4ec5a740-74aa-4836-88b4-941e39672ed7?syn-25a6b1a6=1",
+          "titulo": "Senate Democratic leader Schumer to step down in 2028",
+          "publicado": "2026-12-06T17:10:06+00:00"
+        },
+        {
+          "id": "F077",
+          "nombre": "El País (Internacional)",
+          "url": "https://elpais.com/us/2026-12-06/charles-schumer-el-lider-de-los-democratas-en-el-senado-de-ee-uu-anuncia-su-retirada-en-2028.html",
+          "titulo": "Charles Schumer, el líder de los demócratas en el Senado de EE UU, anuncia su retirada en 2028",
+          "publicado": "2026-12-06T17:02:50+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Oriente Próximo",
+      "titular": "Eisenkot agota el plazo legal para desbancar a Netanyahu en Israel",
+      "explicacion": "El líder opositor y exjefe del Estado Mayor, Gadi Eisenkot, apuró las negociaciones con fuerzas ultraortodoxas y árabes para intentar conformar un gobierno antes del límite de medianoche del domingo. De no alcanzar un acuerdo que releve a Benjamin Netanyahu, podrá solicitar una prórroga de dos semanas.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F106",
+          "nombre": "France 24 (Español)",
+          "url": "https://www.france24.com/es/medio-oriente/20261206-israel-eisenkot-tiene-hasta-medianoche-del-domingo-para-formar-gobierno-a-14-esca%C3%B1os-de-la-mayor%C3%ADa-absoluta",
+          "titulo": "Israel: Eisenkot tiene hasta medianoche del domingo para formar Gobierno, a 14 escaños de la mayoría absoluta",
+          "publicado": "2026-12-06T14:35:48+00:00"
+        },
+        {
+          "id": "F114",
+          "nombre": "France 24 (Español)",
+          "url": "https://www.france24.com/es/video/20261206-carrera-contrarreloj-en-israel-para-que-eisenkot-forme-gobierno-y-releve-a-netanyahu",
+          "titulo": "Carrera contrarreloj en Israel para que Eisenkot forme gobierno y releve a Netanyahu",
+          "publicado": "2026-12-06T13:40:35+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Oriente Próximo",
+      "titular": "Hamás confirma la muerte de su jefe militar tras un ataque israelí",
+      "explicacion": "El grupo palestino Hamás confirmó el fallecimiento de su jefe del brazo militar, Nafez Sabih, tras un bombardeo aéreo ejecutado por Israel contra un inmueble residencial en la ciudad de Gaza. Según balances del hospital Al Shifa, el operativo causó al menos seis muertos y ocho heridos.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F030",
+          "nombre": "France 24 (Español)",
+          "url": "https://www.france24.com/es/video/20261206-ham%C3%A1s-confirma-la-muerte-de-su-jefe-militar-nafez-sabih-en-un-bombardeo-israel%C3%AD-en-gaza",
+          "titulo": "Hamás confirma la muerte de su jefe militar, Nafez Sabih, en un bombardeo israelí en Gaza",
+          "publicado": "2026-12-06T18:42:31+00:00"
+        },
+        {
+          "id": "F061",
+          "nombre": "France 24 (Español)",
+          "url": "https://www.france24.com/es/video/20261206-ham%C3%A1s-confirma-la-muerte-de-su-jefe-militar-en-un-ataque-israel%C3%AD-en-gaza",
+          "titulo": "Hamás confirma la muerte de su jefe militar en un ataque israelí en Gaza",
+          "publicado": "2026-12-06T17:55:41+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Europa",
+      "titular": "Le Pen y Meloni escenifican un acercamiento en Roma para alinear a la derecha",
+      "explicacion": "La líder francesa Marine Le Pen y la primera ministra italiana Giorgia Meloni se reunieron en la capital italiana para superar diferencias previas sobre la Unión Europea y Ucrania. El acercamiento busca construir una alianza coordinada capaz de consolidar una minoría de bloqueo conservadora en las instituciones comunitarias.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F036",
+          "nombre": "El País (Internacional)",
+          "url": "https://elpais.com/internacional/2026-12-06/le-pen-se-acerca-a-meloni-y-plantea-una-alianza-de-la-extrema-derecha-en-europa-en-la-que-ya-incluye-a-espana.html",
+          "titulo": "Le Pen se acerca a Meloni y plantea una alianza de la extrema derecha en Europa en la que ya incluye a España",
+          "publicado": "2026-12-06T18:32:46+00:00"
+        },
+        {
+          "id": "F068",
+          "nombre": "France 24 (Español)",
+          "url": "https://www.france24.com/es/europa/20261206-le-pen-y-meloni-se-re%C3%BAnen-en-roma-tras-a%C3%B1os-de-relaciones-tensas-por-diferencias-sobre-ucrania-y-la-ue",
+          "titulo": "Le Pen y Meloni se reúnen en Roma tras años de relaciones tensas por diferencias sobre Ucrania y la UE",
+          "publicado": "2026-12-06T17:40:20+00:00"
+        }
+      ]
+    }
+  ],
+  "el_mundo_conectado": {
+    "titulo": "Seguridad de activos estratégicos, riesgo soberano y presión sobre la inversión",
+    "hechos": [
+      "Un dron lanzado por insurgentes hutíes dañó la infraestructura del rascacielos Faisaliah en el centro financiero de Riad.",
+      "Barrick Corporation suspendió de manera indefinida sus faenas en la mina de cobre y oro Reko Diq tras el asesinato de ocho trabajadores.",
+      "Gadi Eisenkot apuró las negociaciones políticas en Israel al vencer el plazo límite fijado para la integración de un nuevo gobierno."
+    ],
+    "analisis": [
+      "La vulnerabilidad de la infraestructura corporativa e industrial en centros urbanos y yacimientos remotos consolida un escenario de elevadas primas por riesgo geopolítico. El reciente impacto contra el rascacielos Faisaliah en Riad y la suspensión operativa de la mina Reko Diq en Pakistán evidencian la vulnerabilidad del capital internacional ante el recrudecimiento de las hostilidades regionales.",
+      "Desde la perspectiva de las finanzas públicas y los riesgos fiscales, la paralización de inversiones extractivas de gran envergadura erosiona de inmediato los ingresos futuros proyectados por exportaciones y recaudación tributaria. En economías emergentes, este repliegue tensiona la balanza de pagos, eleva las tasas de interés soberanas y dificulta los planes estatales de sostenibilidad presupuestaria.",
+      "Esta incertidumbre operativa se profundiza cuando coexiste con bloqueos políticos prolongados, como las complejas negociaciones para conformar un nuevo gobierno en Israel. La falta de certidumbre institucional paraliza el diseño de políticas fiscales de mediano plazo, reduce la confianza del inversor extranjero y limita la capacidad de respuesta estatal frente a perturbaciones externas."
+    ],
+    "escenarios": [
+      "Un aumento generalizado en las primas de seguro y costos de capital para proyectos mineros y de infraestructura en economías expuestas a tensiones regionales.",
+      "Una mayor vulnerabilidad en la balanza de pagos y el presupuesto de países emergentes si la inestabilidad dilata los flujos de inversión extranjera directa.",
+      "Una extensión de la parálisis legislativa e incertidumbre macroeconómica en Israel si las negociaciones se extienden durante la prórroga de dos semanas."
+    ]
+  },
+  "que_hay_que_seguir": [
+    {
+      "fecha": "2026-12-20",
+      "evento": "Prórroga para la conformación de gobierno en Israel",
+      "relevancia": "Si Gadi Eisenkot solicita la extensión de dos semanas, concluye el plazo final para pactar una coalición que releve a Benjamin Netanyahu o convocar comicios.",
+      "fuentes": [
+        {
+          "id": "F106",
+          "nombre": "France 24 (Español)",
+          "url": "https://www.france24.com/es/medio-oriente/20261206-israel-eisenkot-tiene-hasta-medianoche-del-domingo-para-formar-gobierno-a-14-esca%C3%B1os-de-la-mayor%C3%ADa-absoluta",
+          "titulo": "Israel: Eisenkot tiene hasta medianoche del domingo para formar Gobierno, a 14 escaños de la mayoría absoluta",
+          "publicado": "2026-12-06T14:35:48+00:00"
+        },
+        {
+          "id": "F114",
+          "nombre": "France 24 (Español)",
+          "url": "https://www.france24.com/es/video/20261206-carrera-contrarreloj-en-israel-para-que-eisenkot-forme-gobierno-y-releve-a-netanyahu",
+          "titulo": "Carrera contrarreloj en Israel para que Eisenkot forme gobierno y releve a Netanyahu",
+          "publicado": "2026-12-06T13:40:35+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-15",
+      "evento": "Cierre de votación en el Supremo Tribunal de Brasil sobre la ley golpista",
+      "relevancia": "El máximo tribunal concluirá el proceso sobre la norma que reduce condenas por la trama golpista, lo que afectaría la situación judicial de Jair Bolsonaro.",
+      "fuentes": [
+        {
+          "id": "F094",
+          "nombre": "France 24 (Español)",
+          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261206-el-supremo-de-brasil-avanza-hacia-la-validaci%C3%B3n-de-una-ley-que-beneficiar%C3%ADa-a-bolsonaro",
+          "titulo": "El Supremo de Brasil avanza hacia la validación de una ley que beneficiaría a Bolsonaro",
+          "publicado": "2026-12-06T15:41:27+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "Sin fecha confirmada",
+      "evento": "Renovación del liderazgo demócrata en el Senado de Estados Unidos",
+      "relevancia": "Tras el anuncio de retiro de Chuck Schumer para 2028, se abrirá la disputa por su escaño por Nueva York y la conducción partidaria en el Congreso.",
+      "fuentes": [
+        {
+          "id": "F076",
+          "nombre": "Financial Times (World)",
+          "url": "https://www.ft.com/content/4ec5a740-74aa-4836-88b4-941e39672ed7?syn-25a6b1a6=1",
+          "titulo": "Senate Democratic leader Schumer to step down in 2028",
+          "publicado": "2026-12-06T17:10:06+00:00"
+        },
+        {
+          "id": "F077",
+          "nombre": "El País (Internacional)",
+          "url": "https://elpais.com/us/2026-12-06/charles-schumer-el-lider-de-los-democratas-en-el-senado-de-ee-uu-anuncia-su-retirada-en-2028.html",
+          "titulo": "Charles Schumer, el líder de los demócratas en el Senado de EE UU, anuncia su retirada en 2028",
+          "publicado": "2026-12-06T17:02:50+00:00"
+        }
+      ]
+    }
+  ],
+  "washington_y_alrededores": {
+    "noticias_dmv": [
+      {
+        "tema": "Transporte e infraestructura",
+        "titular": "Obras de DC Water generarán cierres de carriles y desvíos",
+        "resumen": "A partir del lunes, cuadrillas de DC Water realizarán trabajos para actualizar la infraestructura de alcantarillado en tres ubicaciones en D.C. y Maryland, lo que ocasionará cierres de carriles, paradas temporales de tráfico y desvíos que afectarán la circulación vial regional.",
+        "fuentes": [
+          {
+            "id": "F133",
+            "nombre": "WTOP (Local)",
+            "url": "https://wtop.com/local/2026/12/dc-water-sewer-projects-to-disrupt-traffic-at-3-locations-in-dc-maryland/",
+            "titulo": "DC Water sewer projects to disrupt traffic at 3 locations in DC, Maryland",
+            "publicado": "2026-12-06T11:29:07+00:00"
+          }
+        ]
+      },
+      {
+        "tema": "Eventos comunitarios",
+        "titular": "Guardia Nacional entrega juguetes en el Hospital Nacional de Niños",
+        "resumen": "Más de 1.000 personas participaron en la tradicional marcha anual con juguetes desde la Armería de D.C. hasta el Hospital Nacional de Niños. La iniciativa recolectó miles de donaciones para llevar alegría a los pacientes pediátricos durante la temporada navideña.",
+        "fuentes": [
+          {
+            "id": "F117",
+            "nombre": "WTOP (Local)",
+            "url": "https://wtop.com/dc/2026/12/when-home-for-the-holidays-is-childrens-national-hospital/",
+            "titulo": "When home for the holidays is Children’s National Hospital",
+            "publicado": "2026-12-06T13:29:10+00:00"
+          },
+          {
+            "id": "F213",
+            "nombre": "WTOP (Local)",
+            "url": "https://wtop.com/dc/2026/12/santas-little-helpers-dc-national-guard-delivers-thousands-of-toys-to-childrens-national-hospital/",
+            "titulo": "Santa’s little helpers: DC National Guard delivers thousands of toys to Children’s National Hospital",
+            "publicado": "2026-12-05T22:22:13+00:00"
+          }
+        ]
+      }
+    ],
+    "en_el_barrio": []
+  },
+  "rincon_millonario": {
+    "resumen": "River Plate se prepara para disputar la semifinal del Torneo Clausura frente a Independiente en el estadio Monumental, en busca de un lugar en la final y de la clasificación a la Copa Libertadores.",
+    "items": [
+      {
+        "protagonista": "Santiago Beltrán",
+        "estado": "Confirmado",
+        "titular": "Extensión de contrato hasta 2029",
+        "detalle": "River Plate hizo oficial la extensión del vínculo con el arquero Santiago Beltrán hasta el 31 de diciembre de 2029, en un acuerdo que incluye una mejora salarial para el jugador de 22 años.",
+        "fuentes": [
+          {
+            "id": "F028",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/06/river-plate-e-independiente-iran-por-el-primer-boleto-a-la-final-del-torneo-clausura-hora-tv-y-formaciones/",
+            "titulo": "River Plate e Independiente irán por el primer boleto a la final del Torneo Clausura: hora, TV y formaciones",
+            "publicado": "2026-12-06T18:45:59+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Ángel Correa",
+        "estado": "Confirmado",
+        "titular": "Nuevo look de cara a la semifinal",
+        "detalle": "El delantero de River se mostró con detalles rubios en su pelo durante el entrenamiento en el Monumental, previo al partido determinante frente a Independiente por el Torneo Clausura.",
+        "fuentes": [
+          {
+            "id": "F066",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/angelcorrea-nuevo-look-river-independiente_0_gsyLtguVGc.html",
+            "titulo": "El nuevo look de Ángel Correa de cara a las semifinales ante Independiente",
+            "publicado": "2026-12-06T17:45:43+00:00"
+          },
+          {
+            "id": "F137",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/futbol-primera/river-vs-independiente-vivo-hora-tv-semifinales-torneo-clausura-hora-tv-formaciones_0_kTzqmPlxXN.html",
+            "titulo": "A qué hora juegan River vs. Independiente y cómo ver hoy EN VIVO la semifinal del Torneo Clausura",
+            "publicado": "2026-12-06T11:00:23+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Sebastián Driussi",
+        "estado": "Confirmado",
+        "titular": "Baja obligada por lesión en el tobillo",
+        "detalle": "El golpe en el tobillo que sufrió Sebastián Driussi fuerza su salida del equipo titular, siendo Lucas Beltrán quien ocupe el puesto de delantero central para recibir a Independiente.",
+        "fuentes": [
+          {
+            "id": "F137",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/futbol-primera/river-vs-independiente-vivo-hora-tv-semifinales-torneo-clausura-hora-tv-formaciones_0_kTzqmPlxXN.html",
+            "titulo": "A qué hora juegan River vs. Independiente y cómo ver hoy EN VIVO la semifinal del Torneo Clausura",
+            "publicado": "2026-12-06T11:00:23+00:00"
+          },
+          {
+            "id": "F207",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/futbol-primera/river-independiente-formaciones-torneo-clausura-semifinal-leonardo-ponzio-jadson-viera_0_1kB1rV2Jat.html",
+            "titulo": "Las probables formaciones de River e Independiente para la semifinal del Torneo Clausura",
+            "publicado": "2026-12-05T23:58:17+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Juan Carlos Portillo",
+        "estado": "Confirmado",
+        "titular": "Regreso a la lista de concentrados",
+        "detalle": "Tras completar su rehabilitación por la rotura del ligamento cruzado anterior y la distensión del ligamento colateral medial sufridas en febrero, Juan Carlos Portillo vuelve a concentrar con el plantel profesional.",
+        "fuentes": [
+          {
+            "id": "F208",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-plate-independiente_0_Dpzps6ZAvH.html",
+            "titulo": "La lista de River para la semifinal ante Independiente",
+            "publicado": "2026-12-05T23:38:18+00:00"
+          }
+        ]
+      }
+    ]
+  },
+  "diccionario_contextual": [
+    {
+      "termino": "hutí",
+      "categoria": "grupo armado",
+      "definicion": "Movimiento insurgente yemení de orientación chií que combate al gobierno de Yemen y mantiene un enfrenamiento regional con Arabia Saudita, respaldado por Irán."
+    },
+    {
+      "termino": "Barrick",
+      "categoria": "empresa",
+      "definicion": "Multinacional minera de origen canadiense dedicada a la extracción de oro y cobre a gran escala, con importantes proyectos en diferentes regiones del mundo."
+    },
+    {
+      "termino": "Reko Diq",
+      "categoria": "región",
+      "definicion": "Yacimiento minero situado en la provincia de Baluchistán, Pakistán, que alberga una de las reservas inexplotadas de cobre y oro más grandes del mundo."
+    },
+    {
+      "termino": "Adama Barrow",
+      "categoria": "político",
+      "definicion": "Actual mandatario y presidente de Gambia que logró asegurar un tercer mandato consecutivo tras imponerse en unas elecciones marcadas por la fragmentación opositora."
+    },
+    {
+      "termino": "Gadi Eisenkot",
+      "categoria": "político",
+      "definicion": "Líder político opositor y exjefe del Estado Mayor en Israel que encabeza negociaciones clave para intentar conformar un gobierno antes del límite establecido."
+    },
+    {
+      "termino": "Marine Le Pen",
+      "categoria": "político",
+      "definicion": "Destacada líder política francesa de extrema derecha que busca consolidar alianzas estratégicas con otros partidos conservadores europeos en el ámbito comunitario."
+    },
+    {
+      "termino": "Giorgia Meloni",
+      "categoria": "político",
+      "definicion": "Primera ministra de Italia que mantuvo encuentros diplomáticos en Roma con el objetivo de coordinar estrategias y alianzas con sectores conservadores de la Unión Europea."
+    },
+    {
+      "termino": "Frente de Liberación de Baluchistán",
+      "categoria": "grupo armado",
+      "definicion": "Organización insurgente de carácter separatista que opera en el suroeste de Pakistán atacando proyectos de explotación de recursos naturales y fuerzas estatales."
+    },
+    {
+      "termino": "Comisión Electoral Independiente",
+      "categoria": "institución",
+      "definicion": "Organismo oficial encargado de regular, supervisar y anunciar de manera formal los resultados de los procesos electorales en Gambia."
+    },
+    {
+      "termino": "Partido Democrático Unido",
+      "categoria": "partido político",
+      "definicion": "Agrupación política opositora en Gambia cuyo principal referente es Ousainou Darboe, principal contendor en los comicios presidenciales frente al actual mandatario."
+    },
+    {
+      "termino": "Aramco",
+      "categoria": "empresa",
+      "definicion": "Empresa estatal petrolera de Arabia Saudita considerada una de las corporaciones energéticas más grandes del mundo y un objetivo estratégico clave en la región."
+    },
+    {
+      "termino": "Chuck Schumer",
+      "categoria": "político",
+      "definicion": "Veterano legislador estadounidense y líder demócrata en el Senado de Estados Unidos que anunció su decisión de no buscar la reelección tras décadas en el cargo."
+    },
+    {
+      "termino": "Benjamin Netanyahu",
+      "categoria": "político",
+      "definicion": "Principal dirigente político israelí y actual primer ministro cuyo liderazgo es objeto de complejas negociaciones y maniobras opositoras para lograr su relevo."
+    }
+  ],
+  "control_calidad": {
+    "modelo": "gemini-3.5-flash, gemini-3.5-flash-lite, gemini-3.8-flash",
+    "bloques": {
+      "grandes": {
+        "correcciones": 1,
+        "intentos": 2,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-06T14:34:05-05:00"
+      },
+      "otras": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-06T14:40:50-05:00"
+      },
+      "local": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.5-flash-lite",
+        "aprobado": "2026-12-06T14:46:47-05:00"
+      },
+      "sintesis": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.5-flash",
+        "aprobado": "2026-12-06T14:50:20-05:00"
+      }
+    },
+    "llamadas_gemini": 10,
+    "ejecuciones": 1,
+    "avisos": [
+      "Edición extensa: 2309 palabras (objetivo 1.200–1.500). Condensa C, F y G y acorta frases sin perder hechos.",
+      "Sin fotografía libre y pertinente para «Un rascacielos en Riad sufre daños tras un ataque con dron r»."
+    ],
+    "elementos_retirados": [
+      "Verificación de datos — otras_noticias[4]: «Los asaltos responden a la histórica disputa entre comunidades de agricultores locales y pastores fulani por el acceso a» → Ninguna fuente afirma que estos asaltos específicos respondan a dicha disputa; de hecho, F015 señala expresamente que no fue posible determinar quién perpetró los ataques ni por qué motivos, mientras  (no_respaldada). Corrige según las fuentes citadas o elimina la afirmación.",
+      "Verificación de datos — noticias_dmv[2]: «Tres perros perdigueros de Labrador fueron asignados a departamentos de policía en D.C. y Virginia» → La fuente señala que en D.C. el perro se unió a la Oficina del Fiscal de los Estados Unidos (U.S. Attorney's Office for the District of Columbia) y no a un departamento de policía (estos últimos corre (contradicha). Corrige según las fuentes citadas o elimina la afirmación."
+    ],
+    "noticias_en_lote": 230,
+    "verificacion": "mecánica + verificador independiente por afirmación"
+  },
+  "correcciones": []
+}

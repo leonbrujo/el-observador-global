@@ -1,7 +1,20 @@
 {
-  "ultima_edicion": "2026-12-05",
-  "total_ediciones": 5,
+  "ultima_edicion": "2026-12-06",
+  "total_ediciones": 6,
   "ediciones": [
+    {
+      "fecha": "2026-12-06",
+      "fecha_legible": "Domingo, 6 de diciembre de 2026",
+      "numero_edicion": 6,
+      "publicado": "2026-12-06T14:50:24-05:00",
+      "titular_principal": "Al menos ocho muertos en un ataque armado contra un complejo minero en Pakistán",
+      "titulares": [
+        "Al menos ocho muertos en un ataque armado contra un complejo minero en Pakistán",
+        "Adama Barrow asegura un tercer mandato presidencial en Gambia tras unos comicios reñidos",
+        "Un rascacielos en Riad sufre daños tras un ataque con dron reivindicado por los hutíes"
+      ],
+      "archivo": "data/ediciones/2026-12-06.json"
+    },
     {
       "fecha": "2026-12-05",
       "fecha_legible": "Sábado, 5 de diciembre de 2026",
