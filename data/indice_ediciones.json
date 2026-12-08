@@ -1,7 +1,20 @@
 {
-  "ultima_edicion": "2026-12-06",
-  "total_ediciones": 6,
+  "ultima_edicion": "2026-12-07",
+  "total_ediciones": 7,
   "ediciones": [
+    {
+      "fecha": "2026-12-07",
+      "fecha_legible": "Lunes, 7 de diciembre de 2026",
+      "numero_edicion": 7,
+      "publicado": "2026-12-07T19:50:35-05:00",
+      "titular_principal": "Trump amenaza con retirar tropas y congelar la ayuda a Ucrania si el Congreso fuerza el cierre del gobierno",
+      "titulares": [
+        "Trump amenaza con retirar tropas y congelar la ayuda a Ucrania si el Congreso fuerza el cierre del gobierno",
+        "La crisis en Nvidia escala con revelaciones de pactos con China, demandas accionariales y desplome bursátil",
+        "Audi aprueba una fábrica en EE. UU. mientras planea suprimir otros 12.500 empleos en Alemania"
+      ],
+      "archivo": "data/ediciones/2026-12-07.json"
+    },
     {
       "fecha": "2026-12-06",
       "fecha_legible": "Domingo, 6 de diciembre de 2026",

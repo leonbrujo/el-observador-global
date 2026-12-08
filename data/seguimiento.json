@@ -372,10 +372,22 @@
             "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
             "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss"
           ]
+        },
+        {
+          "fecha": "2026-12-07",
+          "edicion": 7,
+          "titular": "La crisis en Nvidia escala con revelaciones de pactos con China, demandas accionariales y desplome bursátil",
+          "resumen": "Se difundió el testimonio de Tim Teter revelando concesiones no públicas a China en el acuerdo con Mellanox, y un accionista demandó al directorio en Delaware.",
+          "fuentes": [
+            "https://wtop.com/national/2026/12/nvidia-ceo-jensen-huang-will-face-another-congressional-panel-as-lawmakers-press-security-concerns/",
+            "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
+            "https://www.aljazeera.com/economy/2026/12/7/nvidia-investor-sues-board-for-damage-caused-by-rehiring-huang?traffic_source=rss",
+            "https://www.bbc.co.uk/news/articles/cmvg2ljp9lrdo?at_medium=RSS&at_campaign=rss"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-05",
-      "proximo_hito": "La declaración a puerta cerrada de Jensen Huang ante el Comité de Inteligencia de la Cámara de Representantes el 10 de diciembre."
+      "ultima_fecha": "2026-12-07",
+      "proximo_hito": "La declaración a puerta cerrada de Jensen Huang ante el Comité de Inteligencia de la Cámara de Representantes el 10 de diciembre de 2026."
     },
     "tensiones-mercosur-cumbre-montevideo": {
       "titulo": "Milei asume la presidencia del Mercosur bajo duras advertencias comerciales de Brasil",
@@ -476,7 +488,45 @@
       ],
       "ultima_fecha": "2026-12-06",
       "proximo_hito": "La asunción de mando formal y el nombramiento del nuevo gabinete de ministros."
+    },
+    "disputa-presupuesto-eeuu-ucrania": {
+      "titulo": "Trump amenaza con retirar tropas y congelar la ayuda a Ucrania si el Congreso fuerza el cierre del gobierno",
+      "primera_fecha": "2026-12-07",
+      "estado": "activo",
+      "historial": [
+        {
+          "fecha": "2026-12-07",
+          "edicion": 7,
+          "titular": "Trump amenaza con retirar tropas y congelar la ayuda a Ucrania si el Congreso fuerza el cierre del gobierno",
+          "resumen": "Trump amenazó con retirar tropas de Europa, Asia y África y frenar la ayuda a Ucrania si los demócratas no aprueban el presupuesto federal antes del viernes.",
+          "fuentes": [
+            "https://www.aljazeera.com/news/2026/12/7/trump-threatens-ukraine-aid-military-shift-over-budget-row-with-democrats?traffic_source=rss",
+            "https://www.dw.com/es/trump-amenaza-con-reducción-de-tropas-y-de-ayuda-a-ucrania/a-80163365?maca=spa-rss-sp-all-1122-xml-mrss"
+          ]
+        }
+      ],
+      "ultima_fecha": "2026-12-07",
+      "proximo_hito": "El límite legal de financiamiento del gobierno federal fijado para la medianoche del viernes 11 de diciembre de 2026."
+    },
+    "crisis-automotriz-audi-alemania": {
+      "titulo": "Audi aprueba una fábrica en EE. UU. mientras planea suprimir otros 12.500 empleos en Alemania",
+      "primera_fecha": "2026-12-07",
+      "estado": "activo",
+      "historial": [
+        {
+          "fecha": "2026-12-07",
+          "edicion": 7,
+          "titular": "Audi aprueba una fábrica en EE. UU. mientras planea suprimir otros 12.500 empleos en Alemania",
+          "resumen": "Audi dio luz verde a una planta en EE. UU. y proyecta eliminar otros 12.500 empleos y recortar un 20% los sueldos en Alemania.",
+          "fuentes": [
+            "https://www.dw.com/en/audi-greenlights-us-plant-amid-german-auto-sector-woes/a-80162698?maca=en-rss-en-all-1573-rdf",
+            "https://elpais.com/economia/2026-12-07/audi-planea-eliminar-otros-12500-puestos-de-trabajo-en-alemania.html"
+          ]
+        }
+      ],
+      "ultima_fecha": "2026-12-07",
+      "proximo_hito": "La sesión del consejo de supervisión de Volkswagen convocada para este jueves."
     }
   },
-  "ultima_actualizacion": "2026-12-06"
+  "ultima_actualizacion": "2026-12-07"
 }

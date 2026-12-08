@@ -4,7 +4,8 @@
     "2026-12-03": 1,
     "2026-12-04": 1,
     "2026-12-05": 1,
-    "2026-12-06": 1
+    "2026-12-06": 1,
+    "2026-12-07": 1
   },
   "historial": [
     {
@@ -1174,8 +1175,111 @@
           "tokens_salida": 856
         }
       ]
+    },
+    {
+      "momento": "2026-12-07T19:50:35-05:00",
+      "fecha_edicion": "2026-12-07",
+      "resultado": "publicada",
+      "detalle": "Edición N.º 7: 2587 palabras, 9 llamadas a Gemini en 1 ejecuciones, 1 avisos, 0 elementos retirados.",
+      "rss": {
+        "noticias": 230,
+        "fuentes_ok": 29,
+        "fuentes_caidas": [
+          {
+            "fuente": "TyC Sports",
+            "error": "404 Client Error: Not Found for url: https://www.tycsports.com/rss.xml"
+          }
+        ],
+        "fuentes_vacias": [
+          "BBC News (Latin America)",
+          "NPR (Economy)",
+          "Federal Reserve (Press)",
+          "European Central Bank (Press)",
+          "PoPville"
+        ]
+      },
+      "modelos": [
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "ok",
+          "segundos": 192,
+          "tokens_entrada": 89070,
+          "tokens_salida": 2396
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "ok",
+          "segundos": 38,
+          "tokens_entrada": 91611,
+          "tokens_salida": 2355
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "error_temporal",
+          "detalle": "504 DEADLINE_EXCEEDED. {'error': {'code': 504, 'message': 'Deadline expired before operation could complete.', 'status': 'DEADLINE_EXCEEDED'}}"
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "error_temporal",
+          "detalle": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "ok",
+          "segundos": 111,
+          "tokens_entrada": 4101,
+          "tokens_salida": 10
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "ok",
+          "segundos": 103,
+          "tokens_entrada": 30697,
+          "tokens_salida": 578
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "ok",
+          "segundos": 123,
+          "tokens_entrada": 3081,
+          "tokens_salida": 10
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "ok",
+          "segundos": 133,
+          "tokens_entrada": 33202,
+          "tokens_salida": 1029
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "ok",
+          "segundos": 128,
+          "tokens_entrada": 4993,
+          "tokens_salida": 10
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "error_temporal",
+          "detalle": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "ok",
+          "segundos": 39,
+          "tokens_entrada": 32563,
+          "tokens_salida": 1305
+        },
+        {
+          "modelo": "gemini-3.5-flash-lite",
+          "resultado": "ok",
+          "segundos": 3,
+          "tokens_entrada": 3909,
+          "tokens_salida": 816
+        }
+      ]
     }
   ],
-  "ultima_ejecucion": "2026-12-06T14:50:24-05:00",
+  "ultima_ejecucion": "2026-12-07T19:50:35-05:00",
   "ultimo_resultado": "publicada"
 }
