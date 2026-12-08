@@ -1,0 +1,639 @@
+{
+  "version_esquema": 2,
+  "fecha": "2026-12-08",
+  "fecha_legible": "Martes, 8 de diciembre de 2026",
+  "numero_edicion": 8,
+  "publicado": "2026-12-08T17:29:23-05:00",
+  "cierre_informativo": "2026-12-08T17:21-05:00",
+  "palabras": 2490,
+  "tiempo_lectura_min": 12,
+  "el_mundo_hoy": {
+    "resumen_ejecutivo": "La jornada internacional destaca por fracturas institucionales y tensiones fiscales. En Alemania, Ulrich Siegmund se convirtió en el primer líder estatal de la ultraderecha de AfD tras romper el cordón sanitario en Sajonia-Anhalt. Simultáneamente en Francia, el primer ministro Sébastien Lecornu aprobó por decreto el presupuesto social mediante el artículo 49.3 constitucional, arriesgando la caída de su gobierno ante inminentes mociones de censura. En el plano geopolítico y tecnológico, la justicia de Estados Unidos acusó penalmente a tres empresarios vinculados a Megaspeed por desviar microchips avanzados de inteligencia artificial de Nvidia hacia Pekín.",
+    "puntos_clave": [
+      "AfD asume la jefatura de gobierno en Sajonia-Anhalt, quebrando el cordón sanitario de la posguerra alemana.",
+      "La justicia estadounidense imputa a ejecutivos por contrabandear procesadores de inteligencia artificial de Nvidia a China.",
+      "El primer ministro francés Sébastien Lecornu activa el artículo 49.3 para imponer el presupuesto social sin votación.",
+      "El Congreso de Estados Unidos negocia contrarreloj un presupuesto provisional antes del plazo límite del viernes."
+    ]
+  },
+  "tres_grandes_noticias": [
+    {
+      "categoria": "Instituciones",
+      "antetitulo": "Giro político en Alemania",
+      "titular": "La ultraderecha de AfD asume por primera vez el gobierno de un estado federado alemán",
+      "bajada": "Ulrich Siegmund fue investido jefe de Gobierno de Sajonia-Anhalt tras superar el cordón sanitario con votos de la oposición en una votación secreta.",
+      "que_paso": "El Parlamento de Sajonia-Anhalt eligió a Ulrich Siegmund, representante de Alternativa para Alemania (AfD), como jefe del Gobierno regional. En la segunda vuelta secreta obtuvo 44 votos, dos por encima de la mayoría absoluta requerida y cinco más de las bancas de su propio partido.",
+      "por_que": "AfD ganó las elecciones regionales de septiembre con casi el 44% de los sufragios, pero quedó a tres escaños del control parlamentario. Las divisiones de los partidos tradicionales y el voto anónimo facilitaron apoyos externos que sepultaron el cordón sanitario.",
+      "antecedentes": "Se trata del primer acceso de un político de extrema derecha a la conducción de un estado federado alemán desde la caída del régimen nazi en 1945. Los servicios de inteligencia clasifican a la rama regional de AfD como formación extremista confirmada.",
+      "actores": "Siegmund, de 36 años, asume apelando al diálogo, mientras el canciller Friedrich Merz, líder de la Unión Demócrata Cristiana (CDU), admitió con inquietud que el hecho constituye un punto de inflexión profundo.",
+      "importancia": "El suceso desarma el tabú político de la posguerra alemana, validando la influencia institucional de una fuerza antisistema en la principal economía de la Unión Europea.",
+      "consecuencias": "El nombramiento agudiza la polarización política, desata protestas ciudadanas y amenaza la cohesión en la CDU, donde se sospecha que varios diputados respaldaron la investidura contraviniendo las directivas partidarias.",
+      "que_observar": "La reacción del Parlamento federal, la configuración del nuevo gabinete estatal y las repercusiones en la Eurocámara, donde cunde la consternación.",
+      "seguimiento": {
+        "proceso_id": "gobierno-afd-sajonia-anhalt",
+        "es_continuacion": false,
+        "antes_sabiamos": "",
+        "novedad": "Ulrich Siegmund fue investido al frente de Sajonia-Anhalt con 44 votos en votación secreta, convirtiéndose en el primer líder estatal de AfD.",
+        "que_cambio": "Se rompió el cordón sanitario que marginaba a la ultraderecha del poder ejecutivo en los estados federados alemanes desde 1945.",
+        "incierto": "La identidad de los cinco diputados ajenos a la AfD que votaron a favor de Siegmund y la viabilidad parlamentaria de su programa legislativo.",
+        "proximo_hito": "La jura del gabinete ministerial de Sajonia-Anhalt y la reunión extraordinaria de la dirección federal de la CDU convocada por Friedrich Merz."
+      },
+      "fuentes": [
+        {
+          "id": "F058",
+          "nombre": "BBC Mundo",
+          "url": "https://www.bbc.com/mundo/articles/cmedqp2we1v4o?at_medium=RSS&at_campaign=rss",
+          "titulo": "Quién es Ulrich Siegmund, el primer político de extrema derecha en gobernar un estado alemán desde 1945",
+          "publicado": "2026-12-08T21:10:21+00:00"
+        },
+        {
+          "id": "F085",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/alemania-primer-jefe-de-gobierno-regional-de-ultraderecha-desde-1945/a-80173675?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Alemania: primer jefe de Gobierno regional de ultraderecha desde 1945",
+          "publicado": "2026-12-08T20:00:00+00:00"
+        },
+        {
+          "id": "F096",
+          "nombre": "El País (Internacional)",
+          "url": "https://elpais.com/internacional/2026-12-08/los-partidos-alemanes-reciben-con-estupor-al-primer-gobierno-de-afd-es-el-momento-de-la-catastrofe.html",
+          "titulo": "Los partidos alemanes reciben con estupor al primer Gobierno de AfD: “Es el momento de la catástrofe”",
+          "publicado": "2026-12-08T19:17:27+00:00"
+        },
+        {
+          "id": "F101",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/alemania-preocupación-tras-la-histórica-victoria-de-la-afd/a-80173030?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Alemania: preocupación tras la histórica victoria de la AfD",
+          "publicado": "2026-12-08T19:13:00+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/8/87/%282026%29_AfD_Ulrich_Siegmund_160856370_cropped.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "ancho": 1400,
+        "alto": 1975,
+        "descripcion": "AfD lead candidate Ulrich Siegmund holding election rally and meeting voters in Magdeburg city center on his campaign trail for the 2026 parliamentary election of the state legislature of Saxony Anhalt.",
+        "articulo_wikipedia": "Ulrich Siegmund",
+        "autor": "Roy Zuo",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:(2026)_AfD_Ulrich_Siegmund_160856370_cropped.jpg",
+        "fecha_original": "2026-07-28 16:08:57",
+        "es_archivo": true
+      }
+    },
+    {
+      "categoria": "Geopolítica",
+      "antetitulo": "Controles de exportación tecnológica",
+      "titular": "EE. UU. acusa formalmente a tres empresarios de desviar chips de IA de Nvidia hacia China",
+      "bajada": "El Departamento de Justicia abrió causa penal contra un directivo vinculado a la firma Megaspeed por burlar restricciones de seguridad nacional.",
+      "que_paso": "El Departamento de Justicia de Estados Unidos imputó penalmente al ejecutivo chino Shuwei «Sam» Shao y a dos socios por conspirar para enviar de forma ilícita a China servidores de alta tecnología equipados con microchips avanzados de inteligencia artificial de Nvidia.",
+      "por_que": "La trama recurrió a la empresa singapurense Megaspeed y compañías fachada para eludir las restricciones de exportación impuestas por Washington, llegando a montar servidores réplica falsos para superar inspecciones aduaneras antes de trasladar los equipos auténticos a Pekín.",
+      "antecedentes": "Washington impuso estrictos controles para impedir que tecnología crítica de IA potencie capacidades militares chinas. La acusación ocurre tras días de intensa controversia en torno al consejero delegado de Nvidia, Jensen Huang, y sus vínculos pasados con una directiva de Megaspeed.",
+      "actores": "La fiscalía estadounidense persigue a Shao, vinculado al sector militar chino, mientras Nvidia asegura colaborar con las autoridades. El fiscal general Todd Blanche remarcó la prioridad de proteger tecnologías estratégicas de seguridad nacional.",
+      "importancia": "Supone la primera acusación penal formal del Departamento de Justicia vinculada directamente a la red de desvío de semiconductores de Nvidia desde el inicio del escándalo corporativo que sacude al gigante tecnológico.",
+      "consecuencias": "El caso intensifica el cerco judicial sobre el ecosistema de centros de datos de Singapur, eleva la fiscalización regulatoria sobre los canales comerciales globales de semiconductores y mantiene la volatilidad en las cotizaciones del sector tecnológico.",
+      "que_observar": "La comparecencia a puerta cerrada de Jensen Huang ante el Comité de Inteligencia de la Cámara de Representantes y el avance del proceso judicial en Nueva York contra los imputados.",
+      "seguimiento": {
+        "proceso_id": "contrabando-chips-nvidia-china",
+        "es_continuacion": true,
+        "antes_sabiamos": "Jensen Huang admitió en el Senado filtraciones de microchips, se aplazó el reporte a la SEC y trascendieron testimonios sobre pactos confidenciales con Pekín por Mellanox.",
+        "novedad": "El Departamento de Justicia acusó formalmente al ejecutivo chino Shuwei «Sam» Shao y a otros empresarios por contrabandear servidores con chips de Nvidia a Pekín mediante Megaspeed.",
+        "que_cambio": "La controversia trasciende el ámbito corporativo y legislativo para formalizarse como una causa penal federal del gobierno estadounidense contra la red clandestina.",
+        "incierto": "Si la justicia estadounidense logrará la extradición de los acusados prófugos y si las pesquisas alcanzarán formalmente a mandos de Nvidia.",
+        "proximo_hito": "La declaración a puerta cerrada de Jensen Huang ante el Comité de Inteligencia de la Cámara de Representantes el 10 de diciembre de 2026."
+      },
+      "fuentes": [
+        {
+          "id": "F015",
+          "nombre": "BBC Mundo",
+          "url": "https://www.bbc.com/mundo/articles/c623j2m4g83jo?at_medium=RSS&at_campaign=rss",
+          "titulo": "El ejecutivo acusado en EE.UU. de desviar chips de Nvidia a China valorados en miles de millones de dólares",
+          "publicado": "2026-12-08T22:11:24+00:00"
+        },
+        {
+          "id": "F040",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/national/2026/12/chinese-ceo-working-on-behalf-of-megaspeed-diverted-nvidia-ai-chips-to-china-us-indictment-alleges/",
+          "titulo": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges",
+          "publicado": "2026-12-08T21:56:35+00:00"
+        },
+        {
+          "id": "F043",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/ee-uu-acusa-a-tres-sujetos-de-enviar-chips-de-nvidia-a-china/a-80173960?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "EE.UU. acusa a tres sujetos de enviar chips de Nvidia a China",
+          "publicado": "2026-12-08T21:55:00+00:00"
+        },
+        {
+          "id": "F125",
+          "nombre": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china?traffic_source=rss",
+          "titulo": "US government accuses executive of diverting Nvidia AI chips to China",
+          "publicado": "2026-12-08T18:20:45+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/2788-2888_San_Tomas_Expwy.jpg/1920px-2788-2888_San_Tomas_Expwy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ancho": 1400,
+        "alto": 942,
+        "descripcion": "NVIDIA headquarters at 2788-2888 San Tomas Expressway in Santa Clara, California.",
+        "articulo_wikipedia": "Nvidia",
+        "autor": "Coolcaesar",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:2788-2888_San_Tomas_Expwy.jpg",
+        "fecha_original": "2023-07-23 09:38:29",
+        "es_archivo": true
+      }
+    },
+    {
+      "categoria": "Economía",
+      "antetitulo": "Tensión institucional en París",
+      "titular": "Francia aprueba por decreto el presupuesto social y queda al borde de una moción de censura",
+      "bajada": "El primer ministro Sébastien Lecornu activó el artículo 49.3 de la Constitución ante el bloqueo parlamentario, dejando su suerte en manos de Marine Le Pen.",
+      "que_paso": "El primer ministro de Francia, Sébastien Lecornu, activó el artículo 49.3 de la Constitución para aprobar sin votación parlamentaria el presupuesto de financiación de la seguridad social para 2027, desatando de inmediato el registro de mociones de censura en la Asamblea Nacional.",
+      "por_que": "Ante la parálisis de los debates legislativos provocada por un Parlamento fragmentado y sin mayorías claras, el Ejecutivo optó por la imposición constitucional para asegurar el esquema de gasto antes del cierre del año y previo a las elecciones presidenciales.",
+      "antecedentes": "Francia arrastra una aguda inestabilidad presupuestaria desde las elecciones anticipadas de 2024 convocadas por el presidente Emmanuel Macron. Desde entonces, sucesivos gabinetes minoritarios han dependido de maniobras constitucionales de excepción para gobernar las finanzas públicas.",
+      "actores": "Lecornu y Macron buscan blindar el programa estatal, mientras La Francia Insumisa y el Partido Socialista formalizaron mociones de derribo. Marine Le Pen y su partido, Agrupación Nacional, tienen en sus manos la continuidad gubernamental.",
+      "importancia": "Para una economía bajo severa presión por su elevado endeudamiento soberano y déficit estructural, el recurso al decreto legislativo agudiza el riesgo fiscal y confirma la fragilidad institucional francesa.",
+      "consecuencias": "Como concesión para evitar la censura ultraderechista, el Ejecutivo mantuvo la indexación de las pensiones a la inflación. Si prospera el voto de censura, caerá el Gobierno en pleno a meses de los comicios presidenciales.",
+      "que_observar": "La votación parlamentaria de las mociones de censura prevista para este viernes y la decisión final que adopte la bancada de Agrupación Nacional en el hemiciclo.",
+      "seguimiento": {
+        "proceso_id": "crisis-presupuesto-francia",
+        "es_continuacion": false,
+        "antes_sabiamos": "",
+        "novedad": "El primer ministro Sébastien Lecornu recurrió al artículo 49.3 constitucional para aprobar por decreto el presupuesto de la seguridad social de 2027.",
+        "que_cambio": "El Ejecutivo francés vuelve a exponerse a la caída parlamentaria y su supervivencia pasa a depender del apoyo tácito o abstención del bloque de Marine Le Pen.",
+        "incierto": "Si Agrupación Nacional votará a favor de derribar al gabinete o facilitará su continuidad tras las concesiones en pensiones indexadas.",
+        "proximo_hito": "El debate y votación de las mociones de censura en la Asamblea Nacional francesa fijado para el viernes 11 de diciembre de 2026."
+      },
+      "fuentes": [
+        {
+          "id": "F060",
+          "nombre": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/8/french-government-faces-no-confidence-vote-over-budget-provision?traffic_source=rss",
+          "titulo": "French government faces no-confidence vote over budget provision",
+          "publicado": "2026-12-08T21:03:36+00:00"
+        },
+        {
+          "id": "F109",
+          "nombre": "France 24 (Español)",
+          "url": "https://www.france24.com/es/video/20261208-francia-lecornu-fuerza-la-aprobaci%C3%B3n-del-presupuesto-social-sin-votaci%C3%B3n",
+          "titulo": "Francia: Lecornu fuerza la aprobación del presupuesto social sin votación",
+          "publicado": "2026-12-08T18:56:12+00:00"
+        },
+        {
+          "id": "F136",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/gobierno-de-macron-activa-polémico-método-para-aprobar-presupuesto/a-80172669?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Gobierno de Macron activa polémico método para aprobar presupuesto",
+          "publicado": "2026-12-08T17:41:00+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Portrait_officiel_de_S%C3%A9bastien_Lecornu_-_Ministre_des_Arm%C3%A9es_%28cropped%29.jpg/1920px-Portrait_officiel_de_S%C3%A9bastien_Lecornu_-_Ministre_des_Arm%C3%A9es_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ancho": 1400,
+        "alto": 1866,
+        "descripcion": "Official portrait of Sébastien Lecornu (French Minister of the Armed Forces des Armées) ©Patrice Normand/Leextra",
+        "articulo_wikipedia": "Sébastien Lecornu",
+        "autor": "© Patrice Normand/Leextra via opale",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:Portrait_officiel_de_S%C3%A9bastien_Lecornu_-_Ministre_des_Arm%C3%A9es_(cropped).jpg",
+        "fecha_original": "2022-07-07 19:59:02",
+        "es_archivo": true
+      }
+    }
+  ],
+  "otras_noticias": [
+    {
+      "categoria": "estados_unidos",
+      "titular": "Negociaciones contrarreloj en el Congreso de EE. UU. para esquivar el cierre fiscal",
+      "explicacion": "Legisladores republicanos propusieron financiar provisionalmente al Gobierno federal hasta marzo para eludir una paralización administrativa este viernes. Las conversaciones ocurren bajo la amenaza de Donald Trump de frenar la asistencia militar a Ucrania y replegar contingentes en el exterior si no se aprueba una extensión presupuestaria.",
+      "proceso_id": "disputa-presupuesto-eeuu-ucrania",
+      "fuentes": [
+        {
+          "id": "F019",
+          "nombre": "France 24 (Español)",
+          "url": "https://www.france24.com/es/video/20261208-trump-amenaza-cortar-la-ayuda-a-ucrania-si-no-se-aprueba-el-presupuesto",
+          "titulo": "Trump amenaza cortar la ayuda a Ucrania si no se aprueba el presupuesto",
+          "publicado": "2026-12-08T22:09:01+00:00"
+        },
+        {
+          "id": "F054",
+          "nombre": "Clarín (Lo último)",
+          "url": "https://www.clarin.com/estados-unidos/republicanos-presentan-paquete-de-financiacion-temporal-para-evitar-cierre-del-gobierno_0_NYsGx7rC0l.html",
+          "titulo": "Republicanos presentan paquete de financiación temporal para evitar cierre del Gobierno",
+          "publicado": "2026-12-08T21:20:07+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "tecnologia",
+      "titular": "Anthropic restringe Claude tras detectar riesgos para el cifrado informático",
+      "explicacion": "La compañía limitó el acceso a sus modelos de inteligencia artificial para prevenir brechas de seguridad criptográfica en la red. Paralelamente, la Agencia de Seguridad Nacional de Estados Unidos señaló que actores extranjeros tienen como objetivo activo a las principales firmas tecnológicas del sector.",
+      "proceso_id": "amenaza-criptografia-ia-nsa",
+      "fuentes": [
+        {
+          "id": "F053",
+          "nombre": "Clarín (Lo último)",
+          "url": "https://www.clarin.com/estados-unidos/anthropic-bloquea-claude-para-investigar-debilidades-en-protocolos-de-cifrado_0_8HcMXQjBlk.html",
+          "titulo": "Anthropic bloquea Claude para investigar debilidades en protocolos de cifrado",
+          "publicado": "2026-12-08T21:20:10+00:00"
+        },
+        {
+          "id": "F118",
+          "nombre": "Financial Times (World)",
+          "url": "https://www.ft.com/content/fee70276-92d9-4a2d-a028-aa1a07c632df?syn-25a6b1a6=1",
+          "titulo": "NSA says foreign actors are ‘actively targeting’ leading US AI companies",
+          "publicado": "2026-12-08T18:34:51+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "america_latina",
+      "titular": "La ONU exige a Ecuador restablecer los derechos políticos de Rafael Correa",
+      "explicacion": "El Comité de Derechos Humanos de las Naciones Unidas determinó que el Estado ecuatoriano violó los derechos del expresidente y solicitó revisar la condena penal dictada en su contra. Asimismo, el organismo internacional reclamó restablecer el pago de su pensión vitalicia y reintegrarle plenamente su participación cívica.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F116",
+          "nombre": "France 24 (Español)",
+          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261208-la-onu-ordena-a-ecuador-restituir-los-derechos-pol%C3%ADticos-de-rafael-correa-y-revisar-su-condena",
+          "titulo": "La ONU ordena a Ecuador restituir los derechos políticos de Rafael Correa y revisar su condena",
+          "publicado": "2026-12-08T18:42:51+00:00"
+        },
+        {
+          "id": "F131",
+          "nombre": "El País (América)",
+          "url": "https://elpais.com/america/2026-12-08/la-onu-falla-a-favor-de-rafael-correa-y-pide-la-restitucion-de-sus-derechos-politicos-en-ecuador.html",
+          "titulo": "La ONU falla a favor de Rafael Correa y pide la restitución de sus derechos políticos en Ecuador",
+          "publicado": "2026-12-08T18:02:59+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "internacional",
+      "titular": "Casi cuatro millones de sirios han vuelto a sus hogares tras el fin del régimen de Asad",
+      "explicacion": "Dos años después de la transición política que puso fin a la dinastía de Bashar al Asad, cerca de cuatro millones de refugiados y desplazados retornaron a sus localidades. No obstante, la agencia de la ONU para los refugiados advirtió de que la escasez de fondos internacionales amenaza su subsistencia.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F102",
+          "nombre": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/8/syrians-celebrate-two-years-since-ouster-of-assad-dynasty?traffic_source=rss",
+          "titulo": "Syrians celebrate two years since ouster of Assad dynasty",
+          "publicado": "2026-12-08T19:08:48+00:00"
+        },
+        {
+          "id": "F192",
+          "nombre": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1168961",
+          "titulo": "Nearly 4 million Syrians return home two years after political transition",
+          "publicado": "2026-12-08T12:00:00+00:00"
+        }
+      ]
+    }
+  ],
+  "el_mundo_conectado": {
+    "titulo": "Fragmentación política y presión fiscal: el desafío de gobernar por decreto",
+    "hechos": [
+      "El Gobierno de Francia recurrió al artículo 49.3 para aprobar por decreto el presupuesto de la seguridad social ante la parálisis parlamentaria, enfrentando mociones de censura.",
+      "En Alemania, la ultraderecha de AfD asumió por primera vez el gobierno de un estado federado al ser investido Ulrich Siegmund en Sajonia-Anhalt.",
+      "El Congreso de Estados Unidos enfrenta negociaciones contrarreloj para extender la financiación presupuestaria y evitar la parálisis administrativa federal."
+    ],
+    "analisis": [
+      "La fragmentación legislativa en las economías avanzadas impone crecientes costos a la gestión de las finanzas públicas. En Francia, el recurso del Ejecutivo a mecanismos de excepción para sortear la parálisis parlamentaria evidencia la extrema dificultad de consolidar las cuentas públicas bajo un Congreso dividido. Para contener mociones de censura, el gabinete se ve forzado a mantener compromisos de gasto rígidos, como la indexación de pensiones a la inflación, lo que posterga el saneamiento del déficit estructural y presiona las primas de riesgo soberano.",
+      "Esta fragilidad fiscal se entrelaza con la erosión de los consensos institucionales en Europa, ilustrada por la investidura de AfD en Sajonia-Anhalt, un fenómeno que profundiza la polarización partidaria y complica la coordinación financiera entre los estados federados y el gobierno federal. De manera paralela, las recurrentes extensiones de gasto provisional en Washington muestran cómo la polarización supedita las decisiones presupuestarias a disputas tácticas de corto plazo, añadiendo volatilidad macroeconómica y debilitando la certidumbre indispensable para sostener la solvencia fiscal soberana."
+    ],
+    "escenarios": [
+      "Una eventual aprobación de la moción de censura en Francia podría derrumbar al Ejecutivo, encareciendo los costos de endeudamiento del Tesoro y profundizando la incertidumbre presupuestaria de cara a los comicios presidenciales.",
+      "La falta de consenso en el Congreso estadounidense podría derivar en una paralización parcial de la administración federal, afectando la operatividad estatal e interrumpiendo fondos de cooperación exterior.",
+      "El precedente de gobernabilidad de AfD en Sajonia-Anhalt podría incentivar un debilitamiento progresivo de los cordones sanitarios en otros parlamentos regionales europeos, dificultando la estabilidad de futuras coaliciones legislativas."
+    ]
+  },
+  "que_hay_que_seguir": [
+    {
+      "fecha": "2026-12-10",
+      "evento": "Declaración a puerta cerrada de Jensen Huang ante el Comité de Inteligencia de la Cámara de Representantes",
+      "relevancia": "Aportará detalles clave sobre la supervisión de canales tecnológicos estratégicos y el alcance de las infracciones a los controles de exportación impuestos hacia China.",
+      "fuentes": [
+        {
+          "id": "F015",
+          "nombre": "BBC Mundo",
+          "url": "https://www.bbc.com/mundo/articles/c623j2m4g83jo?at_medium=RSS&at_campaign=rss",
+          "titulo": "El ejecutivo acusado en EE.UU. de desviar chips de Nvidia a China valorados en miles de millones de dólares",
+          "publicado": "2026-12-08T22:11:24+00:00"
+        },
+        {
+          "id": "F040",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/national/2026/12/chinese-ceo-working-on-behalf-of-megaspeed-diverted-nvidia-ai-chips-to-china-us-indictment-alleges/",
+          "titulo": "Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, US indictment alleges",
+          "publicado": "2026-12-08T21:56:35+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-11",
+      "evento": "Votación de las mociones de censura contra el primer ministro Sébastien Lecornu en la Asamblea Nacional francesa",
+      "relevancia": "Determina la continuidad del Ejecutivo galo y la estabilidad presupuestaria de la segunda economía de la eurozona, bajo vigilancia por su elevado déficit soberano.",
+      "fuentes": [
+        {
+          "id": "F060",
+          "nombre": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/8/french-government-faces-no-confidence-vote-over-budget-provision?traffic_source=rss",
+          "titulo": "French government faces no-confidence vote over budget provision",
+          "publicado": "2026-12-08T21:03:36+00:00"
+        },
+        {
+          "id": "F109",
+          "nombre": "France 24 (Español)",
+          "url": "https://www.france24.com/es/video/20261208-francia-lecornu-fuerza-la-aprobaci%C3%B3n-del-presupuesto-social-sin-votaci%C3%B3n",
+          "titulo": "Francia: Lecornu fuerza la aprobación del presupuesto social sin votación",
+          "publicado": "2026-12-08T18:56:12+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-11",
+      "evento": "Vencimiento del plazo legal en el Congreso de Estados Unidos para aprobar el presupuesto gubernamental",
+      "relevancia": "Evitaría una parálisis administrativa del Gobierno federal estadounidense, con impacto directo en el financiamiento estatal ordinario y programas de asistencia militar exterior.",
+      "fuentes": [
+        {
+          "id": "F019",
+          "nombre": "France 24 (Español)",
+          "url": "https://www.france24.com/es/video/20261208-trump-amenaza-cortar-la-ayuda-a-ucrania-si-no-se-aprueba-el-presupuesto",
+          "titulo": "Trump amenaza cortar la ayuda a Ucrania si no se aprueba el presupuesto",
+          "publicado": "2026-12-08T22:09:01+00:00"
+        },
+        {
+          "id": "F054",
+          "nombre": "Clarín (Lo último)",
+          "url": "https://www.clarin.com/estados-unidos/republicanos-presentan-paquete-de-financiacion-temporal-para-evitar-cierre-del-gobierno_0_NYsGx7rC0l.html",
+          "titulo": "Republicanos presentan paquete de financiación temporal para evitar cierre del Gobierno",
+          "publicado": "2026-12-08T21:20:07+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "Sin fecha confirmada",
+      "evento": "Tratamiento legislativo en el Senado argentino del proyecto de Presupuesto para el sector universitario",
+      "relevancia": "Resulta determinante para definir los recursos asignados a las universidades públicas y cerrar las pautas de consolidación fiscal del gobierno argentino para el próximo ciclo.",
+      "fuentes": [
+        {
+          "id": "F061",
+          "nombre": "Clarín (Lo último)",
+          "url": "https://www.clarin.com/politica/pelea-presupuesto-gobierno-demora-propuesta-universidades-rectores-aferran-aprobado-diputados_0_hdk1ZLyFFP.html",
+          "titulo": "La pelea por el Presupuesto: el Gobierno demora una propuesta a las universidades y los rectores se aferran a lo aprobado en Diputados",
+          "publicado": "2026-12-08T21:01:59+00:00"
+        }
+      ]
+    }
+  ],
+  "washington_y_alrededores": {
+    "noticias_dmv": [
+      {
+        "tema": "Transporte público",
+        "titular": "Arlington proyecta una nueva línea de autobús entre Shirlington y Crystal City",
+        "resumen": "La Junta del Condado de Arlington solicitará 2,4 millones de dólares para financiar la futura línea ART Route 85. El servicio conectará las zonas de Shirlington y Crystal City mediante South Glebe Road y la calle 23 Sur, cubriendo un corredor que carecía de transporte directo.",
+        "fuentes": [
+          {
+            "id": "F069",
+            "nombre": "ARLnow",
+            "url": "https://www.arlnow.com/2026/12/08/arlington-may-seek-2-4m-for-new-bus-route-from-shirlington-to-crystal-city/",
+            "titulo": "Arlington may seek $2.4M for new bus route from Shirlington to Crystal City",
+            "publicado": "2026-12-08T20:45:05+00:00"
+          }
+        ]
+      },
+      {
+        "tema": "Infraestructura hospitalaria",
+        "titular": "Children's National Hospital trasladará su sede al antiguo complejo Walter Reed",
+        "resumen": "La alcaldía distrital y el gobierno federal acordaron la cesión de 15 acres en el Distrito 4 para reubicar las instalaciones principales del centro pediátrico. El traslado desde el complejo de MedStar permitirá expandir la atención médica infantil en un espacio adaptado al crecimiento institucional.",
+        "fuentes": [
+          {
+            "id": "F160",
+            "nombre": "Washington City Paper",
+            "url": "https://washingtoncitypaper.com/article/798238/dc-gets-to-keep-childrens-hospital-but-east-of-the-river-distance-matters/",
+            "titulo": "D.C. Gets to Keep Children’s Hospital, But East of the River “Distance Matters”",
+            "publicado": "2026-12-08T15:58:52+00:00"
+          }
+        ]
+      }
+    ],
+    "en_el_barrio": [
+      {
+        "zona": "Noroeste de Washington",
+        "detalle": "En el complejo City Ridge, ubicado en Ridge Square NW junto a Wisconsin Avenue, abrió el restaurante Jax Bar & Grill en el local antes ocupado por King Street Oyster, ofreciendo cocina estadounidense tradicional, ostras y una pizzería asociada.",
+        "fuentes": [
+          {
+            "id": "F148",
+            "nombre": "PoPville",
+            "url": "https://www.popville.com/2026/12/jax-bar-grill-opened-dc-old-king-street-oyster-space-tenleytown-wegmans/",
+            "titulo": "Jax Bar & Grill opened in the the old King Street Oyster space across from Wegmans",
+            "publicado": "2026-12-08T16:45:40+00:00"
+          }
+        ]
+      }
+    ]
+  },
+  "rincon_millonario": {
+    "resumen": "River Plate encara la preparación para la final del Torneo Clausura frente a Rosario Central con árbitro confirmado y gestiones de mercado en marcha, mientras los antiguos futbolistas del club compiten en el fútbol europeo.",
+    "items": [
+      {
+        "protagonista": "Yael Falcón Pérez",
+        "estado": "Confirmado",
+        "titular": "Yael Falcón Pérez arbitrará la final del Clausura frente a Rosario Central",
+        "detalle": "La Liga Profesional designó a Yael Falcón Pérez como árbitro de la definición que se jugará el sábado 12 de diciembre en La Plata. El juez estará secundado en las bandas por Cristian Navarro y Pablo Gualtieri, mientras que Lucas Novelli supervisará el VAR.",
+        "fuentes": [
+          {
+            "id": "F067",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-rosariocentral-yaelfalconperez-torneoclausura-estadiounicodiegoarmandomaradona-var_0_EuxggUBpDp.html",
+            "titulo": "Cómo les fue a River y Central con Falcón Pérez, el árbitro de la final del Clausura",
+            "publicado": "2026-12-08T20:56:45+00:00"
+          },
+          {
+            "id": "F082",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/08/la-afa-confirmo-el-arbitro-para-la-final-del-torneo-clausura-entre-river-plate-y-rosario-central-quien-estara-a-cargo-del-var/",
+            "titulo": "La AFA confirmó el árbitro para la final del Torneo Clausura entre River Plate y Rosario Central: quién estará a cargo del VAR",
+            "publicado": "2026-12-08T20:02:29+00:00"
+          },
+          {
+            "id": "F091",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/futbol-primera/arbitro-confirmado-final-clausra-rosariio-central-vs-river-plate-yael-falcon-perez-var-lucas-novelli_0_AIKGeIZKiw.html",
+            "titulo": "Árbitro confirmado para la final del Clausura entre Rosario Central y River",
+            "publicado": "2026-12-08T19:36:58+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Mauro Coronel",
+        "estado": "Confirmado",
+        "titular": "River avanza en las negociaciones para incorporar al defensor Mauro Coronel",
+        "detalle": "La directiva de River Plate inició conversaciones formales con Nacional de Paraguay para fichar al marcador central de 18 años. El presidente paraguayo, Enrique Sánchez, confirmó una reunión con Stefano Di Carlo para debatir las condiciones económicas y los plazos de la eventual transferencia.",
+        "fuentes": [
+          {
+            "id": "F153",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-plate-interes-mauro-coronel-paraguay-presidente-oferta_0_tatLSN4cOp.html",
+            "titulo": "River acelera por un joven defensor: reunión entre presidentes y optimismo",
+            "publicado": "2026-12-08T16:22:00+00:00"
+          },
+          {
+            "id": "F225",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/08/river-plate-hizo-una-oferta-formal-por-una-joya-del-futbol-sudamericano-tiene-18-anos-y-ya-debuto-en-su-seleccion/",
+            "titulo": "River Plate hizo una oferta formal por una joya del fútbol sudamericano: tiene 18 años y ya debutó en su selección",
+            "publicado": "2026-12-08T00:33:51+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Enzo Fernández",
+        "estado": "Confirmado",
+        "titular": "Enzo Fernández fue titular en la caída del Manchester City en Barcelona",
+        "detalle": "El mediocampista argentino integró la alineación titular del Manchester City, que cayó derrotado 2-1 frente al Barcelona en el Camp Nou por la Liga de Campeones. Durante el primer tiempo del compromiso continental, Fernández estrelló un remate en el poste del conjunto español.",
+        "fuentes": [
+          {
+            "id": "F030",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/08/el-manchester-city-de-enzo-fernandez-ante-barcelona-sera-uno-de-los-partidos-estelares-en-el-cierre-del-ano-de-la-champions-league-la-agenda-completa/",
+            "titulo": "El Manchester City de Enzo Fernández cayó 2-1 en su visita al Barcelona por la Champions League: la agenda completa",
+            "publicado": "2026-12-08T22:03:42+00:00"
+          },
+          {
+            "id": "F188",
+            "nombre": "Clarín (Deportes)",
+            "url": "https://www.clarin.com/deportes/barcelona-vs-manchester-city-champions-league-vivo-hora-juegan-formaciones-ver-partido_0_bHHS46qaoe.html",
+            "titulo": "Barcelona vs Manchester City, por la Champions League, EN VIVO: a qué hora juegan, formaciones y cómo ver el partido",
+            "publicado": "2026-12-08T12:41:42+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Franco Mastantuono",
+        "estado": "Confirmado",
+        "titular": "Franco Mastantuono participa en el triunfo liguero de la Fiorentina",
+        "detalle": "El atacante surgido de River aportó una destacada labor en la victoria 3-1 de la Fiorentina frente al Cagliari por la Serie A. El juvenil inició la maniobra del empate parcial y recuperó el balón que derivó en la posterior ventaja del elenco toscano.",
+        "fuentes": [
+          {
+            "id": "F227",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/07/el-doblete-del-argentino-mateo-pellegrino-en-la-victoria-de-la-fiorentina-sobre-cagliari-la-participacion-de-mastantuono/",
+            "titulo": "El doblete del argentino Mateo Pellegrino en la victoria de la Fiorentina sobre Cagliari: la participación de Mastantuono",
+            "publicado": "2026-12-07T22:55:16+00:00"
+          }
+        ]
+      }
+    ]
+  },
+  "diccionario_contextual": [
+    {
+      "termino": "AfD",
+      "categoria": "Instituciones",
+      "definicion": "Alternativa para Alemania es un partido político alemán de extrema derecha cuya rama regional en Sajonia-Anhalt ha sido clasificada como extremista confirmada, logrando asumir por primera vez el gobierno de un estado federado."
+    },
+    {
+      "termino": "cordón sanitario",
+      "categoria": "Términos políticos",
+      "definicion": "Estrategia política de aislamiento adoptada por los partidos tradicionales para impedir que las formaciones de extrema derecha accedan al poder ejecutivo, un pacto que fue quebrado recientemente en Sajonia-Anhalt."
+    },
+    {
+      "termino": "artículo 49.3",
+      "categoria": "Términos jurídicos",
+      "definicion": "Mecanismo de la Constitución francesa que permite al primer ministro aprobar un proyecto de ley, como el presupuesto social, sin someterlo a votación en la Asamblea Nacional, arriesgándose a mociones de censura."
+    },
+    {
+      "termino": "Megaspeed",
+      "categoria": "Instituciones",
+      "definicion": "Empresa singapurense vinculada a una trama judicial por actuar supuestamente como compañía fachada para eludir restricciones comerciales y desviar de forma ilícita microchips avanzados de inteligencia artificial hacia Pekín."
+    },
+    {
+      "termino": "Nvidia",
+      "categoria": "Instituciones",
+      "definicion": "Gigante tecnológico estadounidense especializado en semiconductores avanzados y procesadores gráficos cuyos microchips de inteligencia artificial son objeto de estrictas restricciones de exportación para evitar su uso militar en China."
+    },
+    {
+      "termino": "Sajonia-Anhalt",
+      "categoria": "Regiones",
+      "definicion": "Estado federado alemán donde Ulrich Siegmund se convirtió en el primer líder estatal de la ultraderecha, marcando un punto de inflexión histórico y rompiendo el tradicional aislamiento político de la posguerra."
+    },
+    {
+      "termino": "Friedrich Merz",
+      "categoria": "Instituciones",
+      "definicion": "Canciller alemán y líder de la Unión Demócrata Cristiana que admitió con inquietud la ruptura del cordón sanitario tras la investidura de la ultraderecha, enfrentando tensiones internas en su propia formación."
+    },
+    {
+      "termino": "Shuwei «Sam» Shao",
+      "categoria": "Instituciones",
+      "definicion": "Ejecutivo chino imputado penalmente por la justicia de Estados Unidos junto a otros socios por conspirar para contrabandear servidores equipados con microchips avanzados hacia China eludiendo los controles de exportación."
+    },
+    {
+      "termino": "Sébastien Lecornu",
+      "categoria": "Instituciones",
+      "definicion": "Primer ministro de Francia que activó un mecanismo constitucional excepcional para aprobar el presupuesto de la seguridad social sin votación, enfrentando mociones de censura que amenazan la continuidad de su gobierno."
+    },
+    {
+      "termino": "Agrupación Nacional",
+      "categoria": "Instituciones",
+      "definicion": "Partido político francés de ultraderecha liderado por Marine Le Pen, cuyo bloque parlamentario tiene en sus manos la decisión definitiva de respaldar o derribar al gabinete mediante los votos de censura."
+    },
+    {
+      "termino": "déficit estructural",
+      "categoria": "Conceptos económicos",
+      "definicion": "Desajuste permanente en las cuentas públicas donde los gastos superan de forma sostenida a los ingresos, agravando la presión sobre el endeudamiento soberano y la fragilidad fiscal de economías como la francesa."
+    },
+    {
+      "termino": "primas de riesgo",
+      "categoria": "Conceptos económicos",
+      "definicion": "Sobreprecio que un país debe pagar para financiarse en los mercados de deuda en comparación con economías más estables, indicador que suele elevarse ante la inestabilidad presupuestaria y el riesgo político."
+    }
+  ],
+  "control_calidad": {
+    "modelo": "gemini-3.8-flash",
+    "bloques": {
+      "grandes": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-08T17:25:27-05:00"
+      },
+      "otras": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-08T17:26:46-05:00"
+      },
+      "local": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-08T17:27:59-05:00"
+      },
+      "sintesis": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-08T17:29:19-05:00"
+      }
+    },
+    "llamadas_gemini": 8,
+    "ejecuciones": 1,
+    "avisos": [
+      "Edición extensa: 2495 palabras (objetivo 1.200–1.500). Condensa C, F y G y acorta frases sin perder hechos."
+    ],
+    "elementos_retirados": [
+      "Verificación de datos — otras_noticias[0]: «La decisión [...] abre un vacío de liderazgo en el ala progresista del partido.» → Ninguna de las fuentes citadas menciona que su candidatura al Senado genere o abra un vacío de liderazgo en el ala progresista. (no_respaldada). Corrige según las fuentes citadas o elimina la afirmación.",
+      "noticias_dmv[1] «El Concejo de Washington exige retirar a la Guardia Nacional de las ca»: el texto no coincide con las fuentes citadas ['F146'] (no comparten nombres propios suficientes). Cita las fuentes correctas o corrige el texto.",
+      "en_el_barrio[0] «The Collection at Chevy Chase, sobre Wisconsin Avenue, organiza un fes»: cifras no presentes en las fuentes citadas: ['0', '18']. Elimínalas o cita la fuente que las contiene."
+    ],
+    "noticias_en_lote": 230,
+    "verificacion": "mecánica + verificador independiente por afirmación"
+  },
+  "correcciones": []
+}

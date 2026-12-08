@@ -1,7 +1,20 @@
 {
-  "ultima_edicion": "2026-12-07",
-  "total_ediciones": 7,
+  "ultima_edicion": "2026-12-08",
+  "total_ediciones": 8,
   "ediciones": [
+    {
+      "fecha": "2026-12-08",
+      "fecha_legible": "Martes, 8 de diciembre de 2026",
+      "numero_edicion": 8,
+      "publicado": "2026-12-08T17:29:23-05:00",
+      "titular_principal": "La ultraderecha de AfD asume por primera vez el gobierno de un estado federado alemán",
+      "titulares": [
+        "La ultraderecha de AfD asume por primera vez el gobierno de un estado federado alemán",
+        "EE. UU. acusa formalmente a tres empresarios de desviar chips de IA de Nvidia hacia China",
+        "Francia aprueba por decreto el presupuesto social y queda al borde de una moción de censura"
+      ],
+      "archivo": "data/ediciones/2026-12-08.json"
+    },
     {
       "fecha": "2026-12-07",
       "fecha_legible": "Lunes, 7 de diciembre de 2026",
