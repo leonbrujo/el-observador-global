@@ -1,7 +1,19 @@
 {
-  "ultima_edicion": "2026-12-08",
-  "total_ediciones": 8,
+  "ultima_edicion": "2026-12-10",
+  "total_ediciones": 9,
   "ediciones": [
+    {
+      "fecha": "2026-12-10",
+      "fecha_legible": "Jueves, 10 de diciembre de 2026",
+      "numero_edicion": 9,
+      "publicado": "2026-12-10T10:28:14-05:00",
+      "titular_principal": "Vladimir Putin reivindica el arsenal nuclear ruso y promete continuar la ofensiva en Ucrania",
+      "titulares": [
+        "Vladimir Putin reivindica el arsenal nuclear ruso y promete continuar la ofensiva en Ucrania",
+        "La Unión Europea alcanza un acuerdo político para la regulación del euro digital"
+      ],
+      "archivo": "data/ediciones/2026-12-10.json"
+    },
     {
       "fecha": "2026-12-08",
       "fecha_legible": "Martes, 8 de diciembre de 2026",

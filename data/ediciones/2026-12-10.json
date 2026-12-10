@@ -1,0 +1,431 @@
+{
+  "version_esquema": 2,
+  "fecha": "2026-12-10",
+  "fecha_legible": "Jueves, 10 de diciembre de 2026",
+  "numero_edicion": 9,
+  "publicado": "2026-12-10T10:28:14-05:00",
+  "cierre_informativo": "2026-12-10T09:27-05:00",
+  "palabras": 1638,
+  "tiempo_lectura_min": 8,
+  "el_mundo_hoy": {
+    "resumen_ejecutivo": "La jornada estuvo marcada por la comparecencia anual del presidente ruso Vladimir Putin, quien reivindicó el arsenal nuclear de su país frente a la OTAN y prometió continuar la ofensiva en Ucrania. En el ámbito económico, la inflación interanual en Estados Unidos se mantuvo estable en el 3,7% durante noviembre. En Europa, el Consejo de la UE y la Eurocámara alcanzaron un acuerdo político para regular el euro digital, garantizando la gratuidad de los servicios básicos para los consumidores.",
+    "puntos_clave": [
+      "Vladimir Putin afirmó que el arsenal nuclear táctico de Rusia es varias veces superior al de la OTAN durante su conferencia anual.",
+      "La tasa de inflación interanual en Estados Unidos se situó en el 3,7% en noviembre, según el informe del Departamento de Trabajo.",
+      "La Unión Europea acordó el marco legislativo para el euro digital, cuyo desarrollo técnico por parte del BCE apunta a 2029.",
+      "El presidente de Maldivas declaró el estado de desastre ante la proximidad del ciclón Kaani en el océano Índico."
+    ]
+  },
+  "tres_grandes_noticias": [
+    {
+      "categoria": "Geopolítica",
+      "antetitulo": "Tensión en Europa del Este",
+      "titular": "Vladimir Putin reivindica el arsenal nuclear ruso y promete continuar la ofensiva en Ucrania",
+      "bajada": "Durante su conferencia de prensa anual, el mandatario ruso afirmó que sus fuerzas retienen la iniciativa estratégica frente a la OTAN.",
+      "que_paso": "Durante su conferencia de prensa anual de fin de año en Moscú, el presidente ruso Vladimir Putin afirmó que las fuerzas de su país mantienen la iniciativa estratégica en el conflicto con Ucrania. Asimismo, el mandatario sostuvo que Rusia posee un arsenal nuclear táctico varias veces superior al de los países de la OTAN y anunció el refuerzo militar en el exclave de Kaliningrado.",
+      "por_que": "La comparecencia televisada busca proyectar solidez política e institucional en medio del prolongado desgaste derivado del conflicto bélico y marcar posiciones disuasorias frente a los países europeos.",
+      "antecedentes": "La guerra entre Rusia y Ucrania se aproxima a cumplir cinco años con un frente de combate de 1.200 kilómetros que observadores calificados consideran virtualmente estancado a pesar de los recientes avances rusos.",
+      "actores": "El presidente Vladimir Putin encabezó el evento ante la opinión pública rusa, mientras los gobiernos europeos de la OTAN monitorean la retórica nuclear y las maniobras tácticas del Kremlin.",
+      "importancia": "La reafirmación del potencial atómico y la decisión de fortalecer Kaliningrado intensifican la brecha de seguridad entre Rusia y el bloque de la Alianza Atlántica en el Báltico.",
+      "consecuencias": "El discurso prolonga las previsiones de un conflicto duradero, obligando a los países vecinos a elevar sus presupuestos de defensa y mantener los planes de contingencia militar.",
+      "que_observar": "El impacto del despliegue de sistemas defensivos en el exclave báltico y las eventuales respuestas diplomáticas de la OTAN ante las advertencias rusas.",
+      "seguimiento": {
+        "proceso_id": "escalada-rusia-ucrania-2026",
+        "es_continuacion": true,
+        "antes_sabiamos": "Las fuerzas rusas intensificaron los ataques contra infraestructuras en Kiev y Cherníhiv, provocando víctimas civiles y daños materiales.",
+        "novedad": "Vladimir Putin afirmó en su conferencia de fin de año que Rusia mantendrá la ofensiva en el Donbás y destacó la superioridad de su arsenal nuclear frente a la OTAN.",
+        "que_cambio": "El Kremlin ratificó públicamente su determinación de sostener la ofensiva terrestre y reforzar la cobertura defensiva en Kaliningrado.",
+        "incierto": "La capacidad militar rusa para consolidar avances territoriales permanentes frente al desgaste económico interno.",
+        "proximo_hito": "Los debates de la OTAN y los países europeos sobre la respuesta estratégica y la ayuda militar adicional a Ucrania."
+      },
+      "fuentes": [
+        {
+          "id": "F059",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/world/2026/12/putin-is-set-to-hold-his-annual-year-end-news-conference/",
+          "titulo": "Putin boasts about Russia’s position in Ukraine and nuclear arsenal in his year-end news conference",
+          "publicado": "2026-12-10T13:57:26+00:00"
+        },
+        {
+          "id": "F075",
+          "nombre": "Clarín (Lo último)",
+          "url": "https://www.clarin.com/mundo/vladimir-putin-jacta-arsenal-nuclear-promete-seguir-guerra-ucrania-habla-tradicional-conferencia-fin-ano_0_BIdVUVbCnh.html",
+          "titulo": "Vladimir Putin se jacta de su arsenal nuclear, promete seguir la guerra en Ucrania y habla de todo en su tradicional conferencia de fin de año",
+          "publicado": "2026-12-10T13:37:30+00:00"
+        },
+        {
+          "id": "F125",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/putin-se-jacta-del-arsenal-nuclear-ruso-superior-al-de-la-otan/a-80188833?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Putin se jacta del arsenal nuclear ruso, \"superior\" al de la OTAN",
+          "publicado": "2026-12-10T11:43:00+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Vladimir_Putin_%282026_02_23%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "ancho": 1400,
+        "alto": 1928,
+        "descripcion": "Vladimir Putin con il colonnello Vjacheslav Vedenin",
+        "articulo_wikipedia": "Vladimir Putin",
+        "autor": "Kremlin.ru",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:Vladimir_Putin_(2026_02_23)_(cropped).jpg",
+        "fecha_original": "2026-02-23",
+        "es_archivo": true
+      }
+    },
+    {
+      "categoria": "Instituciones",
+      "antetitulo": "Integración europea",
+      "titular": "La Unión Europea alcanza un acuerdo político para la regulación del euro digital",
+      "bajada": "El Consejo de la UE y la Eurocámara pactaron el marco jurídico que garantiza la gratuidad de los servicios básicos de la nueva divisa.",
+      "que_paso": "El Consejo de la Unión Europea y el Parlamento Europeo alcanzaron un acuerdo político sobre el marco legislativo que regulará el euro digital. La normativa garantizará que los servicios básicos de tenencia, envío y recepción de la divisa electrónica sean gratuitos para los consumidores, manteniendo el efectivo como medio de pago plenamente disponible.",
+      "por_que": "El proyecto busca ofrecer una alternativa pública de pago electrónico respaldada por el Banco Central Europeo, reduciendo la dependencia estratégica del bloque comunitario respecto a plataformas internacionales como Visa o MasterCard.",
+      "antecedentes": "El Banco Central Europeo ha promovido la creación de una moneda digital pública de curso legal para responder al crecimiento exponencial de las transacciones electrónicas y reforzar la infraestructura bancaria europea.",
+      "actores": "El comisario de Economía de la Unión Europea, Valdis Dombrovskis, celebró el consenso legislativo, cuyo expediente fue coordinado en la Eurocámara por el eurodiputado Fernando Navarrete.",
+      "importancia": "El compromiso institucional otorga al Banco Central Europeo la certidumbre jurídica necesaria para proseguir con el desarrollo técnico de la moneda digital con vistas a su lanzamiento previsto hacia 2029.",
+      "consecuencias": "La medida fortalecerá la soberanía de los sistemas de pagos comunitarios y fomentará la innovación financiera sin menoscabar la privacidad ni la accesibilidad del dinero en efectivo.",
+      "que_observar": "La posterior aprobación formal por ambas instituciones comunitarias y la fijación por parte del Banco Central Europeo de los límites máximos de tenencia autorizados por persona.",
+      "seguimiento": {
+        "proceso_id": "euro-digital-bce",
+        "es_continuacion": false,
+        "antes_sabiamos": "",
+        "novedad": "El Consejo de la UE y el Parlamento Europeo acordaron la legislación marco para regular el futuro euro digital.",
+        "que_cambio": "Se fija la gratuidad de las funciones básicas para consumidores y se mantiene la convivencia obligatoria con el dinero en efectivo.",
+        "incierto": "El grado de adopción por parte de los usuarios finales y los límites definitivos que fijará el BCE sobre la tenencia individual.",
+        "proximo_hito": "La votación formal de ratificación en la Eurocámara y el Consejo antes de proseguir el desarrollo técnico del BCE hacia 2029."
+      },
+      "fuentes": [
+        {
+          "id": "F113",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/acuerdo-en-la-ue-sobre-la-legislación-del-futuro-euro-digital/a-80189978?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Acuerdo en la UE sobre la legislación del futuro euro digital",
+          "publicado": "2026-12-10T12:07:00+00:00"
+        },
+        {
+          "id": "F177",
+          "nombre": "El País (Economía)",
+          "url": "https://elpais.com/economia/2026-12-10/la-eurozona-despeja-los-obstaculos-legales-para-tener-su-divisa-digital-esta-decada.html",
+          "titulo": "La Eurozona despeja los obstáculos legales para tener su euro digital esta década",
+          "publicado": "2026-12-10T07:17:47+00:00"
+        }
+      ]
+    }
+  ],
+  "otras_noticias": [
+    {
+      "categoria": "Internacional",
+      "titular": "El presidente de Maldivas declara el estado de desastre ante la llegada del ciclón Kaani",
+      "explicacion": "Las autoridades del archipiélago en el océano Índico instaron a la población a abastecerse de agua, alimentos y medicinas, además de permanecer en interiores y evitar los desplazamientos marítimos no esenciales frente al avance del fenómeno climático.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F003",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/world/2026/12/maldives-president-declares-state-of-disaster-as-cyclone-kaani-approaches/",
+          "titulo": "Maldives president declares state of disaster as Cyclone Kaani approaches",
+          "publicado": "2026-12-10T14:24:12+00:00"
+        }
+      ]
+    }
+  ],
+  "el_mundo_conectado": {
+    "titulo": "Presiones inflacionarias y tensiones geopolíticas condicionan el panorama macroeconómico global",
+    "hechos": [
+      "La tasa de inflación interanual en Estados Unidos se mantuvo en el 3,7% en noviembre.",
+      "Vladimir Putin reiteró en Moscú la continuidad de la ofensiva militar rusa y su superioridad en armamento atómico frente a la Alianza Atlántica."
+    ],
+    "analisis": [
+      "La persistencia de la inflación en la principal economía global, impulsada por componentes como la vivienda y la alimentación, limita el margen de maniobra de las autoridades monetarias y mantiene la presión sobre los costos financieros. Este fenómeno de precios rígidos complica la convergencia hacia los objetivos de estabilidad y repercute directamente en las expectativas de los mercados internacionales.",
+      "En paralelo, la prolongación de los conflictos geopolíticos en Europa del Este refuerza las tensiones sobre las cadenas de suministro y los presupuestos fiscales destinados a defensa, elevando el gasto público en los países aliados y alterando la asignación eficiente de recursos en un contexto de menor dinamismo económico."
+    ],
+    "escenarios": [
+      "Si la inflación estadounidense muestra una mayor resistencia a la baja, la Reserva Federal podría verse obligada a prolongar una postura monetaria restrictiva por un período más extenso.",
+      "Una intensificación de la confrontación en Europa del Este podría traducirse en mayores incrementos en los desembolsos de defensa europeos, afectando la consolidación fiscal de los Estados miembros."
+    ]
+  },
+  "que_hay_que_seguir": [
+    {
+      "fecha": "2026-12-10",
+      "evento": "Votación de confianza en la Knéset para la formación del gobierno minoritario encabezado por Gadi Eisenkot en Israel.",
+      "relevancia": "Define la estabilidad política inmediata de Israel y el posible fin de la gestión del actual liderazgo gubernamental en medio de tensiones regionales.",
+      "fuentes": [
+        {
+          "id": "F097",
+          "nombre": "France 24 (Español)",
+          "url": "https://www.france24.com/es/video/20261210-eisenkot-se-juega-la-formaci%C3%B3n-de-su-gobierno-en-israel-ante-la-oposici%C3%B3n-de-netanyahu",
+          "titulo": "Eisenkot se juega la formación de su Gobierno en Israel ante la oposición de Netanyahu",
+          "publicado": "2026-12-10T12:50:25+00:00"
+        },
+        {
+          "id": "F129",
+          "nombre": "Financial Times (World)",
+          "url": "https://www.ft.com/content/f68cda41-ba27-4072-a134-dfa069a85bff?syn-25a6b1a6=1",
+          "titulo": "Israel’s Eisenkot readies for vote to oust Netanyahu",
+          "publicado": "2026-12-10T11:25:41+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "Sin fecha confirmada",
+      "evento": "Votación formal de ratificación en la Eurocámara y el Consejo sobre la legislación del euro digital.",
+      "relevancia": "Constituye un paso institucional clave para dotar de certidumbre jurídica al Banco Central Europeo en el desarrollo técnico de la nueva divisa hacia 2029.",
+      "fuentes": [
+        {
+          "id": "F113",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/acuerdo-en-la-ue-sobre-la-legislación-del-futuro-euro-digital/a-80189978?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Acuerdo en la UE sobre la legislación del futuro euro digital",
+          "publicado": "2026-12-10T12:07:00+00:00"
+        },
+        {
+          "id": "F177",
+          "nombre": "El País (Economía)",
+          "url": "https://elpais.com/economia/2026-12-10/la-eurozona-despeja-los-obstaculos-legales-para-tener-su-divisa-digital-esta-decada.html",
+          "titulo": "La Eurozona despeja los obstáculos legales para tener su euro digital esta década",
+          "publicado": "2026-12-10T07:17:47+00:00"
+        }
+      ]
+    }
+  ],
+  "washington_y_alrededores": {
+    "noticias_dmv": [
+      {
+        "tema": "Transporte y tarifas del Metro",
+        "titular": "Metro evalúa opciones presupuestarias con posibles aumentos de tarifas",
+        "resumen": "El director de Metro, Randy Clarke, presentó dos opciones presupuestarias a la junta directiva: un incremento del 11% en las tarifas si la región aporta 460 millones adicionales en fondos de capital, o un aumento del 22.2% acompañado de recortes de servicios que eliminarían las rutas de autobús A71 y F61.",
+        "fuentes": [
+          {
+            "id": "F101",
+            "nombre": "ARLnow",
+            "url": "https://www.arlnow.com/2026/12/10/morning-notes-for-december-10-2026/",
+            "titulo": "Morning Notes for December 10, 2026",
+            "publicado": "2026-12-10T12:30:32+00:00"
+          }
+        ]
+      },
+      {
+        "tema": "Seguridad y sucesos en el DMV",
+        "titular": "Arresto de un hombre y un menor tras persecución en Arlington",
+        "resumen": "Un hombre de 22 años y un adolescente fueron detenidos por la policía de Arlington tras una persecución a pie cerca de Columbia Pike. Las autoridades recuperaron dos armas de fuego, incluyendo una pistola estilo AR, escalas digitales y drogas sospechosas.",
+        "fuentes": [
+          {
+            "id": "F030",
+            "nombre": "ARLnow",
+            "url": "https://www.arlnow.com/2026/12/10/man-and-teen-arrested-with-guns-drugs-after-foot-chase-near-columbia-pike/",
+            "titulo": "Man and teen arrested with guns, drugs after foot chase near Columbia Pike",
+            "publicado": "2026-12-10T14:15:10+00:00"
+          }
+        ]
+      },
+      {
+        "tema": "Seguridad y sucesos en el DMV",
+        "titular": "Incendio en un edificio de gran altura en el noroeste de Washington",
+        "resumen": "Un incendio nocturno en un edificio de la cuadra 6100 de 16th Street NW dejó cinco personas hospitalizadas, dos de ellas con heridas críticas y potencialmente mortales, además de dislocar a 17 adultos, seis niños y tres gatos.",
+        "fuentes": [
+          {
+            "id": "F123",
+            "nombre": "WTOP (Local)",
+            "url": "https://wtop.com/dc/2026/12/5-hospitalized-12-adults-6-children-and-3-cats-displaced-after-northwest-dc-fire/",
+            "titulo": "5 hospitalized, 12 adults, 6 children and 3 cats displaced after Northwest DC fire",
+            "publicado": "2026-12-10T11:50:40+00:00"
+          }
+        ]
+      }
+    ],
+    "en_el_barrio": []
+  },
+  "rincon_millonario": {
+    "resumen": "River Plate ajusta los últimos detalles tácticos bajo la dirección de Leonardo Ponzio de cara a la gran final del Torneo Clausura frente a Rosario Central en el Estadio Único de La Plata, con un equipo consolidado y alta expectativa en la venta de entradas.",
+    "items": [
+      {
+        "protagonista": "Leonardo Ponzio",
+        "estado": "Confirmado",
+        "titular": "Ponzio perfila el equipo titular para la final",
+        "detalle": "El entrenador de River Plate planea repetir la formación inicial que goleó 6 a 1 a Independiente, manteniendo la base que disputó los playoffs, con Santiago Beltrán en el arco y Nicolás Otamendi como capitán.",
+        "fuentes": [
+          {
+            "id": "F051",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-leonardo-ponzio-final-clausura-equipo-formacion-decision-dudas_0_gjSTZmRrSf.html",
+            "titulo": "Ponzio ultima detalles para la final: equipo de gala y el único interrogante abierto",
+            "publicado": "2026-12-10T14:01:15+00:00"
+          },
+          {
+            "id": "F194",
+            "nombre": "Clarín (Deportes)",
+            "url": "https://www.clarin.com/deportes/formacion-river-final-torneo-clausura-idea-leonardo-ponzio-repetir-equipo-goleo-independiente_0_PbvIPXaPDD.html",
+            "titulo": "La formación de River para la final del Torneo Clausura: la idea de Leonardo Ponzio es repetir el equipo que goleó a Independiente",
+            "publicado": "2026-12-10T01:19:37+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Nicolás Otamendi",
+        "estado": "Confirmado",
+        "titular": "Otamendi superó las molestias físicas",
+        "detalle": "El marcador central dejó atrás sin problemas una sobrecarga en el isquiotibial izquierdo sufrida ante Independiente y se encuentra en óptimas condiciones para liderar la defensa en La Plata.",
+        "fuentes": [
+          {
+            "id": "F051",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-leonardo-ponzio-final-clausura-equipo-formacion-decision-dudas_0_gjSTZmRrSf.html",
+            "titulo": "Ponzio ultima detalles para la final: equipo de gala y el único interrogante abierto",
+            "publicado": "2026-12-10T14:01:15+00:00"
+          },
+          {
+            "id": "F194",
+            "nombre": "Clarín (Deportes)",
+            "url": "https://www.clarin.com/deportes/formacion-river-final-torneo-clausura-idea-leonardo-ponzio-repetir-equipo-goleo-independiente_0_PbvIPXaPDD.html",
+            "titulo": "La formación de River para la final del Torneo Clausura: la idea de Leonardo Ponzio es repetir el equipo que goleó a Independiente",
+            "publicado": "2026-12-10T01:19:37+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Jorge Carrascal",
+        "estado": "Rumor",
+        "titular": "Posible interés del fútbol ruso en el ex River",
+        "detalle": "El representante de Jorge Carrascal abrió la puerta a una salida del Flamengo, señalando que al mediocampista le gustaría regresar a Rusia, donde el Krasnodar contemplaría una oferta cercana a los 15 millones de euros.",
+        "fuentes": [
+          {
+            "id": "F110",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/futbol-internacional/america/ex-river-quiere-ir-flamengo-podria-regresar-europa-rusia-jorge-carrascal-krasnodar_0_3ayPXXtQP2.html",
+            "titulo": "El ex River que podría irse de Flamengo y regresar al fútbol ruso",
+            "publicado": "2026-12-10T12:18:31+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Julián Álvarez",
+        "estado": "Confirmado",
+        "titular": "Actividad de la Araña en la Champions League",
+        "detalle": "Julián Álvarez formó parte del once inicial del Atlético de Madrid en el empate 1 a 1 frente al PSV Eindhoven en los Países Bajos por la sexta fecha de la fase de grupos de la Liga de Campeones.",
+        "fuentes": [
+          {
+            "id": "F207",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/09/el-como-de-nico-paz-y-el-inter-de-lautaro-martinez-salen-a-la-cancha-en-la-jornada-final-de-la-fecha-6-de-champions-league-la-agenda-completa/",
+            "titulo": "Con Julián Álvarez, el Atlético de Madrid empató 1-1 con el PSV por la fecha 6 de Champions League: la agenda completa",
+            "publicado": "2026-12-09T22:40:54+00:00"
+          }
+        ]
+      }
+    ]
+  },
+  "diccionario_contextual": [
+    {
+      "termino": "OTAN",
+      "categoria": "Organización internacional",
+      "definicion": "Alianza militar intergubernamental basada en el Tratado del Atlántico Norte, que agrupa a países occidentales para garantizar la defensa mutua y cuya relación con Rusia es central en el conflicto actual."
+    },
+    {
+      "termino": "Consejo de la UE",
+      "categoria": "Institución europea",
+      "definicion": "Institución de la Unión Europea donde se reúnen los ministros de los Estados miembros para negociar y adoptar legislación, participando activamente en el acuerdo sobre la regulación del euro digital."
+    },
+    {
+      "termino": "Eurocámara",
+      "categoria": "Institución europea",
+      "definicion": "Parlamento Europeo encargado de representar a los ciudadanos de la Unión Europea y de aprobar conjuntamente con el Consejo las normativas comunitarias, como el marco legislativo del euro digital."
+    },
+    {
+      "termino": "euro digital",
+      "categoria": "Concepto económico",
+      "definicion": "Moneda electrónica pública emitida y respaldada por el Banco Central Europeo, diseñada para ofrecer una alternativa gratuita y segura de pago digital que convivirá con el dinero en efectivo."
+    },
+    {
+      "termino": "Departamento de Trabajo",
+      "categoria": "Institución gubernamental",
+      "definicion": "Organismo oficial del gobierno de Estados Unidos responsable de publicar informes económicos clave, entre ellos los datos periódicos sobre la tasa de inflación interanual en el país norteamericano."
+    },
+    {
+      "termino": "BCE",
+      "categoria": "Institución financiera",
+      "definicion": "Banco Central Europeo, entidad encargada de la política monetaria de la eurozona que liderará el desarrollo técnico del euro digital para su futura implementación prevista hacia el año 2029."
+    },
+    {
+      "termino": "Kaliningrado",
+      "categoria": "Región geográfica",
+      "definicion": "Exclave ruso situado en el mar Báltico y geográficamente separado del resto de Rusia, cuyo refuerzo militar y defensivo intensifica la tensión estratégica frente a la Alianza Atlántica."
+    },
+    {
+      "termino": "Alianza Atlántica",
+      "categoria": "Organización internacional",
+      "definicion": "Denominación alternativa utilizada para referirse a la OTAN, bloque militar occidental que monitorea de cerca la retórica nuclear y las maniobras tácticas desplegadas por el gobierno ruso."
+    },
+    {
+      "termino": "Consejo de la Unión Europea",
+      "categoria": "Institución europea",
+      "definicion": "Principal órgano decisorio y legislativo comunitario junto al Parlamento Europeo, que pactó el marco jurídico para garantizar la gratuidad de los servicios básicos asociados al nuevo euro digital."
+    },
+    {
+      "termino": "Parlamento Europeo",
+      "categoria": "Institución europea",
+      "definicion": "Cámara legislativa que representa a los votantes de la Unión Europea y que, junto al Consejo, debate y aprueba las normativas clave para la soberanía de los sistemas de pagos comunitarios."
+    },
+    {
+      "termino": "Banco Central Europeo",
+      "categoria": "Institución financiera",
+      "definicion": "Autoridad monetaria central de la eurozona que promueve la creación de una moneda digital pública para responder al crecimiento de las transacciones electrónicas y reducir la dependencia de plataformas extranjeras."
+    },
+    {
+      "termino": "Reserva Federal",
+      "categoria": "Institución financiera",
+      "definicion": "Banco central de Estados Unidos cuyas decisiones sobre tasas de interés se ven condicionadas por la persistencia de la inflación y la necesidad de mantener la estabilidad de los precios internos."
+    },
+    {
+      "termino": "Knéset",
+      "categoria": "Institución política",
+      "definicion": "Parlamento unicameral del Estado de Israel, escenario de votaciones de confianza clave para la formación de gobiernos minoritarios y la estabilidad política inmediata ante las tensiones regionales."
+    }
+  ],
+  "control_calidad": {
+    "modelo": "gemini-3.5-flash-lite",
+    "bloques": {
+      "grandes": {
+        "correcciones": 3,
+        "intentos": 4,
+        "modelo": "gemini-3.5-flash-lite",
+        "aprobado": "2026-12-10T10:16:15-05:00"
+      },
+      "otras": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.5-flash-lite",
+        "aprobado": "2026-12-10T10:21:29-05:00"
+      },
+      "local": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.5-flash-lite",
+        "aprobado": "2026-12-10T10:21:51-05:00"
+      },
+      "sintesis": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.5-flash-lite",
+        "aprobado": "2026-12-10T10:27:54-05:00"
+      }
+    },
+    "llamadas_gemini": 11,
+    "ejecuciones": 1,
+    "avisos": [
+      "Se retiraron 1 grandes noticias que no superaron la verificación.",
+      "Esta edición tiene 2 grandes noticias verificadas en lugar de tres.",
+      "Sin fotografía libre y pertinente para «La Unión Europea alcanza un acuerdo político para la regulac»."
+    ],
+    "elementos_retirados": [
+      "tres_grandes_noticias[0] «La inflación en Estados Unidos se mantiene en el 3,7% en noviembre y d»: el texto no coincide con las fuentes citadas ['F002', 'F004', 'F052'] (no comparten nombres propios suficientes). Cita las fuentes correctas o corrige el texto.",
+      "otras_noticias[0] «La inflación en Estados Unidos se mantuvo estable en el 3,7% en noviem»: el texto no coincide con las fuentes citadas ['F002', 'F072'] (no comparten nombres propios suficientes). Cita las fuentes correctas o corrige el texto.",
+      "otras_noticias[2] «Unicef lanza un llamamiento de financiación por 7.630 millones de dóla»: cifras no presentes en las fuentes citadas: ['7630']. Elimínalas o cita la fuente que las contiene.",
+      "otras_noticias[3] «La Unión Europea y el Reino Unido endurecen la supervisión sobre la in»: el texto no coincide con las fuentes citadas ['F080', 'F172'] (no comparten nombres propios suficientes). Cita las fuentes correctas o corrige el texto."
+    ],
+    "noticias_en_lote": 230,
+    "verificacion": "mecánica + verificador independiente por afirmación"
+  },
+  "correcciones": []
+}

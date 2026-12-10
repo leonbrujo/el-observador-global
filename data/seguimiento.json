@@ -150,10 +150,21 @@
             "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
             "https://www.dw.com/es/berlín-convoca-a-embajador-ruso-por-daños-a-embajada-alemana-en-kiev/a-80127084?maca=spa-rss-sp-all-1122-xml-mrss"
           ]
+        },
+        {
+          "fecha": "2026-12-10",
+          "edicion": 9,
+          "titular": "Vladimir Putin reivindica el arsenal nuclear ruso y promete continuar la ofensiva en Ucrania",
+          "resumen": "Vladimir Putin afirmó en su conferencia de fin de año que Rusia mantendrá la ofensiva en el Donbás y destacó la superioridad de su arsenal nuclear frente a la OTAN.",
+          "fuentes": [
+            "https://wtop.com/world/2026/12/putin-is-set-to-hold-his-annual-year-end-news-conference/",
+            "https://www.clarin.com/mundo/vladimir-putin-jacta-arsenal-nuclear-promete-seguir-guerra-ucrania-habla-tradicional-conferencia-fin-ano_0_BIdVUVbCnh.html",
+            "https://www.dw.com/es/putin-se-jacta-del-arsenal-nuclear-ruso-superior-al-de-la-otan/a-80188833?maca=spa-rss-sp-all-1122-xml-mrss"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-03",
-      "proximo_hito": "Las reuniones bilaterales y de la OTAN sobre la contención de la expansión del conflicto y la protección consular."
+      "ultima_fecha": "2026-12-10",
+      "proximo_hito": "Los debates de la OTAN y los países europeos sobre la respuesta estratégica y la ayuda militar adicional a Ucrania."
     },
     "supremo-eeuu-segunda-enmienda": {
       "titulo": "El Tribunal Supremo de Estados Unidos evalúa la constitucionalidad de las prohibiciones a los fusiles semiautomáticos",
@@ -599,7 +610,26 @@
       ],
       "ultima_fecha": "2026-12-08",
       "proximo_hito": "El debate y votación de las mociones de censura en la Asamblea Nacional francesa fijado para el viernes 11 de diciembre de 2026."
+    },
+    "euro-digital-bce": {
+      "titulo": "La Unión Europea alcanza un acuerdo político para la regulación del euro digital",
+      "primera_fecha": "2026-12-10",
+      "estado": "activo",
+      "historial": [
+        {
+          "fecha": "2026-12-10",
+          "edicion": 9,
+          "titular": "La Unión Europea alcanza un acuerdo político para la regulación del euro digital",
+          "resumen": "El Consejo de la UE y el Parlamento Europeo acordaron la legislación marco para regular el futuro euro digital.",
+          "fuentes": [
+            "https://www.dw.com/es/acuerdo-en-la-ue-sobre-la-legislación-del-futuro-euro-digital/a-80189978?maca=spa-rss-sp-all-1122-xml-mrss",
+            "https://elpais.com/economia/2026-12-10/la-eurozona-despeja-los-obstaculos-legales-para-tener-su-divisa-digital-esta-decada.html"
+          ]
+        }
+      ],
+      "ultima_fecha": "2026-12-10",
+      "proximo_hito": "La votación formal de ratificación en la Eurocámara y el Consejo antes de proseguir el desarrollo técnico del BCE hacia 2029."
     }
   },
-  "ultima_actualizacion": "2026-12-08"
+  "ultima_actualizacion": "2026-12-10"
 }
