@@ -1,0 +1,227 @@
+{
+  "fecha": "2026-12-09",
+  "ejecuciones": 1,
+  "llamadas": 12,
+  "bloques": {
+    "grandes": {
+      "estado": "aprobado",
+      "correcciones": 3,
+      "intentos": 4,
+      "modelo": "gemini-3.8-flash",
+      "contenido": {
+        "tres_grandes_noticias": [
+          {
+            "categoria": "Economía internacional",
+            "antetitulo": "POLÍTICA MONETARIA EN ESTADOS UNIDOS",
+            "titular": "La Reserva Federal eleva las tasas al 4,25% y desafía la presión frontal de Trump",
+            "bajada": "El banco central estadounidense aprobó un alza unánime de un cuarto de punto porcentual y anticipó más incrementos para 2027 ante la persistencia de presiones inflacionarias.",
+            "que_paso": "El Comité de Mercado Abierto de la Reserva Federal acordó por unanimidad subir la tasa directriz en un cuarto de punto porcentual, situando el rango entre el 4% y el 4,25%, anticipando nuevos incrementos en 2027.",
+            "por_que": "La medida busca contener la inflación para devolverla a la meta del 2%. Su presidente, Kevin Warsh, defendió que la resiliencia del consumo y el pleno empleo exigen asegurar la estabilidad de precios a largo plazo.",
+            "antecedentes": "El banco central estadounidense ya había elevado los tipos en septiembre antes de mantenerlos en octubre. El presidente Donald Trump reclamó insistentemente bajas drásticas mediante mensajes públicos y correos enviados por sus asesores a la junta de gobernadores.",
+            "actores": "Kevin Warsh encabezó el consenso técnico en favor de la contención inflacionaria, mientras Donald Trump criticó con dureza el endurecimiento crediticio al considerar que busca dañar la economía y sostuvo que no existe inflación.",
+            "importancia": "Para el análisis de riesgos fiscales, el paso ratifica la autonomía técnica del banco central estadounidense frente a presiones ejecutivas y consolida un entorno restrictivo para los emisores soberanos globales.",
+            "consecuencias": "El alza encarece el servicio de la deuda del Tesoro, eleva los costos del crédito hipotecario e impone mayores exigencias de refinanciamiento sobre las economías emergentes dependientes de la liquidez en dólares.",
+            "que_observar": "La publicación del índice de precios por parte del Departamento de Trabajo y la evolución de las tensiones institucionales entre el Ejecutivo y el banco central.",
+            "seguimiento": {
+              "proceso_id": "politica-monetaria-reserva-federal",
+              "es_continuacion": false,
+              "antes_sabiamos": "",
+              "novedad": "La Reserva Federal acordó subir unánimemente la tasa directriz al rango 4%-4,25% y proyectó más incrementos para 2027 desoyendo las quejas presidenciales.",
+              "que_cambio": "El banco central endureció su postura restrictiva para frenar la inflación en lugar de flexibilizar el costo crediticio como reclamaba la administración federal.",
+              "incierto": "La respuesta de la actividad económica al costo del crédito y la evolución de las tensiones institucionales entre el banco central y la Casa Blanca.",
+              "proximo_hito": "La publicación del índice de precios al consumidor por parte del Departamento de Trabajo de Estados Unidos."
+            },
+            "imagen_wikipedia": "Kevin Warsh",
+            "fuentes": [
+              "F105",
+              "F154"
+            ]
+          },
+          {
+            "categoria": "Oriente Próximo",
+            "antetitulo": "TRANSICIÓN INSTITUCIONAL EN ISRAEL",
+            "titular": "Eisenkot amplía su coalición y deja al gobierno de Netanyahu al borde del colapso",
+            "bajada": "El bloque opositor sumó a los ultraortodoxos de Judaísmo Unido de la Torá y reúne 54 escaños en la Knéset previo a la moción de confianza.",
+            "que_paso": "El dirigente opositor Gadi Eisenkot rubricó un pacto de coalición con la formación ultraortodoxa Judaísmo Unido de la Torá, sumando 54 de los 120 escaños de la Knéset antes de la votación parlamentaria programada para este jueves.",
+            "por_que": "Eisenkot busca conformar un Ejecutivo de relevo tras meses de desgaste del gabinete de Benjamin Netanyahu, aceptando concesiones clave para los sectores religiosos, tales como mantener exenciones militares para estudiantes talmúdicos y ceder la Comisión de Finanzas.",
+            "antecedentes": "La coalición de Netanyahu perdió apoyos parlamentarios y quedó reducida a 46 bancas, mientras la oposición articuló entendimientos con fuerzas centristas, de izquierda y laicas con el objetivo común de desplazar al primer ministro del poder.",
+            "actores": "Gadi Eisenkot encabeza la alianza opositora Cambio; Benjamin Netanyahu llamó a sus seguidores a resistir y mantenerse unidos tras quedar su bloque con 46 escaños; y las dos bancadas árabes, con 19 bancas, prevén abstenerse en el pleno.",
+            "importancia": "El entendimiento acerca el fin de la hegemonía de Netanyahu y plantea una profunda reconfiguración institucional en un país inmerso en frentes armados abiertos en la Franja de Gaza y Líbano.",
+            "consecuencias": "La gobernabilidad del futuro gabinete será precaria por su estrecho margen, mientras las concesiones sobre el servicio militar a los ultraortodoxos reabrirán tensiones sociales y demandas de reservistas en las Fuerzas de Defensa de Israel.",
+            "que_observar": "El desenlace del voto de confianza por mayoría simple en la Knéset y la confirmación de la abstención por parte de los partidos árabes.",
+            "seguimiento": {
+              "proceso_id": "crisis-politica-israel-eisenkot",
+              "es_continuacion": false,
+              "antes_sabiamos": "",
+              "novedad": "Gadi Eisenkot suscribió un pacto con Judaísmo Unido de la Torá y registró ante el parlamento israelí los acuerdos de coalición que le aseguran 54 escaños.",
+              "que_cambio": "Netanyahu quedó en minoría con 46 diputados, facilitando el camino a un gabinete minoritario opositor si las formaciones árabes confirman su abstención.",
+              "incierto": "La estabilidad de la alianza parlamentaria frente a las concesiones de exención militar a estudiantes talmúdicos.",
+              "proximo_hito": "La votación de confianza en el pleno de la Knéset convocada para este jueves por la tarde."
+            },
+            "imagen_wikipedia": "Gadi Eizenkot",
+            "fuentes": [
+              "F121",
+              "F128"
+            ]
+          }
+        ]
+      },
+      "aprobado": "2026-12-09T20:38:29-05:00"
+    },
+    "otras": {
+      "estado": "aprobado",
+      "correcciones": 0,
+      "intentos": 1,
+      "modelo": "gemini-3.8-flash",
+      "contenido": {
+        "otras_noticias": [
+          {
+            "categoria": "Tecnología y comercio global",
+            "titular": "Nvidia recorta el sueldo de su director a un dólar ante el avance de investigaciones federales",
+            "explicacion": "Nvidia redujo a un dólar el salario de su director ejecutivo, Jensen Huang, quien además renunció a 189 millones de dólares en acciones. La medida ocurre tras admitirse debilidades contables e investigaciones del Departamento de Justicia, la SEC y Comercio por envíos irregulares de chips a China.",
+            "proceso_id": "contrabando-chips-nvidia-china",
+            "fuentes": [
+              "F001",
+              "F081",
+              "F083"
+            ]
+          },
+          {
+            "categoria": "América Latina",
+            "titular": "De la Espriella denuncia un ataque con dron contra su helicóptero en Pasto",
+            "explicacion": "El presidente de Colombia, Abelardo de la Espriella, denunció un atentado con dron dirigido contra su helicóptero al aterrizar en Pasto, hecho que provocó la muerte de una mujer. En respuesta, el mandatario dispuso el despliegue de 300 militares y ordenó militarizar de inmediato la ciudad sureña.",
+            "proceso_id": "",
+            "fuentes": [
+              "F037",
+              "F108",
+              "F125"
+            ]
+          },
+          {
+            "categoria": "Geopolítica y conflicto",
+            "titular": "Un cruce de ataques aéreos deja ocho muertos en Rusia y decenas de heridos en Ucrania",
+            "explicacion": "Al menos ocho personas fallecieron y más de setenta resultaron heridas tras un ataque ucraniano contra la ciudad rusa de Taganrog, en la región de Rostov. En paralelo, un bombardeo ruso contra un centro comercial en la urbe de Cherníhiv causó una veintena de heridos, según confirmaron autoridades locales.",
+            "proceso_id": "escalada-rusia-ucrania-2026",
+            "fuentes": [
+              "F092",
+              "F146"
+            ]
+          },
+          {
+            "categoria": "Argentina",
+            "titular": "Milei promulga la nueva carta orgánica del Banco Central para frenar el financiamiento fiscal",
+            "explicacion": "El presidente argentino formalizó la nueva carta orgánica del Banco Central en un acto donde removió la placa histórica de la institución. La normativa prohíbe de forma definitiva la asistencia monetaria al Tesoro y consagra la preservación del valor de la moneda como la misión primaria de la autoridad bancaria.",
+            "proceso_id": "",
+            "fuentes": [
+              "F046",
+              "F056"
+            ]
+          },
+          {
+            "categoria": "Organismos internacionales",
+            "titular": "La OMS solicita una tregua humanitaria en la República Democrática del Congo ante el ébola",
+            "explicacion": "Ante el Consejo de Seguridad de Naciones Unidas, el director de la Organización Mundial de la Salud demandó un cese de hostilidades de seis meses en la República Democrática del Congo. El brote de ébola suma casi 13.000 infecciones y más de 6.000 fallecidos en el país africano desde mayo.",
+            "proceso_id": "",
+            "fuentes": [
+              "F207",
+              "F210"
+            ]
+          }
+        ]
+      },
+      "aprobado": "2026-12-09T20:42:44-05:00"
+    },
+    "local": {
+      "estado": "aprobado",
+      "correcciones": 0,
+      "intentos": 1,
+      "modelo": "gemini-3.8-flash",
+      "contenido": {
+        "washington_y_alrededores": {
+          "noticias_dmv": [
+            {
+              "tema": "Transporte y seguridad",
+              "titular": "Ashan Benedict es designado nuevo jefe de la Policía de Tránsito de Metro",
+              "resumen": "La agencia de transporte de Washington anunció la designación de Ashan Benedict como nuevo jefe del Departamento de Policía de Tránsito de Metro. Benedict, con tres décadas de trayectoria en fuerzas de seguridad de la capital, sucederá a Stephen Boehm tras la renuncia de Michael Anzallo en junio.",
+              "fuentes": [
+                "F088"
+              ]
+            },
+            {
+              "tema": "Educación y seguridad",
+              "titular": "Demanda por un millón de dólares contra la escuela McKinley Tech",
+              "resumen": "Una familia de Washington D.C. interpuso una demanda por un millón de dólares tras la agresión sufrida por una alumna de 16 años en la secundaria McKinley Tech. Su abogado indicó que otros padres han reportado agresiones similares en varios centros educativos del Distrito de Columbia.",
+              "fuentes": [
+                "F028"
+              ]
+            },
+            {
+              "tema": "Tránsito regional",
+              "titular": "Acuerdo interestatal de reciprocidad para el cobro de multas de tránsito",
+              "resumen": "Maryland, Washington D.C. y Virginia alcanzaron un acuerdo de reciprocidad para exigir el pago de infracciones viales no saldadas por conductores con matrículas de otros estados. La medida coincide con la instalación de 140 nuevas cámaras de velocidad en el condado de Montgomery.",
+              "fuentes": [
+                "F198"
+              ]
+            }
+          ],
+          "en_el_barrio": []
+        },
+        "rincon_millonario": {
+          "resumen": "River Plate avanza en su preparación para la final del Torneo Clausura ante Rosario Central con la recuperación de Nicolás Otamendi y árbitros confirmados, mientras los exjugadores Julián Álvarez y Enzo Fernández tuvieron actividad dispar en la UEFA Champions League.",
+          "items": [
+            {
+              "protagonista": "Nicolás Otamendi",
+              "estado": "Confirmado",
+              "titular": "Otamendi superó su molestia muscular y jugará la final",
+              "detalle": "El zaguero central y capitán de River trabajó con normalidad en la práctica de Ezeiza tras recuperarse del calambre en el isquiotibial izquierdo sufrido ante Independiente. Quedó ratificada su presencia desde el arranque para definir el Torneo Clausura este sábado frente a Rosario Central en La Plata.",
+              "fuentes": [
+                "F091"
+              ]
+            },
+            {
+              "protagonista": "Yael Falcón Pérez",
+              "estado": "Confirmado",
+              "titular": "Falcón Pérez fue designado para arbitrar la final del Clausura",
+              "detalle": "La Liga Profesional de Fútbol oficializó la designación de Yael Falcón Pérez como árbitro de la definición entre River Plate y Rosario Central en el Estadio Único de La Plata. El colegiado estará secundado por los asistentes Cristian Navarro y Pablo Gualtieri, con Lucas Novelli en el VAR.",
+              "fuentes": [
+                "F230"
+              ]
+            },
+            {
+              "protagonista": "Julián Álvarez",
+              "estado": "Confirmado",
+              "titular": "Empate del Atlético de Madrid con Álvarez como titular en Países Bajos",
+              "detalle": "El delantero cordobés integró la alineación titular del equipo dirigido por Diego Simeone en la igualdad 1-1 como visitante frente al PSV Eindhoven por la sexta fecha de la Champions League. El conjunto colchonero se mantiene en los puestos de clasificación a los playoffs.",
+              "fuentes": [
+                "F093",
+                "F106"
+              ]
+            },
+            {
+              "protagonista": "Enzo Fernández",
+              "estado": "Confirmado",
+              "titular": "Caída del Manchester City frente al Barcelona en Champions",
+              "detalle": "El mediocampista surgido de River fue titular en la caída 2-1 del conjunto inglés ante Barcelona por el certamen continental. El volante argentino protagonizó una opción de peligro con un disparo que impactó en el poste durante el primer tiempo antes de los goles rivales.",
+              "fuentes": [
+                "F229"
+              ]
+            }
+          ]
+        }
+      },
+      "aprobado": "2026-12-09T20:44:25-05:00"
+    },
+    "sintesis": {
+      "estado": "pendiente",
+      "correcciones": 0,
+      "intentos": 1
+    }
+  },
+  "avisos": [
+    "Se retiraron 1 grandes noticias que no superaron la verificación."
+  ],
+  "retirados": [
+    "Verificación de datos — tres_grandes_noticias[2]: «la firma singapurense Megaspeed niega haber autorizado el desvío ilegal de procesadores hacia territorio chino» → La fuente F083 únicamente señala que Megaspeed ha negado cualquier irregularidad («has denied any wrongdoing»), sin atribuirle haber negado específicamente la «autorización» de un desvío ilegal. (no_respaldada). Corrige según las fuentes citadas o elimina la afirmación."
+  ],
+  "fuentes_rss_ok": 31
+}

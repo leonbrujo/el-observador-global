@@ -6,7 +6,8 @@
     "2026-12-05": 1,
     "2026-12-06": 1,
     "2026-12-07": 1,
-    "2026-12-08": 1
+    "2026-12-08": 1,
+    "2026-12-09": 1
   },
   "historial": [
     {
@@ -1363,8 +1364,126 @@
           "tokens_salida": 947
         }
       ]
+    },
+    {
+      "momento": "2026-12-09T20:44:25-05:00",
+      "fecha_edicion": "2026-12-09",
+      "resultado": "en_curso",
+      "detalle": "Edición en curso: bloques pendientes ['sintesis']. Motivo: presupuesto de llamadas agotado (12 hoy). La próxima ejecución continúa desde aquí.",
+      "rss": {
+        "noticias": 230,
+        "fuentes_ok": 31,
+        "fuentes_caidas": [
+          {
+            "fuente": "TyC Sports",
+            "error": "404 Client Error: Not Found for url: https://www.tycsports.com/rss.xml"
+          }
+        ],
+        "fuentes_vacias": [
+          "BBC News (Latin America)",
+          "Forest Hills Connection (Upper NW)",
+          "PoPville"
+        ]
+      },
+      "llamadas_hoy": 12,
+      "modelos": [
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "ok",
+          "segundos": 47,
+          "tokens_entrada": 88154,
+          "tokens_salida": 2338
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "ok",
+          "segundos": 111,
+          "tokens_entrada": 90692,
+          "tokens_salida": 2310
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "ok",
+          "segundos": 67,
+          "tokens_entrada": 3172,
+          "tokens_salida": 332
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "ok",
+          "segundos": 30,
+          "tokens_entrada": 90833,
+          "tokens_salida": 2323
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "error_temporal",
+          "detalle": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "ok",
+          "segundos": 85,
+          "tokens_entrada": 3185,
+          "tokens_salida": 136
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "ok",
+          "segundos": 46,
+          "tokens_entrada": 90662,
+          "tokens_salida": 2313
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "ok",
+          "segundos": 71,
+          "tokens_entrada": 3160,
+          "tokens_salida": 132
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "ok",
+          "segundos": 80,
+          "tokens_entrada": 2120,
+          "tokens_salida": 10
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "ok",
+          "segundos": 65,
+          "tokens_entrada": 30723,
+          "tokens_salida": 791
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "ok",
+          "segundos": 190,
+          "tokens_entrada": 4077,
+          "tokens_salida": 10
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "error_temporal",
+          "detalle": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "ok",
+          "segundos": 44,
+          "tokens_entrada": 29678,
+          "tokens_salida": 995
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "ok",
+          "segundos": 38,
+          "tokens_entrada": 4523,
+          "tokens_salida": 10
+        }
+      ]
     }
   ],
-  "ultima_ejecucion": "2026-12-08T17:29:23-05:00",
-  "ultimo_resultado": "publicada"
+  "ultima_ejecucion": "2026-12-09T20:44:25-05:00",
+  "ultimo_resultado": "en_curso"
 }
