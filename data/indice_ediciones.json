@@ -1,7 +1,20 @@
 {
-  "ultima_edicion": "2026-12-10",
-  "total_ediciones": 9,
+  "ultima_edicion": "2026-12-11",
+  "total_ediciones": 10,
   "ediciones": [
+    {
+      "fecha": "2026-12-11",
+      "fecha_legible": "Viernes, 11 de diciembre de 2026",
+      "numero_edicion": 10,
+      "publicado": "2026-12-11T10:14:02-05:00",
+      "titular_principal": "Gadi Eisenkot asume como primer ministro tras desbancar a Benjamín Netanyahu",
+      "titulares": [
+        "Gadi Eisenkot asume como primer ministro tras desbancar a Benjamín Netanyahu",
+        "Un coche bomba mata en el centro de Kiev a tres mandos militares de Ucrania",
+        "Lecornu supera dos mociones de censura gracias a la ultraderecha de Le Pen"
+      ],
+      "archivo": "data/ediciones/2026-12-11.json"
+    },
     {
       "fecha": "2026-12-10",
       "fecha_legible": "Jueves, 10 de diciembre de 2026",

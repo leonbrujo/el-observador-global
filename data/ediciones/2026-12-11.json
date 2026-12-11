@@ -1,0 +1,622 @@
+{
+  "version_esquema": 2,
+  "fecha": "2026-12-11",
+  "fecha_legible": "Viernes, 11 de diciembre de 2026",
+  "numero_edicion": 10,
+  "publicado": "2026-12-11T10:14:02-05:00",
+  "cierre_informativo": "2026-12-11T10:00-05:00",
+  "palabras": 2556,
+  "tiempo_lectura_min": 13,
+  "el_mundo_hoy": {
+    "resumen_ejecutivo": "La asunción de Gadi Eisenkot como primer ministro de Israel tras vencer por 58 a 50 en la Knesset provocó una caída superior al 5% en el petróleo Brent hacia los 85 dólares por barril, al moderar el temor a un conflicto directo con Irán. En Europa, el primer ministro francés Sébastien Lecornu superó dos mociones de censura gracias a la ultraderecha, aunque persiste la fragilidad fiscal en torno al presupuesto de 2027. Paralelamente, un atentado con coche bomba en Kiev abatió a tres altos mandos militares ucranianos, agravando la tensión bélica regional.",
+    "puntos_clave": [
+      "Gadi Eisenkot asumió como primer ministro de Israel tras vencer en la Knesset por 58 a 50 votos y desbancar a Benjamín Netanyahu.",
+      "El barril de petróleo Brent cayó más de un 5% hasta rondar los 85 dólares por barril ante expectativas de desescalada con Irán.",
+      "Sébastien Lecornu superó dos mociones de censura en la Asamblea Nacional francesa por la negativa de la ultraderecha a apoyarlas.",
+      "Un coche bomba mató en el centro de Kiev a tres mandos del Ejército ucraniano, entre ellos el general de brigada Serhii Sirchenko.",
+      "El gobernador del Banco Nacional de Ucrania, Andriy Pyshnyi, presentó su renuncia tras registrar fuertes discrepancias con el presidente Zelenski."
+    ]
+  },
+  "tres_grandes_noticias": [
+    {
+      "categoria": "Geopolítica",
+      "antetitulo": "CAMBIO DE GOBIERNO EN ISRAEL",
+      "titular": "Gadi Eisenkot asume como primer ministro tras desbancar a Benjamín Netanyahu",
+      "bajada": "El general retirado encabeza un Ejecutivo en minoría tras ganar una votación de confianza de 58 contra 50 en la Knesset, provocando un desplome del petróleo por expectativas de desescalada regional.",
+      "que_paso": "El general retirado Gadi Eisenkot asumió como primer ministro de Israel tras vencer en la votación de confianza de la Knesset por 58 a 50 votos, desplazando a Benjamín Netanyahu a la oposición. Tras asumir, el nuevo ministro de Defensa anunció medidas para frenar la violencia de colonos en Cisjordania. La transición propició un desplome superior al 5% en el precio del petróleo Brent, ubicándolo cerca de los 85 dólares por barril.",
+      "por_que": "El relevo frena el temor a un ataque militar unilateral de envergadura contra Irán. El mercado interpreta la llegada de Eisenkot como un cambio favorable a la desescalada en Oriente Próximo.",
+      "antecedentes": "Netanyahu gobernó Israel durante 19 de los últimos 30 años. La fragmentación parlamentaria obligó a estructurar una coalición heterogénea entre partidos centristas, de izquierda y agrupaciones árabes.",
+      "actores": "Eisenkot lidera una administración dispuesta a investigar las fallas de seguridad del 7 de octubre de 2023. Netanyahu prometió un combate diario para derribar al gobierno y convocó protestas masivas.",
+      "importancia": "El cambio político en Jerusalén alivia de inmediato la prima de riesgo geopolítico en los mercados mundiales de energía y resetea las relaciones con aliados occidentales.",
+      "consecuencias": "La moderación de la cotización del crudo mitiga los riesgos fiscales e inflacionarios globales, mientras que la ajustada mayoría gubernamental presagia fragilidad legislativa.",
+      "que_observar": "La concurrencia a las manifestaciones opositoras en Tel Aviv y el impacto de los nuevos controles sobre la violencia de los colonos en la zona ocupada de Cisjordania.",
+      "seguimiento": {
+        "proceso_id": "cambio-gobierno-israel-eisenkot",
+        "es_continuacion": false,
+        "antes_sabiamos": "",
+        "novedad": "Gadi Eisenkot asumió como primer ministro tras ganar la votación de confianza en la Knesset por 58 votos contra 50, desplazando a Benjamín Netanyahu.",
+        "que_cambio": "Finalizan casi dos décadas de primacía política de Netanyahu e inicia una etapa de gobierno en minoría con impacto directo en el precio del petróleo.",
+        "incierto": "La capacidad del gobierno en minoría para sostener la estabilidad legislativa frente al embate de la oposición.",
+        "proximo_hito": "Las manifestaciones convocadas por la oposición y los primeros avances en las conversaciones para un alto el fuego en Gaza."
+      },
+      "fuentes": [
+        {
+          "id": "F029",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/world/2026/12/world-leaders-congratulate-israels-new-prime-minister-as-challenges-loom-on-his-first-day-in-office/",
+          "titulo": "Eisenkot vows to ‘write a new chapter for Israel’ as world leaders congratulate him",
+          "publicado": "2026-12-11T14:43:58+00:00"
+        },
+        {
+          "id": "F046",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/world/2026/12/asian-shares-sink-after-inflation-report-sends-us-stocks-tumbling/",
+          "titulo": "US stocks hold steadier as oil prices ease and AI stocks stop selling off, at least for now",
+          "publicado": "2026-12-11T14:32:40+00:00"
+        },
+        {
+          "id": "F070",
+          "nombre": "BBC News (Business)",
+          "url": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+          "titulo": "Oil price falls to lowest since August on US-Iran war peace hopes",
+          "publicado": "2026-12-11T13:53:36+00:00"
+        },
+        {
+          "id": "F099",
+          "nombre": "Clarín (Lo último)",
+          "url": "https://www.clarin.com/mundo/desploman-vez-precios-petroleo-giro-politico-israel-avance-legislativo-eeuu-acabar-guerra-medio-oriente-animan-sector_0_rHXXw5Jbjr.html",
+          "titulo": "Se desploman otra vez los precios del petróleo: el giro político en Israel y el avance legislativo en EE.UU. para acabar la guerra en Medio Oriente animan al sector",
+          "publicado": "2026-12-11T13:05:23+00:00"
+        },
+        {
+          "id": "F131",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+          "titulo": "Trump congratulates new Israeli PM Eisenkot, as Netanyahu vows to fight on",
+          "publicado": "2026-12-11T11:40:39+00:00"
+        },
+        {
+          "id": "F134",
+          "nombre": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/11/ousted-israeli-pm-netanyahu-calls-for-protests-against-eisenkot?traffic_source=rss",
+          "titulo": "Unseated Israeli PM Netanyahu calls for protests against Eisenkot",
+          "publicado": "2026-12-11T11:26:09+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/1920px-Gadi_Eisenkot_2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ancho": 1400,
+        "alto": 1865,
+        "descripcion": "גדי איזנקוט",
+        "articulo_wikipedia": "Gadi Eisenkot",
+        "autor": "יהב טרודלר (Yahav Trudler - Yahav Studio‬‏)",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped).jpg",
+        "fecha_original": "14:03, 7 ביוני 2026",
+        "es_archivo": true
+      }
+    },
+    {
+      "categoria": "Geopolítica",
+      "antetitulo": "ESCALADA EN EL CONFLICTO UCRANIANO",
+      "titular": "Un coche bomba mata en el centro de Kiev a tres mandos militares de Ucrania",
+      "bajada": "Las autoridades ucranianas calificaron de atentado terrorista la explosión que costó la vida al general de brigada Serhii Sirchenko y otros dos oficiales superiores.",
+      "que_paso": "Un vehículo cargado de explosivos detonó en la calle Velyka Zhytomyrska, en el centro de Kiev, provocando la muerte de cuatro personas. Entre los fallecidos figuran el general de brigada Serhii Sirchenko, el subcoronel Bohdan Kalyniuk y el mayor Viktor Romaniuk. El Servicio de Seguridad de Ucrania catalogó el hecho como un atentado terrorista perpetrado por Rusia, mientras que otro ataque ruso con misiles en Zaporiyia causó al menos 20 muertos.",
+      "por_que": "El ataque evidencia un cambio táctico orientado al sabotaje y al asesinato selectivo de la cúpula militar ucraniana en el corazón administrativo y diplomático de la capital.",
+      "antecedentes": "Rusia ha intensificado en las últimas semanas sus bombardeos diarios con misiles balísticos y drones sobre la región de Kiev y otras doce provincias, deteriorando infraestructuras estratégicas.",
+      "actores": "El general Sirchenko, condecorado como Héroe de Ucrania y comandante adjunto del Mando Operativo Norte, es el militar de mayor rango fallecido en este tipo de ataques.",
+      "importancia": "El atentado muestra vulnerabilidades en la seguridad de la retaguardia ucraniana y eleva la tensión operativa ante el incremento de operaciones encubiertas de desestabilización.",
+      "consecuencias": "El suceso obliga a reforzar los protocolos de protección de altos mandos y aumenta la exigencia de Kiev a sus aliados para recibir suministros de defensa aérea.",
+      "que_observar": "Los avances de la investigación del servicio secreto SBU para esclarecer la logística del atentado y la respuesta militar ucraniana frente al recrudecimiento del conflicto.",
+      "seguimiento": {
+        "proceso_id": "escalada-rusia-ucrania-2026",
+        "es_continuacion": true,
+        "antes_sabiamos": "Rusia mantenía la ofensiva en el Donbás y el bombardeo a infraestructuras ucranianas, mientras el presidente Putin reivindicaba la continuidad de las operaciones.",
+        "novedad": "Un coche bomba en el centro de Kiev mató a cuatro personas, entre ellas al general de brigada Serhii Sirchenko y a otros dos altos mandos militares.",
+        "que_cambio": "La desestabilización se desplaza hacia asesinatos selectivos de la cúpula militar en el centro cívico de la capital ucraniana.",
+        "incierto": "La capacidad de los servicios de inteligencia ucranianos para contener las redes de sabotaje y proteger a sus oficiales superiores.",
+        "proximo_hito": "Los debates de la OTAN y los países europeos sobre la respuesta estratégica y la ayuda militar adicional a Ucrania."
+      },
+      "fuentes": [
+        {
+          "id": "F054",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/world/2026/12/a-deadly-russian-strike-hits-ukraines-kyiv-region-after-a-16-missile-barrage-officials-say/",
+          "titulo": "20 killed in Russian strike on a bus in southeastern Ukraine",
+          "publicado": "2026-12-11T14:25:23+00:00"
+        },
+        {
+          "id": "F055",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+          "titulo": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
+          "publicado": "2026-12-11T14:22:47+00:00"
+        },
+        {
+          "id": "F061",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/tres-de-los-muertos-en-atentado-de-kiev-son-militares-según-medios/a-80202155?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Tres de los muertos en atentado de Kiev son militares, según medios",
+          "publicado": "2026-12-11T14:03:00+00:00"
+        },
+        {
+          "id": "F119",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/varios-muertos-al-explotar-un-automóvil-en-el-centro-de-kiev/a-80198578?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Varios muertos al explotar un automóvil en el centro de Kiev",
+          "publicado": "2026-12-11T12:11:00+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg/1920px-%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8%2C_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ancho": 1400,
+        "alto": 933,
+        "descripcion": "Будинок житловий , Київ , Банкова вул. , 10",
+        "articulo_wikipedia": "Kyiv",
+        "autor": "Larmarphoto",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%B7_%D1%85%D0%B8%D0%BC%D0%B5%D1%80%D0%B0%D0%BC%D0%B8,_%D1%81%D0%B5%D1%80%D0%BF%D0%B5%D0%BD%D1%8C_2019.jpg",
+        "fecha_original": "2020-08-22 13:18:10",
+        "es_archivo": true
+      }
+    },
+    {
+      "categoria": "Economía",
+      "antetitulo": "CRISIS PRESUPUESTARIA EN FRANCIA",
+      "titular": "Lecornu supera dos mociones de censura gracias a la ultraderecha de Le Pen",
+      "bajada": "El Ejecutivo francés salva por estrecho margen la votación promovida por la izquierda contra el presupuesto de seguridad social para 2027 y proyecta recurrir de nuevo al decreto.",
+      "que_paso": "El primer ministro de Francia, Sébastien Lecornu, superó dos mociones de censura en la Asamblea Nacional presentadas por la izquierda en protesta contra el presupuesto de la seguridad social de 2027. La primera moción obtuvo 125 votos a favor de los 288 requeridos, mientras que la segunda alcanzó 172 apoyos. La supervivencia del Gobierno fue posible gracias a que el grupo parlamentario de ultraderecha liderado por Marine Le Pen rechazó respaldar los textos impulsados por los partidos de izquierda.",
+      "por_que": "El Gobierno carece de mayoría absoluta en la cámara, lo que obliga al primer ministro a apoyarse en salvavidas circumstantial de la extrema derecha para evitar una parálisis gubernamental.",
+      "antecedentes": "Lecornu había recurrido previamente al artículo 49.3 de la Constitución para aprobar por decreto el presupuesto social sin votación parlamentaria, desatando la respuesta unificada de la oposición de izquierda.",
+      "actores": "Lecornu defendió que el gasto social sube por encima de la inflación y negó fines electoralistas. Le Pen justified su voto negativo a las mociones aduciendo responsabilidad presupuestaria.",
+      "importancia": "La resolución temporal de la crisis evita el colapso del Gabinete galo, pero pone en evidencia el fragilizado control gubernamental sobre las cuentas públicas de la segunda economía de la eurozona.",
+      "consecuencias": "La continuidad de la incertidumbre fiscal mantiene bajo presión la prima de riesgo de la deuda soberana francesa y dificulta la aprobación consolidada de los presupuestos generales del Estado.",
+      "que_observar": "La tramitación del presupuesto general restante y los eventuales decretos constitucionales que el Gobierno prevé dictar para asegurar la aprobación definitiva del paquete económico.",
+      "seguimiento": {
+        "proceso_id": "crisis-presupuesto-francia",
+        "es_continuacion": true,
+        "antes_sabiamos": "El primer ministro Sébastien Lecornu recurrió al artículo 49.3 constitucional para aprobar por decreto el presupuesto de la seguridad social de 2027.",
+        "novedad": "El Gobierno superó las dos mociones de censura promovidas por la izquierda gracias al rechazo a votarlas por parte de la ultraderecha de Marine Le Pen.",
+        "que_cambio": "El Gabinete francés esquiva la caída inmediata, pero reafirma su dependencia de apoyos externos para sacar adelante las cuentas públicas de 2027.",
+        "incierto": "El impacto definitivo de la tensión política sobre los costes de endeudamiento soberano de Francia y la aprobación de los presupuestos generales.",
+        "proximo_hito": "El debate y la tramitación del presupuesto general del Estado mediante nuevos decretos constitucionales."
+      },
+      "fuentes": [
+        {
+          "id": "F129",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/lecornu-supera-las-mociones-de-censura-con-apoyo-de-la-ultraderecha/a-80199670?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Lecornu supera las mociones de censura con apoyo de la ultraderecha",
+          "publicado": "2026-12-11T11:47:00+00:00"
+        },
+        {
+          "id": "F130",
+          "nombre": "El País (Internacional)",
+          "url": "https://elpais.com/internacional/2026-12-11/lecornu-supera-dos-mociones-de-censura-gracias-al-apoyo-de-marine-le-pen.html",
+          "titulo": "Lecornu supera dos mociones de censura gracias al apoyo de Marine Le Pen",
+          "publicado": "2026-12-11T11:42:57+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Portrait_officiel_de_S%C3%A9bastien_Lecornu_-_Ministre_des_Arm%C3%A9es_%28cropped%29.jpg/1920px-Portrait_officiel_de_S%C3%A9bastien_Lecornu_-_Ministre_des_Arm%C3%A9es_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ancho": 1400,
+        "alto": 1866,
+        "descripcion": "Official portrait of Sébastien Lecornu (French Minister of the Armed Forces des Armées) ©Patrice Normand/Leextra",
+        "articulo_wikipedia": "Sébastien Lecornu",
+        "autor": "© Patrice Normand/Leextra via opale",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:Portrait_officiel_de_S%C3%A9bastien_Lecornu_-_Ministre_des_Arm%C3%A9es_(cropped).jpg",
+        "fecha_original": "2022-07-07 19:59:02",
+        "es_archivo": true
+      }
+    }
+  ],
+  "otras_noticias": [
+    {
+      "categoria": "Economía internacional",
+      "titular": "El petróleo cae más del 5% ante el alivio de tensiones en Oriente Próximo",
+      "explicacion": "El precio del crudo Brent cayó más de un 5%, situándose en torno a los 85 dólares por barril para febrero. El repliegue responde al avance de una resolución en el Congreso estadounidense para frenar la guerra con Irán y a los recientes cambios políticos en Israel.",
+      "proceso_id": "conflicto-eeuu-iran-ormuz",
+      "fuentes": [
+        {
+          "id": "F077",
+          "nombre": "Financial Times (World)",
+          "url": "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018?syn-25a6b1a6=1",
+          "titulo": "Oil tumbles to four-month low over Iran peace hopes",
+          "publicado": "2026-12-11T13:33:22+00:00"
+        },
+        {
+          "id": "F099",
+          "nombre": "Clarín (Lo último)",
+          "url": "https://www.clarin.com/mundo/desploman-vez-precios-petroleo-giro-politico-israel-avance-legislativo-eeuu-acabar-guerra-medio-oriente-animan-sector_0_rHXXw5Jbjr.html",
+          "titulo": "Se desploman otra vez los precios del petróleo: el giro político en Israel y el avance legislativo en EE.UU. para acabar la guerra en Medio Oriente animan al sector",
+          "publicado": "2026-12-11T13:05:23+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Tecnología y seguridad",
+      "titular": "El Congreso de EE. UU. tilda de catástrofe el caso de los chips de Nvidia",
+      "explicacion": "Tras una audiencia a puerta cerrada de casi tres horas en la Cámara de Representantes, congresistas estadounidenses calificaron el escándalo de Nvidia de catástrofe de contrainteligencia. El jefe del Comité de Inteligencia, Rick Crawford, se declaró decepcionado ante la falta de respuestas de su director ejecutivo, Jensen Huang.",
+      "proceso_id": "contrabando-chips-nvidia-china",
+      "fuentes": [
+        {
+          "id": "F185",
+          "nombre": "WTOP (Local)",
+          "url": "https://wtop.com/national/2026/12/nvidia-ceo-jensen-huang-is-returning-to-capitol-hill-as-probes-into-ai-chip-sales-deepen/",
+          "titulo": "Nvidia CEO Jensen Huang’s apology does little to calm roiling anger on Capitol Hill",
+          "publicado": "2026-12-11T03:07:14+00:00"
+        },
+        {
+          "id": "F204",
+          "nombre": "NPR (Politics)",
+          "url": "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing",
+          "titulo": "Lawmakers call Nvidia scandal 'a counterintelligence catastrophe' after hearing",
+          "publicado": "2026-12-10T20:19:00+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Economía internacional",
+      "titular": "Dimite el gobernador del banco central de Ucrania por tensiones con Zelenski",
+      "explicacion": "El gobernador del Banco Nacional de Ucrania, Andriy Pyshnyi, presentó su renuncia tras registrar fuertes discrepancias con el presidente Volodímir Zelenski. La salida ocurre después de que un análisis interno de la institución revelara un incremento constante de ataques y presiones en línea dirigidos contra la figura del funcionario.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F142",
+          "nombre": "Financial Times (World)",
+          "url": "https://www.ft.com/content/d0a07863-d3f3-4fc4-ade3-a73851109171?syn-25a6b1a6=1",
+          "titulo": "Ukraine’s central bank governor resigns over tensions with Zelenskyy",
+          "publicado": "2026-12-11T10:38:56+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "América Latina",
+      "titular": "México arresta a 138 funcionarios en un operativo contra la narcopolítica",
+      "explicacion": "La Operación Enjambre, promovida por el gobierno de Claudia Sheinbaum, acumula 138 funcionarios detenidos en México. El despliegue de las fuerzas de seguridad pretende quebrar la red de complicidad y corrupción entre las administraciones locales y los cárteles del crimen organizado que operan en diversas regiones del país.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F019",
+          "nombre": "BBC Mundo",
+          "url": "https://www.bbc.com/mundo/articles/c6evrl8vdzkro?at_medium=RSS&at_campaign=rss",
+          "titulo": "Qué es la Operación Enjambre, la ofensiva del gobierno de Sheinbaum contra la narcopolítica que ya deja 138 funcionarios arrestados en México",
+          "publicado": "2026-12-11T14:49:35+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Asia-Pacífico",
+      "titular": "Indonesia designa vicepresidente mientras investiga un presunto complot",
+      "explicacion": "El Parlamento de Indonesia nombró como nuevo vicepresidente al empresario Andi Amran Sulaiman, estrecho aliado del mandatario Prabowo Subianto. La designación afianza el poder del Ejecutivo mientras las autoridades investigan a destacados colaboradores del expresidente Joko Widodo por presunto espionaje a las comunicaciones telefónicas del actual presidente.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F068",
+          "nombre": "NPR (World)",
+          "url": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot",
+          "titulo": "Indonesia elects new vice president as authorities probe alleged plot",
+          "publicado": "2026-12-11T13:55:39+00:00"
+        },
+        {
+          "id": "F147",
+          "nombre": "Financial Times (World)",
+          "url": "https://www.ft.com/content/8866a3a8-5fb3-4ac5-9f63-d8b900e7d1ea?syn-25a6b1a6=1",
+          "titulo": "Businessman linked to coal baron becomes Indonesia’s vice-president",
+          "publicado": "2026-12-11T10:13:00+00:00"
+        }
+      ]
+    }
+  ],
+  "el_mundo_conectado": {
+    "titulo": "Alivio energético y fragilidad en las cuentas públicas",
+    "hechos": [
+      "El precio del crudo Brent descendió más de un 5% hasta situarse en torno a los 85 dólares por barril tras el recambio gubernamental en Israel.",
+      "El Gobierno francés superó dos mociones de censura pero continuará recurriendo a decretos constitucionales para sacar adelante el presupuesto de 2027.",
+      "La renuncia del gobernador del banco central de Ucrania y el asesinato selectivo de mandos militares en Kiev tensan la estabilidad institucional del país."
+    ],
+    "analisis": [
+      "La distensión diplomática en Oriente Próximo y el consiguiente retroceso del crudo otorgan un respiro necesario a las presiones inflacionarias globales. Para las autoridades monetarias y los gestores de deuda soberana, una energía más barata reduce las expectativas inflacionarias y abre margen para flexibilizar las tasas de interés. Este respiro en los mercados de materias primas amplía transitoriamente el espacio fiscal al abaratar las importaciones energéticas. Sin embargo, este alivio en precios coexiste con una persistente fragilidad fiscal en economías clave de Occidente.",
+      "En Francia, la supervivencia precaria del Ejecutivo ante mociones de censura evidencia cómo la fragmentación política dificulta aprobar presupuestos sostenibles sin recurrir al decreto. Esta inestabilidad presiona los diferenciales de rendimiento de la deuda pública y retrasa la consolidación de las finanzas estatales. Simultáneamente, las fricciones en la conducción monetaria de Ucrania y el recrudecimiento de los ataques en Kiev añaden incertidumbre sobre las necesidades de financiamiento extraordinario de los aliados occidentales, en momentos en que los parlamentos europeos y el Congreso estadounidense debaten límites estrictos a sus asignaciones presupuestarias."
+    ],
+    "escenarios": [
+      "Una consolidación de la baja del crudo podría moderar las expectativas de inflación global y facilitar la estabilización de los costes de financiación soberana.",
+      "Un bloqueo legislativo recurrente en Francia podría encarecer su deuda pública e incrementar la prima de riesgo dentro de la eurozona.",
+      "Un mayor deterioro institucional o militar en Ucrania podría forzar a los donantes internacionales a rediseñar paquetes de asistencia fiscal de emergencia."
+    ]
+  },
+  "que_hay_que_seguir": [
+    {
+      "fecha": "Sin fecha confirmada",
+      "evento": "Votación del Senado de EE. UU. sobre el proyecto de financiamiento para evitar el cierre del Gobierno federal.",
+      "relevancia": "El resultado determinará la continuidad de las operaciones de la administración federal estadounidense y disipará el riesgo inmediato de parálisis fiscal y administrativa en Washington.",
+      "fuentes": [
+        {
+          "id": "F047",
+          "nombre": "CNBC (World)",
+          "url": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
+          "titulo": "Senate set to take up funding bill, hours before government shutdown deadline",
+          "publicado": "2026-12-11T14:32:17+00:00"
+        },
+        {
+          "id": "F149",
+          "nombre": "NPR (Politics)",
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote",
+          "titulo": "With a potential shutdown looming, Senate will vote on government funding bill",
+          "publicado": "2026-12-11T10:00:00+00:00"
+        },
+        {
+          "id": "F157",
+          "nombre": "El País (América)",
+          "url": "https://elpais.com/us/2026-12-11/el-senado-vota-un-proyecto-de-financiacion-para-evitar-un-cierre-del-gobierno-de-ee-uu-a-pocas-horas-de-que-acabe-el-plazo.html",
+          "titulo": "El Senado vota un proyecto de financiación para evitar un cierre del Gobierno de EE UU a pocas horas de que acabe el plazo",
+          "publicado": "2026-12-11T09:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "Sin fecha confirmada",
+      "evento": "Cumbre de líderes del G20 en Miami con foco en comercio internacional, ciberseguridad e inteligencia artificial.",
+      "relevancia": "El foro multilateral medirá la disposición de las principales potencias para consensuar reglas comerciales y regulatorias frente a las nuevas tensiones geopolíticas y tecnológicas globales.",
+      "fuentes": [
+        {
+          "id": "F083",
+          "nombre": "DW (English)",
+          "url": "https://www.dw.com/en/what-does-china-want-to-achieve-at-trump-s-g20-summit/a-80200191?maca=en-rss-en-all-1573-rdf",
+          "titulo": "What does China want to achieve at Trump's G20 summit?",
+          "publicado": "2026-12-11T13:29:00+00:00"
+        },
+        {
+          "id": "F098",
+          "nombre": "Clarín (Lo último)",
+          "url": "https://www.clarin.com/new-york-times-international-weekly/australia-encuentra-asedio-ciberataques-extienden-banca-comercio-minorista-gobierno_0_gmK0lwycH4.html",
+          "titulo": "Australia se encuentra bajo asedio mientras los ciberataques se extienden a la banca, el comercio minorista y el gobierno",
+          "publicado": "2026-12-11T13:06:57+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "Sin fecha confirmada",
+      "evento": "Debate legislativo en el parlamento suizo sobre las nuevas exigencias de capital para UBS.",
+      "relevancia": "La postergación de la reforma patrimonial prolonga la incertidumbre regulatoria sobre el mayor banco suizo, afectando la supervisión de riesgos y la solvencia del sistema financiero transfronterizo.",
+      "fuentes": [
+        {
+          "id": "F092",
+          "nombre": "Financial Times (World)",
+          "url": "https://www.ft.com/content/2dfbad2c-d04b-46cf-a9a1-bece1dd2b144?syn-25a6b1a6=1",
+          "titulo": "Swiss parliament delays crucial vote on UBS capital rules",
+          "publicado": "2026-12-11T13:11:34+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "Sin fecha confirmada",
+      "evento": "Definición del Torneo Clausura argentino entre River Plate y Rosario Central en el estadio de La Plata.",
+      "relevancia": "El desenlace del campeonato definirá el último título local del año y la clasificación directa a la Copa Libertadores 2027 para ambos clubes.",
+      "fuentes": [
+        {
+          "id": "F096",
+          "nombre": "Olé (River Plate)",
+          "url": "https://www.ole.com.ar/futbol-primera/river-plate-rosario-central-final-torneo-clausura_0_jP2y35Yhf7.html",
+          "titulo": "La guía de la final del Clausura: hora, ingresos, nuevo VAR, premio económico y a qué copas clasifica el campeón",
+          "publicado": "2026-12-11T13:08:16+00:00"
+        },
+        {
+          "id": "F218",
+          "nombre": "Infobae (Deportes)",
+          "url": "https://www.infobae.com/deportes/2026/12/10/las-posibles-formaciones-de-river-y-rosario-central-para-la-final-del-torneo-clausura/",
+          "titulo": "Las posibles formaciones de River y Rosario Central para la final del Torneo Clausura",
+          "publicado": "2026-12-10T15:58:21+00:00"
+        }
+      ]
+    }
+  ],
+  "washington_y_alrededores": {
+    "noticias_dmv": [
+      {
+        "tema": "Transporte público",
+        "titular": "Metro evalúa dos escenarios presupuestarios ante su déficit financiero",
+        "resumen": "El gerente general de Metro, Randy Clarke, presentó dos planes presupuestarios. Si la región aporta 460 millones de dólares anuales adicionales, los menores de 5 a 18 años viajarán gratis; de lo contrario, se recortará el servicio de la Línea Amarilla y cerrará antes los fines de semana.",
+        "fuentes": [
+          {
+            "id": "F114",
+            "nombre": "ARLnow",
+            "url": "https://www.arlnow.com/2026/12/11/morning-notes-for-december-11-2026/",
+            "titulo": "Morning Notes for December 11, 2026",
+            "publicado": "2026-12-11T12:30:16+00:00"
+          }
+        ]
+      },
+      {
+        "tema": "Vivienda y urbanismo",
+        "titular": "La Corte Suprema de Virginia invalida temporalmente la norma «Missing Middle»",
+        "resumen": "El máximo tribunal estatal dejó sin efecto temporal la orden que permitía a Arlington reanudar permisos de vivienda multifamiliar en zonas residenciales unifamiliares. La medida, basada en un defecto de procedimiento en la apelación, devuelve el litigio a tribunales inferiores para debatir el fondo del plan.",
+        "fuentes": [
+          {
+            "id": "F081",
+            "nombre": "ARLnow",
+            "url": "https://www.arlnow.com/2026/12/11/new-virginia-supreme-court-declares-missing-middle-invalid-for-now/",
+            "titulo": "NEW: Virginia Supreme Court declares Missing Middle invalid for now",
+            "publicado": "2026-12-11T13:30:44+00:00"
+          }
+        ]
+      },
+      {
+        "tema": "Infraestructura recreativa",
+        "titular": "Vecinos expresan reparos por la renovación del centro de tenis en Rock Creek",
+        "resumen": "El proyecto de 25 millones de dólares para modernizar el Rock Creek Tennis Center, con una inversión pública distrital de 10 millones, generó dudas vecinales en el Fitzgerald Tennis Center por posibles impactos ambientales en la flora, fauna y la escala de las obras previstas para febrero.",
+        "fuentes": [
+          {
+            "id": "F186",
+            "nombre": "WTOP (Local)",
+            "url": "https://wtop.com/dc/2026/12/concerns-about-plans-to-renovate-the-tennis-facility-at-rock-creek/",
+            "titulo": "Concerns about plans to renovate the tennis facility at Rock Creek",
+            "publicado": "2026-12-11T02:54:54+00:00"
+          }
+        ]
+      }
+    ],
+    "en_el_barrio": []
+  },
+  "rincon_millonario": {
+    "resumen": "River Plate alista su formación para la final del Torneo Clausura ante Rosario Central con el regreso confirmado de sus titulares, mientras exfutbolistas del club protagonizan hitos en las competiciones europeas y del fútbol argentino.",
+    "items": [
+      {
+        "protagonista": "Claudio Echeverri",
+        "estado": "Confirmado",
+        "titular": "Primer festejo de Echeverri en competiciones de la UEFA",
+        "detalle": "El exmediocampista de River Plate convirtió su primer gol a nivel continental europeo en la victoria 6-1 del Benfica frente al OFI Creta por la Europa League. El tanto consolidó la posición del equipo de Lisboa en los primeros puestos de la fase liguera.",
+        "fuentes": [
+          {
+            "id": "F195",
+            "nombre": "Clarín (Deportes)",
+            "url": "https://www.clarin.com/deportes/diablito-echeverri-convirtio-golazo-festejo-primera-vez-europa-league-benfica-gano-doble-asistencia-prestianni_0_NwrXOog5DE.html",
+            "titulo": "Diablito Echeverri convirtió un golazo y festejó por primera vez en la Europa League: Benfica ganó con una doble asistencia de Prestianni",
+            "publicado": "2026-12-10T23:38:29+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Enzo Fernández",
+        "estado": "Confirmado",
+        "titular": "Maresca defiende a Enzo Fernández ante los dichos de Nasri",
+        "detalle": "El entrenador Enzo Maresca restó dramatismo con humor a las declaraciones de Samir Nasri, quien catalogó al mediocampista argentino como «el hijo del técnico». En conferencia, el DT elogió las condiciones de juego, el liderazgo interno y el carácter ganador del volante en el plantel.",
+        "fuentes": [
+          {
+            "id": "F074",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/11/mi-esposa-no-esta-contenta-la-broma-de-maresca-luego-de-que-llamaran-a-enzo-fernandez-el-hijo-del-entrenador/",
+            "titulo": "“Mi esposa no está contenta”: la broma de Maresca luego de que llamaran a Enzo Fernández “el hijo del entrenador”",
+            "publicado": "2026-12-11T13:40:41+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Matías Biscay",
+        "estado": "Confirmado",
+        "titular": "Biscay inicia su etapa como entrenador principal en Huracán",
+        "detalle": "Tras acompañar a Marcelo Gallardo durante más de una década, Matías Biscay fue presentado formalmente como nuevo director técnico de Huracán con vínculo hasta diciembre de 2027. Explicó que motivos de arraigo familiar impulsaron su decisión de iniciar una trayectoria individual al frente del club de Parque Patricios.",
+        "fuentes": [
+          {
+            "id": "F190",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/11/matias-biscay-fue-presentado-como-director-tecnico-de-huracan-la-razon-por-la-que-se-separo-de-marcelo-gallardo/",
+            "titulo": "Matías Biscay fue presentado como director técnico de Huracán: la razón por la que se separó de Marcelo Gallardo",
+            "publicado": "2026-12-11T01:09:58+00:00"
+          }
+        ]
+      }
+    ]
+  },
+  "diccionario_contextual": [
+    {
+      "termino": "Knesset",
+      "categoria": "Institución",
+      "definicion": "Parlamento unicameral del Estado de Israel, encargado de aprobar las leyes y otorgar la confianza a los gobiernos."
+    },
+    {
+      "termino": "petróleo Brent",
+      "categoria": "Concepto económico",
+      "definicion": "Principal indicador de precios del crudo en Europa y referencia global, cuyo valor influye en la inflación y la economía mundial."
+    },
+    {
+      "termino": "mociones de censura",
+      "categoria": "Término jurídico",
+      "definicion": "Mecanismo parlamentario mediante el cual la cámara legislativa puede revocar la confianza a un gobierno obligándolo a dimitir."
+    },
+    {
+      "termino": "Asamblea Nacional",
+      "categoria": "Institución",
+      "definicion": "Cámara baja del Parlamento francés encargada de debatir y aprobar las leyes, así como de controlar la acción del Ejecutivo."
+    },
+    {
+      "termino": "Banco Nacional de Ucrania",
+      "categoria": "Institución",
+      "definicion": "Autoridad monetaria central del país encargada de la estabilidad financiera y de la política cambiaria durante el conflicto bélico."
+    },
+    {
+      "termino": "Cisjordania",
+      "categoria": "Región",
+      "definicion": "Territorio palestino ocupado por Israel donde se registra alta tensión por asentamientos y enfrentamientos con colonos locales."
+    },
+    {
+      "termino": "Servicio de Seguridad de Ucrania",
+      "categoria": "Institución",
+      "definicion": "Organismo principal de inteligencia y contrainteligencia estatal encargado de investigar atentados y amenazas contra la seguridad nacional."
+    },
+    {
+      "termino": "Donbás",
+      "categoria": "Región",
+      "definicion": "Zona oriental de Ucrania fuertemente industrializada que concentra gran parte de las operaciones militares y ofensivas rusas."
+    },
+    {
+      "termino": "artículo 49.3",
+      "categoria": "Término jurídico",
+      "definicion": "Disposición constitucional francesa que permite al primer ministro aprobar un texto legal por decreto sin votación previa en la cámara."
+    },
+    {
+      "termino": "eurozona",
+      "categoria": "Región",
+      "definicion": "Área económica integrada por los países de la Unión Europea que comparten el euro como moneda común y políticas fiscales."
+    },
+    {
+      "termino": "Nvidia",
+      "categoria": "Institución",
+      "definicion": "Empresa tecnológica multinacional estadounidense especializada en semiconductores y sistemas de inteligencia artificial de alto rendimiento."
+    },
+    {
+      "termino": "Operación Enjambre",
+      "categoria": "Término geopolítico",
+      "definicion": "Despliegue policial masivo en México destinado a desarticular redes de complicidad entre autoridades locales y cárteles del narcotráfico."
+    },
+    {
+      "termino": "Europa League",
+      "categoria": "Institución",
+      "definicion": "Competición oficial de fútbol a nivel de clubes organizada por la UEFA en el continente europeo."
+    }
+  ],
+  "control_calidad": {
+    "modelo": "gemini-3.5-flash, gemini-3.8-flash",
+    "bloques": {
+      "grandes": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.5-flash",
+        "aprobado": "2026-12-11T10:08:40-05:00"
+      },
+      "otras": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-11T10:10:38-05:00"
+      },
+      "local": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-11T10:12:04-05:00"
+      },
+      "sintesis": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-11T10:13:58-05:00"
+      }
+    },
+    "llamadas_gemini": 8,
+    "ejecuciones": 1,
+    "avisos": [
+      "Edición extensa: 2561 palabras (objetivo 1.200–1.500). Condensa C, F y G y acorta frases sin perder hechos."
+    ],
+    "elementos_retirados": [
+      "Verificación de datos — rincon_millonario[0]: «Nicolás Otamendi es el capitán de River Plate» → Las fuentes no indican que sea el capitán del equipo, sino únicamente «el capitán de la última línea» (en referencia a la defensa). (no_respaldada). Corrige según las fuentes citadas o elimina la afirmación."
+    ],
+    "noticias_en_lote": 230,
+    "verificacion": "mecánica + verificador independiente por afirmación"
+  },
+  "correcciones": []
+}

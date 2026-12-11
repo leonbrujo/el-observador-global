@@ -161,9 +161,21 @@
             "https://www.clarin.com/mundo/vladimir-putin-jacta-arsenal-nuclear-promete-seguir-guerra-ucrania-habla-tradicional-conferencia-fin-ano_0_BIdVUVbCnh.html",
             "https://www.dw.com/es/putin-se-jacta-del-arsenal-nuclear-ruso-superior-al-de-la-otan/a-80188833?maca=spa-rss-sp-all-1122-xml-mrss"
           ]
+        },
+        {
+          "fecha": "2026-12-11",
+          "edicion": 10,
+          "titular": "Un coche bomba mata en el centro de Kiev a tres mandos militares de Ucrania",
+          "resumen": "Un coche bomba en el centro de Kiev mató a cuatro personas, entre ellas al general de brigada Serhii Sirchenko y a otros dos altos mandos militares.",
+          "fuentes": [
+            "https://wtop.com/world/2026/12/a-deadly-russian-strike-hits-ukraines-kyiv-region-after-a-16-missile-barrage-officials-say/",
+            "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+            "https://www.dw.com/es/tres-de-los-muertos-en-atentado-de-kiev-son-militares-según-medios/a-80202155?maca=spa-rss-sp-all-1122-xml-mrss",
+            "https://www.dw.com/es/varios-muertos-al-explotar-un-automóvil-en-el-centro-de-kiev/a-80198578?maca=spa-rss-sp-all-1122-xml-mrss"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-10",
+      "ultima_fecha": "2026-12-11",
       "proximo_hito": "Los debates de la OTAN y los países europeos sobre la respuesta estratégica y la ayuda militar adicional a Ucrania."
     },
     "supremo-eeuu-segunda-enmienda": {
@@ -417,9 +429,19 @@
             "https://www.dw.com/es/ee-uu-acusa-a-tres-sujetos-de-enviar-chips-de-nvidia-a-china/a-80173960?maca=spa-rss-sp-all-1122-xml-mrss",
             "https://www.aljazeera.com/news/2026/12/8/us-government-accuses-executive-of-diverting-nvidia-ai-chips-to-china?traffic_source=rss"
           ]
+        },
+        {
+          "fecha": "2026-12-11",
+          "edicion": 10,
+          "titular": "El Congreso de EE. UU. tilda de catástrofe el caso de los chips de Nvidia",
+          "resumen": "Tras una audiencia a puerta cerrada de casi tres horas en la Cámara de Representantes, congresistas estadounidenses calificaron el escándalo de Nvidia de catástrofe de contrainteligencia. El jefe del Comité de Inteligencia, Rick Crawford, se declaró decepcionado ante la falta de respuestas de su director ejecutivo, Jensen Huang.",
+          "fuentes": [
+            "https://wtop.com/national/2026/12/nvidia-ceo-jensen-huang-is-returning-to-capitol-hill-as-probes-into-ai-chip-sales-deepen/",
+            "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-08",
+      "ultima_fecha": "2026-12-11",
       "proximo_hito": "La declaración a puerta cerrada de Jensen Huang ante el Comité de Inteligencia de la Cámara de Representantes el 10 de diciembre de 2026."
     },
     "tensiones-mercosur-cumbre-montevideo": {
@@ -467,9 +489,19 @@
             "https://wtop.com/world/2026/12/a-skyscraper-in-saudi-arabias-capital-has-been-attacked-by-yemen-based-houthi-rebels-an-official-and-residents-say/",
             "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
           ]
+        },
+        {
+          "fecha": "2026-12-11",
+          "edicion": 10,
+          "titular": "El petróleo cae más del 5% ante el alivio de tensiones en Oriente Próximo",
+          "resumen": "El precio del crudo Brent cayó más de un 5%, situándose en torno a los 85 dólares por barril para febrero. El repliegue responde al avance de una resolución en el Congreso estadounidense para frenar la guerra con Irán y a los recientes cambios políticos en Israel.",
+          "fuentes": [
+            "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018?syn-25a6b1a6=1",
+            "https://www.clarin.com/mundo/desploman-vez-precios-petroleo-giro-politico-israel-avance-legislativo-eeuu-acabar-guerra-medio-oriente-animan-sector_0_rHXXw5Jbjr.html"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-06",
+      "ultima_fecha": "2026-12-11",
       "proximo_hito": "La publicación de las evaluaciones de seguridad y las medidas de respuesta que adopte el mando de la coalición encabezada por Riad."
     },
     "ataque-separatista-reko-diq": {
@@ -606,10 +638,20 @@
             "https://www.france24.com/es/video/20261208-francia-lecornu-fuerza-la-aprobaci%C3%B3n-del-presupuesto-social-sin-votaci%C3%B3n",
             "https://www.dw.com/es/gobierno-de-macron-activa-polémico-método-para-aprobar-presupuesto/a-80172669?maca=spa-rss-sp-all-1122-xml-mrss"
           ]
+        },
+        {
+          "fecha": "2026-12-11",
+          "edicion": 10,
+          "titular": "Lecornu supera dos mociones de censura gracias a la ultraderecha de Le Pen",
+          "resumen": "El Gobierno superó las dos mociones de censura promovidas por la izquierda gracias al rechazo a votarlas por parte de la ultraderecha de Marine Le Pen.",
+          "fuentes": [
+            "https://www.dw.com/es/lecornu-supera-las-mociones-de-censura-con-apoyo-de-la-ultraderecha/a-80199670?maca=spa-rss-sp-all-1122-xml-mrss",
+            "https://elpais.com/internacional/2026-12-11/lecornu-supera-dos-mociones-de-censura-gracias-al-apoyo-de-marine-le-pen.html"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-08",
-      "proximo_hito": "El debate y votación de las mociones de censura en la Asamblea Nacional francesa fijado para el viernes 11 de diciembre de 2026."
+      "ultima_fecha": "2026-12-11",
+      "proximo_hito": "El debate y la tramitación del presupuesto general del Estado mediante nuevos decretos constitucionales."
     },
     "euro-digital-bce": {
       "titulo": "La Unión Europea alcanza un acuerdo político para la regulación del euro digital",
@@ -629,7 +671,30 @@
       ],
       "ultima_fecha": "2026-12-10",
       "proximo_hito": "La votación formal de ratificación en la Eurocámara y el Consejo antes de proseguir el desarrollo técnico del BCE hacia 2029."
+    },
+    "cambio-gobierno-israel-eisenkot": {
+      "titulo": "Gadi Eisenkot asume como primer ministro tras desbancar a Benjamín Netanyahu",
+      "primera_fecha": "2026-12-11",
+      "estado": "activo",
+      "historial": [
+        {
+          "fecha": "2026-12-11",
+          "edicion": 10,
+          "titular": "Gadi Eisenkot asume como primer ministro tras desbancar a Benjamín Netanyahu",
+          "resumen": "Gadi Eisenkot asumió como primer ministro tras ganar la votación de confianza en la Knesset por 58 votos contra 50, desplazando a Benjamín Netanyahu.",
+          "fuentes": [
+            "https://wtop.com/world/2026/12/world-leaders-congratulate-israels-new-prime-minister-as-challenges-loom-on-his-first-day-in-office/",
+            "https://wtop.com/world/2026/12/asian-shares-sink-after-inflation-report-sends-us-stocks-tumbling/",
+            "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+            "https://www.clarin.com/mundo/desploman-vez-precios-petroleo-giro-politico-israel-avance-legislativo-eeuu-acabar-guerra-medio-oriente-animan-sector_0_rHXXw5Jbjr.html",
+            "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+            "https://www.aljazeera.com/news/2026/12/11/ousted-israeli-pm-netanyahu-calls-for-protests-against-eisenkot?traffic_source=rss"
+          ]
+        }
+      ],
+      "ultima_fecha": "2026-12-11",
+      "proximo_hito": "Las manifestaciones convocadas por la oposición y los primeros avances en las conversaciones para un alto el fuego en Gaza."
     }
   },
-  "ultima_actualizacion": "2026-12-10"
+  "ultima_actualizacion": "2026-12-11"
 }
