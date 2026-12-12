@@ -1,7 +1,20 @@
 {
-  "ultima_edicion": "2026-12-11",
-  "total_ediciones": 10,
+  "ultima_edicion": "2026-12-12",
+  "total_ediciones": 11,
   "ediciones": [
+    {
+      "fecha": "2026-12-12",
+      "fecha_legible": "Sábado, 12 de diciembre de 2026",
+      "numero_edicion": 11,
+      "publicado": "2026-12-12T09:58:56-05:00",
+      "titular_principal": "Bart De Wever dimite como primer ministro de Bélgica tras fracasar la negociación del presupuesto",
+      "titulares": [
+        "Bart De Wever dimite como primer ministro de Bélgica tras fracasar la negociación del presupuesto",
+        "El Senado de EE. UU. aprueba una prórroga presupuestaria de emergencia y evita el cierre del gobierno",
+        "Una cadena de explosiones en una fábrica de armamento en Serbia causa al menos 11 muertos y más de 1.600 heridos"
+      ],
+      "archivo": "data/ediciones/2026-12-12.json"
+    },
     {
       "fecha": "2026-12-11",
       "fecha_legible": "Viernes, 11 de diciembre de 2026",

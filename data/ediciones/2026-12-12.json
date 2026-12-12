@@ -1,0 +1,629 @@
+{
+  "version_esquema": 2,
+  "fecha": "2026-12-12",
+  "fecha_legible": "Sábado, 12 de diciembre de 2026",
+  "numero_edicion": 11,
+  "publicado": "2026-12-12T09:58:56-05:00",
+  "cierre_informativo": "2026-12-12T09:45-05:00",
+  "palabras": 2505,
+  "tiempo_lectura_min": 13,
+  "el_mundo_hoy": {
+    "resumen_ejecutivo": "La jornada internacional combina tensiones fiscales y giros geopolíticos de calado. En Bruselas, el primer ministro belga Bart De Wever dimitió tras fracasar el pacto presupuestario para recortar 10.000 millones de euros de déficit, dejando al país en funciones con una deuda del 110% del PIB. En Washington, el Senado aprobó una prórroga de financiación hasta el 19 de marzo de 2027 que evitó el cierre del gobierno. En Serbia, explosiones en una fábrica militar en Barić dejaron 11 muertos y más de 1.600 heridos, mientras Carles Puigdemont regresó a España tras nueve años amnistiado.",
+    "puntos_clave": [
+      "Bart De Wever dimitió como primer ministro de Bélgica ante la imposibilidad de pactar un recorte de déficit de 10.000 millones de euros.",
+      "El Senado de Estados Unidos aprobó un presupuesto provisional hasta el 19 de marzo de 2027, eludiendo una paralización administrativa.",
+      "Una cadena de explosiones en una planta de armamento en Barić (Serbia) causó al menos 11 muertos y más de 1.600 heridos.",
+      "Carles Puigdemont retornó a España tras nueve años de autoexilio en Bélgica beneficiado por una amnistía del Tribunal Supremo.",
+      "Rusia y Ucrania respaldaron dos treguas festivas y el canje de 3.404 prisioneros tras gestiones directas de Donald Trump."
+    ]
+  },
+  "tres_grandes_noticias": [
+    {
+      "categoria": "Economía y Política Internacional",
+      "antetitulo": "Crisis política en Bruselas",
+      "titular": "Bart De Wever dimite como primer ministro de Bélgica tras fracasar la negociación del presupuesto",
+      "bajada": "El rey Felipe acepta la renuncia del Gobierno de coalición, que continuará en funciones tras el desacuerdo para recortar el déficit.",
+      "que_paso": "El primer ministro belga, Bart De Wever, presentó este sábado la dimisión de su gobierno de coalición tras la incapacidad de los cinco partidos integrantes para acordar el presupuesto de 2027 y recortar 10.000 millones de euros de déficit hasta 2029. El rey Felipe aceptó la renuncia y encargó al Ejecutivo continuar en funciones para la gestión de los asuntos corrientes.",
+      "por_que": "Las conversaciones colapsaron debido a las desavenencias internas sobre cómo estructurar el ajuste presupuestario del próximo año, clave para contener el crecimiento de la deuda pública.",
+      "antecedentes": "De Wever asumió el cargo en febrero de 2025 enfocado en ordenar las cuentas estatales. Ya había presentado su dimisión hace seis semanas por el mismo motivo, pero el monarca la rechazó entonces para forzar una negociación que finalmente volvió a quebrarse.",
+      "actores": "El primer ministro en funciones Bart De Wever, el rey Felipe de Bélgica, los socios de la coalición Arizona y la oposición independentista flamenca del partido Vlaams Belang.",
+      "importancia": "Bélgica es uno de los Estados más endeudados de la Unión Europea, con una deuda pública que la Comisión Europea proyecta en el 110% del PIB para este año.",
+      "consecuencias": "La parálisis gubernamental deja en el aire las reformas fiscales y eleva la presión de la Unión Europea sobre la consolidación financiera del país, además de complicar las metas de aumento del gasto en defensa.",
+      "que_observar": "Corresponde al Parlamento belga determinar si se convocan elecciones anticipadas o si es posible articular una nueva fórmula de gobierno.",
+      "seguimiento": {
+        "proceso_id": "dimision-primer-ministro-belgica",
+        "es_continuacion": false,
+        "antes_sabiamos": "",
+        "novedad": "Bart De Wever presentó su renuncia definitiva al rey Felipe tras fracasar el acuerdo para recortar el déficit en 10.000 millones de euros.",
+        "que_cambio": "El Gobierno belga pasa oficialmente a estar en funciones y se abre la posibilidad de convocar elecciones anticipadas.",
+        "incierto": "La capacidad de la clase política belga para acordar un plan de consolidación fiscal exigido por la UE y responder al aumento del gasto en defensa.",
+        "proximo_hito": "La decisión del Parlamento belga sobre la convocatoria de nuevas elecciones o la búsqueda de una nueva mayoría parlamentaria."
+      },
+      "fuentes": [
+        {
+          "id": "F002",
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/espana/2026/12/12/bart-de-wever-presenta-por-segunda-vez-su-dimision-como-primer-ministro-de-belgica-tras-no-lograr-desbloquear-la-situacion-presupuestaria/",
+          "titulo": "Bart De Wever presenta por segunda vez su dimisión como primer ministro de Bélgica tras no lograr desbloquear la situación presupuestaria",
+          "publicado": "2026-12-12T14:41:13+00:00"
+        },
+        {
+          "id": "F008",
+          "nombre": "El País (Internacional)",
+          "url": "https://elpais.com/internacional/2026-12-12/el-primer-ministro-de-belgica-anuncia-su-dimision-tras-otro-fracaso-en-la-negociacion-presupuestaria.html",
+          "titulo": "El primer ministro belga dimite tras otro fracaso en la negociación presupuestaria",
+          "publicado": "2026-12-12T14:37:08+00:00"
+        },
+        {
+          "id": "F025",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/world/2026/12/belgian-prime-minister-bart-de-wever-resigns-after-failing-to-break-budget-deadlock/",
+          "titulo": "Belgium’s prime minister resigns after failing to break budget deadlock",
+          "publicado": "2026-12-12T14:21:21+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Finanzas Públicas y Política Global",
+      "antetitulo": "Presupuesto en Estados Unidos",
+      "titular": "El Senado de EE. UU. aprueba una prórroga presupuestaria de emergencia y evita el cierre del gobierno",
+      "bajada": "La Cámara Alta avaló una ley provisional que financia a las agencias federales hasta mediados de marzo de 2027.",
+      "que_paso": "El Senado de Estados Unidos aprobó en la noche del viernes, con una votación de 82 votos a favor y 14 en contra, un presupuesto provisional que extiende la financiación del Gobierno federal hasta el 19 de marzo de 2027, eludiendo una paralización a escasas horas del plazo legal.",
+      "por_que": "El texto legal busca evitar la suspensión parcial de actividades en decenas de agencias estatales y otorga margen a los legisladores republicanos y demócratas para estructurar las partidas presupuestarias anuales definitivas sin interrumpir los servicios públicos.",
+      "antecedentes": "La Cámara de Representantes había avalado previamente este plan por 344 votos a 74. Las conversaciones legislativas se desarrollaron en un contexto de fricción partidista, marcado por advertencias sobre el financiamiento institucional y el gasto destinado a la asistencia exterior.",
+      "actores": "El líder de la mayoría del Senado John Thune, las bancadas demócrata y republicana en el Capitolio, la Cámara de Representantes y el presidente Donald Trump, responsable de ratificar la medida.",
+      "importancia": "La prórroga presupuestaria evita lo que habría sido el tercer cierre administrativo del gobierno federal en el año 2026, garantizando la continuidad operativa de los programas gubernamentales antes del inicio del receso invernal.",
+      "consecuencias": "Al congelar temporalmente el gasto en los niveles vigentes durante tres meses adicionales, la ley pospone los recortes y debates sobre partidas clave de defensa y política exterior, aportando estabilidad inmediata a las finanzas estatales.",
+      "que_observar": "Las negociaciones en el Congreso que deberán reanudarse antes del 19 de marzo para consensuar un paquete de gasto fiscal definitivo de cara al resto del año fiscal.",
+      "seguimiento": {
+        "proceso_id": "disputa-presupuesto-eeuu-ucrania",
+        "es_continuacion": true,
+        "antes_sabiamos": "El límite legal de financiamiento del gobierno federal estaba fijado para la medianoche del viernes 11 de diciembre de 2026 bajo la amenaza de Trump de suspender la ayuda a Ucrania si se forzaba un cierre.",
+        "novedad": "El Senado aprobó con 82 votos a favor el presupuesto de contingencia que extiende los fondos hasta el 19 de marzo de 2027.",
+        "que_cambio": "Se descarta de inmediato el riesgo de un cierre parcial del gobierno y se posterga la negociación presupuestaria definitiva por tres meses.",
+        "incierto": "El resultado final de las discusiones sobre el gasto de defensa y las partidas de asistencia exterior que deberán resolverse antes del nuevo vencimiento en marzo.",
+        "proximo_hito": "La firma del proyecto por parte del presidente Trump y la reanudación del debate de fondo en las comisiones presupuestarias del Congreso."
+      },
+      "fuentes": [
+        {
+          "id": "F068",
+          "nombre": "NPR (Politics)",
+          "url": "https://www.npr.org/2026/12/12/nx-s1-6073177/senate-passes-stopgap-bill-narrowly-averting-government-shutdown",
+          "titulo": "Senate passes stopgap bill, narrowly averting government shutdown",
+          "publicado": "2026-12-12T12:40:42+00:00"
+        },
+        {
+          "id": "F169",
+          "nombre": "El País (América)",
+          "url": "https://elpais.com/us/2026-12-12/el-senado-aprueba-un-financiamiento-de-corto-plazo-y-evita-un-cierre-parcial-del-gobierno-de-ee-uu.html",
+          "titulo": "El Senado aprueba una ley de financiación provisional para evitar un cierre parcial del Gobierno de EE UU",
+          "publicado": "2026-12-12T01:59:42+00:00"
+        },
+        {
+          "id": "F229",
+          "nombre": "NPR (Politics)",
+          "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote",
+          "titulo": "Senate passes stopgap bill to extend government funding, averting a shutdown",
+          "publicado": "2026-12-11T10:00:00+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Seal_of_the_United_States_Senate.svg/1920px-Seal_of_the_United_States_Senate.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ancho": 1400,
+        "alto": 1400,
+        "descripcion": "The Seal of the United States Senate , the upper house of the United States Congress . See also the Seal of the United States House of Representatives .",
+        "articulo_wikipedia": "United States Senate",
+        "autor": "Louis Dreka designed the actual seal, first used in 1885 per here . Vectorized from a version in stained glass. Original: Maksim Vector: Ipankonin",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:Seal_of_the_United_States_Senate.svg",
+        "fecha_original": "2008-01-17",
+        "es_archivo": true
+      }
+    },
+    {
+      "categoria": "Seguridad y Geopolítica Internacional",
+      "antetitulo": "Tragedia industrial en los Balcanes",
+      "titular": "Una cadena de explosiones en una fábrica de armamento en Serbia causa al menos 11 muertos y más de 1.600 heridos",
+      "bajada": "El Gobierno serbio ordenó la evacuación de la localidad afectada y no descarta la hipótesis de un sabotaje.",
+      "que_paso": "Una serie de potentes explosiones iniciadas durante la madrugada del sábado en la fábrica de explosivos Prva Iskra, en la localidad serbia de Baric, dejó al menos 11 personas muertas y más de 1.600 heridas, además de cuantiosos daños materiales en viviendas colindantes.",
+      "por_que": "Las detonaciones generaron incendios masivos y destrucción generalizada en un radio extenso, siendo registradas por los institutos sismológicos locales como un temblor de magnitud 2,8 debido a la violencia de la onda expansiva.",
+      "antecedentes": "La instalación fabril dañada se dedica a la producción de explosivos de alta potencia para el sector militar. El siniestro coincidió además con otro incendio reportado en una planta de vehículos blindados en Kragujevac durante la misma jornada.",
+      "actores": "El ministro de Defensa Bratislav Gasic, el jefe del departamento de emergencias Luka Causic, los equipos de rescate y bomberos, y la fiscalía serbia para el crimen organizado.",
+      "importancia": "La catástrofe obligó a evacuar a los residentes de la localidad de Baric ante el riesgo de explosiones secundarias y causó graves estragos en el complejo industrial de defensa cercano a Belgrado.",
+      "consecuencias": "El Gobierno serbio abrió una investigación formal con el ejército y la policía sin descartar la posibilidad de un sabotaje, mientras los centros médicos de la capital atendían a cientos de heridos.",
+      "que_observar": "Las conclusiones del peritaje conjunto para determinar las causas exactas del siniestro y la atención sanitaria a los pacientes ingresados con pronóstico de gravedad.",
+      "seguimiento": {
+        "proceso_id": "explosiones-fabrica-explosivos-serbia",
+        "es_continuacion": false,
+        "antes_sabiamos": "",
+        "novedad": "Una serie de fuertes explosiones en la fábrica Prva Iskra en Baric causó al menos 11 muertos y más de 1.600 heridos.",
+        "que_cambio": "Se ordenó la evacuación de residentes en Baric y se activó una investigación judicial y militar ante la sospecha de sabotaje.",
+        "incierto": "El esclarecimiento de las causas del incidente y si existió interferencia sobre las instalaciones de defensa serbias.",
+        "proximo_hito": "Los informes del peritaje técnico de las fuerzas de seguridad y el balance definitivo de afectados e infraestructura."
+      },
+      "fuentes": [
+        {
+          "id": "F027",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/national/2026/12/a-huge-blast-at-an-explosives-factory-about-50-miles-from-the-serbian-capital-causes-injuries-and-forces-evacuation/",
+          "titulo": "Huge blast levels Serbian explosives factory, killing at least 11 and injuring over 1,600",
+          "publicado": "2026-12-12T14:16:46+00:00"
+        },
+        {
+          "id": "F033",
+          "nombre": "El País (Internacional)",
+          "url": "https://elpais.com/internacional/2026-12-12/cientos-de-heridos-por-la-explosion-de-una-planta-industrial-de-defensa-cerca-de-belgrado.html",
+          "titulo": "Más de 1.600 heridos y varios muertos por varias detonaciones en una fábrica de explosivos en Serbia",
+          "publicado": "2026-12-12T14:05:06+00:00"
+        },
+        {
+          "id": "F035",
+          "nombre": "BBC Mundo",
+          "url": "https://www.bbc.com/mundo/articles/c64gnd8d8kdlo?at_medium=RSS&at_campaign=rss",
+          "titulo": "\"Es una catástrofe\": una serie de explosiones en una fábrica en Serbia deja 11 muertos y más de 1.600 heridos",
+          "publicado": "2026-12-12T14:01:29+00:00"
+        },
+        {
+          "id": "F067",
+          "nombre": "DW (English)",
+          "url": "https://www.dw.com/en/blast-at-serbian-explosives-factory-kills-11-injures-1-600/a-80206839?maca=en-rss-en-all-1573-rdf",
+          "titulo": "Blast at Serbian explosives factory kills 11, injures 1,600",
+          "publicado": "2026-12-12T12:41:00+00:00"
+        }
+      ]
+    }
+  ],
+  "otras_noticias": [
+    {
+      "categoria": "España",
+      "titular": "Carles Puigdemont regresa a España tras nueve años de autoexilio",
+      "explicacion": "El expresidente catalán Carles Puigdemont aterrizó en España procedente de Bélgica, donde residía desde 2017 para eludir a la justicia tras el referéndum de independencia declarado inconstitucional. Su retorno se produce tras la decisión de amnistía adoptada recientemente por el Tribunal Supremo español.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F032",
+          "nombre": "NPR (World)",
+          "url": "https://www.npr.org/2026/12/12/nx-s1-6076829/catalan-separatist-puigdemont-returns-to-spain",
+          "titulo": "Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile",
+          "publicado": "2026-12-12T14:05:15+00:00"
+        },
+        {
+          "id": "F084",
+          "nombre": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/12/catalan-separatist-puigdemont-returns-to-spain-after-nine-years-of-exile?traffic_source=rss",
+          "titulo": "Catalan separatist Puigdemont returns to Spain after nine years of exile",
+          "publicado": "2026-12-12T11:40:51+00:00"
+        },
+        {
+          "id": "F113",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/regresa-a-españa-el-líder-independentista-catalán-carles-puigdemont/a-80207561?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Regresa a España el líder independentista catalán Carles Puigdemont",
+          "publicado": "2026-12-12T10:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Guerra en Ucrania",
+      "titular": "Rusia y Ucrania respaldan treguas festivas y un canje masivo de prisioneros",
+      "explicacion": "Moscú y Kiev manifestaron su respaldo a dos breves altos el fuego por Navidad y Año Nuevo y a un intercambio de 3.404 prisioneros, tras mantener conversaciones telefónicas por separado con Donald Trump, orientadas a mitigar las hostilidades durante el periodo de las fiestas.",
+      "proceso_id": "escalada-rusia-ucrania-2026",
+      "fuentes": [
+        {
+          "id": "F075",
+          "nombre": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/12/russia-ukraine-agree-holiday-ceasefire-will-it-hold?traffic_source=rss",
+          "titulo": "Russia, Ukraine agree holiday ceasefire: Will it hold?",
+          "publicado": "2026-12-12T12:14:09+00:00"
+        },
+        {
+          "id": "F130",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
+          "titulo": "Ukraine and Russia signal support for Trump-backed Christmas and New Year ceasefires",
+          "publicado": "2026-12-12T06:02:14+00:00"
+        },
+        {
+          "id": "F199",
+          "nombre": "CNBC (World)",
+          "url": "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html",
+          "titulo": "Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine",
+          "publicado": "2026-12-11T18:05:32+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Diplomacia internacional",
+      "titular": "Modi y Carney impulsan el acercamiento bilateral entre India y Canadá",
+      "explicacion": "El primer ministro indio, Narendra Modi, inició una visita oficial a Canadá recibido por su homólogo Mark Carney con el propósito de recomponer las relaciones diplomáticas y comerciales bilaterales, gravemente deterioradas desde 2023 tras el asesinato de un líder separatista sij en suelo canadiense.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F031",
+          "nombre": "DW (English)",
+          "url": "https://www.dw.com/en/india-canada-seek-to-rebuild-ties-after-2023-killing-diplomatic-spat/a-80208203?maca=en-rss-en-all-1573-rdf",
+          "titulo": "India, Canada seek to rebuild ties after 2023 killing, diplomatic spat",
+          "publicado": "2026-12-12T14:06:00+00:00"
+        },
+        {
+          "id": "F050",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/world/2026/12/carney-sees-predecessors-diplomacy-as-preachy-ex-adviser-says-as-canada-india-trade-deal-nears/",
+          "titulo": "Carney, Modi eye trade deal as Canada shifts from Trudeau’s ‘preachy’ diplomacy, ex-aide says",
+          "publicado": "2026-12-12T13:33:40+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Fútbol argentino",
+      "titular": "River Plate y Rosario Central definen al campeón del Torneo Clausura",
+      "explicacion": "River Plate y Rosario Central se enfrentan en el Estadio Único Diego Armando Maradona de La Plata para definir el título del Torneo Clausura. El encuentro marcará el debut del VAR semiautomático en el fútbol local y la primera final de liga entre ambas instituciones.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F022",
+          "nombre": "Infobae (Deportes)",
+          "url": "https://www.infobae.com/deportes/2026/12/12/river-plate-y-rosario-central-definen-al-campeon-del-torneo-clausura-en-la-plata-hora-tv-y-probables-formaciones/",
+          "titulo": "River Plate y Rosario Central definen al campeón del Torneo Clausura en La Plata: hora, TV y probables formaciones",
+          "publicado": "2026-12-12T14:30:14+00:00"
+        },
+        {
+          "id": "F189",
+          "nombre": "Clarín (Deportes)",
+          "url": "https://www.clarin.com/deportes/river-vs-rosario-central-final-clausura-2026-juegan-verla-vivo_0_dZGOlwCUNW.html",
+          "titulo": "River vs. Rosario Central por la final del Clausura 2026: cuándo juegan y dónde verla en vivo",
+          "publicado": "2026-12-11T21:01:52+00:00"
+        }
+      ]
+    }
+  ],
+  "el_mundo_conectado": {
+    "titulo": "La encrucijada fiscal de Occidente: fragmentación política y presión del gasto",
+    "hechos": [
+      "Bélgica entra en parálisis gubernamental con un ejecutivo en funciones tras fracasar el ajuste presupuestario de 10.000 millones de euros, con una deuda proyectada en el 110% del PIB.",
+      "El Congreso de Estados Unidos recurrió a una prórroga presupuestaria hasta el 19 de marzo de 2027 ante el desacuerdo en partidas anuales de defensa y gasto exterior.",
+      "La necesidad de sostener la industria de armamento y la seguridad estratégica europea queda de relieve tras el grave estallido en el complejo militar de Barić."
+    ],
+    "analisis": [
+      "La incapacidad de consensuar ajustes fiscales estructurales refleja una creciente parálisis política en las economías occidentales. El colapso del gobierno en Bélgica evidencia la rigidez de las coaliciones fragmentadas para absorber metas de consolidación exigidas por los marcos fiscales comunitarios, en un contexto de elevado endeudamiento. Al otro lado del Atlántico, Estados Unidos opta por diferir el dilema mediante extensiones provisionales de gasto, postergando la disciplina fiscal en favor de la continuidad administrativa inmediata.",
+      "Esta postergación de las reformas estructurales convive con crecientes requerimientos de gasto en defensa y seguridad industrial. Mientras las demandas estratégicas empujan al alza las partidas militares, los márgenes presupuestarios soberanos se estrechan por el coste del servicio de la deuda y la fuerte resistencia partidista a contener el gasto corriente. La fricción entre solvencia soberana y compromisos geopolíticos deja al descubierto la vulnerabilidad fiscal de los Estados ante contingencias imprevistas."
+    ],
+    "escenarios": [
+      "Bélgica podría verse abocada a elecciones anticipadas si el Parlamento no articula una nueva mayoría, prolongando la gestión en funciones y la presión comunitaria sobre sus cuentas.",
+      "El Congreso estadounidense podría afrontar un nuevo riesgo de paralización en marzo de 2027 si persisten las discrepancias sobre fondos exteriores y gasto militar.",
+      "Un encarecimiento adicional del crédito soberano podría estrechar aún más el margen de maniobra de los países altamente endeudados para financiar planes industriales de defensa."
+    ]
+  },
+  "que_hay_que_seguir": [
+    {
+      "fecha": "2027-03-19",
+      "evento": "Vencimiento de la financiación provisional federal en Estados Unidos",
+      "relevancia": "El Congreso estadounidense deberá acordar un paquete fiscal definitivo para evitar una paralización del gobierno y definir las partidas de defensa y asistencia exterior.",
+      "fuentes": [
+        {
+          "id": "F068",
+          "nombre": "NPR (Politics)",
+          "url": "https://www.npr.org/2026/12/12/nx-s1-6073177/senate-passes-stopgap-bill-narrowly-averting-government-shutdown",
+          "titulo": "Senate passes stopgap bill, narrowly averting government shutdown",
+          "publicado": "2026-12-12T12:40:42+00:00"
+        },
+        {
+          "id": "F169",
+          "nombre": "El País (América)",
+          "url": "https://elpais.com/us/2026-12-12/el-senado-aprueba-un-financiamiento-de-corto-plazo-y-evita-un-cierre-parcial-del-gobierno-de-ee-uu.html",
+          "titulo": "El Senado aprueba una ley de financiación provisional para evitar un cierre parcial del Gobierno de EE UU",
+          "publicado": "2026-12-12T01:59:42+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "Sin fecha confirmada",
+      "evento": "Definición parlamentaria sobre el futuro del gobierno o elecciones en Bélgica",
+      "relevancia": "El parlamento belga resolverá si convoca comicios anticipados o busca otra coalición, un paso decisivo para reactivar el plan de consolidación fiscal exigido por la UE.",
+      "fuentes": [
+        {
+          "id": "F002",
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/espana/2026/12/12/bart-de-wever-presenta-por-segunda-vez-su-dimision-como-primer-ministro-de-belgica-tras-no-lograr-desbloquear-la-situacion-presupuestaria/",
+          "titulo": "Bart De Wever presenta por segunda vez su dimisión como primer ministro de Bélgica tras no lograr desbloquear la situación presupuestaria",
+          "publicado": "2026-12-12T14:41:13+00:00"
+        },
+        {
+          "id": "F008",
+          "nombre": "El País (Internacional)",
+          "url": "https://elpais.com/internacional/2026-12-12/el-primer-ministro-de-belgica-anuncia-su-dimision-tras-otro-fracaso-en-la-negociacion-presupuestaria.html",
+          "titulo": "El primer ministro belga dimite tras otro fracaso en la negociación presupuestaria",
+          "publicado": "2026-12-12T14:37:08+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "Sin fecha confirmada",
+      "evento": "Reunión sobre tipos de interés del Banco Central Europeo",
+      "relevancia": "El Consejo de Gobierno definirá si aplica un nuevo endurecimiento monetario o decreta una pausa, incidiendo en los costes financieros de la deuda soberana comunitaria.",
+      "fuentes": [
+        {
+          "id": "F149",
+          "nombre": "El País (Economía)",
+          "url": "https://elpais.com/economia/2026-12-12/los-proximos-pasos-del-bce.html",
+          "titulo": "Los próximos pasos del BCE",
+          "publicado": "2026-12-12T04:45:00+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "2027-01-01",
+      "evento": "Entrada en vigor de la jornada de 46 horas en México",
+      "relevancia": "Comienza la reducción de la jornada laboral máxima semanal a 46 horas sin recorte salarial, estableciendo nuevos parámetros de cálculo y control de horas extras.",
+      "fuentes": [
+        {
+          "id": "F005",
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/mexico/2026/12/12/reforma-laboral-en-mexico-2027-como-se-calcularan-las-horas-extra-y-que-hacer-en-caso-de-que-no-las-paguen/",
+          "titulo": "Reforma Laboral en México 2027: cómo se calcularán las horas extra y qué hacer en caso de que no las paguen",
+          "publicado": "2026-12-12T14:39:31+00:00"
+        }
+      ]
+    }
+  ],
+  "washington_y_alrededores": {
+    "noticias_dmv": [
+      {
+        "tema": "Salud pública",
+        "titular": "Alerta por brotes de sarampión en Virginia y Maryland",
+        "resumen": "Las autoridades sanitarias intensificaron el llamado a la vacunación tras confirmarse 241 casos de sarampión en Virginia en 2026, la cifra anual más alta desde 1980. En Maryland, con 80 contagios registrados, se emitió además una advertencia por una reciente exposición en el centro cultural Strathmore.",
+        "fuentes": [
+          {
+            "id": "F043",
+            "nombre": "WTOP (Local)",
+            "url": "https://wtop.com/maryland/2026/12/recent-visitor-to-strathmore-had-measles-maryland-health-officials-say/",
+            "titulo": "Recent visitor to Strathmore had measles, Maryland health officials say",
+            "publicado": "2026-12-12T13:48:34+00:00"
+          },
+          {
+            "id": "F086",
+            "nombre": "WTOP (Local)",
+            "url": "https://wtop.com/virginia/2026/12/virginia-reports-highest-measles-case-count-since-1980-amid-ongoing-outbreaks/",
+            "titulo": "Virginia reports highest measles case count since 1980 amid ongoing outbreaks",
+            "publicado": "2026-12-12T11:39:13+00:00"
+          }
+        ]
+      },
+      {
+        "tema": "Ciberseguridad y gobierno",
+        "titular": "Maryland declara estado de emergencia ante ciberataques contra agencias estatales",
+        "resumen": "El gobernador Wes Moore declaró este viernes el estado de emergencia luego de que ataques informáticos provocaran la caída del portal del seguro de desempleo de Maryland. La medida autoriza movilizar especialistas de la Guardia Nacional y adoptar regulaciones inmediatas para salvaguardar los sistemas y recursos públicos.",
+        "fuentes": [
+          {
+            "id": "F176",
+            "nombre": "WTOP (Local)",
+            "url": "https://wtop.com/maryland/2026/12/maryland-becomes-first-state-to-declare-emergency-over-cyberattacks-targeting-government-agencies/",
+            "titulo": "Maryland becomes first state to declare emergency over cyberattacks targeting government agencies",
+            "publicado": "2026-12-12T00:15:55+00:00"
+          }
+        ]
+      },
+      {
+        "tema": "Infraestructura y servicios básicos",
+        "titular": "Aviso de hervir agua en Leesburg por rotura de cañería",
+        "resumen": "Una rotura en la red de suministro subterránea cerca de River Creek Parkway obligó a declarar una orden de hervir agua para toda la localidad de Leesburg, Virginia. Cuadrillas técnicas trabajan en la reparación mientras las autoridades piden a los vecinos restringir y desinfectar el consumo preventivamente.",
+        "fuentes": [
+          {
+            "id": "F166",
+            "nombre": "WTOP (Local)",
+            "url": "https://wtop.com/virginia/2026/12/major-water-main-break-affecting-entire-leesburg-area/",
+            "titulo": "Water main break prompts boil water advisory for the entire Town of Leesburg",
+            "publicado": "2026-12-12T02:42:00+00:00"
+          }
+        ]
+      }
+    ],
+    "en_el_barrio": []
+  },
+  "rincon_millonario": {
+    "resumen": "River Plate afronta este sábado la final del Torneo Clausura frente a Rosario Central en La Plata con formación confirmada y plantel completo, mientras exjugadores del club como Enzo Fernández y Facundo Colidio marcan actualidad en el plano internacional y personal.",
+    "items": [
+      {
+        "protagonista": "Leonardo Ponzio",
+        "estado": "Confirmado",
+        "titular": "River define el Torneo Clausura ante Rosario Central en La Plata",
+        "detalle": "Con el plantel completo tras la recuperación física de Nicolás Otamendi de un calambre, el conjunto conducido por Leonardo Ponzio disputa este sábado la final del Torneo Clausura frente a Rosario Central en La Plata, con un premio económico de 500.000 dólares asignado por la liga al campeón.",
+        "fuentes": [
+          {
+            "id": "F095",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/12/los-millones-que-embolsara-river-plate-si-es-campeon-del-torneo-clausura/",
+            "titulo": "Los millones que embolsará River Plate si es campeón del Torneo Clausura",
+            "publicado": "2026-12-12T11:04:29+00:00"
+          },
+          {
+            "id": "F188",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/11/regresos-importantes-y-figuras-en-duda-asi-llegan-river-plate-y-rosario-central-para-la-final-del-clausura/",
+            "titulo": "Regresos importantes y figuras en duda: así llegan River Plate y Rosario Central para la final del Clausura",
+            "publicado": "2026-12-11T21:21:52+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Enzo Fernández",
+        "estado": "Confirmado",
+        "titular": "Enzo Fernández analizó el recambio de la selección y su presente en Inglaterra",
+        "detalle": "El mediocampista surgido de River y actual volante de Manchester City evitó apresurar la discusión sobre el dorsal diez tras la salida de Lionel Messi. En paralelo, su entrenador Enzo Maresca elogió con humor y firmeza su jerarquía y carácter de ganador dentro del vestuario británico.",
+        "fuentes": [
+          {
+            "id": "F046",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/12/las-sorprendentes-revelaciones-de-enzo-fernandez-el-particular-pedido-de-haaland-y-que-respondio-sobre-la-10-de-la-seleccion-argentina/",
+            "titulo": "Las sorprendentes revelaciones de Enzo Fernández: el particular pedido de Haaland y qué respondió sobre la 10 de la selección argentina",
+            "publicado": "2026-12-12T13:43:21+00:00"
+          },
+          {
+            "id": "F219",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/11/mi-esposa-no-esta-contenta-la-broma-de-maresca-luego-de-que-llamaran-a-enzo-fernandez-el-hijo-del-entrenador/",
+            "titulo": "“Mi esposa no está contenta”: la broma de Maresca luego de que llamaran a Enzo Fernández “el hijo del entrenador”",
+            "publicado": "2026-12-11T13:40:41+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Facundo Colidio",
+        "estado": "Confirmado",
+        "titular": "Facundo Colidio contrajo matrimonio tras cerrar su año deportivo",
+        "detalle": "El exdelantero de River Plate, actualmente en las filas de Vasco da Gama, contrajo matrimonio este viernes con Clara Muzzio en una ceremonia íntima. El atacante aprovechó el receso vacacional tras cerrar su temporada en Brasil, a donde arribó en el último mercado de pases.",
+        "fuentes": [
+          {
+            "id": "F180",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/11/fotos-y-videos-del-casamiento-de-facundo-colidio-y-clara-muzzio-su-historia-de-amor-y-la-romantica-propuesta-de-matrimonio/",
+            "titulo": "Fotos y videos del casamiento de Facundo Colidio y Clara Muzzio: su historia de amor y la romántica propuesta de matrimonio",
+            "publicado": "2026-12-11T23:14:51+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Tomás Galván",
+        "estado": "Confirmado",
+        "titular": "Tomás Galván se consolida como titular para la final de liga",
+        "detalle": "Tras sucesivos préstamos por cuatro clubes, el volante formado en Núñez se consolidó como una pieza inamovible en el esquema de Leonardo Ponzio, habiendo iniciado los trece partidos de su ciclo. Galván repetirá presencia entre los titulares para la definición del título contra Rosario Central.",
+        "fuentes": [
+          {
+            "id": "F096",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/11/tomas-galvan-el-refuerzo-silencioso-que-se-convirtio-en-una-pieza-clave-para-leonardo-ponzio-en-river-plate/",
+            "titulo": "Tomás Galván, el refuerzo silencioso que se convirtió en una pieza clave para Leonardo Ponzio en River Plate",
+            "publicado": "2026-12-12T11:04:12+00:00"
+          },
+          {
+            "id": "F188",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/11/regresos-importantes-y-figuras-en-duda-asi-llegan-river-plate-y-rosario-central-para-la-final-del-clausura/",
+            "titulo": "Regresos importantes y figuras en duda: así llegan River Plate y Rosario Central para la final del Clausura",
+            "publicado": "2026-12-11T21:21:52+00:00"
+          }
+        ]
+      }
+    ]
+  },
+  "diccionario_contextual": [
+    {
+      "termino": "Bruselas",
+      "categoria": "regiones",
+      "definicion": "Capital de Bélgica y sede central de las principales instituciones de la Unión Europea, donde se gestionan las políticas comunitarias y se supervisa el cumplimiento fiscal de los Estados miembros."
+    },
+    {
+      "termino": "PIB",
+      "categoria": "conceptos económicos",
+      "definicion": "Indicador macroeconómico que mide el valor monetario total de todos los bienes y servicios finales producidos en un país durante un periodo determinado, sirviendo para calcular el nivel de endeudamiento estatal."
+    },
+    {
+      "termino": "Washington",
+      "categoria": "regiones",
+      "definicion": "Capital de Estados Unidos y centro neurálgico del poder político federal, donde se ubican la Casa Blanca, el Congreso y las sedes de las principales agencias administrativas del gobierno norteamericano."
+    },
+    {
+      "termino": "Barić",
+      "categoria": "regiones",
+      "definicion": "Localidad situada en Serbia donde se produjo una violenta cadena de explosiones en una importante planta industrial dedicada a la fabricación de material y armamento militar."
+    },
+    {
+      "termino": "amnistía",
+      "categoria": "términos jurídicos",
+      "definicion": "Medida de carácter legal adoptada por el Estado que extingue la responsabilidad penal y borra los delitos cometidos por personas, permitiendo el regreso de exiliados políticos como Carles Puigdemont."
+    },
+    {
+      "termino": "Tribunal Supremo",
+      "categoria": "instituciones",
+      "definicion": "Máximo órgano jurisdiccional del sistema judicial español, encargado de unificar la interpretación de las leyes y de dictar resoluciones definitivas sobre causas penales y políticas de gran trascendencia."
+    },
+    {
+      "termino": "Comisión Europea",
+      "categoria": "instituciones",
+      "definicion": "Institución ejecutiva y supranacional de la Unión Europea que vigila el cumplimiento de los tratados comunitarios y proyecta los datos económicos y de déficit fiscal de los países miembros."
+    },
+    {
+      "termino": "gasto en defensa",
+      "categoria": "conceptos económicos",
+      "definicion": "Partida presupuestaria que los gobiernos destinan al mantenimiento, equipamiento y modernización de sus fuerzas armadas, un sector estratégico clave que actualmente experimenta un fuerte incremento."
+    },
+    {
+      "termino": "Cámara de Representantes",
+      "categoria": "instituciones",
+      "definicion": "Cámara baja del Congreso de los Estados Unidos que comparte el poder legislativo federal y tiene la facultad constitucional de aprobar los proyectos de financiación y presupuestos estatales."
+    },
+    {
+      "termino": "asistencia exterior",
+      "categoria": "conceptos económicos",
+      "definicion": "Recursos financieros y ayuda humanitaria o militar que el gobierno de Estados Unidos otorga a países aliados extranjeros, cuya asignación genera intensos debates parlamentarios."
+    },
+    {
+      "termino": "agencias estatales",
+      "categoria": "instituciones",
+      "definicion": "Organismos públicos dependientes de la administración federal de Estados Unidos encargados de ejecutar servicios esenciales y cuya financiación se ve amenazada ante un posible cierre gubernamental."
+    },
+    {
+      "termino": "prórroga presupuestaria",
+      "categoria": "conceptos económicos",
+      "definicion": "Mecanismo legal de emergencia aprobado por el poder legislativo para extender de manera temporal la financiación vigente y evitar la parálisis operativa del sector público."
+    },
+    {
+      "termino": "Banco Central Europeo",
+      "categoria": "instituciones",
+      "definicion": "Autoridad monetaria responsable de fijar los tipos de interés y dirigir la política monetaria en la eurozona, influyendo directamente en los costes de financiación de la deuda soberana."
+    },
+    {
+      "termino": "Guardia Nacional",
+      "categoria": "instituciones",
+      "definicion": "Fuerza militar de reserva en Estados Unidos que puede ser movilizada por los gobernadores estatales para atender situaciones de emergencia, catástrofes o graves incidentes de ciberseguridad."
+    },
+    {
+      "termino": "deuda pública",
+      "categoria": "conceptos económicos",
+      "definicion": "Conjunto de obligaciones financieras y préstamos contraídos por el Estado para financiar su déficit fiscal, cuyo elevado volumen limita la capacidad de maniobra económica de los gobiernos."
+    }
+  ],
+  "control_calidad": {
+    "modelo": "gemini-3.8-flash",
+    "bloques": {
+      "grandes": {
+        "correcciones": 1,
+        "intentos": 2,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-12T09:53:35-05:00"
+      },
+      "otras": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-12T09:55:23-05:00"
+      },
+      "local": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-12T09:57:20-05:00"
+      },
+      "sintesis": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-12T09:58:52-05:00"
+      }
+    },
+    "llamadas_gemini": 10,
+    "ejecuciones": 1,
+    "avisos": [
+      "Edición extensa: 2513 palabras (objetivo 1.200–1.500). Condensa C, F y G y acorta frases sin perder hechos.",
+      "Sin fotografía libre y pertinente para «Bart De Wever dimite como primer ministro de Bélgica tras fr».",
+      "Sin fotografía libre y pertinente para «Una cadena de explosiones en una fábrica de armamento en Ser»."
+    ],
+    "elementos_retirados": [
+      "Verificación de datos — otras_noticias[3]: «morir tiroteado en el lugar» → La fuente F190 señala que el atacante fue trasladado a un hospital y falleció allí más tarde («The suspect was taken to the hospital where he later died»), mientras que quien falleció en el lugar («on (contradicha). Corrige según las fuentes citadas o elimina la afirmación."
+    ],
+    "noticias_en_lote": 230,
+    "verificacion": "mecánica + verificador independiente por afirmación"
+  },
+  "correcciones": []
+}
