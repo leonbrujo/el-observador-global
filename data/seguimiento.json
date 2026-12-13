@@ -510,9 +510,18 @@
             "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018?syn-25a6b1a6=1",
             "https://www.clarin.com/mundo/desploman-vez-precios-petroleo-giro-politico-israel-avance-legislativo-eeuu-acabar-guerra-medio-oriente-animan-sector_0_rHXXw5Jbjr.html"
           ]
+        },
+        {
+          "fecha": "2026-12-13",
+          "edicion": 12,
+          "titular": "Irán reporta tres petroleros incendiados por minas en Ormuz",
+          "resumen": "La Guardia Revolucionaria iraní afirmó que tres buques petroleros sufrieron incendios tras impactar con minas marinas en el estrecho de Ormuz. Según Teherán, las embarcaciones transitaban por rutas no autorizadas pese a contar con protección militar estadounidense, elevando la tensión en el paso estratégico.",
+          "fuentes": [
+            "https://www.dw.com/es/irán-tres-petroleros-se-incendiaron-tras-chocar-con-minas-en-ormuz/a-80211600?maca=spa-rss-sp-all-1122-xml-mrss"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-11",
+      "ultima_fecha": "2026-12-13",
       "proximo_hito": "La publicación de las evaluaciones de seguridad y las medidas de respuesta que adopte el mando de la coalición encabezada por Riad."
     },
     "ataque-separatista-reko-diq": {
@@ -712,10 +721,21 @@
             "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
             "https://www.aljazeera.com/news/2026/12/11/ousted-israeli-pm-netanyahu-calls-for-protests-against-eisenkot?traffic_source=rss"
           ]
+        },
+        {
+          "fecha": "2026-12-13",
+          "edicion": 12,
+          "titular": "Eisenkot impulsa una comisión de investigación sobre el 7 de octubre entre protestas en Israel",
+          "resumen": "Eisenkot anunció que su gabinete aprobará una comisión estatal sobre el 7 de octubre, mientras simpatizantes de Netanyahu provocaron disturbios en Tel Aviv y Lapid ordenó reabrir embajadas en Madrid e Irlanda.",
+          "fuentes": [
+            "https://wtop.com/national/2026/12/houthis-say-saudi-strike-killed-6-children-and-other-mideast-news/",
+            "https://elpais.com/internacional/2026-12-13/israel-anuncia-que-devolvera-a-su-embajador-a-espana.html",
+            "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-11",
-      "proximo_hito": "Las manifestaciones convocadas por la oposición y los primeros avances en las conversaciones para un alto el fuego en Gaza."
+      "ultima_fecha": "2026-12-13",
+      "proximo_hito": "La aprobación formal de la comisión de investigación en la reunión del gabinete ministerial de este lunes."
     },
     "dimision-primer-ministro-belgica": {
       "titulo": "Bart De Wever dimite como primer ministro de Bélgica tras fracasar la negociación del presupuesto",
@@ -753,11 +773,42 @@
             "https://www.bbc.com/mundo/articles/c64gnd8d8kdlo?at_medium=RSS&at_campaign=rss",
             "https://www.dw.com/en/blast-at-serbian-explosives-factory-kills-11-injures-1-600/a-80206839?maca=en-rss-en-all-1573-rdf"
           ]
+        },
+        {
+          "fecha": "2026-12-13",
+          "edicion": 12,
+          "titular": "El balance de la explosión en Serbia sube a 13 muertos y el gobierno investiga un posible sabotaje",
+          "resumen": "El hallazgo de dos cuerpos elevó los muertos a 13 y los heridos a cerca de 1.800, mientras se decretaron tres días de luto oficial y el gobierno no descarta un sabotaje.",
+          "fuentes": [
+            "https://www.bbc.com/mundo/articles/cjx2rz47d2qyo?at_medium=RSS&at_campaign=rss",
+            "https://wtop.com/national/2026/12/serbias-top-security-officials-meet-after-blasts-shatter-explosives-factory/",
+            "https://www.dw.com/es/aumentan-a-13-los-muertos-en-serbia-que-declara-luto-nacional/a-80211996?maca=spa-rss-sp-all-1122-xml-mrss"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-12",
-      "proximo_hito": "Los informes del peritaje técnico de las fuerzas de seguridad y el balance definitivo de afectados e infraestructura."
+      "ultima_fecha": "2026-12-13",
+      "proximo_hito": "El dictamen de la investigación oficial y las resoluciones de la reunión del Consejo de Seguridad Nacional."
+    },
+    "cumbre-g20-miami-2026": {
+      "titulo": "Los líderes del G20 se reúnen en Miami bajo bajas expectativas de acuerdos comerciales",
+      "primera_fecha": "2026-12-13",
+      "estado": "activo",
+      "historial": [
+        {
+          "fecha": "2026-12-13",
+          "edicion": 12,
+          "titular": "Los líderes del G20 se reúnen en Miami bajo bajas expectativas de acuerdos comerciales",
+          "resumen": "Los mandatarios del G20 inician su cumbre en el club de golf Doral de Miami con la intervención remota de Putin confirmada por Trump.",
+          "fuentes": [
+            "https://www.infobae.com/america/agencias/2026/12/13/los-lideres-del-g20-se-reunen-en-el-club-de-golf-de-trump-sin-expectativas-de-acuerdos/",
+            "https://wtop.com/world/2026/12/canadas-carney-stood-up-to-trump-now-hes-bringing-the-global-clout-that-followed-to-the-g20/",
+            "https://www.dw.com/es/putin-intervendrá-en-el-g20-a-través-de-videoconferencia-según-trump/a-80211072?maca=spa-rss-sp-all-1122-xml-mrss"
+          ]
+        }
+      ],
+      "ultima_fecha": "2026-12-13",
+      "proximo_hito": "El inicio formal de las sesiones de trabajo este lunes en Miami y la reunión bilateral durante la cena entre Donald Trump y Xi Jinping."
     }
   },
-  "ultima_actualizacion": "2026-12-12"
+  "ultima_actualizacion": "2026-12-13"
 }

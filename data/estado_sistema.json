@@ -10,7 +10,8 @@
     "2026-12-09": 1,
     "2026-12-10": 1,
     "2026-12-11": 1,
-    "2026-12-12": 1
+    "2026-12-12": 1,
+    "2026-12-13": 1
   },
   "historial": [
     {
@@ -2228,8 +2229,105 @@
           "tokens_salida": 1058
         }
       ]
+    },
+    {
+      "momento": "2026-12-13T08:32:36-05:00",
+      "fecha_edicion": "2026-12-13",
+      "resultado": "publicada",
+      "detalle": "Edición N.º 12: 2495 palabras, 10 llamadas a Gemini en 1 ejecuciones, 1 avisos, 2 elementos retirados.",
+      "rss": {
+        "noticias": 230,
+        "fuentes_ok": 27,
+        "fuentes_caidas": [
+          {
+            "fuente": "TyC Sports",
+            "error": "404 Client Error: Not Found for url: https://www.tycsports.com/rss.xml"
+          }
+        ],
+        "fuentes_vacias": [
+          "BBC News (Latin America)",
+          "Federal Reserve (Press)",
+          "European Central Bank (Press)",
+          "Washington City Paper",
+          "ARLnow",
+          "Forest Hills Connection (Upper NW)",
+          "PoPville"
+        ]
+      },
+      "modelos": [
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "ok",
+          "segundos": 89,
+          "tokens_entrada": 89416,
+          "tokens_salida": 2301
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "ok",
+          "segundos": 41,
+          "tokens_entrada": 3582,
+          "tokens_salida": 275
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "ok",
+          "segundos": 20,
+          "tokens_entrada": 92029,
+          "tokens_salida": 2297
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "ok",
+          "segundos": 16,
+          "tokens_entrada": 4492,
+          "tokens_salida": 10
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "ok",
+          "segundos": 30,
+          "tokens_entrada": 29609,
+          "tokens_salida": 686
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "ok",
+          "segundos": 23,
+          "tokens_entrada": 4413,
+          "tokens_salida": 86
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "ok",
+          "segundos": 39,
+          "tokens_entrada": 27967,
+          "tokens_salida": 1096
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "ok",
+          "segundos": 74,
+          "tokens_entrada": 7231,
+          "tokens_salida": 110
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "ok",
+          "segundos": 76,
+          "tokens_entrada": 30944,
+          "tokens_salida": 1421
+        },
+        {
+          "modelo": "gemini-3.5-flash-lite",
+          "resultado": "ok",
+          "segundos": 3,
+          "tokens_entrada": 3782,
+          "tokens_salida": 982
+        }
+      ]
     }
   ],
-  "ultima_ejecucion": "2026-12-12T09:58:56-05:00",
+  "ultima_ejecucion": "2026-12-13T08:32:36-05:00",
   "ultimo_resultado": "publicada"
 }

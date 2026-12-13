@@ -1,7 +1,20 @@
 {
-  "ultima_edicion": "2026-12-12",
-  "total_ediciones": 11,
+  "ultima_edicion": "2026-12-13",
+  "total_ediciones": 12,
   "ediciones": [
+    {
+      "fecha": "2026-12-13",
+      "fecha_legible": "Domingo, 13 de diciembre de 2026",
+      "numero_edicion": 12,
+      "publicado": "2026-12-13T08:32:36-05:00",
+      "titular_principal": "Los líderes del G20 se reúnen en Miami bajo bajas expectativas de acuerdos comerciales",
+      "titulares": [
+        "Los líderes del G20 se reúnen en Miami bajo bajas expectativas de acuerdos comerciales",
+        "Eisenkot impulsa una comisión de investigación sobre el 7 de octubre entre protestas en Israel",
+        "El balance de la explosión en Serbia sube a 13 muertos y el gobierno investiga un posible sabotaje"
+      ],
+      "archivo": "data/ediciones/2026-12-13.json"
+    },
     {
       "fecha": "2026-12-12",
       "fecha_legible": "Sábado, 12 de diciembre de 2026",

@@ -1,0 +1,630 @@
+{
+  "version_esquema": 2,
+  "fecha": "2026-12-13",
+  "fecha_legible": "Domingo, 13 de diciembre de 2026",
+  "numero_edicion": 12,
+  "publicado": "2026-12-13T08:32:36-05:00",
+  "cierre_informativo": "2026-12-13T08:25-05:00",
+  "palabras": 2495,
+  "tiempo_lectura_min": 12,
+  "el_mundo_hoy": {
+    "resumen_ejecutivo": "Los líderes del G20 inician su cumbre en Miami en un clima de marcadas discrepancias comerciales, mientras Donald Trump descarta treguas arancelarias. En Oriente Próximo, el primer ministro israelí Gadi Eisenkot impulsa una comisión investigadora sobre el 7 de octubre entre violentas protestas opositoras en Tel Aviv. En Serbia, las autoridades investigan un presunto sabotaje tras elevarse a trece las muertes por la explosión en una planta de municiones. Además, India y Canadá sellaron un acuerdo de libre comercio y la Guardia Revolucionaria iraní reportó el incendio de tres petroleros en Ormuz.",
+    "puntos_clave": [
+      "La cumbre del G20 comienza en Miami sin expectativas de acuerdos arancelarios y con la participación virtual de Vladímir Putin.",
+      "Gadi Eisenkot anuncia una comisión judicial sobre el 7 de octubre en Israel entre manifestaciones de partidarios de Benjamín Netanyahu.",
+      "El balance de víctimas por la explosión en la fábrica de explosivos Prva Iskra en Serbia sube a trece muertos y cerca de 1.800 heridos.",
+      "India y Canadá formalizan un tratado de libre comercio bilateral antes de las deliberaciones del plenario en Florida.",
+      "River Plate se consagra campeón del Torneo Clausura en La Plata tras superar a Rosario Central en la definición por penales."
+    ]
+  },
+  "tres_grandes_noticias": [
+    {
+      "categoria": "Geopolítica",
+      "antetitulo": "DIPLOMACIA Y COMERCIO GLOBAL",
+      "titular": "Los líderes del G20 se reúnen en Miami bajo bajas expectativas de acuerdos comerciales",
+      "bajada": "Donald Trump acoge la cumbre en su club de golf de Doral con la asistencia virtual de Putin y fricciones con sus socios comerciales.",
+      "que_paso": "Los líderes de las principales economías del Grupo de los Veinte inician en Miami una cumbre marcada por la falta de acuerdos a la vista. El anfitrión, Donald Trump, confirmó que Vladímir Putin intervendrá por videoconferencia y que cenará con el mandatario chino, Xi Jinping.",
+      "por_que": "La Casa Blanca rebajó expectativas al descartar prórrogas en la tregua arancelaria con Pekín o pactos comerciales inmediatos con México y Canadá, evidenciando el distanciamiento de Washington respecto a las prioridades multilaterales.",
+      "antecedentes": "Se trata de la primera cumbre del G20 en Estados Unidos desde 2009. El foro multilateral agrupa economías que representan el 85% del producto interior bruto mundial y dos tercios de la población del planeta.",
+      "actores": "Donald Trump recibe a los mandatarios en su club de golf National Doral, mientras líderes como Xi Jinping y el primer ministro canadiense Mark Carney asisten a la cumbre en Florida en medio de las tensiones comerciales.",
+      "importancia": "El encuentro evidencia la fragmentación institucional del comercio internacional. Washington ha limitado la agenda al crecimiento desregulado, el aseguramiento del suministro energético y la inteligencia artificial, orillando los tradicionales consensos multilaterales.",
+      "consecuencias": "La ausencia de resoluciones comerciales y el impacto de los conflictos en Irán y Ucrania mantendrán la volatilidad en las cadenas de suministros globales y los mercados energéticos, condicionando las previsiones macroeconómicas de los países socios.",
+      "que_observar": "Habrá que vigilar la cena bilateral entre Trump y Xi, además de la reacción del canciller alemán Friedrich Merz ante los apoyos públicos de Trump a la ultraderecha germana.",
+      "seguimiento": {
+        "proceso_id": "cumbre-g20-miami-2026",
+        "es_continuacion": false,
+        "antes_sabiamos": "",
+        "novedad": "Los mandatarios del G20 inician su cumbre en el club de golf Doral de Miami con la intervención remota de Putin confirmada por Trump.",
+        "que_cambio": "La cumbre arranca sin expectativas de nuevos pactos arancelarios ni acuerdos comerciales entre Estados Unidos, China, México o Canadá.",
+        "incierto": "El impacto de los encuentros bilaterales al margen del plenario y la posibilidad de consensos mínimos en inteligencia artificial o energía.",
+        "proximo_hito": "El inicio formal de las sesiones de trabajo este lunes en Miami y la reunión bilateral durante la cena entre Donald Trump y Xi Jinping."
+      },
+      "fuentes": [
+        {
+          "id": "F031",
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/america/agencias/2026/12/13/los-lideres-del-g20-se-reunen-en-el-club-de-golf-de-trump-sin-expectativas-de-acuerdos/",
+          "titulo": "Los líderes del G20 se reúnen en el club de golf de Trump sin expectativas de acuerdos",
+          "publicado": "2026-12-13T13:15:19+00:00"
+        },
+        {
+          "id": "F032",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/world/2026/12/canadas-carney-stood-up-to-trump-now-hes-bringing-the-global-clout-that-followed-to-the-g20/",
+          "titulo": "Canada’s Carney stood up to Trump. Now, he’s bringing the global clout that followed to the G20",
+          "publicado": "2026-12-13T13:13:48+00:00"
+        },
+        {
+          "id": "F130",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/putin-intervendrá-en-el-g20-a-través-de-videoconferencia-según-trump/a-80211072?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Putin intervendrá en el G20 a través de videoconferencia, según Trump",
+          "publicado": "2026-12-13T06:18:00+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/DoralGolfResortNovember2010.jpg/1920px-DoralGolfResortNovember2010.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ancho": 1400,
+        "alto": 843,
+        "descripcion": "18th hole of the Blue Monster course at the Doral Golf Resort in Miami, Florida.",
+        "articulo_wikipedia": "Trump National Doral Miami",
+        "autor": "Cfmyers",
+        "licencia": "CC0",
+        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:DoralGolfResortNovember2010.jpg",
+        "fecha_original": "Taken on 30 November 2010",
+        "es_archivo": true
+      }
+    },
+    {
+      "categoria": "Instituciones",
+      "antetitulo": "TRANSICIÓN EN ORIENTE PRÓXIMO",
+      "titular": "Eisenkot impulsa una comisión de investigación sobre el 7 de octubre entre protestas en Israel",
+      "bajada": "El nuevo primer ministro israelí tramita la pesquisa judicial sobre los fallos de seguridad mientras partidarios de Netanyahu bloquean vías en Tel Aviv.",
+      "que_paso": "El primer ministro israelí, Gadi Eisenkot, comunicó al presidente del Tribunal Supremo, Isaac Amit, que su gabinete aprobará este lunes una comisión estatal sobre las fallas de seguridad del 7 de octubre de 2023. En paralelo, la policía disolvió bloqueos violentos de simpatizantes de Netanyahu en Tel Aviv.",
+      "por_que": "Eisenkot busca cumplir su compromiso de esclarecer las responsabilidades institucionales en el ataque de Hamás, una demanda ciudadana a la que Benjamín Netanyahu se opuso firmemente durante su mandato.",
+      "antecedentes": "Eisenkot asumió el cargo tras ganar una ajustada votación en la Knesset por 58 votos frente a 50, desplazando a Netanyahu y prometiendo revertir gran parte de sus medidas políticas y de seguridad.",
+      "actores": "El nuevo mandatario lidera el giro institucional, mientras Netanyahu agita a la oposición en las calles; simultáneamente, el ministro de Seguridad Interior, Yair Golan, condena los disturbios y cánticos antiárabes.",
+      "importancia": "La investigación de rango estatal supone un punto de inflexión para la rendición de cuentas del aparato defensivo, desarticulando el blindaje político que sostuvo la anterior administración frente al mayor fiasco militar reciente.",
+      "consecuencias": "La agitación callejera eleva el riesgo de inestabilidad interna, mientras en diplomacia el ministro Yair Lapid anunció el regreso de embajadores a Madrid y Dublín, buscando desescalar el aislamiento internacional de Israel.",
+      "que_observar": "Será determinante la votación del gabinete este lunes para refrendar la comisión y la capacidad de la coalición para contener las movilizaciones opositoras.",
+      "seguimiento": {
+        "proceso_id": "cambio-gobierno-israel-eisenkot",
+        "es_continuacion": true,
+        "antes_sabiamos": "Gadi Eisenkot asumió como primer ministro tras ganar la votación de confianza en la Knesset por 58 votos contra 50, desplazando a Benjamín Netanyahu.",
+        "novedad": "Eisenkot anunció que su gabinete aprobará una comisión estatal sobre el 7 de octubre, mientras simpatizantes de Netanyahu provocaron disturbios en Tel Aviv y Lapid ordenó reabrir embajadas en Madrid e Irlanda.",
+        "que_cambio": "El gobierno pasa a la ofensiva institucional al someter a escrutinio judicial la gestión de seguridad de Netanyahu y comenzar a recomponer lazos con Europa.",
+        "incierto": "La fortaleza parlamentaria del nuevo gabinete frente a las crecientes protestas impulsadas por el Likud y los sectores de ultraderecha.",
+        "proximo_hito": "La aprobación formal de la comisión de investigación en la reunión del gabinete ministerial de este lunes."
+      },
+      "fuentes": [
+        {
+          "id": "F033",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/national/2026/12/houthis-say-saudi-strike-killed-6-children-and-other-mideast-news/",
+          "titulo": "Eisenkot announces probe into Oct. 7 security failures, and other Mideast news",
+          "publicado": "2026-12-13T13:12:26+00:00"
+        },
+        {
+          "id": "F036",
+          "nombre": "El País (Internacional)",
+          "url": "https://elpais.com/internacional/2026-12-13/israel-anuncia-que-devolvera-a-su-embajador-a-espana.html",
+          "titulo": "El nuevo Gobierno de Israel anuncia que volverá a tener embajador en Madrid",
+          "publicado": "2026-12-13T13:04:13+00:00"
+        },
+        {
+          "id": "F066",
+          "nombre": "NPR (World)",
+          "url": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government",
+          "titulo": "Protest against Israel's new government leads to arrests",
+          "publicado": "2026-12-13T11:52:27+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/1920px-Gadi_Eisenkot_2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ancho": 1400,
+        "alto": 1865,
+        "descripcion": "גדי איזנקוט",
+        "articulo_wikipedia": "Gadi Eisenkot",
+        "autor": "יהב טרודלר (Yahav Trudler - Yahav Studio‬‏)",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped).jpg",
+        "fecha_original": "2026-06-07",
+        "es_archivo": true
+      }
+    },
+    {
+      "categoria": "Geopolítica",
+      "antetitulo": "SINIESTRO EN LOS BALCANES",
+      "titular": "El balance de la explosión en Serbia sube a 13 muertos y el gobierno investiga un posible sabotaje",
+      "bajada": "El hallazgo de dos cuerpos eleva las víctimas mortales en Baric, mientras el país decreta tres días de luto nacional y reúne al Consejo de Seguridad.",
+      "que_paso": "El rescate de dos nuevos cadáveres en viviendas contiguas a la fábrica Prva Iskra, en Baric, elevó a 13 los fallecidos y a casi 1.800 los heridos. Las autoridades serbias decretaron tres días de luto nacional mientras las causas de la catástrofe continúan bajo investigación.",
+      "por_que": "Pese a que el primer estallido ocurrió en instalaciones de la planta de explosivos de Baric, la magnitud del desastre y el encadenamiento de detonaciones llevaron al ministro de Defensa en funciones a no descartar la posibilidad de un sabotaje.",
+      "antecedentes": "Prva Iskra elabora explosivos militares de alta potencia como TNT. Serbia cuenta con una red de producción armamentística, que generó tensiones con Moscú debido a que munición fabricada en el país balcánico terminó siendo empleada por Ucrania.",
+      "actores": "El presidente del Parlamento y mandatario interino, Aleksandar Cupic, convocó una reunión del Consejo de Seguridad Nacional con participación de fiscales, mientras el ministro de Defensa en funciones, Bratislav Gasic, evalúa la situación.",
+      "importancia": "El siniestro arrasó una instalación química y de defensa clave, causando graves destrozos en la localidad de Baric y conmocionando a todo el país en un contexto regional complejo.",
+      "consecuencias": "La catástrofe forzó la evacuación de unas 6.000 personas en Baric, saturó los centros médicos de la región y generará un notable impacto fiscal asociado a la emergencia sanitaria, el alojamiento temporal y la reconstrucción.",
+      "que_observar": "Habrá que seguir los resultados de la reunión del Consejo de Seguridad Nacional, el avance de las investigaciones periciales y las medidas para los evacuados.",
+      "seguimiento": {
+        "proceso_id": "explosiones-fabrica-explosivos-serbia",
+        "es_continuacion": true,
+        "antes_sabiamos": "Una serie de fuertes explosiones en la fábrica Prva Iskra en Baric causó al menos 11 muertos y más de 1.600 heridos.",
+        "novedad": "El hallazgo de dos cuerpos elevó los muertos a 13 y los heridos a cerca de 1.800, mientras se decretaron tres días de luto oficial y el gobierno no descarta un sabotaje.",
+        "que_cambio": "La tragedia pasó de la fase inicial de respuesta al luto de Estado y a una investigación coordinada desde el Consejo de Seguridad Nacional.",
+        "incierto": "Si las detonaciones respondieron a un accidente industrial o a un acto premeditado de sabotaje.",
+        "proximo_hito": "El dictamen de la investigación oficial y las resoluciones de la reunión del Consejo de Seguridad Nacional."
+      },
+      "fuentes": [
+        {
+          "id": "F039",
+          "nombre": "BBC Mundo",
+          "url": "https://www.bbc.com/mundo/articles/cjx2rz47d2qyo?at_medium=RSS&at_campaign=rss",
+          "titulo": "Qué se sabe de las explosiones en una fábrica de municiones en Serbia que dejaron 13 muertos y 1.800 heridos",
+          "publicado": "2026-12-13T12:55:43+00:00"
+        },
+        {
+          "id": "F042",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/national/2026/12/serbias-top-security-officials-meet-after-blasts-shatter-explosives-factory/",
+          "titulo": "Serbian rescuers find more bodies after explosives factory blast, raising death toll to 13",
+          "publicado": "2026-12-13T12:50:54+00:00"
+        },
+        {
+          "id": "F094",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/aumentan-a-13-los-muertos-en-serbia-que-declara-luto-nacional/a-80211996?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Aumentan a 13 los muertos en Serbia, que declara luto nacional",
+          "publicado": "2026-12-13T10:40:00+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Panorama_Belgrad.jpg/1920px-Panorama_Belgrad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ancho": 1400,
+        "alto": 774,
+        "descripcion": "Aufnahme vom Dach der \"Belgraderin\" (Bürogebäude,101m) in Richtung des Tempels des heiligen Sava",
+        "articulo_wikipedia": "Belgrade",
+        "autor": "ZlatanJovanovic",
+        "licencia": "CC BY 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/3.0",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:Panorama_Belgrad.jpg",
+        "fecha_original": "12 January 2013, 15:50:45 (according to ",
+        "es_archivo": true
+      }
+    }
+  ],
+  "otras_noticias": [
+    {
+      "categoria": "Religión",
+      "titular": "El papa León XIV nombra a sus primeros siete cardenales",
+      "explicacion": "En la primera ampliación del Colegio Cardenalicio bajo su pontificado, León XIV designó a siete nuevos purpurados con derecho a elegir a su sucesor. La lista incluye a los arzobispos de Nueva York, Ronald Hicks, de París, Laurent Ulrich, y de Londres.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F001",
+          "nombre": "DW (English)",
+          "url": "https://www.dw.com/en/pope-leo-xiv-appoints-7-new-cardinals-in-first-papal-picks/a-80212320?maca=en-rss-en-all-1573-rdf",
+          "titulo": "Pope Leo XIV appoints 7 new cardinals in first papal picks",
+          "publicado": "2026-12-13T13:24:00+00:00"
+        },
+        {
+          "id": "F038",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/world/2026/12/pope-leo-xiv-announces-his-first-new-cardinals-adding-7-new-princes-of-the-church-including-new-york-city-archbishop/",
+          "titulo": "Pope Leo XIV announces his first new cardinals, adding 7 new ‘princes’ of the church",
+          "publicado": "2026-12-13T12:58:23+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Economía internacional",
+      "titular": "India y Canadá sellan un acuerdo de libre comercio",
+      "explicacion": "Los primeros ministros Narendra Modi y Mark Carney anunciaron la conclusión de un tratado comercial bilateral para otorgar nuevo impulso a sus relaciones económicas. El pacto amplía el perfil comercial exterior de Ottawa previo a la cumbre del G20 y profundiza los vínculos estratégicos con Nueva Delhi.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F032",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/world/2026/12/canadas-carney-stood-up-to-trump-now-hes-bringing-the-global-clout-that-followed-to-the-g20/",
+          "titulo": "Canada’s Carney stood up to Trump. Now, he’s bringing the global clout that followed to the G20",
+          "publicado": "2026-12-13T13:13:48+00:00"
+        },
+        {
+          "id": "F071",
+          "nombre": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/13/india-canada-announce-trade-deal-how-do-they-each-gain?traffic_source=rss",
+          "titulo": "India, Canada announce trade deal: How do they each gain?",
+          "publicado": "2026-12-13T11:34:20+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Tecnología",
+      "titular": "Meta bloqueará asistentes externos de IA en WhatsApp",
+      "explicacion": "Meta prohibirá los asistentes de inteligencia artificial rivales en su aplicación de mensajería a escala global desde el 14 de diciembre. Las herramientas sólo continuarán operativas en Europa, Brasil y Turquía tras la intervención de reguladores locales, mientras la autoridad de competencia británica abrió una pesquisa.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F002",
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/12/13/meta-bloqueara-desde-el-14-de-diciembre-a-asistentes-de-ia-rivales-en-whatsapp-en-la-mayoria-de-los-paises/",
+          "titulo": "Meta bloqueará desde el 14 de diciembre a asistentes de IA rivales en WhatsApp en la mayoría de los países",
+          "publicado": "2026-12-13T13:21:16+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Oriente Medio",
+      "titular": "Irán reporta tres petroleros incendiados por minas en Ormuz",
+      "explicacion": "La Guardia Revolucionaria iraní afirmó que tres buques petroleros sufrieron incendios tras impactar con minas marinas en el estrecho de Ormuz. Según Teherán, las embarcaciones transitaban por rutas no autorizadas pese a contar con protección militar estadounidense, elevando la tensión en el paso estratégico.",
+      "proceso_id": "conflicto-eeuu-iran-ormuz",
+      "fuentes": [
+        {
+          "id": "F111",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/irán-tres-petroleros-se-incendiaron-tras-chocar-con-minas-en-ormuz/a-80211600?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Irán: tres petroleros se incendiaron tras chocar con minas en Ormuz",
+          "publicado": "2026-12-13T09:28:00+00:00"
+        }
+      ]
+    }
+  ],
+  "el_mundo_conectado": {
+    "titulo": "Fragmentación arancelaria y vulnerabilidad energética: presiones sobre el espacio fiscal",
+    "hechos": [
+      "La cumbre del G20 en Miami inicia sin avances en treguas arancelarias multilaterales de Estados Unidos con socios como China, México o Canadá.",
+      "La Guardia Revolucionaria iraní reportó tres buques petroleros incendiados tras detonaciones de minas en el estrecho de Ormuz.",
+      "India y Canadá alcanzaron un tratado de libre comercio bilateral mientras las potencias diversifican sus lazos económicos fuera de foros globales."
+    ],
+    "analisis": [
+      "El inicio de la cumbre del G20 en Miami confirma la fragmentación del orden comercial multilateral. El rechazo de Washington a conceder treguas arancelarias impulsa pactos bilaterales específicos, como el rubricado entre Canadá e India. Para la gestión económica internacional, esta dispersión regulatoria deteriora la certidumbre en las cadenas de suministro y altera las proyecciones de recaudación tributaria ligadas al comercio exterior.",
+      "En paralelo, el incendio de tres buques petroleros en el estrecho de Ormuz agudiza la vulnerabilidad de los corredores energéticos. Estas perturbaciones marítimas disparan las primas de riesgo logístico y amenazan con encarecer los hidrocarburos. Para las autoridades hacendarias, un repunte inflacionario en combustibles restringe los márgenes de holgura presupuestaria, prolonga condiciones monetarias restrictivas y encarece el financiamiento del endeudamiento soberano.",
+      "La conjunción de proteccionismo y shocks en materias primas restringe la capacidad de estabilización macroeconómica. Sin consensos de coordinación en foros como el G20, las finanzas públicas deberán absorber mayores costos de endeudamiento y presiones de gasto coyuntural."
+    ],
+    "escenarios": [
+      "Un encarecimiento persistente de fletes y primas de seguro en el estrecho de Ormuz podría prolongar presiones inflacionarias y mantener altas las tasas de interés de la deuda pública.",
+      "La sustitución de consensos multilaterales por acuerdos comerciales bilaterales podría distorsionar cadenas de suministro y debilitar los ingresos tributarios aduaneros.",
+      "Una estabilización de los tránsitos marítimos navales y distensiones pragmáticas en los márgenes del G20 permitirían amortiguar la volatilidad energética sin sobrecargar los presupuestos nacionales."
+    ]
+  },
+  "que_hay_que_seguir": [
+    {
+      "fecha": "2026-12-14",
+      "evento": "Firma prevista del acuerdo comercial entre Estados Unidos y Vietnam en la cumbre de Florida",
+      "relevancia": "Evidenciará la preferencia de Washington por negociaciones bilaterales directas en detrimento de consensos comerciales multilaterales durante la cumbre del G20.",
+      "fuentes": [
+        {
+          "id": "F054",
+          "nombre": "NPR (Politics)",
+          "url": "https://www.npr.org/2026/12/13/nx-s1-6069878/all-eyes-are-on-trump-and-xi-at-the-miami-g20-summit",
+          "titulo": "All eyes are on Trump and Xi at the Miami G20 summit",
+          "publicado": "2026-12-13T12:15:36+00:00"
+        },
+        {
+          "id": "F206",
+          "nombre": "CNBC (World)",
+          "url": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
+          "titulo": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
+          "publicado": "2026-12-12T20:28:14+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-14",
+      "evento": "Entrada en vigor del bloqueo de Meta a asistentes de IA rivales en WhatsApp",
+      "relevancia": "Pondrá a prueba el escrutinio de las autoridades antimonopolio internacionales sobre las plataformas tecnológicas y la interoperabilidad de modelos de inteligencia artificial.",
+      "fuentes": [
+        {
+          "id": "F002",
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/12/13/meta-bloqueara-desde-el-14-de-diciembre-a-asistentes-de-ia-rivales-en-whatsapp-en-la-mayoria-de-los-paises/",
+          "titulo": "Meta bloqueará desde el 14 de diciembre a asistentes de IA rivales en WhatsApp en la mayoría de los países",
+          "publicado": "2026-12-13T13:21:16+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-14",
+      "evento": "Reunión de traspaso de poderes entre Pedro Sánchez y Alberto Núñez Feijóo en Moncloa",
+      "relevancia": "Dará comienzo formal al traspaso de gobierno en España bajo un clima de desconfianza política que marcará la agenda legislativa inmediata.",
+      "fuentes": [
+        {
+          "id": "F025",
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/espana/agencias/2026/12/13/sanchez-y-feijoo-se-reunen-este-lunes-en-moncloa-para-el-traspaso-de-poderes-en-un-clima-de-desconfianza-mutua/",
+          "titulo": "Sánchez y Feijóo se reúnen este lunes en Moncloa para el traspaso de poderes en un clima de desconfianza mutua",
+          "publicado": "2026-12-13T13:16:12+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-19",
+      "evento": "Disputa del Trofeo de Campeones entre River Plate y Belgrano de Córdoba",
+      "relevancia": "Concluirá el calendario oficial del fútbol argentino de 2026 y definirá si el club de Núñez habilita nuevos cruces de Superclásico para 2027.",
+      "fuentes": [
+        {
+          "id": "F191",
+          "nombre": "Infobae (Deportes)",
+          "url": "https://www.infobae.com/deportes/2026/12/12/river-plate-y-rosario-central-definen-al-campeon-del-torneo-clausura-en-la-plata-hora-tv-y-probables-formaciones/",
+          "titulo": "River Plate venció por penales a Rosario Central y se consagró campeón del Torneo Clausura",
+          "publicado": "2026-12-13T01:43:11+00:00"
+        },
+        {
+          "id": "F197",
+          "nombre": "Infobae (Deportes)",
+          "url": "https://www.infobae.com/deportes/2026/12/13/los-6-campeones-del-ano-en-el-futbol-argentino-y-el-titulo-que-se-definira-el-proximo-fin-de-semana/",
+          "titulo": "Los 6 campeones del año en el fútbol argentino y el título que se definirá el próximo fin de semana",
+          "publicado": "2026-12-13T01:00:21+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "Sin fecha confirmada",
+      "evento": "Aprobación formal de la comisión de investigación sobre el 7 de octubre en Israel",
+      "relevancia": "Determinará el alcance del escrutinio judicial sobre los fallos defensivos de la gestión previa frente a la resistencia opositora en el Parlamento.",
+      "fuentes": [
+        {
+          "id": "F033",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/national/2026/12/houthis-say-saudi-strike-killed-6-children-and-other-mideast-news/",
+          "titulo": "Eisenkot announces probe into Oct. 7 security failures, and other Mideast news",
+          "publicado": "2026-12-13T13:12:26+00:00"
+        },
+        {
+          "id": "F036",
+          "nombre": "El País (Internacional)",
+          "url": "https://elpais.com/internacional/2026-12-13/israel-anuncia-que-devolvera-a-su-embajador-a-espana.html",
+          "titulo": "El nuevo Gobierno de Israel anuncia que volverá a tener embajador en Madrid",
+          "publicado": "2026-12-13T13:04:13+00:00"
+        }
+      ]
+    }
+  ],
+  "washington_y_alrededores": {
+    "noticias_dmv": [
+      {
+        "tema": "Infraestructura y recreación",
+        "titular": "Una jueza federal frena cautelarmente la reforma de los campos de golf de East Potomac",
+        "resumen": "La jueza federal Ana Reyes emitió una orden preliminar que bloquea el proyecto de Donald Trump para remodelar los campos de golf de East Potomac Park. La resolución obliga a mantener las instalaciones abiertas y operativas al público mientras avanza el litigio.",
+        "fuentes": [
+          {
+            "id": "F044",
+            "nombre": "WTOP (Local)",
+            "url": "https://wtop.com/dc/2026/12/judge-blocks-trumps-dc-golf-course-redo-in-latest-setback-for-the-presidents-washington-revamp/",
+            "titulo": "Judge blocks Trump’s DC golf course redo in latest setback for the president’s Washington revamp",
+            "publicado": "2026-12-13T12:43:15+00:00"
+          },
+          {
+            "id": "F135",
+            "nombre": "The Washington Post (Local)",
+            "url": "https://www.washingtonpost.com/politics/2026/12/13/blow-trump-judge-orders-east-potomac-golf-course-remain-operational/",
+            "titulo": "In setback for Trump, judge orders East Potomac golf course to remain operational",
+            "publicado": "2026-12-13T05:31:18+00:00"
+          }
+        ]
+      },
+      {
+        "tema": "Normativa y espectáculos",
+        "titular": "La ley de Washington contra la reventa abusiva de entradas supera un freno judicial",
+        "resumen": "El juez federal Carl J. Nichols rechazó suspender la ley RESALE del Distrito, permitiendo que entre en vigor el 1 de enero. La normativa limitará el recargo de reventa de espectáculos culturales al 10% sobre el precio de entrada original.",
+        "fuentes": [
+          {
+            "id": "F205",
+            "nombre": "WTOP (Local)",
+            "url": "https://wtop.com/dc/2026/12/dcs-crackdown-on-ticket-scalping-to-move-forward-after-federal-court-ruling/",
+            "titulo": "DC’s crackdown on ticket scalping to move forward after federal court ruling",
+            "publicado": "2026-12-12T21:12:49+00:00"
+          }
+        ]
+      },
+      {
+        "tema": "Salud pública",
+        "titular": "Alerta sanitaria por posible exposición a sarampión en el centro cultural Strathmore",
+        "resumen": "Autoridades de salud de Maryland advirtieron a la población sobre un riesgo de exposición a sarampión registrado el 4 de diciembre en el Music Center at Strathmore, en North Bethesda, tras la presencia de un individuo infectado procedente de otro estado.",
+        "fuentes": [
+          {
+            "id": "F214",
+            "nombre": "Bethesda Today",
+            "url": "https://bethesdamagazine.com/2026/12/12/strathmore-measles/",
+            "titulo": "Recent visitor to Strathmore had measles, Maryland health officials say",
+            "publicado": "2026-12-12T16:37:21+00:00"
+          }
+        ]
+      }
+    ],
+    "en_el_barrio": []
+  },
+  "rincon_millonario": {
+    "resumen": "River Plate conquistó el Torneo Clausura tras superar en los penales a Rosario Central en La Plata luego de un empate sin goles en los 120 minutos. El título selló el boleto a la Copa Libertadores 2027, ratificó a Leonardo Ponzio como entrenador definitivo y colocó al equipo ante la final del Trofeo de Campeones frente a Belgrano.",
+    "items": [
+      {
+        "protagonista": "Santiago Beltrán",
+        "estado": "Confirmado",
+        "titular": "Santiago Beltrán se viste de héroe al contener dos remates en la tanda decisiva",
+        "detalle": "El guardameta del conjunto de Núñez fue la figura de la final al atajar los penales de Jaminton Campaz y Enzo Copetti en el desempate por 4-2, consolidando el campeonato de River Plate tras igualar 0-0 en el tiempo reglamentario y suplementario en La Plata.",
+        "fuentes": [
+          {
+            "id": "F067",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/rosario-central/rosario-central-river-boca-finales-historial_0_124nR41D14.html",
+            "titulo": "Estiró la mala racha: Central nunca le pudo ganar una final a River ni a Boca",
+            "publicado": "2026-12-13T11:51:27+00:00"
+          },
+          {
+            "id": "F189",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/13/los-dos-penales-que-tapo-santiago-beltran-en-la-definicion-que-consagro-a-river-plate-como-campeon-del-torneo-clausura/",
+            "titulo": "Los dos penales que tapó Santiago Beltrán en la definición que consagró a River Plate como campeón del Torneo Clausura",
+            "publicado": "2026-12-13T01:56:03+00:00"
+          },
+          {
+            "id": "F191",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/12/river-plate-y-rosario-central-definen-al-campeon-del-torneo-clausura-en-la-plata-hora-tv-y-probables-formaciones/",
+            "titulo": "River Plate venció por penales a Rosario Central y se consagró campeón del Torneo Clausura",
+            "publicado": "2026-12-13T01:43:11+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Gonzalo Montiel",
+        "estado": "Confirmado",
+        "titular": "Gonzalo Montiel revela que disputó la final del torneo con un desgarro muscular",
+        "detalle": "El lateral derecho titular confesó tras la premiación que jugó la final frente a Rosario Central padeciendo un desgarro en el isquiotibial derecho sufrido el martes previo. La dolencia física lo forzó a retirarse en el entretiempo, cediendo su puesto a Giovanni González.",
+        "fuentes": [
+          {
+            "id": "F074",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/13/gonzalo-montiel-revelo-que-jugo-con-una-lesion-la-definicion-del-torneo-clausura-que-gano-river-plate-tuve-la-mala-suerte-de-desgarrarme/",
+            "titulo": "Gonzalo Montiel reveló que jugó con una lesión la definición del Torneo Clausura que ganó River Plate: \"Tuve la mala suerte de desgarrarme\"",
+            "publicado": "2026-12-13T11:24:41+00:00"
+          },
+          {
+            "id": "F107",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/gonzalomontiel-river-leoponzio-ole_0_KJUPXbNgVm.html",
+            "titulo": "Montiel, con Olé tras el River campeón: \"Con Leo mantuvimos una idea\"",
+            "publicado": "2026-12-13T09:30:16+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Thiago Almada",
+        "estado": "Confirmado",
+        "titular": "Thiago Almada convierte el tiro definitivo y proyecta el duelo por el Trofeo de Campeones",
+        "detalle": "Tras un gol invalidado por posición adelantada previa en el tiempo regular, el atacante anotó el penal que sentenció el 4-2 final ante el club rosarino. El triunfo deposita a River en la disputa del Trofeo de Campeones ante Belgrano el próximo sábado en Córdoba.",
+        "fuentes": [
+          {
+            "id": "F188",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/13/el-emotivo-festejo-de-leonardo-ponzio-tras-consagrarse-campeon-del-torneo-clausura-con-river-plate/",
+            "titulo": "El emotivo festejo de Leonardo Ponzio tras consagrarse campeón del Torneo Clausura con River Plate",
+            "publicado": "2026-12-13T02:06:39+00:00"
+          },
+          {
+            "id": "F193",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/13/el-golazo-que-le-anularon-a-thiago-almada-en-la-final-river-rosario-central-con-el-fuera-de-juego-semiautomatico/",
+            "titulo": "El golazo que le anularon a Thiago Almada en la final River-Rosario Central con el fuera de juego semiautomático",
+            "publicado": "2026-12-13T01:25:42+00:00"
+          },
+          {
+            "id": "F196",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/13/las-otras-finales-en-la-agenda-de-river-plate-tras-ganar-el-torneo-clausura-y-los-posibles-superclasicos-que-asoman-en-el-horizonte/",
+            "titulo": "Las otras finales en la agenda de River Plate tras ganar el Torneo Clausura y los posibles Superclásicos que asoman en el horizonte",
+            "publicado": "2026-12-13T01:10:54+00:00"
+          }
+        ]
+      }
+    ]
+  },
+  "diccionario_contextual": [
+    {
+      "termino": "G20",
+      "categoria": "Organización internacional",
+      "definicion": "Grupo internacional que reúne a las mayores economías del mundo, representando el ochenta y cinco por ciento del producto interior bruto global, y que celebra su cumbre anual en Miami abordando crisis comerciales."
+    },
+    {
+      "termino": "Knesset",
+      "categoria": "Institución política",
+      "definicion": "Parlamento unicameral del Estado de Israel encargado de la legislación nacional y de otorgar la confianza política al primer ministro y su gabinete de ministros."
+    },
+    {
+      "termino": "Guardia Revolucionaria",
+      "categoria": "Fuerza militar",
+      "definicion": "Rama de élite de las fuerzas armadas de Irán que ejerce un fuerte control sobre sectores estratégicos de la economía nacional y vigila pasos marítimos clave como el estrecho de Ormuz."
+    },
+    {
+      "termino": "Consejo de Seguridad Nacional",
+      "categoria": "Órgano de gobierno",
+      "definicion": "Instancia gubernamental superior en Serbia encargada de coordinar la estrategia de defensa y gestionar emergencias nacionales graves, como el presunto sabotaje en la planta de municiones."
+    },
+    {
+      "termino": "Prva Iskra",
+      "categoria": "Empresa industrial",
+      "definicion": "Fábrica serbia situada en Baric especializada en la producción de componentes químicos y explosivos militares de alta potencia como el TNT, cuyo reciente siniestro elevó la tensión regional."
+    },
+    {
+      "termino": "Torneo Clausura",
+      "categoria": "Competición deportiva",
+      "definicion": "Certamen oficial de la primera división del fútbol argentino organizado por la asociación nacional, cuya fase final disputada en La Plata consagró campeón al club River Plate."
+    },
+    {
+      "termino": "Colegio Cardenalicio",
+      "categoria": "Institución religiosa",
+      "definicion": "Asamblea integrada por todos los cardenales de la Iglesia católica romana, designados por el papa, que tienen la función principal de elegir a un nuevo pontífice en cónclave."
+    },
+    {
+      "termino": "Meta",
+      "categoria": "Empresa tecnológica",
+      "definicion": "Conglomerado estadounidense propietario de plataformas de redes sociales y mensajería como WhatsApp, afectado actualmente por restricciones regulatorias sobre inteligencia artificial."
+    },
+    {
+      "termino": "estrecho de Ormuz",
+      "categoria": "Accidente geográfico",
+      "definicion": "Canal marítimo estratégico situado entre el golfo Pérsico y el golfo de Omán, fundamental para el tránsito mundial de petroleros y el comercio internacional de hidrocarburos energéticos."
+    },
+    {
+      "termino": "Copa Libertadores",
+      "categoria": "Competición deportiva",
+      "definicion": "Torneo internacional de fútbol de clubes más prestigioso de Sudamérica, organizado anualmente y al cual accede directamente el campeón del torneo local argentino."
+    },
+    {
+      "termino": "Trofeo de Campeones",
+      "categoria": "Competición deportiva",
+      "definicion": "Partido oficial del fútbol argentino que enfrenta a los ganadores de los torneos anuales de la máxima categoría para definir al supercampeón de la temporada."
+    },
+    {
+      "termino": "Likud",
+      "categoria": "Partido político",
+      "definicion": "Agrupación política de tendencia conservadora en Israel que lidera la oposición parlamentaria y moviliza protestas callejeras contra las decisiones del actual gobierno."
+    },
+    {
+      "termino": "Tribunal Supremo",
+      "categoria": "Institución judicial",
+      "definicion": "Máximo órgano del poder judicial en Israel que supervisa la legalidad constitucional y recibe notificaciones sobre la creación de comisiones estatales de investigación."
+    }
+  ],
+  "control_calidad": {
+    "modelo": "gemini-3.8-flash",
+    "bloques": {
+      "grandes": {
+        "correcciones": 1,
+        "intentos": 2,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-13T08:28:32-05:00"
+      },
+      "otras": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-13T08:29:24-05:00"
+      },
+      "local": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-13T08:31:17-05:00"
+      },
+      "sintesis": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-13T08:32:33-05:00"
+      }
+    },
+    "llamadas_gemini": 10,
+    "ejecuciones": 1,
+    "avisos": [
+      "Edición extensa: 2502 palabras (objetivo 1.200–1.500). Condensa C, F y G y acorta frases sin perder hechos."
+    ],
+    "elementos_retirados": [
+      "Verificación de datos — otras_noticias[0]: «venció 4-2 por penales a Rosario Central» → Ninguna de las fuentes citadas especifica el resultado de 4-2 en la tanda de penales (solo señalan que se definió por penales tras empatar 0-0). (no_respaldada). Corrige según las fuentes citadas o elimina la afirmación.",
+      "Verificación de datos — rincon_millonario[0]: «Tras asumir de forma interina en agosto» → Ninguna de las fuentes citadas especifica que Ponzio asumió de forma interina en el mes de agosto (solo se menciona que debutó hace poco más de tres meses). (no_respaldada). Corrige según las fuentes citadas o elimina la afirmación."
+    ],
+    "noticias_en_lote": 230,
+    "verificacion": "mecánica + verificador independiente por afirmación"
+  },
+  "correcciones": []
+}
