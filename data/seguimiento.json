@@ -519,10 +519,20 @@
           "fuentes": [
             "https://www.dw.com/es/irán-tres-petroleros-se-incendiaron-tras-chocar-con-minas-en-ormuz/a-80211600?maca=spa-rss-sp-all-1122-xml-mrss"
           ]
+        },
+        {
+          "fecha": "2026-12-14",
+          "edicion": 13,
+          "titular": "Irán ataca una base con presencia militar estadounidense en Kuwait",
+          "resumen": "La Guardia Revolucionaria iraní atacó con misiles y drones la base aérea kuwaití de Ali Al Salem para destruir un centro de comunicaciones de drones de Estados Unidos.",
+          "fuentes": [
+            "https://www.dw.com/es/kuwait-condena-ataque-iraní-con-drones-y-amenaza-con-respuesta/a-80215515?maca=spa-rss-sp-all-1122-xml-mrss",
+            "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again?traffic_source=rss"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-13",
-      "proximo_hito": "La publicación de las evaluaciones de seguridad y las medidas de respuesta que adopte el mando de la coalición encabezada por Riad."
+      "ultima_fecha": "2026-12-14",
+      "proximo_hito": "El pronunciamiento formal del Departamento de Defensa estadounidense y las medidas de legítima defensa que adopte el gobierno kuwaití."
     },
     "ataque-separatista-reko-diq": {
       "titulo": "Un asalto separatista a una mina en Pakistán deja cinco muertos y rehenes internacionales",
@@ -732,10 +742,20 @@
             "https://elpais.com/internacional/2026-12-13/israel-anuncia-que-devolvera-a-su-embajador-a-espana.html",
             "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government"
           ]
+        },
+        {
+          "fecha": "2026-12-14",
+          "edicion": 13,
+          "titular": "El gabinete de Eisenkot aprueba por unanimidad la comisión estatal sobre el 7 de octubre",
+          "resumen": "El nuevo consejo de ministros israelí aprobó por unanimidad la creación formal de la comisión de investigación estatal con un mandato retroactivo hasta 2014.",
+          "fuentes": [
+            "https://elpais.com/internacional/2026-12-14/el-nuevo-gobierno-de-israel-aprueba-la-comision-de-investigacion-del-ataque-de-hamas-que-impidio-netanyahu.html",
+            "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-13",
-      "proximo_hito": "La aprobación formal de la comisión de investigación en la reunión del gabinete ministerial de este lunes."
+      "ultima_fecha": "2026-12-14",
+      "proximo_hito": "La designación del presidente del tribunal investigador por parte del titular del Tribunal Supremo, Yitzhak Amit."
     },
     "dimision-primer-ministro-belgica": {
       "titulo": "Bart De Wever dimite como primer ministro de Bélgica tras fracasar la negociación del presupuesto",
@@ -804,11 +824,41 @@
             "https://wtop.com/world/2026/12/canadas-carney-stood-up-to-trump-now-hes-bringing-the-global-clout-that-followed-to-the-g20/",
             "https://www.dw.com/es/putin-intervendrá-en-el-g20-a-través-de-videoconferencia-según-trump/a-80211072?maca=spa-rss-sp-all-1122-xml-mrss"
           ]
+        },
+        {
+          "fecha": "2026-12-14",
+          "edicion": 13,
+          "titular": "Caputo se reunirá con el secretario del Tesoro de EE. UU. en el marco del G20",
+          "resumen": "El ministro de Economía argentino, Luis Caputo, mantendrá un encuentro en Miami con el secretario del Tesoro estadounidense, Scott Bessent. La cita en la cumbre del G20 busca apoyo financiero para la gestión de Javier Milei en un momento de repunte en el riesgo país argentino.",
+          "fuentes": [
+            "https://www.infobae.com/economia/2026/12/14/expectativa-por-el-apoyo-de-eeuu-en-medio-del-salto-del-riesgo-pais-caputo-se-reunira-con-scott-bessent/",
+            "https://www.lanacion.com.ar/economia/senal-de-eeuu-en-el-g20-caputo-se-reunira-con-bessent-manana-nid14122026/"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-13",
+      "ultima_fecha": "2026-12-14",
       "proximo_hito": "El inicio formal de las sesiones de trabajo este lunes en Miami y la reunión bilateral durante la cena entre Donald Trump y Xi Jinping."
+    },
+    "terremoto-gansu-china": {
+      "titulo": "Un terremoto de magnitud 5,8 sacude Gansu y causa más de sesenta muertos",
+      "primera_fecha": "2026-12-14",
+      "estado": "activo",
+      "historial": [
+        {
+          "fecha": "2026-12-14",
+          "edicion": 13,
+          "titular": "Un terremoto de magnitud 5,8 sacude Gansu y causa más de sesenta muertos",
+          "resumen": "Un sismo de magnitud 5,8 a 10 kilómetros de profundidad provocó más de 60 víctimas mortales y destruyó miles de viviendas en el condado chino de Huining.",
+          "fuentes": [
+            "https://www.dw.com/es/terremoto-dejó-más-de-60-muertos-y-un-centenar-de-heridos-en-china/a-80218242?maca=spa-rss-sp-all-1122-xml-mrss",
+            "https://www.bbc.com/mundo/articles/cr894j8jv35eo?at_medium=RSS&at_campaign=rss",
+            "https://elpais.com/internacional/2026-12-14/un-terremoto-golpea-china-y-deja-decenas-de-muertos.html"
+          ]
+        }
+      ],
+      "ultima_fecha": "2026-12-14",
+      "proximo_hito": "La presentación del balance definitivo de pérdidas materiales y la asignación de fondos fiscales para la reconstrucción provincial."
     }
   },
-  "ultima_actualizacion": "2026-12-13"
+  "ultima_actualizacion": "2026-12-14"
 }

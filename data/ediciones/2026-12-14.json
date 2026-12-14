@@ -1,0 +1,516 @@
+{
+  "version_esquema": 2,
+  "fecha": "2026-12-14",
+  "fecha_legible": "Lunes, 14 de diciembre de 2026",
+  "numero_edicion": 13,
+  "publicado": "2026-12-14T09:59:33-05:00",
+  "cierre_informativo": "2026-12-14T08:59-05:00",
+  "palabras": 2185,
+  "tiempo_lectura_min": 11,
+  "el_mundo_hoy": {
+    "resumen_ejecutivo": "La jornada está marcada por la escalada en Oriente Próximo tras el ataque iraní con misiles y drones a la base aérea de Ali Al Salem en Kuwait, lo que amenaza la estabilidad logística del Golfo. En Israel, el gabinete de Gadi Eisenkot aprobó una comisión estatal para investigar los fallos del 7 de octubre. Mientras tanto, en China, un terremoto de magnitud 5,8 en Gansu ha dejado al menos 61 fallecidos, con equipos de rescate operando en condiciones de frío extremo.",
+    "puntos_clave": [
+      "Irán atacó la base aérea de Ali Al Salem en Kuwait, elevando la tensión regional y los riesgos sobre el suministro energético.",
+      "El nuevo gobierno israelí formalizó una comisión de investigación estatal sobre los fallos de seguridad previos y posteriores al 7 de octubre.",
+      "Un sismo de magnitud 5,8 en la provincia china de Gansu causó al menos 61 muertos y destruyó miles de viviendas rurales.",
+      "El ministro de Economía argentino, Luis Caputo, se reunirá con el secretario del Tesoro estadounidense en el marco de la cumbre del G20 en Miami."
+    ]
+  },
+  "tres_grandes_noticias": [
+    {
+      "categoria": "Geopolítica",
+      "antetitulo": "Escalada bélica en Oriente Próximo",
+      "titular": "Irán ataca una base con presencia militar estadounidense en Kuwait",
+      "bajada": "La Guardia Revolucionaria afirma haber destruido un centro de comunicaciones de drones en Ali Al Salem, desatando una enérgica protesta de las autoridades kuwaitíes.",
+      "que_paso": "La Guardia Revolucionaria de Irán ejecutó un ataque con misiles y drones contra la base aérea de Ali Al Salem en Kuwait. Teherán aseguró haber destruido un centro de enlace para drones estadounidenses, mientras el Ejército kuwaití activó sus baterías antiaéreas frente a incursiones no tripuladas.",
+      "por_que": "Teherán justificó la agresión como represalia tras una fallida incursión aérea de Washington contra una antena de telecomunicaciones en la isla de Hengam. Además, busca obstaculizar el operativo naval estadounidense que escolta petroleros para eludir el cierre del estrecho de Ormuz.",
+      "antecedentes": "La contienda armada regional cumple diez meses tras sucesivos choques aeronavales. Washington impone un bloqueo marítimo para privar a Irán de exportaciones de crudo, mientras Teherán exige el cese de patrullas aliadas en los corredores del golfo Pérsico.",
+      "actores": "La Guardia Revolucionaria persigue neutralizar la infraestructura operativa enemiga; el gobierno de Kuwait denuncia una vulneración directa de su soberanía; Estados Unidos busca resguardar las rutas de transferencia petrolera.",
+      "importancia": "Supone una peligrosa ampliación geográfica del conflicto hacia territorio kuwaití, amenazando la estabilidad de los centros de mando logísticos del Golfo y redoblando el riesgo sobre el suministro energético internacional.",
+      "consecuencias": "El ataque eleva las primas de riesgo marítimo y compromete las finanzas públicas de las economías del Consejo de Cooperación del Golfo, obligadas a elevar desembolsos defensivos ante la volatilidad en las rutas de crudo.",
+      "que_observar": "La respuesta diplomática o de represalia militar que decidan Kuwait y Washington, y si las fuerzas aliadas incrementan las defensas antiaéreas en las bases compartidas en el Golfo.",
+      "seguimiento": {
+        "proceso_id": "conflicto-eeuu-iran-ormuz",
+        "es_continuacion": true,
+        "antes_sabiamos": "La tensión en el estrecho de Ormuz se intensificó tras el incendio de tres petroleros con escolta militar estadounidense por impacto con minas navales reportado por Teherán.",
+        "novedad": "La Guardia Revolucionaria iraní atacó con misiles y drones la base aérea kuwaití de Ali Al Salem para destruir un centro de comunicaciones de drones de Estados Unidos.",
+        "que_cambio": "El enfrentamiento directo se extiende a territorio e instalaciones de países del Golfo que albergan contingentes estadounidenses, amenazando la logística de exportación de crudo.",
+        "incierto": "El alcance de los daños en la base de Ali Al Salem y la modalidad de represalia conjunta que determinen Kuwait y Washington.",
+        "proximo_hito": "El pronunciamiento formal del Departamento de Defensa estadounidense y las medidas de legítima defensa que adopte el gobierno kuwaití."
+      },
+      "fuentes": [
+        {
+          "id": "F095",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/kuwait-condena-ataque-iraní-con-drones-y-amenaza-con-respuesta/a-80215515?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Kuwait condena ataque iraní con drones y amenaza con respuesta",
+          "publicado": "2026-12-14T11:15:00+00:00"
+        },
+        {
+          "id": "F113",
+          "nombre": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again?traffic_source=rss",
+          "titulo": "Why has Iran struck Kuwait’s airbase again?",
+          "publicado": "2026-12-14T10:38:50+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Kuwait_AS332%2C_Super_Puma%2C_helicopter.jpg/1920px-Kuwait_AS332%2C_Super_Puma%2C_helicopter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ancho": 1400,
+        "alto": 928,
+        "descripcion": "Kuwait- A AS332, Super Puma, helicopter drops off troops before a large crowd of foreign and U.S. dignitaries view teams from their combined special forces- Qatar, Kuwait, Saudi Arabia and the United States, during an ex",
+        "articulo_wikipedia": "Ali Al Salem Air Base",
+        "autor": "Sgt. 1st Class Suzanne Ringle",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:Kuwait_AS332,_Super_Puma,_helicopter.jpg",
+        "fecha_original": "2017-04-01",
+        "es_archivo": true
+      }
+    },
+    {
+      "categoria": "Instituciones",
+      "antetitulo": "Rendición de cuentas en Israel",
+      "titular": "El gabinete de Eisenkot aprueba por unanimidad la comisión estatal sobre el 7 de octubre",
+      "bajada": "La iniciativa gubernamental rompe con la resistencia de Netanyahu e investigará una década de decisiones políticas y militares que derivaron en la masacre de Hamás.",
+      "que_paso": "El consejo de ministros de Israel aprobó de forma unánime establecer una comisión estatal de investigación sobre los fallos políticos, militares y de inteligencia vinculados al asalto de Hamás de 2023. El primer ministro Gadi Eisenkot cumplió este compromiso apenas cuatro días después de asumir el cargo.",
+      "por_que": "Eisenkot argumentó que el país debe cerrar una herida abierta y responder a las familias de los cerca de 1.200 muertos y 251 secuestrados. La medida busca recuperar la confianza social tras años de evasivas del poder ejecutivo anterior.",
+      "antecedentes": "Benjamín Netanyahu bloqueó sistemáticamente esta instancia independiente, alegando sesgo en el Tribunal Supremo y proponiendo indagatorias bajo tutela gubernamental. Su negativa constante exacerbó el malestar público hasta culminar en el reciente cambio de mando en la Knesset.",
+      "actores": "Gadi Eisenkot encabeza una coalición que asume la revisión de su propia gestión como jefe militar entre 2015 y 2019; el partido Likud de Netanyahu rechaza el panel tachándolo de parcial; las familias de las víctimas celebran la apertura del proceso.",
+      "importancia": "Constituye el mayor mecanismo institucional de escrutinio en la historia reciente de Israel, facultado para evaluar responsabilidades jerárquicas desde la operación Margen Protector de 2014 hasta el desarrollo de la guerra en Gaza.",
+      "consecuencias": "Las pesquisas reconfiguran el debate institucional y pueden inhabilitar a figuras prominentes del estamento militar y político. Además, abre la puerta a revisar auditorías sobre asignaciones presupuestarias de defensa y fondos de seguridad.",
+      "que_observar": "El nombramiento de los magistrados encargados de presidir la comisión por parte de la presidencia del Tribunal Supremo y el plazo fijado de un año para el primer informe preliminar.",
+      "seguimiento": {
+        "proceso_id": "cambio-gobierno-israel-eisenkot",
+        "es_continuacion": true,
+        "antes_sabiamos": "Eisenkot anunció su intención de llevar la comisión estatal al gabinete mientras simpatizantes de Netanyahu se manifestaban en contra en Tel Aviv.",
+        "novedad": "El nuevo consejo de ministros israelí aprobó por unanimidad la creación formal de la comisión de investigación estatal con un mandato retroactivo hasta 2014.",
+        "que_cambio": "El Estado israelí somete formalmente a escrutinio judicial independiente las fallas de liderazgo y de seguridad previas y posteriores al ataque de Hamás.",
+        "incierto": "La identidad de los juristas que integrarán la comisión y el grado de cooperación que prestarán los antiguos mandos del Likud.",
+        "proximo_hito": "La designación del presidente del tribunal investigador por parte del titular del Tribunal Supremo, Yitzhak Amit."
+      },
+      "fuentes": [
+        {
+          "id": "F049",
+          "nombre": "El País (Internacional)",
+          "url": "https://elpais.com/internacional/2026-12-14/el-nuevo-gobierno-de-israel-aprueba-la-comision-de-investigacion-del-ataque-de-hamas-que-impidio-netanyahu.html",
+          "titulo": "El nuevo Gobierno de Israel aprueba la comisión de investigación que impidió Netanyahu sobre el ataque de Hamás",
+          "publicado": "2026-12-14T13:11:05+00:00"
+        },
+        {
+          "id": "F098",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+          "titulo": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+          "publicado": "2026-12-14T11:03:53+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/1920px-Gadi_Eisenkot_2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ancho": 1400,
+        "alto": 1865,
+        "descripcion": "גדי איזנקוט",
+        "articulo_wikipedia": "Gadi Eisenkot",
+        "autor": "יהב טרודלר (Yahav Trudler - Yahav Studio‬‏)",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped).jpg",
+        "fecha_original": "2026-06-07",
+        "es_archivo": true
+      }
+    },
+    {
+      "categoria": "Sociedad y emergencias",
+      "antetitulo": "Tragedia en el noroeste de China",
+      "titular": "Un terremoto de magnitud 5,8 sacude Gansu y causa más de sesenta muertos",
+      "bajada": "El sismo derrumbó miles de edificaciones rurales en el condado de Huining mientras las brigadas de emergencia trabajan en condiciones de frío extremo bajo cero.",
+      "que_paso": "Un terremoto de magnitud 5,8 golpeó de madrugada el noroeste de China, causando al menos 61 muertos y más de 120 heridos en las provincias de Gansu y Ningxia. Más de 6.300 viviendas sufrieron derrumbes o daños severos en el condado montañoso de Huining.",
+      "por_que": "El evento sísmico se originó a escasa profundidad, unos diez kilómetros, lo que maximizó el impacto de las ondas de choque sobre precarias estructuras residenciales construidas con piedra y adobe en aldeas agrícolas vulnerables.",
+      "antecedentes": "La provincia de Gansu se ubica en una falla tectónica activa caracterizada por terrenos montañosos escarpados y valles profundos, donde los movimientos telúricos suelen provocar deslizamientos y colapsos edilicios graves.",
+      "actores": "El presidente Xi Jinping, asistente a la cumbre del G20 en Miami, impartió instrucciones para desplegar auxilios inmediatos; el Ministerio de Gestión de Emergencias movilizó a más de novecientos rescatistas y brigadas caninas; los pobladores locales enfrentan el temporal invernal.",
+      "importancia": "Representa una de las catástrofes sísmicas más letales del año en territorio chino, poniendo a prueba los protocolos logísticos de socorro en zonas rurales remotas y en condiciones climáticas adversas.",
+      "consecuencias": "El gobierno provincial deberá canalizar partidas presupuestarias extraordinarias para dotar de carpas térmicas, calefacción y alimentos a miles de damnificados, así como financiar la futura reconstrucción de infraestructuras básicas en comunidades de bajos ingresos.",
+      "que_observar": "El desenlace definitivo de las operaciones de rescate tras inspeccionarse los escombros y la entrega de subsidios estatales de emergencia para la estabilización de los damnificados.",
+      "seguimiento": {
+        "proceso_id": "terremoto-gansu-china",
+        "es_continuacion": false,
+        "antes_sabiamos": "",
+        "novedad": "Un sismo de magnitud 5,8 a 10 kilómetros de profundidad provocó más de 60 víctimas mortales y destruyó miles de viviendas en el condado chino de Huining.",
+        "que_cambio": "El gobierno central chino activó un operativo de emergencia masivo en Gansu para asistir a poblaciones vulnerables afectadas por derrumbes y frío bajo cero.",
+        "incierto": "El costo total de la reconstrucción habitacional y la cifra final de damnificados que requerirán reubicación permanente.",
+        "proximo_hito": "La presentación del balance definitivo de pérdidas materiales y la asignación de fondos fiscales para la reconstrucción provincial."
+      },
+      "fuentes": [
+        {
+          "id": "F081",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/terremoto-dejó-más-de-60-muertos-y-un-centenar-de-heridos-en-china/a-80218242?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Terremoto dejó más de 60 muertos y un centenar de heridos en China",
+          "publicado": "2026-12-14T12:14:00+00:00"
+        },
+        {
+          "id": "F112",
+          "nombre": "BBC Mundo",
+          "url": "https://www.bbc.com/mundo/articles/cr894j8jv35eo?at_medium=RSS&at_campaign=rss",
+          "titulo": "Mueren al menos 61 personas tras un terremoto de magnitud 5,8 en China",
+          "publicado": "2026-12-14T10:42:52+00:00"
+        },
+        {
+          "id": "F119",
+          "nombre": "El País (Internacional)",
+          "url": "https://elpais.com/internacional/2026-12-14/un-terremoto-golpea-china-y-deja-decenas-de-muertos.html",
+          "titulo": "Un terremoto golpea China y deja al menos 62 muertos",
+          "publicado": "2026-12-14T10:21:35+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Hoodoos_at_Zhangye_Danxia.jpg/1920px-Hoodoos_at_Zhangye_Danxia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ancho": 1400,
+        "alto": 933,
+        "descripcion": "Hoodoos in Binggou Danxia area of Zhangye Danxia National Geological Park",
+        "articulo_wikipedia": "Gansu",
+        "autor": "Terry Wu",
+        "licencia": "CC BY-SA 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:Hoodoos_at_Zhangye_Danxia.jpg",
+        "fecha_original": "2016-10-17 13:59",
+        "es_archivo": true
+      }
+    }
+  ],
+  "otras_noticias": [
+    {
+      "categoria": "Finanzas públicas",
+      "titular": "Caputo se reunirá con el secretario del Tesoro de EE. UU. en el marco del G20",
+      "explicacion": "El ministro de Economía argentino, Luis Caputo, mantendrá un encuentro en Miami con el secretario del Tesoro estadounidense, Scott Bessent. La cita en la cumbre del G20 busca apoyo financiero para la gestión de Javier Milei en un momento de repunte en el riesgo país argentino.",
+      "proceso_id": "cumbre-g20-miami-2026",
+      "fuentes": [
+        {
+          "id": "F009",
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/economia/2026/12/14/expectativa-por-el-apoyo-de-eeuu-en-medio-del-salto-del-riesgo-pais-caputo-se-reunira-con-scott-bessent/",
+          "titulo": "Expectativa por el apoyo de EEUU en medio del salto del riesgo país: Caputo se reunirá con Scott Bessent",
+          "publicado": "2026-12-14T13:54:59+00:00"
+        },
+        {
+          "id": "F044",
+          "nombre": "La Nación (Argentina)",
+          "url": "https://www.lanacion.com.ar/economia/senal-de-eeuu-en-el-g20-caputo-se-reunira-con-bessent-manana-nid14122026/",
+          "titulo": "Señal de EE.UU. en la cumbre del G20: Caputo se reunirá con Bessent mañana",
+          "publicado": "2026-12-14T13:17:21+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "América Latina",
+      "titular": "La Unión Europea pospone la revisión de sanciones a Venezuela a petición de España",
+      "explicacion": "Bruselas aplazó la votación para prorrogar sanciones a dirigentes venezolanos, que contemplaba levantar medidas a Delcy Rodríguez, tras la solicitud de España por su cambio de gobierno. Las medidas punitivas quedarán sin efecto el 10 de enero si no hay consenso previo entre los socios europeos.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F060",
+          "nombre": "El País (América)",
+          "url": "https://elpais.com/espana/2026-12-14/bruselas-acepta-la-peticion-de-espana-de-posponer-la-votacion-sobre-las-sanciones-contra-delcy-rodriguez.html",
+          "titulo": "Bruselas pospone la votación sobre la prórroga de sanciones contra líderes venezolanos a petición de España",
+          "publicado": "2026-12-14T12:53:40+00:00"
+        },
+        {
+          "id": "F143",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/ue-espera-por-españa-para-levantar-sanciones-a-delcy-rodríguez/a-80215733?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "UE espera por España para levantar sanciones a Delcy Rodríguez",
+          "publicado": "2026-12-14T08:52:00+00:00"
+        }
+      ]
+    }
+  ],
+  "el_mundo_conectado": {
+    "titulo": "La convergencia de riesgos: seguridad, energía y gobernanza",
+    "hechos": [
+      "El ataque iraní a la base de Ali Al Salem en Kuwait compromete la logística de exportación de crudo en el Golfo.",
+      "La cumbre del G20 en Miami se centra en la gobernanza de la inteligencia artificial, el comercio y la seguridad global.",
+      "El gobierno chino movilizó recursos de emergencia tras el terremoto en Gansu, mientras enfrenta presiones externas en la cumbre del G20."
+    ],
+    "analisis": [
+      "La escalada bélica en Oriente Próximo, materializada en el ataque a la base de Ali Al Salem, actúa como un multiplicador de riesgos para la estabilidad energética global. Este evento no solo presiona las primas de riesgo marítimo, sino que obliga a las economías del Consejo de Cooperación del Golfo a desviar recursos hacia el gasto defensivo, afectando sus finanzas públicas en un momento de alta volatilidad en las rutas de crudo.",
+      "Simultáneamente, la cumbre del G20 en Miami se convierte en un escenario donde la diplomacia intenta gestionar estas tensiones. La interconexión entre la seguridad física, la ciberseguridad —evidenciada por los recientes ataques al sector energético británico— y la regulación de tecnologías críticas como la inteligencia artificial, sugiere que la estabilidad económica global depende cada vez más de la capacidad de los líderes para evitar que los conflictos regionales descarrilen la agenda de crecimiento y desregulación."
+    ],
+    "escenarios": [
+      "Una escalada en la respuesta militar de Kuwait y Estados Unidos podría derivar en un endurecimiento del bloqueo marítimo, elevando los precios del crudo y complicando la recuperación económica global.",
+      "La comisión de investigación en Israel podría reconfigurar el panorama político interno, afectando la estabilidad de la coalición de Eisenkot y alterando las prioridades presupuestarias en defensa."
+    ]
+  },
+  "que_hay_que_seguir": [
+    {
+      "fecha": "Sin fecha confirmada",
+      "evento": "Primer informe preliminar de la comisión estatal de investigación en Israel sobre los fallos del 7 de octubre.",
+      "relevancia": "El panel tiene un mandato de un año para evaluar responsabilidades jerárquicas desde 2014, lo que podría inhabilitar a figuras políticas y militares clave.",
+      "fuentes": [
+        {
+          "id": "F049",
+          "nombre": "El País (Internacional)",
+          "url": "https://elpais.com/internacional/2026-12-14/el-nuevo-gobierno-de-israel-aprueba-la-comision-de-investigacion-del-ataque-de-hamas-que-impidio-netanyahu.html",
+          "titulo": "El nuevo Gobierno de Israel aprueba la comisión de investigación que impidió Netanyahu sobre el ataque de Hamás",
+          "publicado": "2026-12-14T13:11:05+00:00"
+        },
+        {
+          "id": "F098",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss",
+          "titulo": "Israel's new cabinet approves inquiry into 7 October 2023 attack",
+          "publicado": "2026-12-14T11:03:53+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "2027-01-10",
+      "evento": "Vencimiento de las sanciones de la Unión Europea a dirigentes venezolanos.",
+      "relevancia": "Las medidas punitivas quedarán sin efecto si no se alcanza un consenso previo entre los socios europeos tras la petición de aplazamiento de España.",
+      "fuentes": [
+        {
+          "id": "F060",
+          "nombre": "El País (América)",
+          "url": "https://elpais.com/espana/2026-12-14/bruselas-acepta-la-peticion-de-espana-de-posponer-la-votacion-sobre-las-sanciones-contra-delcy-rodriguez.html",
+          "titulo": "Bruselas pospone la votación sobre la prórroga de sanciones contra líderes venezolanos a petición de España",
+          "publicado": "2026-12-14T12:53:40+00:00"
+        },
+        {
+          "id": "F143",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/ue-espera-por-españa-para-levantar-sanciones-a-delcy-rodríguez/a-80215733?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "UE espera por España para levantar sanciones a Delcy Rodríguez",
+          "publicado": "2026-12-14T08:52:00+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "2027-02-01",
+      "evento": "Citación a indagatoria en el juicio Hotesur - Los Sauces.",
+      "relevancia": "El proceso judicial por lavado de dinero continúa con la lectura de acusaciones y la citación formal de los implicados.",
+      "fuentes": [
+        {
+          "id": "F010",
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/judiciales/2026/12/14/juicio-hotesur-los-sauces-en-vivo-se-conoce-la-ultima-parte-de-la-acusacion-de-la-fiscalia/",
+          "titulo": "Juicio Hotesur - Los Sauces, en vivo: se conoce la última parte de la acusación de la fiscalía",
+          "publicado": "2026-12-14T13:54:57+00:00"
+        }
+      ]
+    }
+  ],
+  "washington_y_alrededores": {
+    "noticias_dmv": [
+      {
+        "tema": "Gobierno Local y Seguridad",
+        "titular": "Retiran tropas de la Guardia Nacional en D.C.",
+        "resumen": "Tropas de la Guardia Nacional de al menos tres estados, incluidos Georgia y Nevada, comenzaron a retirarse de Washington D.C. tras meses de despliegue federal, una medida impulsada por las críticas de líderes locales y concejales del Distrito.",
+        "fuentes": [
+          {
+            "id": "F089",
+            "nombre": "WTOP (Local)",
+            "url": "https://wtop.com/dc/2026/12/several-states-begin-withdrawing-national-guard-troops-from-dc/",
+            "titulo": "Several states begin withdrawing National Guard troops from DC",
+            "publicado": "2026-12-14T11:52:28+00:00"
+          }
+        ]
+      },
+      {
+        "tema": "Comunidad y Transporte",
+        "titular": "Familias de D.C. participan en vuelo benéfico",
+        "resumen": "Familiares de primeros respondedores caídos volaron desde el Aeropuerto Nacional Ronald Reagan de Washington rumbo a Orlando para participar en el viaje anual patrocinado por la Fundación Gary Sinise.",
+        "fuentes": [
+          {
+            "id": "F073",
+            "nombre": "ARLnow",
+            "url": "https://www.arlnow.com/2026/12/14/morning-notes-for-december-14-2026/",
+            "titulo": "Morning Notes for December 14, 2026",
+            "publicado": "2026-12-14T12:30:24+00:00"
+          }
+        ]
+      }
+    ],
+    "en_el_barrio": []
+  },
+  "rincon_millonario": {
+    "resumen": "River Plate se consagró campeón del Torneo Clausura tras vencer por penales a Rosario Central en La Plata, asegurando su boleto a la Copa Libertadores 2027 y enfocándose en el Trofeo de Campeones frente a Belgrano.",
+    "items": [
+      {
+        "protagonista": "Santiago Beltrán",
+        "estado": "Confirmado",
+        "titular": "Figura en los penales y clave para el título",
+        "detalle": "El arquero de 22 años fue determinante al atajar dos remates en la tanda de penales contra Rosario Central, cerrando una campaña de 49 partidos jugados y asegurando la clasificación a la próxima Copa Libertadores.",
+        "fuentes": [
+          {
+            "id": "F145",
+            "nombre": "Clarín (Deportes)",
+            "url": "https://www.clarin.com/deportes/santiago-beltran-intimo-clarin-secreto-penales-futuro-river-deseo-recibirse-uba_0_doh6beaUzY.html",
+            "titulo": "Santiago Beltrán íntimo con Clarín: el secreto en los penales, su futuro en River y el deseo de recibirse en la UBA",
+            "publicado": "2026-12-14T08:46:28+00:00"
+          },
+          {
+            "id": "F193",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-plate-santiago-beltran_0_mIXl9ME4kY.html",
+            "titulo": "El año de Beltrán: de atajar en un amistoso a ser el héroe de River",
+            "publicado": "2026-12-13T23:27:29+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Gonzalo Montiel",
+        "estado": "Confirmado",
+        "titular": "Jugó la final con una lesión muscular",
+        "detalle": "El defensor reveló que sufrió un desgarro en el isquiotibial derecho durante un entrenamiento previo, lo que le permitió disputar únicamente el primer tiempo de la final antes de ser sustituido por Giovanni González.",
+        "fuentes": [
+          {
+            "id": "F207",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/giovanni-gonzalez-gonzalo-montiel-salvada-historica-river-final-torneo-clausura_0_DYmhl4gmvR.html",
+            "titulo": "El giro de Gio González, el héroe de River de último minuto",
+            "publicado": "2026-12-13T19:35:28+00:00"
+          },
+          {
+            "id": "F223",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/13/gonzalo-montiel-revelo-que-jugo-con-una-lesion-la-definicion-del-torneo-clausura-que-gano-river-plate-tuve-la-mala-suerte-de-desgarrarme/",
+            "titulo": "Gonzalo Montiel reveló que jugó con una lesión la definición del Torneo Clausura que ganó River Plate: \"Tuve la mala suerte de desgarrarme\"",
+            "publicado": "2026-12-13T11:24:41+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Franco Mastantuono",
+        "estado": "Confirmado",
+        "titular": "Penal fallado en la derrota de la Fiorentina",
+        "detalle": "El volante argentino desperdició un remate desde los doce pasos y el posterior rebote en el encuentro que su equipo perdió por 1 a 0 ante el Parma por la Serie A.",
+        "fuentes": [
+          {
+            "id": "F203",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/13/penal-y-rebote-la-chance-que-fallo-franco-mastantuono-en-una-nueva-derrota-de-la-fiorentina/",
+            "titulo": "Penal y rebote: la chance que falló Franco Mastantuono en una nueva derrota de la Fiorentina",
+            "publicado": "2026-12-13T20:31:39+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Leonardo Ponzio",
+        "estado": "Confirmado",
+        "titular": "Preparación para el Trofeo de Campeones",
+        "detalle": "El plantel conducido por Leonardo Ponzio mantiene los festejos por la obtención del Torneo Clausura mientras concentra sus entrenamientos de cara al partido del próximo sábado frente a Belgrano en el estadio Mario Alberto Kempes.",
+        "fuentes": [
+          {
+            "id": "F053",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-campeon-clausura-vestuario-festejos-manseros-santiaguenos-canta-cancion_0_J9lzgjSF5E.html",
+            "titulo": "El video inédito de los jugadores de River cantando Los Manseros Santiagueños post título",
+            "publicado": "2026-12-14T13:04:05+00:00"
+          },
+          {
+            "id": "F200",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/futbol-primera/river-belgrano-encuesta-ole-trofeo-campeones-ganara_0_1HleY9zt7R.html",
+            "titulo": "Encuesta Olé: ¿quién ganará el Trofeo de Campeones?",
+            "publicado": "2026-12-13T21:22:27+00:00"
+          }
+        ]
+      }
+    ]
+  },
+  "diccionario_contextual": [
+    {
+      "termino": "G20",
+      "categoria": "Organización internacional",
+      "definicion": "Foro internacional de cooperación económica y financiera que reúne a las principales economías desarrolladas y emergentes del mundo, cuyos líderes participan en la cumbre celebrada en Miami."
+    },
+    {
+      "termino": "Guardia Revolucionaria",
+      "categoria": "Institución militar",
+      "definicion": "Rama de las fuerzas armadas de Irán de carácter ideológico y político, responsable de ejecutar el ataque con misiles y drones contra la base aérea situada en territorio de Kuwait."
+    },
+    {
+      "termino": "estrecho de Ormuz",
+      "categoria": "Geografía política",
+      "definicion": "Canal marítimo estratégico ubicado entre el golfo Pérsico y el golfo de Omán, vital para el tránsito internacional de petroleros y cuya seguridad se ve afectada por el conflicto."
+    },
+    {
+      "termino": "Consejo de Cooperación del Golfo",
+      "categoria": "Organización regional",
+      "definicion": "Bloque político y económico integrado por países árabes de la región, cuyas finanzas públicas y gastos defensivos se ven presionados por la inestabilidad en las rutas del crudo."
+    },
+    {
+      "termino": "Knesset",
+      "categoria": "Institución política",
+      "definicion": "Parlamento unicameral del Estado de Israel, cuyo ámbito político y legislativo refleja el malestar público y los recientes cambios de mando gubernamentales vinculados a la seguridad."
+    },
+    {
+      "termino": "Likud",
+      "categoria": "Partido político",
+      "definicion": "Agrupación política conservadora de Israel liderada por Benjamín Netanyahu, cuyos sectores rechazan la creación de una comisión independiente para investigar los fallos de seguridad."
+    },
+    {
+      "termino": "Gansu",
+      "categoria": "Región",
+      "definicion": "Provincia situada en el noroeste de China caracterizada por su accidentada geografía de alta montaña, donde un fuerte terremoto dejó numerosas víctimas y destruyó viviendas rurales."
+    },
+    {
+      "termino": "Huining",
+      "categoria": "Región",
+      "definicion": "Condado montañoso perteneciente a la provincia china de Gansu que sufrió derrumbes severos y daños masivos en edificaciones residenciales precarias a causa de un sismo."
+    },
+    {
+      "termino": "Tribunal Supremo",
+      "categoria": "Institución judicial",
+      "definicion": "Máxima instancia judicial de Israel, encargada de designar a los magistrados que presidirán la comisión estatal destinada a investigar las responsabilidades políticas y militares."
+    },
+    {
+      "termino": "Copa Libertadores",
+      "categoria": "Competición deportiva",
+      "definicion": "Prestigioso torneo continental de clubes de fútbol en Sudamérica, al cual aseguró su clasificación el club River Plate tras consagrarse campeón del certamen local."
+    }
+  ],
+  "control_calidad": {
+    "modelo": "gemini-3.1-flash-lite, gemini-3.5-flash-lite, gemini-3.8-flash",
+    "bloques": {
+      "grandes": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-14T09:06:59-05:00"
+      },
+      "otras": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-14T09:22:18-05:00"
+      },
+      "local": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.5-flash-lite",
+        "aprobado": "2026-12-14T09:48:21-05:00"
+      },
+      "sintesis": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.1-flash-lite",
+        "aprobado": "2026-12-14T09:59:11-05:00"
+      }
+    },
+    "llamadas_gemini": 8,
+    "ejecuciones": 1,
+    "avisos": [
+      "Edición extensa: 2193 palabras (objetivo 1.200–1.500). Condensa C, F y G y acorta frases sin perder hechos."
+    ],
+    "elementos_retirados": [
+      "otras_noticias[2] «BP pacta su salida de la producción del mar del Norte por 3.600 millon»: el texto no coincide con las fuentes citadas ['F071', 'F082'] (no comparten nombres propios suficientes). Cita las fuentes correctas o corrige el texto.",
+      "otras_noticias[2] «BP pacta su salida de la producción del mar del Norte por 3.600 millon»: cifras no presentes en las fuentes citadas: ['3600']. Elimínalas o cita la fuente que las contiene.",
+      "Verificación de datos — otras_noticias[0]: «tras la dimisión de Pedro Sánchez» → Las fuentes citadas no mencionan que Pedro Sánchez haya dimitido; únicamente se refieren a él como presidente saliente o en funciones. (no_respaldada). Corrige según las fuentes citadas o elimina la afirmación.",
+      "Verificación de datos — otras_noticias[1]: «denunció la agresión como parte de la guerra híbrida contra las infraestructuras occidentales» → Ninguna de las fuentes citadas menciona que Burnham haya denunciado el ciberataque como parte de una «guerra híbrida» ni hace referencia a «infraestructuras occidentales». (no_respaldada). Corrige según las fuentes citadas o elimina la afirmación.",
+      "noticias_dmv[0] «Lluvias y fuertes vientos amenazan la región de D.C.»: el texto no coincide con las fuentes citadas ['F108'] (no comparten nombres propios suficientes). Cita las fuentes correctas o corrige el texto."
+    ],
+    "noticias_en_lote": 230,
+    "verificacion": "mecánica + verificador independiente por afirmación"
+  },
+  "correcciones": []
+}

@@ -1,7 +1,20 @@
 {
-  "ultima_edicion": "2026-12-13",
-  "total_ediciones": 12,
+  "ultima_edicion": "2026-12-14",
+  "total_ediciones": 13,
   "ediciones": [
+    {
+      "fecha": "2026-12-14",
+      "fecha_legible": "Lunes, 14 de diciembre de 2026",
+      "numero_edicion": 13,
+      "publicado": "2026-12-14T09:59:33-05:00",
+      "titular_principal": "Irán ataca una base con presencia militar estadounidense en Kuwait",
+      "titulares": [
+        "Irán ataca una base con presencia militar estadounidense en Kuwait",
+        "El gabinete de Eisenkot aprueba por unanimidad la comisión estatal sobre el 7 de octubre",
+        "Un terremoto de magnitud 5,8 sacude Gansu y causa más de sesenta muertos"
+      ],
+      "archivo": "data/ediciones/2026-12-14.json"
+    },
     {
       "fecha": "2026-12-13",
       "fecha_legible": "Domingo, 13 de diciembre de 2026",
