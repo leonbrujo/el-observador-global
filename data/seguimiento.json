@@ -184,10 +184,22 @@
             "https://www.bbc.co.uk/news/articles/c6y80m73jd1go?at_medium=RSS&at_campaign=rss",
             "https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html"
           ]
+        },
+        {
+          "fecha": "2026-12-15",
+          "edicion": 14,
+          "titular": "Rusia y Ucrania ejecutan en Bielorrusia la primera fase del mayor canje de prisioneros de la guerra",
+          "resumen": "Rusia y Ucrania concretaron la primera fase de la liberación con el canje de 500 soldados por bando en territorio bielorruso.",
+          "fuentes": [
+            "https://www.dw.com/es/rusia-y-ucrania-concretan-primera-fase-de-intercambio-de-prisioneros/a-80234527?maca=spa-rss-sp-all-1122-xml-mrss",
+            "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+            "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss",
+            "https://www.france24.com/es/europa/20261215-rusia-y-ucrania-inician-el-mayor-intercambio-de-prisioneros-de-guerra-con-3-404-capturados"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-12",
-      "proximo_hito": "Los debates de la OTAN y los países europeos sobre la respuesta estratégica y la ayuda militar adicional a Ucrania."
+      "ultima_fecha": "2026-12-15",
+      "proximo_hito": "La ejecución de las siguientes fases del canje de prisioneros en los próximos días para alcanzar la cifra total convenida."
     },
     "supremo-eeuu-segunda-enmienda": {
       "titulo": "El Tribunal Supremo de Estados Unidos evalúa la constitucionalidad de las prohibiciones a los fusiles semiautomáticos",
@@ -225,9 +237,19 @@
             "https://www.bbc.com/mundo/articles/cm0rk94lpqv2o?at_medium=RSS&at_campaign=rss",
             "https://www.bbc.co.uk/news/articles/c6vg2r1k37k4o?at_medium=RSS&at_campaign=rss"
           ]
+        },
+        {
+          "fecha": "2026-12-15",
+          "edicion": 14,
+          "titular": "Se conocen los detalles del destino de la fortuna de Warren Buffett",
+          "resumen": "Tras la muerte del legendario inversor a los 96 años, trascendieron los términos de su patrimonio estimado en 157.000 millones de dólares. La gran mayoría se destinará a causas benéficas, mientras su esposa recibirá 100 millones y cada uno de sus tres hijos heredará 20 millones.",
+          "fuentes": [
+            "https://www.bbc.com/mundo/articles/c62klwlg5y5ko?at_medium=RSS&at_campaign=rss",
+            "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-02",
+      "ultima_fecha": "2026-12-15",
       "proximo_hito": "La implementación formal de los planes de sucesión patrimonial y corporativa."
     },
     "operacion-atalanta-flota-fantasma": {
@@ -659,10 +681,22 @@
             "https://elpais.com/internacional/2026-12-08/los-partidos-alemanes-reciben-con-estupor-al-primer-gobierno-de-afd-es-el-momento-de-la-catastrofe.html",
             "https://www.dw.com/es/alemania-preocupación-tras-la-histórica-victoria-de-la-afd/a-80173030?maca=spa-rss-sp-all-1122-xml-mrss"
           ]
+        },
+        {
+          "fecha": "2026-12-15",
+          "edicion": 14,
+          "titular": "La ultraderecha de AfD anuncia una oficina de «remigración» tras asumir el poder en Sajonia-Anhalt",
+          "resumen": "Siegmund anunció formalmente la creación de una oficina estatal encargada de coordinar los planes de 'remigración' e incentivar expulsiones.",
+          "fuentes": [
+            "https://www.dw.com/es/ulrich-siegmund-en-sajonia-anhalt-¿hasta-dónde-llega-su-poder/a-80234048?maca=spa-rss-sp-all-1122-xml-mrss",
+            "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+            "https://www.dw.com/es/alemania-afd-anuncia-oficina-de-remigración-en-sajonia-anhalt/a-80230068?maca=spa-rss-sp-all-1122-xml-mrss",
+            "https://elpais.com/internacional/2026-12-15/la-extrema-derecha-alemana-creara-una-oficina-para-la-remigracion-en-sajonia-anhalt.html"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-08",
-      "proximo_hito": "La jura del gabinete ministerial de Sajonia-Anhalt y la reunión extraordinaria de la dirección federal de la CDU convocada por Friedrich Merz."
+      "ultima_fecha": "2026-12-15",
+      "proximo_hito": "La presentación del presupuesto estatal de Sajonia-Anhalt y las eventuales impugnaciones judiciales del Gobierno federal en Berlín."
     },
     "crisis-presupuesto-francia": {
       "titulo": "Francia aprueba por decreto el presupuesto social y queda al borde de una moción de censura",
@@ -752,9 +786,19 @@
             "https://elpais.com/internacional/2026-12-14/el-nuevo-gobierno-de-israel-aprueba-la-comision-de-investigacion-del-ataque-de-hamas-que-impidio-netanyahu.html",
             "https://www.bbc.co.uk/news/articles/cm930evq1nv1o?at_medium=RSS&at_campaign=rss"
           ]
+        },
+        {
+          "fecha": "2026-12-15",
+          "edicion": 14,
+          "titular": "La Unión Europea busca recomponer sus lazos con Israel tras el cambio de gobierno",
+          "resumen": "La jefa diplomática europea, Kaja Kallas, visitó Israel en el primer viaje oficial de un líder internacional desde la investidura de Gadi Eisenkot. Kallas consideró que el nuevo Ejecutivo busca distanciarse de posturas extremistas, aunque reclamó detener la violencia de los colonos en Cisjordania.",
+          "fuentes": [
+            "https://www.france24.com/es/medio-oriente/20261215-kallas-afirma-que-israel-se-aleja-de-ideas-extremistas-en-una-visita-para-restaurar-lazos-con-la-ue",
+            "https://www.aljazeera.com/news/2026/12/15/eu-and-israel-to-reset-ties-kallas-says-new-government-wants-change?traffic_source=rss"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-14",
+      "ultima_fecha": "2026-12-15",
       "proximo_hito": "La designación del presidente del tribunal investigador por parte del titular del Tribunal Supremo, Yitzhak Amit."
     },
     "dimision-primer-ministro-belgica": {
@@ -834,10 +878,23 @@
             "https://www.infobae.com/economia/2026/12/14/expectativa-por-el-apoyo-de-eeuu-en-medio-del-salto-del-riesgo-pais-caputo-se-reunira-con-scott-bessent/",
             "https://www.lanacion.com.ar/economia/senal-de-eeuu-en-el-g20-caputo-se-reunira-con-bessent-manana-nid14122026/"
           ]
+        },
+        {
+          "fecha": "2026-12-15",
+          "edicion": 14,
+          "titular": "El G20 en Miami concluye entre fricciones arancelarias y alianzas comerciales alternativas",
+          "resumen": "La cumbre cerró sin consenso multilateral sobre aranceles, con llamados a regular la IA y con el anuncio de negociaciones comerciales independientes entre Canadá, Brasil y México.",
+          "fuentes": [
+            "https://wtop.com/national/2026/12/the-latest-trump-to-press-for-more-energy-production-and-meet-with-xi-on-day-2-of-g20-summit/",
+            "https://wtop.com/national/2026/12/carney-rules-out-a-bad-trade-deal-with-trump-and-warns-of-an-ai-crisis-at-g20-summit/",
+            "https://www.dw.com/en/g20-germany-s-merz-says-eu-is-raising-pressure-on-moscow/live-80214236?maca=en-rss-en-all-1573-rdf",
+            "https://www.aljazeera.com/news/2026/12/15/canada-announces-free-trade-deal-negotiations-with-brazil?traffic_source=rss",
+            "https://elpais.com/us/2026-12-15/brasil-mexico-y-canada-formaran-un-grupo-para-tratar-sobre-comercio-y-lucha-contra-la-delincuencia.html"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-14",
-      "proximo_hito": "El inicio formal de las sesiones de trabajo este lunes en Miami y la reunión bilateral durante la cena entre Donald Trump y Xi Jinping."
+      "ultima_fecha": "2026-12-15",
+      "proximo_hito": "Los resultados de la cena bilateral entre Donald Trump y Xi Jinping y la entrada en vigor de las nuevas tarifas en enero."
     },
     "terremoto-gansu-china": {
       "titulo": "Un terremoto de magnitud 5,8 sacude Gansu y causa más de sesenta muertos",
@@ -860,5 +917,5 @@
       "proximo_hito": "La presentación del balance definitivo de pérdidas materiales y la asignación de fondos fiscales para la reconstrucción provincial."
     }
   },
-  "ultima_actualizacion": "2026-12-14"
+  "ultima_actualizacion": "2026-12-15"
 }

@@ -1,7 +1,20 @@
 {
-  "ultima_edicion": "2026-12-14",
-  "total_ediciones": 13,
+  "ultima_edicion": "2026-12-15",
+  "total_ediciones": 14,
   "ediciones": [
+    {
+      "fecha": "2026-12-15",
+      "fecha_legible": "Martes, 15 de diciembre de 2026",
+      "numero_edicion": 14,
+      "publicado": "2026-12-15T15:13:03-05:00",
+      "titular_principal": "Rusia y Ucrania ejecutan en Bielorrusia la primera fase del mayor canje de prisioneros de la guerra",
+      "titulares": [
+        "Rusia y Ucrania ejecutan en Bielorrusia la primera fase del mayor canje de prisioneros de la guerra",
+        "El G20 en Miami concluye entre fricciones arancelarias y alianzas comerciales alternativas",
+        "La ultraderecha de AfD anuncia una oficina de «remigración» tras asumir el poder en Sajonia-Anhalt"
+      ],
+      "archivo": "data/ediciones/2026-12-15.json"
+    },
     {
       "fecha": "2026-12-14",
       "fecha_legible": "Lunes, 14 de diciembre de 2026",

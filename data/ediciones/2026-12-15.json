@@ -1,0 +1,650 @@
+{
+  "version_esquema": 2,
+  "fecha": "2026-12-15",
+  "fecha_legible": "Martes, 15 de diciembre de 2026",
+  "numero_edicion": 14,
+  "publicado": "2026-12-15T15:13:03-05:00",
+  "cierre_informativo": "2026-12-15T14:30-05:00",
+  "palabras": 2544,
+  "tiempo_lectura_min": 13,
+  "el_mundo_hoy": {
+    "resumen_ejecutivo": "La diplomacia internacional registró avances humanitarios y profundas fracturas comerciales. Rusia y Ucrania iniciaron en Bielorrusia el canje de 500 prisioneros por bando, parte de un pacto para liberar a 3.404 combatientes. En paralelo, la cumbre del G20 en Miami concluyó sin consenso arancelario ante las amenazas proteccionistas de Washington, empujando a Canadá, Brasil y México a estructurar un canal comercial trilateral independiente. En Europa, la formación ultraderechista AfD institucionalizó una oficina de «remigración» en Sajonia-Anhalt, desafiando las competencias migratorias federales y provocando un fuerte choque político e institucional en Alemania.",
+    "puntos_clave": [
+      "Rusia y Ucrania ejecutan la liberación de 500 soldados por bando en su mayor intercambio de prisioneros.",
+      "La cumbre del G20 concluye con choques por aranceles estadounidenses y debates sobre regulación de la inteligencia artificial.",
+      "Canadá, Brasil y México articulan un marco trilateral de cooperación económica frente a las tensiones con Washington.",
+      "El gobierno regional de AfD en Sajonia-Anhalt crea una oficina de «remigración» rechazada por Berlín."
+    ]
+  },
+  "tres_grandes_noticias": [
+    {
+      "categoria": "GEOPOLÍTICA",
+      "antetitulo": "CONFLICTO EN EUROPA ORIENTAL",
+      "titular": "Rusia y Ucrania ejecutan en Bielorrusia la primera fase del mayor canje de prisioneros de la guerra",
+      "bajada": "Ambos países liberan a 500 combatientes por bando tras las gestiones multilaterales en Abu Dabi, en el inicio de un acuerdo que prevé la repatriación de 3.404 personas.",
+      "que_paso": "Rusia y Ucrania iniciaron la primera fase del mayor intercambio de prisioneros de guerra registrado desde la invasión de 2022. La operación comenzó con la liberación de 500 soldados por cada bando en la frontera bielorrusa de Novaya Guta, dentro de un acuerdo global diseñado para repatriar a 3.404 combatientes.",
+      "por_que": "El canje responde a las complejas negociaciones directas entabladas en Abu Dabi durante noviembre y al posterior impulso diplomático brindado por Estados Unidos y los Emiratos Árabes Unidos, orientados a establecer medidas concretas de alivio humanitario en el conflicto.",
+      "antecedentes": "Tras casi cinco años de conflagración armada e infructuosos intentos de alto el fuego duraderos, ambas partes habían acordado previamente pactar breves treguas durante el periodo de las fiestas navideñas, siendo el intercambio de prisioneros el único canal operativo directo de entendimiento activo entre Kiev y Moscú.",
+      "actores": "El presidente ucraniano Volodímir Zelenski celebró el retorno de combatientes cautivos desde 2022, mientras la inteligencia de Kirilo Budanov coordinó los traslados. Washington y Abu Dabi actuaron como mediadores clave frente al Ministerio de Defensa de la Federación Rusa.",
+      "importancia": "Se trata del septuagésimo octavo canje de prisioneros entre ambas naciones y constituye la mayor operación diplomática concreta alcanzada en meses, demostrando que la mediación internacional aún conserva capacidad de generar compromisos funcionales en medio de la parálisis estratégica.",
+      "consecuencias": "La repatriación masiva alivia la intensa presión política e interna sobre las autoridades ucranianas, refuerza la posibilidad de respetar las pausas de combate navideñas y sienta un precedente operativo para futuras rondas de negociación formal de paz.",
+      "que_observar": "La ejecución ordenada de las fases sucesivas del canje en territorio bielorruso durante los próximos días para alcanzar la cifra total convenida y el posible anuncio de nuevos encuentros formales en Suiza o Emiratos.",
+      "seguimiento": {
+        "proceso_id": "escalada-rusia-ucrania-2026",
+        "es_continuacion": true,
+        "antes_sabiamos": "Moscú y Kiev habían manifestado su respaldo a breves altos el fuego navideños y a un canje de 3.404 prisioneros tras conversaciones telefónicas con Donald Trump.",
+        "novedad": "Rusia y Ucrania concretaron la primera fase de la liberación con el canje de 500 soldados por bando en territorio bielorruso.",
+        "que_cambio": "Se traslada al terreno el primer resultado tangible de las negociaciones directas entabladas en Abu Dabi con mediación de Estados Unidos y Emiratos Árabes Unidos.",
+        "incierto": "La sostenibilidad del clima de distensión militar durante las fiestas de fin de año y la fecha concreta de reinicio de las mesas formales de paz.",
+        "proximo_hito": "La ejecución de las siguientes fases del canje de prisioneros en los próximos días para alcanzar la cifra total convenida."
+      },
+      "fuentes": [
+        {
+          "id": "F023",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/rusia-y-ucrania-concretan-primera-fase-de-intercambio-de-prisioneros/a-80234527?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Rusia y Ucrania concretan primera fase de intercambio de prisioneros",
+          "publicado": "2026-12-15T19:20:00+00:00"
+        },
+        {
+          "id": "F087",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gn138dl9wo?at_medium=RSS&at_campaign=rss",
+          "titulo": "Russia and Ukraine begin largest prisoner exchange of the war",
+          "publicado": "2026-12-15T17:38:11+00:00"
+        },
+        {
+          "id": "F127",
+          "nombre": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss",
+          "titulo": "Russia and Ukraine conduct largest prisoner swap of war",
+          "publicado": "2026-12-15T16:18:17+00:00"
+        },
+        {
+          "id": "F141",
+          "nombre": "France 24 (Español)",
+          "url": "https://www.france24.com/es/europa/20261215-rusia-y-ucrania-inician-el-mayor-intercambio-de-prisioneros-de-guerra-con-3-404-capturados",
+          "titulo": "Rusia y Ucrania inician el mayor intercambio de prisioneros de guerra, con 3.404 capturados",
+          "publicado": "2026-12-15T15:27:01+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "ancho": 1400,
+        "alto": 1814,
+        "descripcion": "Official portrait of Ukrainian President Volodymyr Zelenskyy.",
+        "articulo_wikipedia": "Volodymyr Zelenskyy",
+        "autor": "Press Service of the President of Ukraine",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelensky_2022_official_portrait_(cropped).jpg",
+        "fecha_original": "2022",
+        "es_archivo": true
+      }
+    },
+    {
+      "categoria": "ECONOMÍA GLOBAL",
+      "antetitulo": "CUMBRE DE DIPLOMACIA Y COMERCIO",
+      "titular": "El G20 en Miami concluye entre fricciones arancelarias y alianzas comerciales alternativas",
+      "bajada": "Frente a las amenazas de tarifas automotrices de Washington y las discrepancias sobre regulación de IA, Canadá, Brasil y México acuerdan un esquema trilateral propio.",
+      "que_paso": "La cumbre de líderes del G20 en Miami concluyó marcada por marcadas tensiones comerciales ante la amenaza de aranceles estadounidenses, llamamientos a regular la inteligencia artificial y el anuncio de un esquema de cooperación trilateral entre Canadá, Brasil y México.",
+      "por_que": "La insistencia de Washington en aplicar un arancel del 50% a los vehículos canadienses aceleró pactos regionales independientes, mientras dirigentes europeos criticaron las trabas al libre comercio global y la manipulación de las cadenas de suministro.",
+      "antecedentes": "El encuentro en el club Doral transcurrió bajo un clima de estancamiento multilateral y marcadas divisiones, exacerbadas por la intervención remota del mandatario ruso Vladímir Putin, duramente cuestionado por líderes europeos por la guerra en Ucrania.",
+      "actores": "El primer ministro canadiense Mark Carney rechazó acuerdos comerciales perjudiciales; Luiz Inácio Lula da Silva y Claudia Sheinbaum impulsaron el frente trilateral, mientras el canciller alemán Friedrich Merz recriminó la postura de Moscú ante el foro.",
+      "importancia": "El foro reflejó el desplazamiento del multilateralismo tradicional por entendimientos bilaterales y puso de manifiesto el consenso entre las principales potencias para fijar límites compartidos a los riesgos derivados de la inteligencia artificial.",
+      "consecuencias": "El endurecimiento de los aranceles amenaza con encarecer la producción manufacturera regional, elevar la incertidumbre fiscal e inducir distorsiones en el comercio internacional de insumos clave como minerales y bienes automotrices.",
+      "que_observar": "Los resultados de la cena bilateral entre Donald Trump y Xi Jinping y la posible concreción de las tarifas arancelarias anunciadas para el inicio del nuevo año.",
+      "seguimiento": {
+        "proceso_id": "cumbre-g20-miami-2026",
+        "es_continuacion": true,
+        "antes_sabiamos": "Los mandatarios del G20 iniciaron la cumbre en Miami con bajas expectativas de acuerdos multilaterales y en medio de contactos financieros bilaterales.",
+        "novedad": "La cumbre cerró sin consenso multilateral sobre aranceles, con llamados a regular la IA y con el anuncio de negociaciones comerciales independientes entre Canadá, Brasil y México.",
+        "que_cambio": "Las tensiones por tarifas punitivas derivaron en la creación de bloques de concertación regional por fuera de la dinámica del G20.",
+        "incierto": "El alcance de los aranceles estadounidenses a la industria automotriz canadiense y los acuerdos normativos sobre inteligencia artificial entre Washington y Pekín.",
+        "proximo_hito": "Los resultados de la cena bilateral entre Donald Trump y Xi Jinping y la entrada en vigor de las nuevas tarifas en enero."
+      },
+      "fuentes": [
+        {
+          "id": "F011",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/national/2026/12/the-latest-trump-to-press-for-more-energy-production-and-meet-with-xi-on-day-2-of-g20-summit/",
+          "titulo": "The Latest: Trump to press for more energy production and meet with Xi on Day 2 of G20 summit",
+          "publicado": "2026-12-15T19:24:34+00:00"
+        },
+        {
+          "id": "F058",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/national/2026/12/carney-rules-out-a-bad-trade-deal-with-trump-and-warns-of-an-ai-crisis-at-g20-summit/",
+          "titulo": "Carney rules out a bad trade deal with Trump and warns of an AI crisis at G20 summit",
+          "publicado": "2026-12-15T18:33:35+00:00"
+        },
+        {
+          "id": "F099",
+          "nombre": "DW (English)",
+          "url": "https://www.dw.com/en/g20-germany-s-merz-says-eu-is-raising-pressure-on-moscow/live-80214236?maca=en-rss-en-all-1573-rdf",
+          "titulo": "G20: Germany's Merz says EU is raising pressure on Moscow",
+          "publicado": "2026-12-15T17:16:00+00:00"
+        },
+        {
+          "id": "F118",
+          "nombre": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/15/canada-announces-free-trade-deal-negotiations-with-brazil?traffic_source=rss",
+          "titulo": "Canada, Brazil announce launch of bilateral free trade deal negotiations",
+          "publicado": "2026-12-15T16:43:49+00:00"
+        },
+        {
+          "id": "F145",
+          "nombre": "El País (América)",
+          "url": "https://elpais.com/us/2026-12-15/brasil-mexico-y-canada-formaran-un-grupo-para-tratar-sobre-comercio-y-lucha-contra-la-delincuencia.html",
+          "titulo": "Brasil, México y Canadá formarán un grupo para impulsar el comercio y luchar contra la delincuencia y el narcotráfico",
+          "publicado": "2026-12-15T15:15:23+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "ancho": 1400,
+        "alto": 1750,
+        "descripcion": "Official Presidential Portrait of President Donald J. Trump in his second term",
+        "articulo_wikipedia": "Donald Trump",
+        "autor": "Daniel Torok",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "fecha_original": "2025-06-02",
+        "es_archivo": true
+      }
+    },
+    {
+      "categoria": "INSTITUCIONES",
+      "antetitulo": "POLÍTICA EUROPEA",
+      "titular": "La ultraderecha de AfD anuncia una oficina de «remigración» tras asumir el poder en Sajonia-Anhalt",
+      "bajada": "El primer ministro Ulrich Siegmund impulsa una estructura ejecutiva para acelerar la salida de inmigrantes, desatando la repulsa de la oposición y el rechazo del Gobierno federal.",
+      "que_paso": "El nuevo primer ministro de Sajonia-Anhalt, Ulrich Siegmund, anunció en su primer discurso parlamentario la creación inmediata de una oficina de coordinación para la «remigración». La estructura ejecutiva buscará combatir la inmigración irregular e incentivar salidas voluntarias del país.",
+      "por_que": "La medida instrumenta el programa de la ultraderechista Alternativa para Alemania (AfD) para recortar ayudas sociales y acelerar expulsiones, aunque las competencias de deportación corresponden exclusivamente al Ministerio del Interior del Gobierno federal en Berlín.",
+      "antecedentes": "Investido hace una semana tras romper delegados el cordón sanitario tradicional, Siegmund encabeza el primer Ejecutivo regional liderado por la ultraderecha en Alemania desde la Segunda Guerra Mundial, en un estado donde la población extranjera representa el 9%.",
+      "actores": "Siegmund defendió su plan frente a las airadas protestas de la oposición parlamentaria. Previamente, el canciller federal Friedrich Merz le había recordado con dureza que no está autorizado a hablar con nadie en el exterior en nombre de la República Federal.",
+      "importancia": "El anuncio sienta un precedente en la administración pública alemana al institucionalizar el concepto de «remigración», tensionando el marco constitucional y la relación entre las autoridades estatales y el Gobierno central.",
+      "consecuencias": "Políticos de la oposición y sectores empresariales advirtieron que la política antiinmigración agravará la falta de mano de obra en el estado federado, afectando negativamente la economía local, los ingresos fiscales y la atracción de inversiones.",
+      "que_observar": "La respuesta legal que adopte el Ministerio del Interior federal ante la creación del organismo y el grado de aplicación efectiva que pueda alcanzar la oficina sin respaldo legislativo nacional.",
+      "seguimiento": {
+        "proceso_id": "gobierno-afd-sajonia-anhalt",
+        "es_continuacion": true,
+        "antes_sabiamos": "Ulrich Siegmund fue investido al frente de Sajonia-Anhalt, convirtiéndose en el primer líder estatal del partido AfD.",
+        "novedad": "Siegmund anunció formalmente la creación de una oficina estatal encargada de coordinar los planes de 'remigración' e incentivar expulsiones.",
+        "que_cambio": "El partido de ultraderecha traslada su retórica migratoria de campaña a la estructura ejecutiva del gobierno regional.",
+        "incierto": "La validez jurídica de la oficina frente al marco legal federal y las consecuencias para la atracción de capitales en la región.",
+        "proximo_hito": "La presentación del presupuesto estatal de Sajonia-Anhalt y las eventuales impugnaciones judiciales del Gobierno federal en Berlín."
+      },
+      "fuentes": [
+        {
+          "id": "F029",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/ulrich-siegmund-en-sajonia-anhalt-¿hasta-dónde-llega-su-poder/a-80234048?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Ulrich Siegmund en Sajonia-Anhalt: ¿hasta dónde llega su poder?",
+          "publicado": "2026-12-15T19:15:00+00:00"
+        },
+        {
+          "id": "F105",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
+          "titulo": "AfD premier plans office to organise 'remigration' from eastern German state",
+          "publicado": "2026-12-15T17:02:38+00:00"
+        },
+        {
+          "id": "F150",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/alemania-afd-anuncia-oficina-de-remigración-en-sajonia-anhalt/a-80230068?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Alemania: AfD anuncia oficina de \"remigración\" en Sajonia-Anhalt",
+          "publicado": "2026-12-15T14:48:00+00:00"
+        },
+        {
+          "id": "F153",
+          "nombre": "El País (Internacional)",
+          "url": "https://elpais.com/internacional/2026-12-15/la-extrema-derecha-alemana-creara-una-oficina-para-la-remigracion-en-sajonia-anhalt.html",
+          "titulo": "La extrema derecha alemana creará una oficina para la remigración en Sajonia-Anhalt",
+          "publicado": "2026-12-15T14:41:15+00:00"
+        }
+      ]
+    }
+  ],
+  "otras_noticias": [
+    {
+      "categoria": "Diplomacia",
+      "titular": "La Unión Europea busca recomponer sus lazos con Israel tras el cambio de gobierno",
+      "explicacion": "La jefa diplomática europea, Kaja Kallas, visitó Israel en el primer viaje oficial de un líder internacional desde la investidura de Gadi Eisenkot. Kallas consideró que el nuevo Ejecutivo busca distanciarse de posturas extremistas, aunque reclamó detener la violencia de los colonos en Cisjordania.",
+      "proceso_id": "cambio-gobierno-israel-eisenkot",
+      "fuentes": [
+        {
+          "id": "F103",
+          "nombre": "France 24 (Español)",
+          "url": "https://www.france24.com/es/medio-oriente/20261215-kallas-afirma-que-israel-se-aleja-de-ideas-extremistas-en-una-visita-para-restaurar-lazos-con-la-ue",
+          "titulo": "Kallas afirma que Israel se aleja de ideas \"extremistas\" en una visita para restaurar lazos con la UE",
+          "publicado": "2026-12-15T17:06:18+00:00"
+        },
+        {
+          "id": "F131",
+          "nombre": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/15/eu-and-israel-to-reset-ties-kallas-says-new-government-wants-change?traffic_source=rss",
+          "titulo": "EU and Israel to reset ties as Kallas says new government ‘wants change’",
+          "publicado": "2026-12-15T16:12:40+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Finanzas",
+      "titular": "Se conocen los detalles del destino de la fortuna de Warren Buffett",
+      "explicacion": "Tras la muerte del legendario inversor a los 96 años, trascendieron los términos de su patrimonio estimado en 157.000 millones de dólares. La gran mayoría se destinará a causas benéficas, mientras su esposa recibirá 100 millones y cada uno de sus tres hijos heredará 20 millones.",
+      "proceso_id": "fallecimiento-warren-buffett",
+      "fuentes": [
+        {
+          "id": "F124",
+          "nombre": "BBC Mundo",
+          "url": "https://www.bbc.com/mundo/articles/c62klwlg5y5ko?at_medium=RSS&at_campaign=rss",
+          "titulo": "US$3 millones para su asistente y sus acciones a obras benéficas: cómo se distribuirá la fortuna del fallecido multimillonario Warren Buffett",
+          "publicado": "2026-12-15T16:30:35+00:00"
+        },
+        {
+          "id": "F147",
+          "nombre": "BBC News (Business)",
+          "url": "https://www.bbc.co.uk/news/articles/cmz9dzz9jzzyo?at_medium=RSS&at_campaign=rss",
+          "titulo": "Billionaire Warren Buffett leaves millions for longtime employees",
+          "publicado": "2026-12-15T15:06:25+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "América Latina",
+      "titular": "Brasil despide al histórico líder indígena Raoni Metuktire",
+      "explicacion": "El histórico líder de la etnia kayapó y referente internacional de la protección ambiental en la Amazonía falleció a los 94 años. El presidente Luiz Inácio Lula da Silva decretó tres días de duelo oficial mientras su comunidad prepara el último adiós en su aldea natal.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F162",
+          "nombre": "France 24 (Español)",
+          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261215-el-pueblo-kayap%C3%B3-brinda-el-%C3%BAltimo-adi%C3%B3s-al-cacique-raoni-metuktire-en-brasil",
+          "titulo": "El pueblo kayapó brinda el último adiós al cacique Raoni Metuktire en Brasil",
+          "publicado": "2026-12-15T14:06:37+00:00"
+        },
+        {
+          "id": "F212",
+          "nombre": "BBC News (Latin America)",
+          "url": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
+          "titulo": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
+          "publicado": "2026-12-15T04:14:31+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Europa",
+      "titular": "La policía de Berlín desaloja un histórico bastión de extrema izquierda",
+      "explicacion": "Un gran operativo de seguridad desalojó varias viviendas del edificio okupa Rigaer Strasse 94, ocupado desde 1990 y considerado un emblema anarquista frente al desarrollo inmobiliario privado. La intervención policial derivó en choques callejeros, agentes lesionados y más de una treintena de manifestantes detenidos.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F093",
+          "nombre": "Financial Times (World)",
+          "url": "https://www.ft.com/content/d0378c81-d13d-4bcb-ba99-caa34ac629cc?syn-25a6b1a6=1",
+          "titulo": "Berlin police clash with activists during eviction of historic squat",
+          "publicado": "2026-12-15T17:25:55+00:00"
+        },
+        {
+          "id": "F134",
+          "nombre": "El País (Internacional)",
+          "url": "https://elpais.com/internacional/2026-12-15/mas-de-30-detenidos-en-el-desalojo-de-la-casa-okupa-rigaer-94-reducto-de-la-extrema-izquierda-en-berlin.html",
+          "titulo": "Más de 30 detenidos en el desalojo de la casa okupa Rigaer 94, reducto de la extrema izquierda en Berlín",
+          "publicado": "2026-12-15T16:01:40+00:00"
+        }
+      ]
+    }
+  ],
+  "el_mundo_conectado": {
+    "titulo": "Fragmentación comercial y tensiones demográficas desafían la estabilidad fiscal global",
+    "hechos": [
+      "Estados Unidos mantiene la amenaza de aplicar aranceles del 50% a la industria automotriz canadiense en enero.",
+      "Canadá, Brasil y México lanzaron un esquema trilateral conjunto ante la falta de avances multilaterales en el G20.",
+      "El nuevo gobierno regional de AfD en Sajonia-Anhalt anunció una oficina de remigración pese a la advertencia de escasez de mano de obra."
+    ],
+    "analisis": [
+      "El cierre del G20 en Miami confirma que el proteccionismo arancelario estadounidense está desarticulando los consensos multilaterales. Frente a tarifas sectoriales punitivas, socios comerciales estratégicos como Canadá, México y Brasil optan por la desconexión selectiva mediante alianzas multilaterales regionales. Esta fragmentación de las cadenas de suministro añade rigidez a los costos de producción y perturba el comercio manufacturero, incrementando la volatilidad en la recaudación fiscal y en la planificación macroeconómica.",
+      "Simultáneamente, la emergencia de políticas antiinmigración en economías europeas, ejemplificada por Sajonia-Anhalt, introduce fricciones estructurales en el mercado laboral. La pretensión de expulsar trabajadores foráneos choca directamente con la severa escasez de mano de obra y el envejecimiento poblacional en el este alemán. En términos fiscales, restringir la base imponible activa eleva las presiones sobre el gasto en pensiones y asistencia pública, mermando los ingresos tributarios locales y restringiendo la productividad de largo plazo.",
+      "La convergencia de barreras comerciales externas y restricciones laborales internas perfila un entorno de menor crecimiento y costes persistentes, donde la capacidad de maniobra presupuestaria de los gobiernos quedará sujeta a una mayor prima de riesgo soberano."
+    ],
+    "escenarios": [
+      "Una escalada efectiva en los gravámenes automotrices podría desacelerar la integración productiva norteamericana y presionar las cuentas fiscales de los exportadores.",
+      "La judicialización de las medidas migratorias en Sajonia-Anhalt podría frenar la inversión privada en la región y acelerar la pérdida de mano de obra calificada."
+    ]
+  },
+  "que_hay_que_seguir": [
+    {
+      "fecha": "2026-12-19",
+      "evento": "Final del Trofeo de Campeones entre River Plate y Belgrano en Córdoba",
+      "relevancia": "Define el último título oficial del fútbol argentino de la temporada, con impacto deportivo directo tras la reciente consagración de River en el Clausura.",
+      "fuentes": [
+        {
+          "id": "F121",
+          "nombre": "Olé (River Plate)",
+          "url": "https://www.ole.com.ar/futbol-primera/final-trofeo-campeones-river-vs-belgrano-estadio-kempes-adelanto-horario-motivos_0_uXRiz3TCiF.html",
+          "titulo": "El Trofeo de Campeones se adelantó de horario: los motivos",
+          "publicado": "2026-12-15T16:38:09+00:00"
+        },
+        {
+          "id": "F144",
+          "nombre": "Infobae (Deportes)",
+          "url": "https://www.infobae.com/deportes/2026/12/15/se-modifico-el-horario-del-trofeo-de-campeones-entre-river-plate-y-belgrano-de-cordoba/",
+          "titulo": "Se modificó el horario del Trofeo de Campeones entre River Plate y Belgrano de Córdoba",
+          "publicado": "2026-12-15T15:18:01+00:00"
+        },
+        {
+          "id": "F228",
+          "nombre": "Infobae (Deportes)",
+          "url": "https://www.infobae.com/deportes/2026/12/14/se-confirmo-el-horario-y-el-valor-de-las-entradas-para-el-trofeo-de-campeones-que-jugaran-river-plate-y-belgrano-en-cordoba/",
+          "titulo": "Se confirmó el horario y el valor de las entradas para el Trofeo de Campeones que jugarán River Plate y Belgrano en Córdoba",
+          "publicado": "2026-12-14T16:04:09+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-23",
+      "evento": "Sorteo del Gordo de Navidad 2026 en Argentina",
+      "relevancia": "Tradicional sorteo extraordinario de fin de año con un premio mayor récord de 1.400 millones de pesos, de amplio seguimiento popular.",
+      "fuentes": [
+        {
+          "id": "F043",
+          "nombre": "La Nación (Argentina)",
+          "url": "https://www.lanacion.com.ar/loterias/que-se-sabe-del-gordo-de-navidad-2026-dia-horario-el-valor-del-billete-y-un-premio-mayor-de-1400-nid15122026/",
+          "titulo": "Qué se sabe del Gordo de Navidad 2026: día, horario, el valor del billete y un premio mayor de $1400 millones",
+          "publicado": "2026-12-15T18:59:53+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "2027-01-19",
+      "evento": "Declaración bajo juramento de Donald Trump en la demanda contra la BBC",
+      "relevancia": "El mandatario estadounidense prestará testimonio judicial en una multimillonaria demanda por difamación sobre un documental emitido acerca del asalto al Capitolio.",
+      "fuentes": [
+        {
+          "id": "F022",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/national/2026/12/president-trump-will-sit-for-deposition-starting-jan-19-in-his-10b-defamation-lawsuit-against-the-bbc-lawyers-say/",
+          "titulo": "Trump will sit for deposition starting Jan. 19 in $10B defamation lawsuit against BBC",
+          "publicado": "2026-12-15T19:20:47+00:00"
+        },
+        {
+          "id": "F033",
+          "nombre": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/15/trump-to-sit-for-deposition-in-bbc-defamation-lawsuit-starting-january-19?traffic_source=rss",
+          "titulo": "Trump to sit for deposition in BBC defamation lawsuit starting January 19",
+          "publicado": "2026-12-15T19:10:18+00:00"
+        },
+        {
+          "id": "F065",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/cqze74l94p3ko?at_medium=RSS&at_campaign=rss",
+          "titulo": "Trump agrees to answer questions under oath in BBC defamation lawsuit",
+          "publicado": "2026-12-15T18:22:58+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "2027-02-06",
+      "evento": "Ceremonia de entrega de los Premios Goya en Pamplona",
+      "relevancia": "Gala del cine español donde 'La bola negra' compite tras igualar el récord histórico de candidaturas con veinte nominaciones oficiales.",
+      "fuentes": [
+        {
+          "id": "F186",
+          "nombre": "El País (América)",
+          "url": "https://elpais.com/cultura/premios-goya/2026-12-15/las-nominaciones-a-los-41-premios-goya.html",
+          "titulo": "‘La bola negra’ iguala el récord histórico con 20 nominaciones a los premios Goya",
+          "publicado": "2026-12-15T11:57:10+00:00"
+        }
+      ]
+    }
+  ],
+  "washington_y_alrededores": {
+    "noticias_dmv": [
+      {
+        "tema": "Educación y finanzas públicas",
+        "titular": "El distrito escolar de Montgomery proyecta recortes de cargos para el año fiscal 2028",
+        "resumen": "El superintendente escolar Thomas Taylor presentará el presupuesto fiscal 2028 de las Escuelas Públicas del Condado de Montgomery (MCPS), que contempla recortes de puestos y un alza salarial del 1,25% para docentes, en un contexto de recursos fiscales limitados.",
+        "fuentes": [
+          {
+            "id": "F096",
+            "nombre": "Bethesda Today",
+            "url": "https://bethesdamagazine.com/2026/12/15/mcps-budget-fiscal-year-2028/",
+            "titulo": "MCPS set to release fiscal year 2028 budget with position cuts Wednesday",
+            "publicado": "2026-12-15T17:18:18+00:00"
+          }
+        ]
+      },
+      {
+        "tema": "Servicios públicos y consumo",
+        "titular": "Virginia restituye 1,3 millones de dólares a usuarios de bajos ingresos por cobros indebidos",
+        "resumen": "Más de 4.100 hogares de bajos ingresos de Virginia recibirán 1,3 millones de dólares en reembolsos tras haber sufrido sobrecargos en sus facturas por Dominion Energy y Appalachian Power bajo el programa PIPP, según anunció el gobierno estatal encabezado por Abigail Spanberger.",
+        "fuentes": [
+          {
+            "id": "F059",
+            "nombre": "WTOP",
+            "url": "https://wtop.com/virginia/2026/12/thousands-of-low-income-va-households-overcharged-for-utility-bills-to-recover-1-3m/",
+            "titulo": "Thousands of low-income Va. households overcharged for utility bills to recover $1.3M",
+            "publicado": "2026-12-15T18:32:26+00:00"
+          }
+        ]
+      },
+      {
+        "tema": "Infraestructura urbana y parques",
+        "titular": "Arlington aprueba 4,5 millones de dólares para la renovación integral de Drew Park",
+        "resumen": "La Junta del Condado de Arlington aprobó por 4,48 millones de dólares el rediseño integral de Drew Park en Green Valley. La iniciativa contempla nuevos pabellones con sanitarios, renovación del equipamiento recreativo y elevar la cobertura arbórea del predio por encima del 40%.",
+        "fuentes": [
+          {
+            "id": "F174",
+            "nombre": "ARLnow",
+            "url": "https://www.arlnow.com/2026/12/15/county-board-approves-4-5m-redesign-of-green-valleys-drew-park/",
+            "titulo": "County Board approves $4.5M redesign of Green Valley’s Drew Park",
+            "publicado": "2026-12-15T13:30:01+00:00"
+          }
+        ]
+      }
+    ],
+    "en_el_barrio": [
+      {
+        "zona": "Tenleytown",
+        "detalle": "Efectivos armados de la Oficina de Alcohol, Tabaco, Armas de Fuego y Explosivos (ATF) desplegaron un operativo en la cuadra 4400 de Wisconsin Avenue, Noroeste, interviniendo un segundo piso donde estaba proyectada la apertura de un dispensario de cannabis.",
+        "fuentes": [
+          {
+            "id": "F140",
+            "nombre": "PoPville",
+            "url": "https://www.popville.com/2026/12/washington-dc-tenleytown-guard-guns-drawn/",
+            "titulo": "Meanwhile in Tenleytown this Morning – ATF with Guns Drawn on Wisconsin Ave!!",
+            "publicado": "2026-12-15T15:30:07+00:00"
+          }
+        ]
+      }
+    ]
+  },
+  "rincon_millonario": {
+    "resumen": "River Plate asimila la obtención del Torneo Clausura con distinciones individuales y la puesta a punto física hacia el Trofeo de Campeones, mientras sus exfiguras acaparan la atención en el fútbol europeo.",
+    "items": [
+      {
+        "protagonista": "Gonzalo Montiel",
+        "estado": "Confirmado",
+        "titular": "Montiel busca llegar al Trofeo de Campeones pese a su lesión muscular",
+        "detalle": "Pese a padecer un pequeño desgarro en el isquiotibial derecho con el que ya jugó la final del Clausura, el lateral derecho no se descarta y buscará llegar a la definición del Trofeo de Campeones ante Belgrano en el estadio Mario Alberto Kempes de Córdoba.",
+        "fuentes": [
+          {
+            "id": "F050",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-plate-gonzalo-montiel-desgarro-trofeo-campeones-rosario-central_0_62TH6HBdS6.html",
+            "titulo": "River volvió a las prácticas: Montiel no se quiere bajar del Trofeo de Campeones",
+            "publicado": "2026-12-15T18:47:43+00:00"
+          },
+          {
+            "id": "F200",
+            "nombre": "Clarín (Deportes)",
+            "url": "https://www.clarin.com/deportes/gonzalo-montiel-jugo-final-desgarrado-saco-espina-river-mucha-bronca-podia-perder_0_u2g1NCtumb.html",
+            "titulo": "Gonzalo Montiel jugó la final desgarrado y se sacó una espina con River: \"Estaba con mucha bronca, no me la podía perder\"",
+            "publicado": "2026-12-15T08:58:45+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Leonardo Ponzio",
+        "estado": "Confirmado",
+        "titular": "Ponzio y Ángel Correa premiados por la Liga Profesional tras el Clausura",
+        "detalle": "La Liga Profesional reconoció a Leonardo Ponzio como el mejor director técnico del Torneo Clausura 2026 tras la coronación de River Plate. En la misma premiación, Ángel Correa fue distinguido como el mejor jugador del certamen, donde acumuló nueve goles y cuatro asistencias.",
+        "fuentes": [
+          {
+            "id": "F157",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-angel-correa-leonardo-ponzio-reconomiendo-liga-profesional-mejor-jugador-entrenador_0_DoMOVj4Vp7.html",
+            "titulo": "Los reconocimientos a Ponzio y Correa por la consagración de River en el Clausura",
+            "publicado": "2026-12-15T14:21:52+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Julián Álvarez",
+        "estado": "Confirmado",
+        "titular": "Enrique Cerezo aborda la situación anímica de Julián Álvarez tras su pase frustrado",
+        "detalle": "El presidente del Atlético de Madrid, Enrique Cerezo, abordó la situación del delantero y admitió que sigue atravesando un calvario personal tras frustrarse su pase al Barcelona en el último mercado, aunque ratificó que no se arrepiente de haber rechazado la venta.",
+        "fuentes": [
+          {
+            "id": "F179",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/15/el-presidente-del-atletico-de-madrid-hablo-sobre-el-calvario-de-julian-alvarez-tras-su-pase-frustrado-al-barcelona-sigue-pasandolo/",
+            "titulo": "El presidente del Atlético de Madrid habló sobre el \"calvario\" de Julián Álvarez tras su pase frustrado al Barcelona: \"Sigue pasándolo\"",
+            "publicado": "2026-12-15T13:14:53+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Claudio Echeverri",
+        "estado": "Rumor",
+        "titular": "Gol decisivo en Portugal y trascendidos sobre compra definitiva por Benfica",
+        "detalle": "El atacante convirtió un destacado tanto en la victoria agónica del Benfica por 3-2 frente al Sporting Braga por la liga portuguesa. En el continente europeo cobraron fuerza versiones que señalan que el conjunto luso evalúa adquirir su pase definitivo al Manchester City por 21 millones de euros.",
+        "fuentes": [
+          {
+            "id": "F215",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/14/dejo-en-el-camino-a-su-marcador-y-definio-con-jerarquia-el-golazo-del-diablito-echeverri-en-el-triunfo-del-benfica/",
+            "titulo": "Dejó en el camino a su marcador y definió con jerarquía: el golazo del Diablito Echeverri en el triunfo del Benfica",
+            "publicado": "2026-12-14T23:06:00+00:00"
+          }
+        ]
+      }
+    ]
+  },
+  "diccionario_contextual": [
+    {
+      "termino": "AfD",
+      "categoria": "Instituciones",
+      "definicion": "Alternativa para Alemania es un partido político ultraderechista alemán cuyo gobierno regional en Sajonia-Anhalt ha creado una controvertida oficina para impulsar políticas de remigración y recortar ayudas sociales."
+    },
+    {
+      "termino": "G20",
+      "categoria": "Organizaciones",
+      "definicion": "Foro internacional que reúne a las principales economías desarrolladas y emergentes, cuya cumbre en Miami concluyó sin consenso debido a tensiones arancelarias y disputas comerciales entre sus miembros."
+    },
+    {
+      "termino": "Sajonia-Anhalt",
+      "categoria": "Regiones",
+      "definicion": "Estado federado alemán donde un gobierno regional liderado por la ultraderecha ha institucionalizado una oficina de remigración, generando tensiones con el Ministerio del Interior federal y la oposición."
+    },
+    {
+      "termino": "Novaya Guta",
+      "categoria": "Geopolítica",
+      "definicion": "Paso fronterizo situado en territorio bielorruso donde Rusia y Ucrania ejecutaron la primera fase de su mayor canje histórico de prisioneros de guerra durante el conflicto armado."
+    },
+    {
+      "termino": "Abu Dabi",
+      "categoria": "Geopolítica",
+      "definicion": "Capital de los Emiratos Árabes Unidos que acogió complejas negociaciones diplomáticas directas entre los países involucrados, sirviendo como sede clave para pactar el canje humanitario de combatientes."
+    },
+    {
+      "termino": "Bielorrusia",
+      "categoria": "Regiones",
+      "definicion": "Nación de Europa Oriental cuyo territorio fronterizo fue elegido para llevar a cabo de manera ordenada las fases sucesivas del intercambio masivo de prisioneros militares entre Rusia y Ucrania."
+    },
+    {
+      "termino": "remigración",
+      "categoria": "Conceptos jurídicos",
+      "definicion": "Concepto político adoptado por sectores ultraderechistas para promover la expulsión masiva o retorno forzado de inmigrantes extranjeros, generando graves conflictos constitucionales e institucionales en Europa."
+    },
+    {
+      "termino": "cordón sanitario",
+      "categoria": "Términos políticos",
+      "definicion": "Estrategia política utilizada por los partidos tradicionales para aislar y evitar cualquier alianza o pacto de gobierno con formaciones consideradas extremistas, el cual fue roto en Sajonia-Anhalt."
+    },
+    {
+      "termino": "Gobierno federal",
+      "categoria": "Instituciones",
+      "definicion": "Administración central de Alemania en Berlín, encabezada por el canciller Friedrich Merz, que rechaza las medidas migratorias unilaterales aplicadas por el estado regional de Sajonia-Anhalt."
+    },
+    {
+      "termino": "Ministerio de Defensa de la Federación Rusa",
+      "categoria": "Instituciones",
+      "definicion": "Organismo militar estatal ruso que participó en las coordinaciones directas y mediaciones internacionales para llevar a cabo la liberación y repatriación de miles de prisioneros de guerra."
+    },
+    {
+      "termino": "Ministerio del Interior",
+      "categoria": "Instituciones",
+      "definicion": "Dependencia del Gobierno federal alemán que posee la competencia exclusiva sobre las políticas de inmigración y deportación, cuyas facultades fueron desafiadas por la administración regional ultraderechista."
+    },
+    {
+      "termino": "club Doral",
+      "categoria": "Geografía",
+      "definicion": "Recinto ubicado en Miami que sirvió como sede para el desarrollo de la cumbre de líderes del G20, caracterizada por profundas divisiones comerciales y estancamiento multilateral."
+    },
+    {
+      "termino": "Trofeo de Campeones",
+      "categoria": "Conceptos deportivos",
+      "definicion": "Encuentro futbolístico de máxima definición en Argentina que enfrenta a los ganadores de la temporada, sirviendo como cierre competitivo del año para clubes como River Plate y Belgrano."
+    },
+    {
+      "termino": "PIPP",
+      "categoria": "Programas fiscales",
+      "definicion": "Programa de asistencia y reembolso financiero dirigido a hogares de bajos ingresos en Virginia para mitigar el impacto de cobros indebidos en las facturas de servicios públicos básicos."
+    }
+  ],
+  "control_calidad": {
+    "modelo": "gemini-3.5-flash, gemini-3.8-flash",
+    "bloques": {
+      "grandes": {
+        "correcciones": 1,
+        "intentos": 2,
+        "modelo": "gemini-3.5-flash",
+        "aprobado": "2026-12-15T14:51:43-05:00"
+      },
+      "otras": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-15T14:56:01-05:00"
+      },
+      "local": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-15T15:10:12-05:00"
+      },
+      "sintesis": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-15T15:12:58-05:00"
+      }
+    },
+    "llamadas_gemini": 10,
+    "ejecuciones": 1,
+    "avisos": [
+      "Edición extensa: 2549 palabras (objetivo 1.200–1.500). Condensa C, F y G y acorta frases sin perder hechos.",
+      "Sin fotografía libre y pertinente para «La ultraderecha de AfD anuncia una oficina de «remigración» »."
+    ],
+    "elementos_retirados": [
+      "otras_noticias[1] «El regulador británico cancela un multimillonario plan de compensación»: el texto no coincide con las fuentes citadas ['F116', 'F156'] (no comparten nombres propios suficientes). Cita las fuentes correctas o corrige el texto.",
+      "otras_noticias[1] «El regulador británico cancela un multimillonario plan de compensación»: cifras no presentes en las fuentes citadas: ['9100']. Elimínalas o cita la fuente que las contiene."
+    ],
+    "noticias_en_lote": 230,
+    "verificacion": "mecánica + verificador independiente por afirmación"
+  },
+  "correcciones": []
+}
