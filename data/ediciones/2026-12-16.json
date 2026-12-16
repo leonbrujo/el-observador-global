@@ -1,0 +1,583 @@
+{
+  "version_esquema": 2,
+  "fecha": "2026-12-16",
+  "fecha_legible": "Miércoles, 16 de diciembre de 2026",
+  "numero_edicion": 15,
+  "publicado": "2026-12-16T15:34:25-05:00",
+  "cierre_informativo": "2026-12-16T15:16-05:00",
+  "palabras": 2435,
+  "tiempo_lectura_min": 12,
+  "el_mundo_hoy": {
+    "resumen_ejecutivo": "La parálisis institucional y la fragmentación geopolítica dominan la escena internacional. En las Naciones Unidas, la undécima votación fallida para suceder a António Guterres empuja a la organización hacia un interinato sin precedentes, marcado por vetos cruzados de las potencias. Paralelamente, la tensión en Oriente Próximo escaló tras la muerte de cascos azules nepalíes por fuego de artillería israelí en el sur de Siria. En Estados Unidos, cuatro estados demandaron a las grandes firmas tecnológicas por considerar ultrapeligrosa la inteligencia artificial, mientras el G20 concluyó en Miami omitiendo la guerra en Ucrania y la crisis climática.",
+    "puntos_clave": [
+      "El Consejo de Seguridad de la ONU fracasa en su undécima votación y se encamina a un mando interino tras los vetos a Nusseibeh y Grynspan.",
+      "Un proyectil de artillería israelí impacta contra una base de la UNDOF en el sur de Siria y mata a cascos azules nepalíes.",
+      "Cuatro fiscalías estatales de Estados Unidos demandan a OpenAI, Alphabet, Meta y SpaceX por el despliegue de inteligencia artificial ultrapeligrosa.",
+      "La cumbre del G20 clausura en Miami con una declaración enfocada en energía y crecimiento económico que omite la guerra en Ucrania y el clima.",
+      "La Cámara de Diputados de Argentina aprueba la reforma política que suspende las elecciones primarias presidenciales de 2027."
+    ]
+  },
+  "tres_grandes_noticias": [
+    {
+      "categoria": "Diplomacia internacional",
+      "antetitulo": "Parálisis en el Consejo de Seguridad",
+      "titular": "La ONU se encamina a un mando interino tras fracasar la undécima votación sobre el sucesor de Guterres",
+      "bajada": "Los vetos cruzados de las grandes potencias impiden designar a un nuevo secretario general a dos semanas de que venza el mandato vigente.",
+      "que_paso": "El Consejo de Seguridad de las Naciones Unidas fracasó en su undécima votación informal para nombrar al próximo secretario general. Ante la imposibilidad de destrabar la elección antes del término del mandato de António Guterres, el organismo se encamina hacia un liderazgo interino inédito.",
+      "por_que": "El bloqueo responde a vetos cruzados de las potencias: el Reino Unido vetó a la emiratí Lana Nusseibeh por el papel de su país en Sudán, mientras Washington y Moscú bloquearon la candidatura de la costarricense Rebeca Grynspan.",
+      "antecedentes": "El mandato de Guterres culmina el 31 de diciembre. Los llamados de urgencia del propio diplomático portugués y las negociaciones paralelas de mandatarios en la reciente cumbre del G20 en Miami resultaron infructuosas para consensuar una figura de reemplazo.",
+      "actores": "Los cinco miembros permanentes del Consejo de Seguridad hacen valer su poder de veto para bloquear candidaturas ajenas a sus intereses, paralizando las aspiraciones representativas de América Latina y el mundo árabe.",
+      "importancia": "Constituye una crisis institucional inédita en los 81 años de historia de la ONU, que confirma la extrema polarización geopolítica mundial y la incapacidad de las grandes potencias para consensuar arbitrajes multilaterales básicos.",
+      "consecuencias": "Un mando provisorio permitirá gestionar trámites administrativos desde enero, pero privará al organismo de solvencia política y peso diplomático en misiones humanitarias y procesos de paz en zonas de conflicto abierto.",
+      "que_observar": "Si las potencias convocan a otra votación extraordinaria antes de fin de año o definen el esquema legal de la administración interina.",
+      "seguimiento": {
+        "proceso_id": "sucesion-secretaria-general-onu",
+        "es_continuacion": false,
+        "antes_sabiamos": "",
+        "novedad": "El Consejo de Seguridad sumó su undécima votación infructuosa para elegir al nuevo secretario general ante los vetos de las potencias.",
+        "que_cambio": "La falta de acuerdo forzará a Naciones Unidas a nombrar por primera vez un liderazgo transitorio al finalizar el año.",
+        "incierto": "La designación concreta y las facultades efectivas que asumirá la autoridad interina a partir del 1 de enero.",
+        "proximo_hito": "El anuncio formal del esquema de mando provisorio antes del 31 de diciembre."
+      },
+      "fuentes": [
+        {
+          "id": "F012",
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/america/2026/12/16/tras-once-votaciones-consecutivas-el-consejo-de-seguridad-fracaso-en-su-intento-de-designar-al-nuevo-secretario-general-de-la-onu/",
+          "titulo": "Tras once votaciones, el Consejo de Seguridad fracasó en su intento de designar al nuevo secretario general de la ONU",
+          "publicado": "2026-12-16T20:08:53+00:00"
+        },
+        {
+          "id": "F037",
+          "nombre": "El País (América)",
+          "url": "https://elpais.com/internacional/2026-12-16/la-onu-camina-hacia-un-liderazgo-interino-tras-fracasar-la-undecima-votacion-para-sustituir-a-guterres.html",
+          "titulo": "La ONU camina hacia un liderazgo interino tras fracasar la undécima votación para sustituir a Guterres",
+          "publicado": "2026-12-16T19:59:09+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Emblem_of_the_United_Nations.svg/1920px-Emblem_of_the_United_Nations.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ancho": 1400,
+        "alto": 1192,
+        "descripcion": "The emblem of the United Nations",
+        "articulo_wikipedia": "United Nations Security Council",
+        "autor": "Joowwww",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:Emblem_of_the_United_Nations.svg",
+        "fecha_original": "2008-07-27",
+        "es_archivo": true
+      }
+    },
+    {
+      "categoria": "Regulación y tecnología",
+      "antetitulo": "Litigio federal en Estados Unidos",
+      "titular": "Cuatro estados demandan a los gigantes de la inteligencia artificial por considerarla ultrapeligrosa",
+      "bajada": "Las fiscalías de Rhode Island, Nuevo México, Kentucky y New Hampshire exigen frenar modelos avanzados y reclaman supervisión independiente.",
+      "que_paso": "Los fiscales generales de Rhode Island, Nuevo México, Kentucky y New Hampshire presentaron una demanda federal conjunta para frenar el desarrollo de modelos de inteligencia artificial considerados ultrapeligrosos por parte de compañías tecnológicas líderes como OpenAI, Alphabet, Meta, Anthropic, SpaceX y firmas chinas vinculadas.",
+      "por_que": "Los estados argumentan que la industria tecnológica avanza a un ritmo descontrolado sin salvaguardas operativas, facilitando riesgos reales e inminentes de ciberataques a infraestructuras críticas, creación de armas de destrucción masiva e invasión masiva de la privacidad ciudadana.",
+      "antecedentes": "La iniciativa judicial ante el tribunal federal de Rhode Island profundiza litigios previos abiertos en estados como California o Florida, en medio de advertencias de los propios investigadores tecnológicos sobre la pérdida eventual de control de los modelos.",
+      "actores": "Las fiscalías estatales exigen supervisión externa obligatoria y responsabilidad civil por daños, mientras que Anthropic señaló que está de acuerdo con la necesidad de una fuerte supervisión gubernamental aunque no coincide con los planteamientos de la demanda.",
+      "importancia": "Es la primera acción judicial coordinada que intenta encuadrar legalmente el desarrollo de vanguardia de la inteligencia artificial bajo la doctrina de actividad ultrapeligrosa, equiparándola con industrias de riesgo intrínseco para la seguridad civil.",
+      "consecuencias": "De prosperar medidas cautelares, los tribunales podrían imponer pausas operativas al despliegue comercial de modelos algorítmicos, encarecer costos regulatorios e incentivar reformas legislativas similares a nivel federal e internacional para el sector.",
+      "que_observar": "La tramitación de medidas preliminares en el juzgado de Rhode Island y las comparecencias judiciales de las firmas tecnológicas notificadas durante las próximas semanas.",
+      "seguimiento": {
+        "proceso_id": "demanda-estados-eeuu-ia",
+        "es_continuacion": false,
+        "antes_sabiamos": "",
+        "novedad": "Cuatro fiscales generales estatales presentaron una demanda federal coordinada contra OpenAI, Alphabet, Meta, SpaceX y firmas afines.",
+        "que_cambio": "La regulación de la inteligencia artificial se traslada a los tribunales bajo la figura civil de responsabilidad por daño ultrapeligroso.",
+        "incierto": "La respuesta de la justicia federal ante la solicitud de bloquear el desarrollo comercial de tecnologías ya operativas.",
+        "proximo_hito": "La contestación formal de las empresas tecnológicas emplazadas en el Tribunal de Distrito de Rhode Island."
+      },
+      "fuentes": [
+        {
+          "id": "F066",
+          "nombre": "CNBC (World)",
+          "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+          "titulo": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+          "publicado": "2026-12-16T19:15:44+00:00"
+        },
+        {
+          "id": "F069",
+          "nombre": "BBC News (Business)",
+          "url": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+          "titulo": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
+          "publicado": "2026-12-16T19:05:16+00:00"
+        },
+        {
+          "id": "F156",
+          "nombre": "El País (América)",
+          "url": "https://elpais.com/us/2026-12-16/un-grupo-de-estados-de-ee-uu-demanda-a-las-grandes-empresas-de-la-ia-por-actividad-ultrapeligrosa-para-la-humanidad.html",
+          "titulo": "Un grupo de Estados de EE UU demanda a las grandes empresas de la IA por “actividad ultrapeligrosa” para la humanidad",
+          "publicado": "2026-12-16T15:43:02+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/1515_Third_Street.jpg/1920px-1515_Third_Street.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ancho": 1400,
+        "alto": 933,
+        "descripcion": "An office building at 1515 Third Street in the Mission Bay neighborhood of San Francisco, California. At the time this photo was taken, this building was home to the headquarters of OpenAI. Photographed by user Coolcaesa",
+        "articulo_wikipedia": "OpenAI",
+        "autor": "Coolcaesar",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:1515_Third_Street.jpg",
+        "fecha_original": "2025-06-15 18:12:34",
+        "es_archivo": true
+      }
+    },
+    {
+      "categoria": "Conflicto en Oriente Próximo",
+      "antetitulo": "Tensión en los Altos del Golán",
+      "titular": "Un proyectil de artillería israelí mata a cascos azules de la ONU en el sur de Siria",
+      "bajada": "El ataque accidental contra la base de la misión UNDOF abre una crisis diplomática a días de renovarse su mandato.",
+      "que_paso": "Un proyectil de artillería del ejército israelí impactó una base de la Fuerza de las Naciones Unidas de Observación de la Separación en el sur de Siria, causando la muerte de cascos azules nepalíes y heridas a más de una docena de efectivos.",
+      "por_que": "Las autoridades militares de Israel calificaron el incidente como un disparo accidental ocurrido durante operaciones de control territorial en la zona de seguridad establecida en las inmediaciones del Monte Hermón y los Altos del Golán.",
+      "antecedentes": "Israel mantiene presencia de tropas en el sur sirio tras la caída del régimen de Bashar al Asad, mientras la misión observadora de la ONU patrulla la franja de separación en condiciones de alto riesgo y conflicto latente.",
+      "actores": "El primer ministro israelí Gadi Eisenkot y el canciller Yair Lapid expresaron su pesar y abrieron una investigación interna, en tanto el gobierno de Siria y la cancillería de Nepal condenaron con dureza el bombardeo.",
+      "importancia": "El suceso ocurre a pocas horas de que el Consejo de Seguridad de la ONU vote la renovación del mandato de la misión y representa la primera gran prueba internacional para el recién asumido gobierno de Eisenkot.",
+      "consecuencias": "El letal ataque complica los planes diplomáticos israelíes de ampliar la misión internacional en Siria, deteriora sus relaciones con los países aportantes de tropas y reactiva denuncias diplomáticas por violaciones al derecho internacional.",
+      "que_observar": "Las resoluciones que adopte el Consejo de Seguridad de la ONU en el debate de la misión y las conclusiones de la pesquisa militar abierta en Tel Aviv.",
+      "seguimiento": {
+        "proceso_id": "cambio-gobierno-israel-eisenkot",
+        "es_continuacion": true,
+        "antes_sabiamos": "Gadi Eisenkot asumió como primer ministro de Israel prometiendo recomponer los vínculos diplomáticos del país y alejarse de políticas extremistas.",
+        "novedad": "Un proyectil de artillería israelí impactó en una base de cascos azules nepalíes en el sur de Siria, causando muertos y heridos.",
+        "que_cambio": "El ataque somete al nuevo Ejecutivo israelí a su primera gran crisis internacional en vísperas de definir el futuro de la misión.",
+        "incierto": "Los resultados de la investigación militar interna y el tono de la condena oficial que vote el Consejo de Seguridad.",
+        "proximo_hito": "La votación en el Consejo de Seguridad de la ONU sobre la renovación del mandato de la misión UNDOF."
+      },
+      "fuentes": [
+        {
+          "id": "F013",
+          "nombre": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss",
+          "titulo": "Israeli strike kills four UN peacekeepers in Syria: What we know",
+          "publicado": "2026-12-16T20:08:52+00:00"
+        },
+        {
+          "id": "F061",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+          "titulo": "Three UN peacekeepers killed by Israeli artillery in southern Syria, Nepal says",
+          "publicado": "2026-12-16T19:24:43+00:00"
+        },
+        {
+          "id": "F137",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/dos-muertos-en-ataque-por-error-de-israel-contra-puesto-de-la-onu/a-80244539?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Dos muertos en ataque “por error” de Israel contra puesto de la ONU",
+          "publicado": "2026-12-16T16:48:00+00:00"
+        },
+        {
+          "id": "F145",
+          "nombre": "DW (English)",
+          "url": "https://www.dw.com/en/several-un-peacekeepers-from-nepal-killed-in-israeli-strike-in-syria/a-80243384?maca=en-rss-en-all-1573-rdf",
+          "titulo": "Several UN peacekeepers from Nepal killed in Israeli strike in Syria",
+          "publicado": "2026-12-16T16:30:00+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/UNDOF_deployment_September_2014.svg/1920px-UNDOF_deployment_September_2014.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ancho": 1400,
+        "alto": 1812,
+        "descripcion": "UNDOF deployment. Map No. 2916 Rev. 85E; UNITED NATIONS; September 2014; (Colour)",
+        "articulo_wikipedia": "United Nations Disengagement Observer Force",
+        "autor": "Department of Field Support Cartographic Section, United Nations",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:UNDOF_deployment_September_2014.svg",
+        "fecha_original": "2014-09-21 14:51:07",
+        "es_archivo": true
+      }
+    }
+  ],
+  "otras_noticias": [
+    {
+      "categoria": "Geopolítica",
+      "titular": "El G20 concluye en Miami con la omisión de la guerra en Ucrania y el cambio climático",
+      "explicacion": "La cumbre de líderes del G20 concluyó en Miami con la Declaración de Doral, enfocada en el crecimiento económico y la seguridad energética. El texto omitió toda mención a la guerra en Ucrania y al cambio climático, reflejando marcadas discrepancias entre Donald Trump y los mandatarios europeos.",
+      "proceso_id": "cumbre-g20-miami-2026",
+      "fuentes": [
+        {
+          "id": "F121",
+          "nombre": "France 24 (Español)",
+          "url": "https://www.france24.com/es/video/20261216-trump-dice-creer-que-zelenski-no-quiere-un-acuerdo-mientras-la-guerra-de-ucrania-eclipsa-el-g20",
+          "titulo": "Trump dice creer que Zelenski no quiere un acuerdo, mientras la guerra de Ucrania eclipsa el G20",
+          "publicado": "2026-12-16T17:25:03+00:00"
+        },
+        {
+          "id": "F191",
+          "nombre": "CNBC (World)",
+          "url": "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html",
+          "titulo": "Trump’s AI terminology makes it into the G20 declaration, which omits the Ukraine war and climate change",
+          "publicado": "2026-12-16T10:21:11+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "América Latina",
+      "titular": "Diputados en Argentina suspende las elecciones primarias de cara a las presidenciales de 2027",
+      "explicacion": "Con 139 votos a favor y 113 en contra, la Cámara de Diputados aprobó la reforma política que suspende las elecciones primarias para los comicios presidenciales de 2027. La ley ratificada incorpora la Ficha Limpia, modifica la Boleta Única y reduce la publicidad partidaria gratuita.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F005",
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/politica/2026/12/16/diputados-aprobo-la-reforma-politica-y-no-habra-paso-en-las-elecciones-presidenciales-de-2027/",
+          "titulo": "Diputados aprobó la reforma política y no habrá PASO en las elecciones presidenciales de 2027",
+          "publicado": "2026-12-16T20:12:01+00:00"
+        },
+        {
+          "id": "F033",
+          "nombre": "La Nación (Argentina)",
+          "url": "https://www.lanacion.com.ar/politica/javier-milei-en-la-cumbre-del-g20-en-vivo-el-mandatario-sostuvo-que-la-argentina-no-necesita-tomar-nid16122026/",
+          "titulo": "Sesión en Diputados, EN VIVO: la eliminación de las PASO, biocombustibles y la ley Malvinas de Milei",
+          "publicado": "2026-12-16T20:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "América Latina",
+      "titular": "El régimen de Cuba anuncia la excarcelación de más de setecientos presos antes de Navidad",
+      "explicacion": "El Gobierno cubano anunció la liberación de más de setecientos reclusos con motivo de las festividades navideñas, medida que desvinculó de negociaciones con Estados Unidos. Aunque medios opositores reportaron la salida de los primeros detenidos, familiares y activistas continúan reclamando una amnistía política general.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F108",
+          "nombre": "El País (América)",
+          "url": "https://elpais.com/us/2026-12-16/los-cubanos-exigen-la-liberacion-de-todos-sus-presos-politicos-tras-el-indulto-a-700-detenidos.html",
+          "titulo": "Los cubanos celebran la liberación de presos, pero piden la amnistía total: “Por fin mi hija puede disfrutar del calor de su hogar”",
+          "publicado": "2026-12-16T17:56:36+00:00"
+        },
+        {
+          "id": "F112",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/cqvg200n0877o?at_medium=RSS&at_campaign=rss",
+          "titulo": "Cuba says it is releasing more than 700 prisoners ahead of Christmas",
+          "publicado": "2026-12-16T17:45:34+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Seguridad y defensa",
+      "titular": "Francia y Ucrania anuncian los primeros ensayos del escudo antimisiles Freyja para 2027",
+      "explicacion": "El presidente Emmanuel Macron informó tras reunirse con Volodímir Zelenski que el escudo antimisiles Freyja, codesarrollado entre Francia y Ucrania, realizará sus primeras pruebas a comienzos de 2027. Zelenski urgió a acelerar el envío de defensas ante los retrasos de Estados Unidos.",
+      "proceso_id": "escalada-rusia-ucrania-2026",
+      "fuentes": [
+        {
+          "id": "F081",
+          "nombre": "El País (Internacional)",
+          "url": "https://elpais.com/internacional/2026-12-16/macron-anuncia-para-enero-las-primeras-pruebas-del-sistema-antimisiles-europeo.html",
+          "titulo": "Macron anuncia para enero las primeras pruebas del sistema antimisiles europeo",
+          "publicado": "2026-12-16T18:47:53+00:00"
+        },
+        {
+          "id": "F096",
+          "nombre": "France 24 (Español)",
+          "url": "https://www.france24.com/es/video/20261216-freyja-el-sistema-antimisiles-europeo-ucraniano-tendr%C3%A1-su-primer-ensayo-a-comienzos-de-2027",
+          "titulo": "Freyja, el sistema antimisiles europeo-ucraniano, tendrá su primer ensayo a comienzos de 2027",
+          "publicado": "2026-12-16T18:15:54+00:00"
+        }
+      ]
+    }
+  ],
+  "el_mundo_conectado": {
+    "titulo": "El repliegue del arbitraje multilateral y la dispersión regulatoria",
+    "hechos": [
+      "El Consejo de Seguridad de la ONU es incapaz de consensuar un sucesor para António Guterres por vetos cruzados de potencias permanentes.",
+      "La cumbre de líderes del G20 en Miami concluye con una declaración que margina la guerra en Ucrania y los compromisos contra el cambio climático.",
+      "Fiscalías estatales de Estados Unidos acuden a los tribunales federales contra gigantes tecnológicos invocando la doctrina de actividad ultrapeligrosa."
+    ],
+    "analisis": [
+      "La parálisis del Consejo de Seguridad para designar al nuevo secretario general de la ONU y la omisión deliberada de la guerra en Ucrania en la cumbre del G20 evidencian el colapso de los consensos multilaterales entre las grandes potencias. Cuando los foros multilaterales quedan inoperantes por vetos cruzados y prioridades divergentes, se erosiona la capacidad de estabilizar escenarios de conflicto y coordinar respuestas colectivas ante crisis humanitarias y de seguridad.",
+      "Este vacío en la gobernanza política internacional coincide con la ausencia de directrices globales sobre tecnologías disruptivas. Ante la inacción diplomática y legislativa uniforme, la supervisión de actividades con riesgo sistémico se traslada a los tribunales domésticos, como ilustra la demanda estatal estadounidense contra los gigantes de la inteligencia artificial bajo la figura civil de actividades ultrapeligrosas.",
+      "Para los gestores de riesgos y finanzas públicas, esta descoordinación agrava la volatilidad. La falta de salvaguardas globales expone a infraestructuras críticas y presupuestos soberanos a mayores costes contingentes por ciberamenazas o disrupciones energéticas, obligando a los Estados a asumir gastos de contención sin mecanismos internacionales de reparto de cargas."
+    ],
+    "escenarios": [
+      "Que la fragmentación jurídica en cortes estadounidenses impulse mandatos judiciales cautelares restrictivos, incrementando la prima de riesgo y los costes de capital para el sector tecnológico.",
+      "Que el liderazgo interino en la ONU debilite la legitimidad de las misiones sobre el terreno, complicando la renovación de mandatos y la diplomacia preventiva en zonas de conflicto.",
+      "Que los gobiernos soberanos deban provisionar mayores reservas fiscales de emergencia para mitigar riesgos cibernéticos ante la falta de cooperación regulatoria interestatal."
+    ]
+  },
+  "que_hay_que_seguir": [
+    {
+      "fecha": "2026-12-18",
+      "evento": "Reunión de política monetaria del Banco de Japón",
+      "relevancia": "El banco central japonés evaluará decisiones clave sobre tipos de interés, con impacto directo en la liquidez internacional, el diferencial de bonos soberanos y los flujos financieros globales.",
+      "fuentes": [
+        {
+          "id": "F100",
+          "nombre": "Financial Times (World)",
+          "url": "https://www.ft.com/content/53a22038-0d0b-4fdd-b788-87e819d7ff87",
+          "titulo": "MPR preview: Bank of Japan’s December meeting",
+          "publicado": "2026-12-16T18:10:07+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "Sin fecha confirmada",
+      "evento": "Decisión sobre tipos de interés del Banco de Inglaterra",
+      "relevancia": "Tras publicarse el dato de inflación británica de noviembre, la autoridad monetaria definirá su política de tasas, condicionando el coste de endeudamiento público y las expectativas inflacionarias.",
+      "fuentes": [
+        {
+          "id": "F130",
+          "nombre": "Financial Times (World)",
+          "url": "https://www.ft.com/content/555446e9-b171-45e0-9788-4eaa1b84a55e?syn-25a6b1a6=1",
+          "titulo": "Pound sinks after inflation data casts doubt on extent of rate rises",
+          "publicado": "2026-12-16T17:12:06+00:00"
+        },
+        {
+          "id": "F199",
+          "nombre": "BBC News (Business)",
+          "url": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
+          "titulo": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
+          "publicado": "2026-12-16T09:11:30+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "2027-01-15",
+      "evento": "Inicio del paro patronal indefinido de transportistas en España",
+      "relevancia": "La convocatoria del paro indefinido tras suspender la protesta navideña amenaza con disrupciones logísticas sobre las cadenas de suministro y presiones añadidas sobre los costes empresariales en España.",
+      "fuentes": [
+        {
+          "id": "F178",
+          "nombre": "El País (Economía)",
+          "url": "https://elpais.com/economia/2026-12-16/los-transportistas-aplazan-la-huelga-del-transporte-por-carretera-al-15-de-enero.html",
+          "titulo": "Los transportistas aplazan la huelga prevista para Navidad y llaman a un paro indefinido desde el 15 de enero",
+          "publicado": "2026-12-16T12:03:11+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "2027-04-06",
+      "evento": "Votación de la iniciativa sobre salario mínimo de 25 dólares en Washington D.C.",
+      "relevancia": "La consulta popular especial para elevar el salario mínimo distrital a veinticinco dólares determinará impactos significativos sobre costes laborales, recaudación tributaria local y márgenes de pequeñas empresas en Washington.",
+      "fuentes": [
+        {
+          "id": "F091",
+          "nombre": "WTOP (Local)",
+          "url": "https://wtop.com/dc/2026/12/dc-initiative-to-raise-minimum-wage-to-25-has-enough-signatures-for-april-special-election-ballot/",
+          "titulo": "DC initiative to raise minimum wage to $25 will appear on April special election ballot",
+          "publicado": "2026-12-16T18:27:00+00:00"
+        }
+      ]
+    }
+  ],
+  "washington_y_alrededores": {
+    "noticias_dmv": [
+      {
+        "tema": "Finanzas públicas locales",
+        "titular": "El Concejo de Montgomery alerta sobre déficit estructural y riesgos fiscales",
+        "resumen": "El Concejo del Condado de Montgomery evalúa medidas frente a un déficit estructural proyectado de 300 millones de dólares. Pese a un repunte preliminar de ingresos para el año fiscal 2027, los análisis advierten que el gasto departamental deberá reducirse considerablemente hacia 2029 para balancear las cuentas.",
+        "fuentes": [
+          {
+            "id": "F159",
+            "nombre": "WTOP (Local)",
+            "url": "https://wtop.com/maryland/2026/12/montgomery-countys-revenue-picture-includes-a-potential-fiscal-cliff/",
+            "titulo": "Montgomery County’s revenue picture includes a potential fiscal cliff",
+            "publicado": "2026-12-16T15:08:19+00:00"
+          }
+        ]
+      }
+    ],
+    "en_el_barrio": [
+      {
+        "zona": "Tenleytown",
+        "detalle": "Agentes federales de la ATF desplegaron un operativo con armas largas en la cuadra 4400 de Wisconsin Avenue NW frente a un dispensario, instalando vehículos e instrumental táctico en las inmediaciones del estacionamiento escolar de la National Presbyterian School sobre Nebraska Avenue.",
+        "fuentes": [
+          {
+            "id": "F229",
+            "nombre": "PoPville",
+            "url": "https://www.popville.com/2026/12/washington-dc-tenleytown-guard-guns-drawn/",
+            "titulo": "Meanwhile in Tenleytown this Morning – ATF with Guns Drawn on Wisconsin Ave!!",
+            "publicado": "2026-12-15T15:30:07+00:00"
+          }
+        ]
+      }
+    ]
+  },
+  "rincon_millonario": {
+    "resumen": "Tras adjudicarse el Torneo Clausura, River Plate encara la preparación para disputar el Trofeo de Campeones frente a Belgrano en Córdoba, condicionado por la situación física de Gonzalo Montiel y con la mirada puesta en las primeras alternativas del mercado de pases.",
+    "items": [
+      {
+        "protagonista": "Gonzalo Montiel",
+        "estado": "Confirmado",
+        "titular": "Montiel sufre una lesión muscular antes del Trofeo de Campeones",
+        "detalle": "El lateral derecho padece un desgarro leve en el isquiotibial derecho tras disputar la final del Torneo Clausura ante Rosario Central. El cuerpo técnico encabezado por Leonardo Ponzio aguardará su evolución física para definir si llega al cruce definitorio frente a Belgrano en Córdoba.",
+        "fuentes": [
+          {
+            "id": "F161",
+            "nombre": "Clarín (Deportes)",
+            "url": "https://www.clarin.com/deportes/river-prende-velas-gonzalo-montiel-ponzio-piensa-ratificar-campeones-clausura-final-belgrano_0_Wo789xrnW0.html",
+            "titulo": "River prende velas por Gonzalo Montiel y Ponzio piensa ratificar a los campeones del Clausura para la final contra Belgrano",
+            "publicado": "2026-12-16T15:00:30+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Sebastián Zunino",
+        "estado": "Confirmado",
+        "titular": "Zunino arbitrará la final del Trofeo de Campeones",
+        "detalle": "La AFA designó a Sebastián Zunino para dirigir la final entre River Plate y Belgrano este sábado 19 de diciembre en el estadio Mario Alberto Kempes. El colegiado de 38 años viene de arbitrar la final de la Copa del Mundo Sub 17 disputada en Qatar.",
+        "fuentes": [
+          {
+            "id": "F167",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-plate-arbitro-sebastian-zunino-trofeo-campeones-belgrano_0_sbH3DlMD7l.html",
+            "titulo": "Cómo le fue a River con Zunino: el saldo del historial y su risa viral en el Monumental",
+            "publicado": "2026-12-16T13:42:20+00:00"
+          },
+          {
+            "id": "F221",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/15/trofeo-de-campeones-entre-river-y-belgrano-la-afa-confirmo-el-equipo-arbitral-para-la-final-del-sabado-en-cordoba/",
+            "titulo": "Trofeo de Campeones entre River y Belgrano: la AFA confirmó el equipo arbitral para la final del sábado en Córdoba",
+            "publicado": "2026-12-15T19:45:29+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Nicolás Tagliafico",
+        "estado": "Rumor",
+        "titular": "River sondea el regreso de Nicolás Tagliafico",
+        "detalle": "River Plate mantiene en carpeta al lateral izquierdo de la selección argentina, con contrato vigente en el Olympique de Lyon hasta junio de 2027. La institución de Núñez compite con el interés de Independiente y de clubes brasileños como el Atlético Mineiro para repatriar al defensor.",
+        "fuentes": [
+          {
+            "id": "F125",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/tagliafico-river-independiente-liga-profesional-mineiro-grande-brasil-mercado-pases_0_Oq6R4DYHnN.html",
+            "titulo": "La disputa entre River, Independiente, Mineiro y otro grande de Brasil por Nicolás Tagliafico",
+            "publicado": "2026-12-16T17:18:31+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Mauro Arambarri",
+        "estado": "Confirmado",
+        "titular": "Arambarri busca adaptarse tras sumar escasa participación",
+        "detalle": "El mediocampista uruguayo cerró el semestre con apenas 213 minutos jugados tras su incorporación en julio por seis millones de euros. Su compañero de equipo, Giovanni González, reconoció el desánimo del volante central por la falta de rodaje futbolístico pese a la reciente conquista del campeonato local.",
+        "fuentes": [
+          {
+            "id": "F102",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-gio-gonzalez-arambarri-ponzio-uruguayos_0_c6awyORJGs.html",
+            "titulo": "Giovanni González, sobre el duro presente de Arambarri en River: \"Frustado por no tener minutos\"",
+            "publicado": "2026-12-16T18:04:34+00:00"
+          }
+        ]
+      }
+    ]
+  },
+  "diccionario_contextual": [
+    {
+      "termino": "Consejo de Seguridad",
+      "categoria": "institucion",
+      "definicion": "Organo principal de la ONU responsable de mantener la paz y la seguridad internacional, cuyas decisiones vinculantes pueden ser bloqueadas mediante el poder de veto de sus miembros permanentes."
+    },
+    {
+      "termino": "G20",
+      "categoria": "institucion",
+      "definicion": "Foro internacional de cooperación económica y financiera que reúne a las principales economías desarrolladas y emergentes del mundo para debatir asuntos globales de relevancia."
+    },
+    {
+      "termino": "UNDOF",
+      "categoria": "institucion",
+      "definicion": "Fuerza de las Naciones Unidas de Observación de la Separación encargada de mantener el alto el fuego y supervisar el acuerdo militar entre Israel y Siria."
+    },
+    {
+      "termino": "Cámara de Diputados",
+      "categoria": "institucion",
+      "definicion": "Cámara baja del Congreso de la Nación Argentina, encargada junto con el Senado de discutir, aprobar y sancionar las leyes nacionales del país."
+    },
+    {
+      "termino": "Altos del Golán",
+      "categoria": "region",
+      "definicion": "Meseta estratégicamente ubicada en Oriente Próximo, disputada históricamente y parcialmente ocupada por Israel tras la guerra de los Seis Días en 1967."
+    },
+    {
+      "termino": "Miami",
+      "categoria": "region",
+      "definicion": "Ciudad estadounidense situada en el estado de Florida, elegida recientemente como sede para la celebración de la cumbre de líderes del G20."
+    },
+    {
+      "termino": "Siria",
+      "categoria": "region",
+      "definicion": "País soberano de Oriente Próximo escenario de un prolongado conflicto armado interno y tensiones geopolíticas regionales tras la reciente caída del régimen."
+    },
+    {
+      "termino": "Ficha Limpia",
+      "categoria": "termino juridico",
+      "definicion": "Reforma legal orientada a inhabilitar a candidatos condenados por delitos de corrupción para postularse a cargos públicos en las elecciones de Argentina."
+    },
+    {
+      "termino": "Boleta Única",
+      "categoria": "termino juridico",
+      "definicion": "Instrumento de votación donde se presentan todos los candidatos disponibles en un mismo papel oficial, simplificando el proceso electoral y reduciendo costos."
+    },
+    {
+      "termino": "poder de veto",
+      "categoria": "concepto geopolitico",
+      "definicion": "Prerrogativa exclusiva de los miembros permanentes del Consejo de Seguridad de la ONU para rechazar cualquier resolución sustantiva de forma unilateral."
+    },
+    {
+      "termino": "inteligencia artificial",
+      "categoria": "concepto economico",
+      "definicion": "Tecnología basada en algoritmos avanzados y modelos de aprendizaje automático cuyo rápido despliegue comercial genera intensos debates regulatorios y judiciales."
+    },
+    {
+      "termino": "actividad ultrapeligrosa",
+      "categoria": "termino juridico",
+      "definicion": "Doctrina de responsabilidad civil aplicada en tribunales estadounidenses que imputa daños a industrias cuyos riesgos inherentes son inusualmente altos y difíciles de controlar."
+    },
+    {
+      "termino": "déficit estructural",
+      "categoria": "concepto economico",
+      "definicion": "Desequilibrio fiscal persistente que muestran las cuentas públicas de un gobierno o condado, independiente de las fluctuaciones cíclicas de la economía."
+    }
+  ],
+  "control_calidad": {
+    "modelo": "gemini-3.5-flash-lite, gemini-3.8-flash",
+    "bloques": {
+      "grandes": {
+        "correcciones": 1,
+        "intentos": 2,
+        "modelo": "gemini-3.5-flash-lite",
+        "aprobado": "2026-12-16T15:27:49-05:00"
+      },
+      "otras": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-16T15:31:29-05:00"
+      },
+      "local": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-16T15:33:17-05:00"
+      },
+      "sintesis": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-16T15:34:21-05:00"
+      }
+    },
+    "llamadas_gemini": 10,
+    "ejecuciones": 1,
+    "avisos": [
+      "Edición extensa: 2445 palabras (objetivo 1.200–1.500). Condensa C, F y G y acorta frases sin perder hechos."
+    ],
+    "elementos_retirados": [
+      "Verificación de datos — otras_noticias[3]: «Las pesquisas se suman al escrutinio del Congreso sobre semiconductores.» → Ninguna de las fuentes citadas menciona investigaciones o escrutinio por parte del Congreso sobre semiconductores; indican que la investigación de la fiscalía de Nueva York se suma a las pesquisas del (no_respaldada). Corrige según las fuentes citadas o elimina la afirmación.",
+      "noticias_dmv[0] «Avanza a votación la iniciativa de salario mínimo de 25 dólares en Was»: el texto no coincide con las fuentes citadas ['F091'] (no comparten nombres propios suficientes). Cita las fuentes correctas o corrige el texto.",
+      "noticias_dmv[2] «Washington D.C. aprueba cambios en leyes de recipientes abiertos de al»: el texto no coincide con las fuentes citadas ['F198'] (no comparten nombres propios suficientes). Cita las fuentes correctas o corrige el texto."
+    ],
+    "noticias_en_lote": 230,
+    "verificacion": "mecánica + verificador independiente por afirmación"
+  },
+  "correcciones": []
+}

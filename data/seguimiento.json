@@ -196,9 +196,19 @@
             "https://www.aljazeera.com/news/2026/12/15/russia-and-ukraine-conduct-largest-prisoner-swap-of-war?traffic_source=rss",
             "https://www.france24.com/es/europa/20261215-rusia-y-ucrania-inician-el-mayor-intercambio-de-prisioneros-de-guerra-con-3-404-capturados"
           ]
+        },
+        {
+          "fecha": "2026-12-16",
+          "edicion": 15,
+          "titular": "Francia y Ucrania anuncian los primeros ensayos del escudo antimisiles Freyja para 2027",
+          "resumen": "El presidente Emmanuel Macron informó tras reunirse con Volodímir Zelenski que el escudo antimisiles Freyja, codesarrollado entre Francia y Ucrania, realizará sus primeras pruebas a comienzos de 2027. Zelenski urgió a acelerar el envío de defensas ante los retrasos de Estados Unidos.",
+          "fuentes": [
+            "https://elpais.com/internacional/2026-12-16/macron-anuncia-para-enero-las-primeras-pruebas-del-sistema-antimisiles-europeo.html",
+            "https://www.france24.com/es/video/20261216-freyja-el-sistema-antimisiles-europeo-ucraniano-tendr%C3%A1-su-primer-ensayo-a-comienzos-de-2027"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-15",
+      "ultima_fecha": "2026-12-16",
       "proximo_hito": "La ejecución de las siguientes fases del canje de prisioneros en los próximos días para alcanzar la cifra total convenida."
     },
     "supremo-eeuu-segunda-enmienda": {
@@ -796,10 +806,22 @@
             "https://www.france24.com/es/medio-oriente/20261215-kallas-afirma-que-israel-se-aleja-de-ideas-extremistas-en-una-visita-para-restaurar-lazos-con-la-ue",
             "https://www.aljazeera.com/news/2026/12/15/eu-and-israel-to-reset-ties-kallas-says-new-government-wants-change?traffic_source=rss"
           ]
+        },
+        {
+          "fecha": "2026-12-16",
+          "edicion": 15,
+          "titular": "Un proyectil de artillería israelí mata a cascos azules de la ONU en el sur de Siria",
+          "resumen": "Un proyectil de artillería israelí impactó en una base de cascos azules nepalíes en el sur de Siria, causando muertos y heridos.",
+          "fuentes": [
+            "https://www.aljazeera.com/news/2026/12/16/israeli-strike-kills-four-un-peacekeepers-in-syria-what-we-know?traffic_source=rss",
+            "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+            "https://www.dw.com/es/dos-muertos-en-ataque-por-error-de-israel-contra-puesto-de-la-onu/a-80244539?maca=spa-rss-sp-all-1122-xml-mrss",
+            "https://www.dw.com/en/several-un-peacekeepers-from-nepal-killed-in-israeli-strike-in-syria/a-80243384?maca=en-rss-en-all-1573-rdf"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-15",
-      "proximo_hito": "La designación del presidente del tribunal investigador por parte del titular del Tribunal Supremo, Yitzhak Amit."
+      "ultima_fecha": "2026-12-16",
+      "proximo_hito": "La votación en el Consejo de Seguridad de la ONU sobre la renovación del mandato de la misión UNDOF."
     },
     "dimision-primer-ministro-belgica": {
       "titulo": "Bart De Wever dimite como primer ministro de Bélgica tras fracasar la negociación del presupuesto",
@@ -891,9 +913,19 @@
             "https://www.aljazeera.com/news/2026/12/15/canada-announces-free-trade-deal-negotiations-with-brazil?traffic_source=rss",
             "https://elpais.com/us/2026-12-15/brasil-mexico-y-canada-formaran-un-grupo-para-tratar-sobre-comercio-y-lucha-contra-la-delincuencia.html"
           ]
+        },
+        {
+          "fecha": "2026-12-16",
+          "edicion": 15,
+          "titular": "El G20 concluye en Miami con la omisión de la guerra en Ucrania y el cambio climático",
+          "resumen": "La cumbre de líderes del G20 concluyó en Miami con la Declaración de Doral, enfocada en el crecimiento económico y la seguridad energética. El texto omitió toda mención a la guerra en Ucrania y al cambio climático, reflejando marcadas discrepancias entre Donald Trump y los mandatarios europeos.",
+          "fuentes": [
+            "https://www.france24.com/es/video/20261216-trump-dice-creer-que-zelenski-no-quiere-un-acuerdo-mientras-la-guerra-de-ucrania-eclipsa-el-g20",
+            "https://www.cnbc.com/2026/12/16/g20-communique-trump-ai-ukraine-war-climate.html"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-15",
+      "ultima_fecha": "2026-12-16",
       "proximo_hito": "Los resultados de la cena bilateral entre Donald Trump y Xi Jinping y la entrada en vigor de las nuevas tarifas en enero."
     },
     "terremoto-gansu-china": {
@@ -915,7 +947,46 @@
       ],
       "ultima_fecha": "2026-12-14",
       "proximo_hito": "La presentación del balance definitivo de pérdidas materiales y la asignación de fondos fiscales para la reconstrucción provincial."
+    },
+    "sucesion-secretaria-general-onu": {
+      "titulo": "La ONU se encamina a un mando interino tras fracasar la undécima votación sobre el sucesor de Guterres",
+      "primera_fecha": "2026-12-16",
+      "estado": "activo",
+      "historial": [
+        {
+          "fecha": "2026-12-16",
+          "edicion": 15,
+          "titular": "La ONU se encamina a un mando interino tras fracasar la undécima votación sobre el sucesor de Guterres",
+          "resumen": "El Consejo de Seguridad sumó su undécima votación infructuosa para elegir al nuevo secretario general ante los vetos de las potencias.",
+          "fuentes": [
+            "https://www.infobae.com/america/2026/12/16/tras-once-votaciones-consecutivas-el-consejo-de-seguridad-fracaso-en-su-intento-de-designar-al-nuevo-secretario-general-de-la-onu/",
+            "https://elpais.com/internacional/2026-12-16/la-onu-camina-hacia-un-liderazgo-interino-tras-fracasar-la-undecima-votacion-para-sustituir-a-guterres.html"
+          ]
+        }
+      ],
+      "ultima_fecha": "2026-12-16",
+      "proximo_hito": "El anuncio formal del esquema de mando provisorio antes del 31 de diciembre."
+    },
+    "demanda-estados-eeuu-ia": {
+      "titulo": "Cuatro estados demandan a los gigantes de la inteligencia artificial por considerarla ultrapeligrosa",
+      "primera_fecha": "2026-12-16",
+      "estado": "activo",
+      "historial": [
+        {
+          "fecha": "2026-12-16",
+          "edicion": 15,
+          "titular": "Cuatro estados demandan a los gigantes de la inteligencia artificial por considerarla ultrapeligrosa",
+          "resumen": "Cuatro fiscales generales estatales presentaron una demanda federal coordinada contra OpenAI, Alphabet, Meta, SpaceX y firmas afines.",
+          "fuentes": [
+            "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+            "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
+            "https://elpais.com/us/2026-12-16/un-grupo-de-estados-de-ee-uu-demanda-a-las-grandes-empresas-de-la-ia-por-actividad-ultrapeligrosa-para-la-humanidad.html"
+          ]
+        }
+      ],
+      "ultima_fecha": "2026-12-16",
+      "proximo_hito": "La contestación formal de las empresas tecnológicas emplazadas en el Tribunal de Distrito de Rhode Island."
     }
   },
-  "ultima_actualizacion": "2026-12-15"
+  "ultima_actualizacion": "2026-12-16"
 }

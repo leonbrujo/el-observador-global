@@ -1,7 +1,20 @@
 {
-  "ultima_edicion": "2026-12-15",
-  "total_ediciones": 14,
+  "ultima_edicion": "2026-12-16",
+  "total_ediciones": 15,
   "ediciones": [
+    {
+      "fecha": "2026-12-16",
+      "fecha_legible": "Miércoles, 16 de diciembre de 2026",
+      "numero_edicion": 15,
+      "publicado": "2026-12-16T15:34:25-05:00",
+      "titular_principal": "La ONU se encamina a un mando interino tras fracasar la undécima votación sobre el sucesor de Guterres",
+      "titulares": [
+        "La ONU se encamina a un mando interino tras fracasar la undécima votación sobre el sucesor de Guterres",
+        "Cuatro estados demandan a los gigantes de la inteligencia artificial por considerarla ultrapeligrosa",
+        "Un proyectil de artillería israelí mata a cascos azules de la ONU en el sur de Siria"
+      ],
+      "archivo": "data/ediciones/2026-12-16.json"
+    },
     {
       "fecha": "2026-12-15",
       "fecha_legible": "Martes, 15 de diciembre de 2026",
