@@ -482,10 +482,22 @@
             "https://wtop.com/national/2026/12/nvidia-ceo-jensen-huang-is-returning-to-capitol-hill-as-probes-into-ai-chip-sales-deepen/",
             "https://www.npr.org/2026/12/10/nx-s1-6070743/nvidia-jensen-huang-house-intelligence-hearing"
           ]
+        },
+        {
+          "fecha": "2026-12-17",
+          "edicion": 16,
+          "titular": "El secretario de Comercio declara por el desvío de microprocesadores de Nvidia a China",
+          "resumen": "Howard Lutnick compareció ante el Comité de Bancos del Senado y anunció el inminente procesamiento penal de la empresaria china Alice Huang.",
+          "fuentes": [
+            "https://wtop.com/national/2026/12/commerce-secretary-lutnick-is-testifying-to-a-hostile-senate-seeking-answers-on-nvidia/",
+            "https://wtop.com/national/2026/12/the-latest-commerce-secretary-lutnick-will-testify-to-a-hostile-senate-seeking-answers-on-nvidia/",
+            "https://www.ft.com/content/4a7b60ce-8637-4c85-abb7-44bde0c1fb9f?syn-25a6b1a6=1",
+            "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-11",
-      "proximo_hito": "La declaración a puerta cerrada de Jensen Huang ante el Comité de Inteligencia de la Cámara de Representantes el 10 de diciembre de 2026."
+      "ultima_fecha": "2026-12-17",
+      "proximo_hito": "La presentación formal de la acusación contra Alice Huang y el análisis de la correspondencia oficial solicitada al Ejecutivo."
     },
     "tensiones-mercosur-cumbre-montevideo": {
       "titulo": "Milei asume la presidencia del Mercosur bajo duras advertencias comerciales de Brasil",
@@ -818,9 +830,19 @@
             "https://www.dw.com/es/dos-muertos-en-ataque-por-error-de-israel-contra-puesto-de-la-onu/a-80244539?maca=spa-rss-sp-all-1122-xml-mrss",
             "https://www.dw.com/en/several-un-peacekeepers-from-nepal-killed-in-israeli-strike-in-syria/a-80243384?maca=en-rss-en-all-1573-rdf"
           ]
+        },
+        {
+          "fecha": "2026-12-17",
+          "edicion": 16,
+          "titular": "El Gobierno de Israel aprueba 3.000 viviendas en asentamientos de Cisjordania",
+          "resumen": "Pese a las promesas del primer ministro Gadi Eisenkot de frenar la violencia de colonos, el Ministerio de Defensa avanzó en la autorización de 3.000 unidades en Cisjordania. La decisión desató condenas de grupos pacifistas israelíes y autoridades palestinas en medio de crecientes tensiones.",
+          "fuentes": [
+            "https://www.aljazeera.com/news/2026/12/17/different-faces-same-policies-how-israel-approved-3000-west-bank-units?traffic_source=rss",
+            "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-16",
+      "ultima_fecha": "2026-12-17",
       "proximo_hito": "La votación en el Consejo de Seguridad de la ONU sobre la renovación del mandato de la misión UNDOF."
     },
     "dimision-primer-ministro-belgica": {
@@ -986,7 +1008,49 @@
       ],
       "ultima_fecha": "2026-12-16",
       "proximo_hito": "La contestación formal de las empresas tecnológicas emplazadas en el Tribunal de Distrito de Rhode Island."
+    },
+    "destitucion-sara-duterte-filipinas": {
+      "titulo": "El Senado de Filipinas destituye e inhabilita de por vida a la vicepresidenta Sara Duterte",
+      "primera_fecha": "2026-12-17",
+      "estado": "activo",
+      "historial": [
+        {
+          "fecha": "2026-12-17",
+          "edicion": 16,
+          "titular": "El Senado de Filipinas destituye e inhabilita de por vida a la vicepresidenta Sara Duterte",
+          "resumen": "El Senado la halló culpable de enriquecimiento ilícito por más de 817 millones de pesos, ordenando su expulsión e inhabilitación perpetua.",
+          "fuentes": [
+            "https://wtop.com/national/2026/12/cliff-hanger-vote-by-philippine-senators-to-oust-or-acquit-vp-duterte-will-have-far-reaching-impact/",
+            "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+            "https://www.dw.com/es/filipinas-senado-destituye-e-inhabilita-a-vicepresidenta-sara-duterte/a-80248008?maca=spa-rss-sp-all-1122-xml-mrss"
+          ]
+        }
+      ],
+      "ultima_fecha": "2026-12-17",
+      "proximo_hito": "La presentación del candidato de Marcos Jr. para ocupar la vicepresidencia y la votación parlamentaria de confirmación."
+    },
+    "multa-ue-tiktok-diseno-adictivo": {
+      "titulo": "La Comisión Europea impone a TikTok una multa récord de 1.910 millones de euros por su diseño adictivo",
+      "primera_fecha": "2026-12-17",
+      "estado": "activo",
+      "historial": [
+        {
+          "fecha": "2026-12-17",
+          "edicion": 16,
+          "titular": "La Comisión Europea impone a TikTok una multa récord de 1.910 millones de euros por su diseño adictivo",
+          "resumen": "La Comisión Europea sancionó a TikTok con 1.910 millones de euros e intimó a modificar elementos como el desplazamiento continuo.",
+          "fuentes": [
+            "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+            "https://www.clarin.com/mundo/maquina-tragamonedas-europa-impone-multa-us-2000-millones-tiktok-fomentar-adiccion_0_veTXC7Aoa7.html",
+            "https://www.dw.com/en/eu-hits-tiktok-with-record-fine-over-addictive-design/a-80254730?maca=en-rss-en-all-1573-rdf",
+            "https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design?traffic_source=rss",
+            "https://www.dw.com/es/multa-multimillonaria-la-ue-castiga-a-tiktok-por-su-diseño-adictivo/a-80251435?maca=spa-rss-sp-all-1122-xml-mrss"
+          ]
+        }
+      ],
+      "ultima_fecha": "2026-12-17",
+      "proximo_hito": "El vencimiento del plazo en mayo fijado por el Ejecutivo comunitario para aplicar los cambios de diseño."
     }
   },
-  "ultima_actualizacion": "2026-12-16"
+  "ultima_actualizacion": "2026-12-17"
 }

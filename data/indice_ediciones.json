@@ -1,7 +1,20 @@
 {
-  "ultima_edicion": "2026-12-16",
-  "total_ediciones": 15,
+  "ultima_edicion": "2026-12-17",
+  "total_ediciones": 16,
   "ediciones": [
+    {
+      "fecha": "2026-12-17",
+      "fecha_legible": "Jueves, 17 de diciembre de 2026",
+      "numero_edicion": 16,
+      "publicado": "2026-12-17T10:21:29-05:00",
+      "titular_principal": "El Senado de Filipinas destituye e inhabilita de por vida a la vicepresidenta Sara Duterte",
+      "titulares": [
+        "El Senado de Filipinas destituye e inhabilita de por vida a la vicepresidenta Sara Duterte",
+        "La Comisión Europea impone a TikTok una multa récord de 1.910 millones de euros por su diseño adictivo",
+        "El secretario de Comercio declara por el desvío de microprocesadores de Nvidia a China"
+      ],
+      "archivo": "data/ediciones/2026-12-17.json"
+    },
     {
       "fecha": "2026-12-16",
       "fecha_legible": "Miércoles, 16 de diciembre de 2026",

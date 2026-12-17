@@ -1,0 +1,621 @@
+{
+  "version_esquema": 2,
+  "fecha": "2026-12-17",
+  "fecha_legible": "Jueves, 17 de diciembre de 2026",
+  "numero_edicion": 16,
+  "publicado": "2026-12-17T10:21:29-05:00",
+  "cierre_informativo": "2026-12-17T09:36-05:00",
+  "palabras": 2365,
+  "tiempo_lectura_min": 12,
+  "el_mundo_hoy": {
+    "resumen_ejecutivo": "La jornada internacional está marcada por decisiones regulatorias, políticas y monetarias de gran alcance. La Comisión Europea impuso una sanción histórica de 1.910 millones de euros a TikTok por los riesgos de su diseño adictivo. En el ámbito monetario, el Banco Central Europeo elevó su tasa de interés de referencia al 2,75 % ante el repunte inflacionario energético, mientras el Banco de Inglaterra mantuvo sus tipos en el 4 %. En Filipinas, el Senado destituyó e inhabilitó a la vicepresidenta Sara Duterte, y en Estados Unidos el Departamento de Comercio declaró por el desvío de microprocesadores hacia China.",
+    "puntos_clave": [
+      "La Comisión Europea multa a TikTok con 1.910 millones de euros por el diseño adictivo de su plataforma.",
+      "El Banco Central Europeo incrementa sus tipos de interés al 2,75 %, mientras el Banco de Inglaterra los congela en el 4 %.",
+      "El Senado de Filipinas aprueba la destitución e inhabilitación perpetua de la vicepresidenta Sara Duterte.",
+      "El secretario de Comercio de EE. UU. comparece ante el Congreso tras el desvío de tecnología de Nvidia a China.",
+      "La Corte Penal Internacional emite órdenes de arresto contra dos altos mandos militares de Venezuela."
+    ]
+  },
+  "tres_grandes_noticias": [
+    {
+      "categoria": "Política internacional",
+      "antetitulo": "JUICIO POLÍTICO EN MANILA",
+      "titular": "El Senado de Filipinas destituye e inhabilita de por vida a la vicepresidenta Sara Duterte",
+      "bajada": "La cámara alta halló culpable a la funcionaria de enriquecimiento ilícito, bloqueando sus aspiraciones presidenciales para 2028.",
+      "que_paso": "El Senado filipino, constituido en tribunal de juicio político, destituyó e inhabilitó de forma permanente para ejercer cargos públicos a la vicepresidenta Sara Duterte al declararla culpable de enriquecimiento ilícito con 15 votos a favor y 4 en contra.",
+      "por_que": "La condena responde al ocultamiento en sus declaraciones patrimoniales de más de 817 millones de pesos filipinos (unos 12,7 millones de dólares) en patrimonio no justificado, lo que constituyó una violación de la Constitución y una falta a la confianza pública.",
+      "antecedentes": "Sara Duterte, de 48 años e hija del expresidente Rodrigo Duterte, asumió la vicepresidencia en 2022 tras integrar fórmula con Ferdinand Marcos Jr., pero la alianza política entre ambas familias dinásticas se quebró completamente a mitad de mandato.",
+      "actores": "Duterte no hizo comentarios inmediatos tras el veredicto, mientras que el presidente Ferdinand Marcos Jr. celebró la decisión institucional y confirmó que nominará pronto a un reemplazante para ocupar la vicepresidencia vacante.",
+      "importancia": "Es la primera vez en la historia constitucional de Filipinas que una persona en el cargo de vicepresidente resulta destituida mediante un proceso de 'impeachment', sentando un precedente significativo en el control del poder ejecutivo.",
+      "consecuencias": "La resolución anula las aspiraciones políticas de Duterte para las elecciones presidenciales de 2028, donde figuraba como favorita, e intensifica la presencia policial con 5.000 efectivos desplegados ante el riesgo de disturbios entre partidarios y detractores.",
+      "que_observar": "La nominación que realizará Marcos Jr. para cubrir la vacancia vicepresidencial y su posterior proceso de ratificación en el Congreso.",
+      "seguimiento": {
+        "proceso_id": "destitucion-sara-duterte-filipinas",
+        "es_continuacion": false,
+        "antes_sabiamos": "",
+        "novedad": "El Senado la halló culpable de enriquecimiento ilícito por más de 817 millones de pesos, ordenando su expulsión e inhabilitación perpetua.",
+        "que_cambio": "Filipinas queda sin vicepresidenta y Duterte pierde la posibilidad legal de competir por la jefatura de Estado en 2028.",
+        "incierto": "El impacto del fallo en el equilibrio de fuerzas parlamentarias y la reacción de la base social leal a la familia Duterte.",
+        "proximo_hito": "La presentación del candidato de Marcos Jr. para ocupar la vicepresidencia y la votación parlamentaria de confirmación."
+      },
+      "fuentes": [
+        {
+          "id": "F021",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/national/2026/12/cliff-hanger-vote-by-philippine-senators-to-oust-or-acquit-vp-duterte-will-have-far-reaching-impact/",
+          "titulo": "Philippine senators remove Vice President Sara Duterte from office over unexplained wealth",
+          "publicado": "2026-12-17T14:30:14+00:00"
+        },
+        {
+          "id": "F135",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/ck9d77qdlw15o?at_medium=RSS&at_campaign=rss",
+          "titulo": "Sara Duterte ousted as Philippines vice-president and banned from politics",
+          "publicado": "2026-12-17T11:20:14+00:00"
+        },
+        {
+          "id": "F142",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/filipinas-senado-destituye-e-inhabilita-a-vicepresidenta-sara-duterte/a-80248008?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Filipinas: Senado destituye e inhabilita a vicepresidenta Sara Duterte",
+          "publicado": "2026-12-17T11:00:00+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/51/Vice_President_Sara_Z._Duterte_%286x9_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "ancho": 1400,
+        "alto": 2102,
+        "descripcion": "Vice President Sara Z. Duterte Official Photo",
+        "articulo_wikipedia": "Sara Duterte",
+        "autor": "Office of the Vice President of the Philippines",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:Vice_President_Sara_Z._Duterte_(6x9_cropped).jpg",
+        "fecha_original": "2022-07-23 16:33:56",
+        "es_archivo": true
+      }
+    },
+    {
+      "categoria": "Tecnología y regulación",
+      "antetitulo": "REGULACIÓN DIGITAL EN LA UE",
+      "titular": "La Comisión Europea impone a TikTok una multa récord de 1.910 millones de euros por su diseño adictivo",
+      "bajada": "Bruselas exige a la plataforma eliminar el desplazamiento infinito y restringir el uso nocturno a menores bajo el marco de la Ley de Servicios Digitales.",
+      "que_paso": "La Comisión Europea multó a TikTok con 1.910 millones de euros (unos 2.000 millones de dólares) tras dictaminar que la plataforma incumplió la Ley de Servicios Digitales al descuidar el impacto negativo de su diseño sobre la salud física y mental ciudadana.",
+      "por_que": "Las autoridades determinaron que el desplazamiento continuo de publicaciones, la reproducción automática y los contenidos altamente personalizados promueven un consumo compulsivo que deriva en ansiedad, falta de concentración, pérdida de autoestima y privación de descanso, perjudicando con gravedad a menores y adultos vulnerables.",
+      "antecedentes": "Esta resolución representa la mayor penalización económica cursada bajo la Ley de Servicios Digitales en la Unión Europea, triplicando la sanción previa de 550 millones de euros que los organismos reguladores del bloque impusieron a la compañía AliExpress.",
+      "actores": "La comisaria comunitaria Henna Virkkunen afirmó que la red funciona como una máquina tragamonedas accesible a menores las 24 horas, en tanto que TikTok rechazó el fallo por considerarlo político y carente de objetividad, confirmando que recurrirá a tribunales.",
+      "importancia": "El dictamen establece un precedente determinante en la gobernanza tecnológica global al responsabilizar directamente a los operadores por los patrones adictivos de programación concebidos para retener la atención del usuario con fines publicitarios.",
+      "consecuencias": "Bruselas ordenó a la firma suprimir el desplazamiento infinito, establecer pausas de consumo y bloquear el acceso de menores durante la noche, advirtiéndole que encarará nuevas sanciones monetarias de no aplicar las reformas antes de mayo.",
+      "que_observar": "La presentación del recurso ante la justicia europea y las adaptaciones técnicas que ejecute la plataforma para eludir sanciones adicionales.",
+      "seguimiento": {
+        "proceso_id": "multa-ue-tiktok-diseno-adictivo",
+        "es_continuacion": false,
+        "antes_sabiamos": "",
+        "novedad": "La Comisión Europea sancionó a TikTok con 1.910 millones de euros e intimó a modificar elementos como el desplazamiento continuo.",
+        "que_cambio": "Bruselas eleva el rigor sobre los mecanismos de retención algorítmica dirigidos a retener la atención de jóvenes.",
+        "incierto": "La respuesta de la justicia europea ante la impugnación de la empresa y la extensión de medidas similares a otras redes.",
+        "proximo_hito": "El vencimiento del plazo en mayo fijado por el Ejecutivo comunitario para aplicar los cambios de diseño."
+      },
+      "fuentes": [
+        {
+          "id": "F051",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+          "titulo": "TikTok fined €1.9bn and told to stop 'addictive features'",
+          "publicado": "2026-12-17T14:03:48+00:00"
+        },
+        {
+          "id": "F063",
+          "nombre": "Clarín (Lo último)",
+          "url": "https://www.clarin.com/mundo/maquina-tragamonedas-europa-impone-multa-us-2000-millones-tiktok-fomentar-adiccion_0_veTXC7Aoa7.html",
+          "titulo": "\"Como una máquina tragamonedas\": Europa impone una multa de US$ 2.000 millones a TikTok por fomentar la adicción",
+          "publicado": "2026-12-17T13:57:42+00:00"
+        },
+        {
+          "id": "F075",
+          "nombre": "DW (English)",
+          "url": "https://www.dw.com/en/eu-hits-tiktok-with-record-fine-over-addictive-design/a-80254730?maca=en-rss-en-all-1573-rdf",
+          "titulo": "EU hits TikTok with record fine over addictive design",
+          "publicado": "2026-12-17T13:38:00+00:00"
+        },
+        {
+          "id": "F085",
+          "nombre": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/17/eu-announces-record-2bn-fine-against-tiktok-for-addictive-design?traffic_source=rss",
+          "titulo": "EU announces record $2bn fine against TikTok for ‘addictive design’",
+          "publicado": "2026-12-17T13:20:28+00:00"
+        },
+        {
+          "id": "F100",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/multa-multimillonaria-la-ue-castiga-a-tiktok-por-su-diseño-adictivo/a-80251435?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Multa multimillonaria: la UE castiga a TikTok por su diseño adictivo",
+          "publicado": "2026-12-17T12:56:00+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Estados Unidos y geopolítica",
+      "antetitulo": "AUDIENCIA EN EL SENADO DE EE. UU.",
+      "titular": "El secretario de Comercio declara por el desvío de microprocesadores de Nvidia a China",
+      "bajada": "Howard Lutnick enfrentó duros cuestionamientos del Comité de Bancos sobre los controles de exportación y anticipó la inminente imputación de una empresaria china.",
+      "que_paso": "El secretario de Comercio estadounidense, Howard Lutnick, compareció bajo juramento ante el Comité de Bancos del Senado en el marco de la investigación sobre cómo microprocesadores avanzados de inteligencia artificial desarrollados por la compañía Nvidia acabaron en manos de entidades chinas.",
+      "por_que": "Legisladores de ambos partidos cuestionaron severamente si fallas de supervisión o flexibilizaciones en los controles de exportación del Departamento de Comercio facilitaron el desvío ilícito de componentes tecnológicos estratégicos hacia empresas radicadas en Pekín y su aparato militar.",
+      "antecedentes": "La audiencia sucede a las tres rondas de testimonios que el director ejecutivo de Nvidia, Jensen Huang, prestó recientemente en el Capitolio tras revelarse maniobras de contrabando hacia el gigante asiático y la apertura de investigaciones federales vinculadas.",
+      "actores": "Lutnick rechazó que su gestión sea débil frente a la seguridad nacional, mientras que el presidente del comité, el senador Tim Scott, demandó la entrega de todos los mensajes, correos electrónicos y documentos oficiales vinculados al fabricante tecnológico.",
+      "importancia": "El procedimiento sitúa bajo intenso escrutinio institucional a la administración federal en Washington y evidencia los dilemas fiscales y de supervisión que plantea la feroz competencia internacional por la hegemonía en el sector de los microchips.",
+      "consecuencias": "Durante su intervención, Lutnick anticipó que la empresaria china Alice Huang, ligada a la firma Megaspeed e involucrada en la causa, será acusada formalmente por las autoridades judiciales en los próximos días por el caso.",
+      "que_observar": "La remisión de los documentos solicitados por el Senado y las eventuales imputaciones penales del Departamento de Justicia.",
+      "seguimiento": {
+        "proceso_id": "contrabando-chips-nvidia-china",
+        "es_continuacion": true,
+        "antes_sabiamos": "Nvidia suspendió informes por una auditoría de exportaciones, el DOJ imputó al ejecutivo Shuwei Shao por desviar microprocesadores a China y Jensen Huang declaró a puerta cerrada ante el Congreso.",
+        "novedad": "Howard Lutnick compareció ante el Comité de Bancos del Senado y anunció el inminente procesamiento penal de la empresaria china Alice Huang.",
+        "que_cambio": "La pesquisa parlamentaria se extiende del ámbito corporativo a la fiscalización directa de los controles estatales del Departamento de Comercio.",
+        "incierto": "Si la investigación parlamentaria derivará en responsabilidades políticas directas para funcionarios de la administración federal.",
+        "proximo_hito": "La presentación formal de la acusación contra Alice Huang y el análisis de la correspondencia oficial solicitada al Ejecutivo."
+      },
+      "fuentes": [
+        {
+          "id": "F017",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/national/2026/12/commerce-secretary-lutnick-is-testifying-to-a-hostile-senate-seeking-answers-on-nvidia/",
+          "titulo": "Lutnick says Alice Huang, Chinese businesswoman in Nvidia scandal, will soon be indicted",
+          "publicado": "2026-12-17T14:32:14+00:00"
+        },
+        {
+          "id": "F020",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/national/2026/12/the-latest-commerce-secretary-lutnick-will-testify-to-a-hostile-senate-seeking-answers-on-nvidia/",
+          "titulo": "The Latest: Commerce Secretary Lutnick says he expects Alice Huang will soon be indicted",
+          "publicado": "2026-12-17T14:30:45+00:00"
+        },
+        {
+          "id": "F071",
+          "nombre": "Financial Times (World)",
+          "url": "https://www.ft.com/content/4a7b60ce-8637-4c85-abb7-44bde0c1fb9f?syn-25a6b1a6=1",
+          "titulo": "Lutnick says Megaspeed’s Alice Huang to be indicted ‘very soon’",
+          "publicado": "2026-12-17T13:42:07+00:00"
+        },
+        {
+          "id": "F150",
+          "nombre": "NPR (Politics)",
+          "url": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
+          "titulo": "WATCH LIVE: Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal",
+          "publicado": "2026-12-17T10:00:00+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Howard_Lutnick_2025.jpg/1920px-Howard_Lutnick_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ancho": 1400,
+        "alto": 1812,
+        "descripcion": "Official portrait of Secretary of Commerce, Howard Lutnick",
+        "articulo_wikipedia": "Howard Lutnick",
+        "autor": "Daniel Torok",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:Howard_Lutnick_2025.jpg",
+        "fecha_original": "2025-01-17",
+        "es_archivo": true
+      }
+    }
+  ],
+  "otras_noticias": [
+    {
+      "categoria": "Economía internacional",
+      "titular": "El BCE eleva las tasas al 2,75 % mientras el Banco de Inglaterra las congela en el 4 %",
+      "explicacion": "El Banco Central Europeo subió sus tipos de interés en 25 puntos básicos, situándolos en el 2,75 %, presionado por tensiones inflacionarias derivadas de la energía. En contraste, el Banco de Inglaterra decidió en una votación ajustada mantener su tasa de referencia en el 4 %.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F052",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/el-bce-sube-los-tipos-de-interés-en-25-puntos-básicos-hasta-el-2-75/a-80255100?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "El BCE sube los tipos de interés en 25 puntos básicos, hasta el 2,75 %",
+          "publicado": "2026-12-17T14:02:00+00:00"
+        },
+        {
+          "id": "F066",
+          "nombre": "Financial Times (World)",
+          "url": "https://www.ft.com/content/123215b3-f2d6-4384-893d-9215f625a83a?syn-25a6b1a6=1",
+          "titulo": "ECB raises interest rates a quarter point to 2.75%",
+          "publicado": "2026-12-17T13:49:57+00:00"
+        },
+        {
+          "id": "F092",
+          "nombre": "Financial Times (World)",
+          "url": "https://www.ft.com/content/dfed6b96-75fa-4269-a9f5-87b4fc890cfb?syn-25a6b1a6=1",
+          "titulo": "Bank of England holds rates steady at 4%",
+          "publicado": "2026-12-17T13:01:48+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Reino Unido",
+      "titular": "Andy Burnham propone abolir la Cámara de los Lores y sustituirla por un Senado electo",
+      "explicacion": "El primer ministro británico presentó un plan a diez años que contempla suprimir la cámara alta no electa antes de 2030, poniendo fin a siglos de tradición parlamentaria. Su propuesta plantea sustituirla por un Senado de Naciones y Regiones elegido por sufragio directo.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F039",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/world/2026/12/andy-burnham-has-a-10-year-plan-to-fix-britain-but-might-not-get-a-decade-to-enact-it/",
+          "titulo": "Andy Burnham says UK will abolish Parliament’s unelected House of Lords before 2030",
+          "publicado": "2026-12-17T14:18:04+00:00"
+        },
+        {
+          "id": "F088",
+          "nombre": "DW (English)",
+          "url": "https://www.dw.com/en/uk-pm-andy-burnham-vows-to-abolish-the-house-of-lords/a-80247438?maca=en-rss-en-all-1573-rdf",
+          "titulo": "UK PM Andy Burnham vows to abolish the House of Lords",
+          "publicado": "2026-12-17T13:09:00+00:00"
+        },
+        {
+          "id": "F104",
+          "nombre": "El País (Internacional)",
+          "url": "https://elpais.com/internacional/2026-12-17/burnham-defiende-la-abolicion-de-la-camara-de-los-lores-para-crear-otra-elegida-por-sufragio.html",
+          "titulo": "El Gobierno británico defiende la abolición de la Cámara de los Lores para crear otra elegida por sufragio",
+          "publicado": "2026-12-17T12:40:10+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Justicia internacional",
+      "titular": "La Corte Penal Internacional ordena el arresto de dos altos mandos militares venezolanos",
+      "explicacion": "El tribunal dictó sus primeras órdenes de detención contra el general Iván Rafael Hernández Dala y el coronel Alexander Enrique Granko Arteaga por presuntos crímenes de lesa humanidad. La corte los vincula a planes ejecutados bajo el gobierno de Nicolás Maduro para reprimir a la oposición.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F099",
+          "nombre": "BBC Mundo",
+          "url": "https://www.bbc.com/mundo/articles/c68088demgzxo?at_medium=RSS&at_campaign=rss",
+          "titulo": "La Corte Penal Internacional ordena arrestar a 2 altos mandos militares venezolanos por presuntos crímenes de lesa humanidad durante el gobierno de Maduro",
+          "publicado": "2026-12-17T12:57:07+00:00"
+        },
+        {
+          "id": "F137",
+          "nombre": "El País (Internacional)",
+          "url": "https://elpais.com/internacional/2026-12-17/el-tribunal-penal-internacional-dicta-ordenes-de-arresto-contra-dos-militares-venezolanos-por-delitos-de-lesa-humanidad.html",
+          "titulo": "El Tribunal Penal Internacional dicta las dos primeras órdenes de arresto contra militares venezolanos por delitos de lesa humanidad",
+          "publicado": "2026-12-17T11:01:29+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Oriente Próximo",
+      "titular": "El Gobierno de Israel aprueba 3.000 viviendas en asentamientos de Cisjordania",
+      "explicacion": "Pese a las promesas del primer ministro Gadi Eisenkot de frenar la violencia de colonos, el Ministerio de Defensa avanzó en la autorización de 3.000 unidades en Cisjordania. La decisión desató condenas de grupos pacifistas israelíes y autoridades palestinas en medio de crecientes tensiones.",
+      "proceso_id": "cambio-gobierno-israel-eisenkot",
+      "fuentes": [
+        {
+          "id": "F044",
+          "nombre": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/17/different-faces-same-policies-how-israel-approved-3000-west-bank-units?traffic_source=rss",
+          "titulo": "‘Different faces, same policies’: How Israel approved 3,000 West Bank units",
+          "publicado": "2026-12-17T14:13:23+00:00"
+        },
+        {
+          "id": "F082",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss",
+          "titulo": "Israel's new government condemned for advancing plans for 3,000 settler homes",
+          "publicado": "2026-12-17T13:27:38+00:00"
+        }
+      ]
+    }
+  ],
+  "el_mundo_conectado": {
+    "titulo": "Divergencia monetaria, tensiones energéticas y el endurecimiento de la fiscalización estatal",
+    "hechos": [
+      "El Banco Central Europeo incrementó la tasa de interés de referencia en 25 puntos básicos hasta el 2,75 %, mientras el Banco de Inglaterra mantuvo su tasa clave en el 4 %.",
+      "La Comisión Europea impuso una multa de 1.910 millones de euros a TikTok por no mitigar el impacto adictivo de su plataforma en los usuarios.",
+      "El secretario de Comercio de Estados Unidos compareció ante el Senado por las fallas de supervisión en el desvío de microprocesadores avanzados a entidades chinas."
+    ],
+    "analisis": [
+      "La divergencia en las decisiones del Banco Central Europeo y del Banco de Inglaterra evidencia la complejidad del panorama macroeconómico global. Mientras Fráncfort reacciona con un ajuste estricto ante el repunte del coste energético, Londres prioriza contener el impacto sobre el crédito interno a pesar de las persistentes presiones inflacionarias. Esta disparidad incrementa la volatilidad cambiaria y eleva los costes del endeudamiento público en la zona euro, tensando los márgenes fiscales de los Gobiernos en un periodo de débil expansión económica.",
+      "Al mismo tiempo, la acción regulatoria de la Unión Europea contra TikTok y el escrutinio del Congreso estadounidense sobre la exportación de microprocesadores reflejan una postura estatal mucho más asertiva. Las autoridades no solo buscan proteger la salud pública frente a los patrones adictivos del sector tecnológico, sino también salvaguardar la soberanía tecnológica y la seguridad nacional ante el contrabando de componentes críticos. Ambas vertientes muestran un marco global donde la regulación estricta y la política monetaria restrictiva convergen para redefinir el riesgo corporativo y fiscal."
+    ],
+    "escenarios": [
+      "Un endurecimiento prolongado de la política monetaria en Europa podría consolidar un escenario de estanflación si los precios energéticos se mantienen elevados y el consumo se desacelera.",
+      "Las exigencias regulatorias europeas sobre las plataformas digitales podrían extenderse a otros mercados internacionales, forzando a los gigantes tecnológicos a reestructurar sus modelos de negocio globales.",
+      "La intensificación de las restricciones a la exportación de semiconductores por parte de Estados Unidos podría provocar medidas de retribución comercial o investigaciones de subsidios por parte de China."
+    ]
+  },
+  "que_hay_que_seguir": [
+    {
+      "fecha": "2027-04-09",
+      "evento": "Primer Congreso Nacional del Pacto Histórico",
+      "relevancia": "El movimiento político busca consolidar su unidad organizativa y programática mediante un encuentro que reunirá a 4.620 participantes durante tres jornadas.",
+      "fuentes": [
+        {
+          "id": "F002",
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/colombia/2026/12/17/pacto-historico-convoco-su-primer-congreso-nacional-para-abril-de-2027-asi-quedo-en-una-resolucion/",
+          "titulo": "Pacto Histórico convocó su primer congreso nacional para abril de 2027: así quedó en una resolución",
+          "publicado": "2026-12-17T14:35:46+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "Sin fecha confirmada",
+      "evento": "Plazo límite otorgado a TikTok para adaptar el diseño de su aplicación",
+      "relevancia": "La plataforma deberá suprimir el desplazamiento infinito y restringir el uso nocturno a menores para evitar nuevas sanciones monetarias de las autoridades comunitarias.",
+      "fuentes": [
+        {
+          "id": "F051",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
+          "titulo": "TikTok fined €1.9bn and told to stop 'addictive features'",
+          "publicado": "2026-12-17T14:03:48+00:00"
+        },
+        {
+          "id": "F063",
+          "nombre": "Clarín (Lo último)",
+          "url": "https://www.clarin.com/mundo/maquina-tragamonedas-europa-impone-multa-us-2000-millones-tiktok-fomentar-adiccion_0_veTXC7Aoa7.html",
+          "titulo": "\"Como una máquina tragamonedas\": Europa impone una multa de US$ 2.000 millones a TikTok por fomentar la adicción",
+          "publicado": "2026-12-17T13:57:42+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-21",
+      "evento": "Emisión final del programa de televisión de Mirtha Legrand",
+      "relevancia": "La emblemática conductora concluirá su histórico ciclo televisivo de almuerzos tras el anuncio formal de su retiro realizado durante un homenaje oficial.",
+      "fuentes": [
+        {
+          "id": "F019",
+          "nombre": "La Nación (Argentina)",
+          "url": "https://www.lanacion.com.ar/espectaculos/se-despide-mirtha-legrand-de-la-tv-cuando-es-el-ultimo-programa-a-que-hora-y-quien-es-la-invitada-nid16122026/",
+          "titulo": "Se despide Mirtha Legrand de la TV: cuándo es el último programa, a qué hora y quién es la invitada",
+          "publicado": "2026-12-17T14:31:13+00:00"
+        },
+        {
+          "id": "F156",
+          "nombre": "El País (América)",
+          "url": "https://elpais.com/argentina/2026-12-17/la-presentadora-argentina-mirtha-legrand-se-rie-a-sus-99-anos-de-un-posible-retiro-de-la-television-por-ahi-hago-un-programa-mensual.html",
+          "titulo": "La presentadora argentina Mirtha Legrand se ríe a sus 99 años de un posible retiro de la televisión: “Por ahí hago un programa mensual”",
+          "publicado": "2026-12-17T09:30:00+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "Sin fecha confirmada",
+      "evento": "Presentación de la acusación formal contra la empresaria Alice Huang",
+      "relevancia": "El Departamento de Justicia de EE. UU. prevé imputar formalmente a la empresaria vinculada a Megaspeed por el desvío ilícito de microchips de Nvidia a China.",
+      "fuentes": [
+        {
+          "id": "F017",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/national/2026/12/commerce-secretary-lutnick-is-testifying-to-a-hostile-senate-seeking-answers-on-nvidia/",
+          "titulo": "Lutnick says Alice Huang, Chinese businesswoman in Nvidia scandal, will soon be indicted",
+          "publicado": "2026-12-17T14:32:14+00:00"
+        },
+        {
+          "id": "F071",
+          "nombre": "Financial Times (World)",
+          "url": "https://www.ft.com/content/4a7b60ce-8637-4c85-abb7-44bde0c1fb9f?syn-25a6b1a6=1",
+          "titulo": "Lutnick says Megaspeed’s Alice Huang to be indicted ‘very soon’",
+          "publicado": "2026-12-17T13:42:07+00:00"
+        }
+      ]
+    }
+  ],
+  "washington_y_alrededores": {
+    "noticias_dmv": [
+      {
+        "tema": "Seguridad aérea",
+        "titular": "Avance de la ley de seguridad aérea tras la colisión en el aeropuerto DCA",
+        "resumen": "Tras el trágico choque aéreo de 2025 cerca del Aeropuerto Nacional Reagan, el Congreso de Estados Unidos aprobó un paquete de reformas de seguridad aviatoria. La ley, remitida al presidente Donald Trump, exigirá sistemas de localización en aeronaves que vuelen en espacios aéreos congestionados.",
+        "fuentes": [
+          {
+            "id": "F094",
+            "nombre": "ARLnow",
+            "url": "https://www.arlnow.com/2026/12/17/aviation-safety-bill-prompted-by-dca-midair-collision-heads-to-trumps-desk/",
+            "titulo": "Aviation safety bill prompted by DCA midair collision heads to Trump’s desk",
+            "publicado": "2026-12-17T13:00:32+00:00"
+          },
+          {
+            "id": "F167",
+            "nombre": "The Washington Post (Local)",
+            "url": "https://www.washingtonpost.com/dc-md-va/2026/12/16/house-approves-rotor-aviation-safety-bill-nearly-2-years-after-midair-crash/",
+            "titulo": "Congress passes aviation safety bill nearly two years after DCA crash",
+            "publicado": "2026-12-17T05:45:57+00:00"
+          }
+        ]
+      }
+    ],
+    "en_el_barrio": []
+  },
+  "rincon_millonario": {
+    "resumen": "River Plate afronta la definición del Trofeo de Campeones con dudas en su formación y novedades destacadas sobre sus exfutbolistas en el exterior.",
+    "items": [
+      {
+        "protagonista": "Gonzalo Montiel",
+        "estado": "Confirmado",
+        "titular": "Gonzalo Montiel en duda para la final del Trofeo de Campeones",
+        "detalle": "El lateral derecho Gonzalo Montiel disputó desgarrado el primer tiempo de la final del Torneo Clausura. Tras entrenarse de manera diferenciada por su lesión muscular, su presencia con River Plate ante Belgrano en Córdoba permanece en duda, figurando Giovanni González como posible reemplazante.",
+        "fuentes": [
+          {
+            "id": "F106",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-vivo-noticias-ultimo-momento-jueves-17-diciembre-trofeo-campeones-belgrano_0_iZrVIg4xNm.html",
+            "titulo": "River, hoy EN VIVO: la incógnita para el Trofeo de Campeones y más noticias de este jueves 17 de diciembre",
+            "publicado": "2026-12-17T12:33:00+00:00"
+          },
+          {
+            "id": "F207",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-belgrano-trofeo-campeones-formacion-11-inicial-montiel-giovanni-gonzalez_0_GfvPhR9vMP.html",
+            "titulo": "La única duda de Ponzio para la final ante Belgrano",
+            "publicado": "2026-12-16T21:20:18+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Julián Álvarez",
+        "estado": "Confirmado",
+        "titular": "Atlético de Madrid rechazó propuesta del Barcelona por Julián Álvarez",
+        "detalle": "El Barcelona no logró concretar el traspaso del delantero argentino Julián Álvarez de cara a las próximas temporadas. El Atlético de Madrid rechazó negociar una oferta de 100 millones de euros presentada por el club catalán por la ficha del atacante formado en River Plate.",
+        "fuentes": [
+          {
+            "id": "F109",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/17/tras-el-frustrado-fichaje-de-julian-alvarez-barcelona-tiene-en-carpeta-a-una-figura-del-manchester-city-ante-una-inminente-sancion-en-inglaterra/",
+            "titulo": "Tras el frustrado fichaje de Julián Álvarez, Barcelona tiene en carpeta a una figura del Manchester City ante una inminente sanción en Inglaterra",
+            "publicado": "2026-12-17T12:29:39+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Enzo Fernández",
+        "estado": "Confirmado",
+        "titular": "Enzo Fernández difundió una foto de Erling Haaland con la camiseta de River",
+        "detalle": "El mediocampista Enzo Fernández publicó en redes sociales una fotografía de su compañero en el Manchester City, Erling Haaland, posando en el vestuario con la camiseta número 9 de River Plate. La imagen causó gran repercusión entre los simpatizantes del club de Núñez.",
+        "fuentes": [
+          {
+            "id": "F194",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/17/el-album-de-fotos-que-compartio-enzo-fernandez-la-imagen-de-haaland-que-volvio-locos-a-los-hinchas-de-river-plate/",
+            "titulo": "El álbum de fotos que compartió Enzo Fernández: la imagen de Haaland que volvió locos a los hinchas de River Plate",
+            "publicado": "2026-12-17T00:00:08+00:00"
+          },
+          {
+            "id": "F203",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/erling-haaland-camiseta-river_0_Ra5gv7ZVLF.html",
+            "titulo": "Haaland posó con la camiseta de River: ¿se cambia de vereda por Enzo Fernández?",
+            "publicado": "2026-12-16T22:09:22+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Leonardo Ponzio",
+        "estado": "Confirmado",
+        "titular": "River define su alineación para la final del Trofeo de Campeones",
+        "detalle": "El equipo dirigido por Leonardo Ponzio disputará el Trofeo de Campeones frente a Belgrano en el estadio Mario Alberto Kempes. El conjunto de Núñez llega tras completar 390 minutos de juego en cuatro partidos eliminatorios del Torneo Clausura a lo largo de tres semanas.",
+        "fuentes": [
+          {
+            "id": "F045",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-plate-belgrano-trofeo-campeones-contraste_0_de61XTwLm8.html",
+            "titulo": "¿Ritmo de campeón o piernas frescas? El curioso contraste entre River y Belgrano y qué pesará más en el Kempes",
+            "publicado": "2026-12-17T14:13:14+00:00"
+          },
+          {
+            "id": "F106",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-vivo-noticias-ultimo-momento-jueves-17-diciembre-trofeo-campeones-belgrano_0_iZrVIg4xNm.html",
+            "titulo": "River, hoy EN VIVO: la incógnita para el Trofeo de Campeones y más noticias de este jueves 17 de diciembre",
+            "publicado": "2026-12-17T12:33:00+00:00"
+          }
+        ]
+      }
+    ]
+  },
+  "diccionario_contextual": [
+    {
+      "termino": "Comisión Europea",
+      "categoria": "Institución",
+      "definicion": "Es el órgano ejecutivo de la Unión Europea, responsable de proponer legislación, implementar decisiones, defender los tratados de la Unión y gestionar el presupuesto diario, además de supervisar el cumplimiento de las normativas comunitarias por parte de los Estados miembros."
+    },
+    {
+      "termino": "Banco Central Europeo",
+      "categoria": "Institución",
+      "definicion": "Institución financiera central de la eurozona encargada de definir y ejecutar la política monetaria. Su objetivo principal es mantener la estabilidad de precios en la región mediante la gestión de los tipos de interés y la supervisión bancaria."
+    },
+    {
+      "termino": "Banco de Inglaterra",
+      "categoria": "Institución",
+      "definicion": "Es el banco central del Reino Unido. Su función principal es garantizar la estabilidad monetaria y financiera del país, fijando los tipos de interés oficiales para controlar la inflación y supervisando el sistema bancario británico."
+    },
+    {
+      "termino": "Corte Penal Internacional",
+      "categoria": "Institución",
+      "definicion": "Tribunal internacional permanente con sede en La Haya, encargado de juzgar a individuos acusados de cometer los crímenes más graves de trascendencia internacional, como genocidio, crímenes de lesa humanidad, crímenes de guerra y el crimen de agresión."
+    },
+    {
+      "termino": "Ley de Servicios Digitales",
+      "categoria": "Marco jurídico",
+      "definicion": "Normativa de la Unión Europea diseñada para crear un entorno digital más seguro. Establece obligaciones para las plataformas en línea, enfocándose en la protección de los derechos fundamentales, la transparencia algorítmica y la mitigación de riesgos sistémicos para los usuarios."
+    },
+    {
+      "termino": "impeachment",
+      "categoria": "Concepto jurídico",
+      "definicion": "Proceso constitucional de juicio político mediante el cual un órgano legislativo puede acusar y destituir a un alto funcionario público, como un presidente o vicepresidente, por la comisión de delitos, faltas graves o violación de la Constitución."
+    },
+    {
+      "termino": "enriquecimiento ilícito",
+      "categoria": "Concepto jurídico",
+      "definicion": "Delito cometido por un funcionario público que incrementa su patrimonio de manera desproporcionada respecto a sus ingresos legítimos, sin poder justificar el origen de dichos fondos, lo cual constituye una violación a la confianza pública y a la ley."
+    },
+    {
+      "termino": "microprocesadores",
+      "categoria": "Concepto económico",
+      "definicion": "Componentes electrónicos fundamentales que actúan como el cerebro de los dispositivos tecnológicos. Son estratégicos en la geopolítica actual debido a su papel esencial en el desarrollo de inteligencia artificial, sistemas militares y la competitividad industrial global."
+    },
+    {
+      "termino": "estanflación",
+      "categoria": "Concepto económico",
+      "definicion": "Situación económica caracterizada por un estancamiento del crecimiento económico junto con una alta inflación y tasas de desempleo elevadas. Es un escenario complejo de gestionar para las autoridades monetarias, ya que las medidas para frenar precios pueden agravar la recesión."
+    },
+    {
+      "termino": "Cisjordania",
+      "categoria": "Región",
+      "definicion": "Territorio situado en Oriente Próximo, objeto de disputa política y territorial. Es una zona clave en el conflicto palestino-israelí, donde la construcción de asentamientos por parte de Israel es un punto constante de tensión internacional y diplomática."
+    },
+    {
+      "termino": "Cámara de los Lores",
+      "categoria": "Institución",
+      "definicion": "Cámara alta del Parlamento del Reino Unido. A diferencia de la Cámara de los Comunes, sus miembros no son elegidos por sufragio directo, sino que ocupan sus escaños por nombramiento, herencia o cargo eclesiástico, cumpliendo funciones de revisión legislativa."
+    },
+    {
+      "termino": "crímenes de lesa humanidad",
+      "categoria": "Concepto jurídico",
+      "definicion": "Actos inhumanos cometidos como parte de un ataque generalizado o sistemático contra una población civil, con conocimiento de dicho ataque. Incluyen asesinato, tortura, persecución y otros actos graves que violan los derechos humanos fundamentales bajo el derecho internacional."
+    }
+  ],
+  "control_calidad": {
+    "modelo": "gemini-3.5-flash, gemini-3.7-flash, gemini-3.8-flash",
+    "bloques": {
+      "grandes": {
+        "correcciones": 1,
+        "intentos": 2,
+        "modelo": "gemini-3.7-flash",
+        "aprobado": "2026-12-17T09:59:56-05:00"
+      },
+      "otras": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-17T10:08:08-05:00"
+      },
+      "local": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.5-flash",
+        "aprobado": "2026-12-17T10:16:57-05:00"
+      },
+      "sintesis": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.5-flash",
+        "aprobado": "2026-12-17T10:19:50-05:00"
+      }
+    },
+    "llamadas_gemini": 10,
+    "ejecuciones": 1,
+    "avisos": [
+      "Edición extensa: 2370 palabras (objetivo 1.200–1.500). Condensa C, F y G y acorta frases sin perder hechos.",
+      "Sin fotografía libre y pertinente para «La Comisión Europea impone a TikTok una multa récord de 1.91»."
+    ],
+    "elementos_retirados": [
+      "Verificación de datos — otras_noticias[4]: «alegando que la norma no aportará transparencia» → Ninguna de las fuentes citadas menciona los motivos o argumentos dados por Trump para vetar la ley ni que haya afirmado que la norma no aportará transparencia. (no_respaldada). Corrige según las fuentes citadas o elimina la afirmación.",
+      "noticias_dmv[1] «Propuesta presupuestaria para las escuelas públicas del condado de Mon»: cifras no presentes en las fuentes citadas: ['3960']. Elimínalas o cita la fuente que las contiene.",
+      "Verificación de datos — noticias_dmv[1]: «Se trata del cuarto ejemplar conocido en el mundo de este dinosaurio herbívoro acorazado con cola de maza.» → La fuente no afirma que sea el cuarto ejemplar conocido del dinosaurio, sino el cuarto cráneo jamás descubierto de anquilosaurio. (contradicha). Corrige según las fuentes citadas o elimina la afirmación."
+    ],
+    "noticias_en_lote": 230,
+    "verificacion": "mecánica + verificador independiente por afirmación"
+  },
+  "correcciones": []
+}
