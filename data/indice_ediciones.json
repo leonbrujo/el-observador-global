@@ -1,7 +1,20 @@
 {
-  "ultima_edicion": "2026-12-17",
-  "total_ediciones": 16,
+  "ultima_edicion": "2026-12-18",
+  "total_ediciones": 17,
   "ediciones": [
+    {
+      "fecha": "2026-12-18",
+      "fecha_legible": "Viernes, 18 de diciembre de 2026",
+      "numero_edicion": 17,
+      "publicado": "2026-12-18T12:23:47-05:00",
+      "titular_principal": "El Bundesrat alemán aprueba evaluar la ilegalización del partido de ultraderecha AfD",
+      "titulares": [
+        "El Bundesrat alemán aprueba evaluar la ilegalización del partido de ultraderecha AfD",
+        "El Congreso de Estados Unidos aprueba la ley agrícola quinquenal y congela recortes al programa SNAP",
+        "Al menos quince migrantes mueren en un naufragio junto a las costas de Lampedusa"
+      ],
+      "archivo": "data/ediciones/2026-12-18.json"
+    },
     {
       "fecha": "2026-12-17",
       "fecha_legible": "Jueves, 17 de diciembre de 2026",

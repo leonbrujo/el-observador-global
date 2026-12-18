@@ -1,0 +1,526 @@
+{
+  "version_esquema": 2,
+  "fecha": "2026-12-18",
+  "fecha_legible": "Viernes, 18 de diciembre de 2026",
+  "numero_edicion": 17,
+  "publicado": "2026-12-18T12:23:47-05:00",
+  "cierre_informativo": "2026-12-18T11:45-05:00",
+  "palabras": 2503,
+  "tiempo_lectura_min": 13,
+  "el_mundo_hoy": {
+    "resumen_ejecutivo": "El Senado de Estados Unidos aprobó con amplio respaldo bipartidista la ley agrícola quinquenal, postergando dos años el traspaso de costos del programa de asistencia alimentaria SNAP a los estados federados y aliviando la presión presupuestaria regional. En Alemania, el Bundesrat dio un paso formal inédito al crear una comisión para examinar la proscripción constitucional de la ultraderechista Alternativa para Alemania. Mientras tanto, el Mediterráneo central registró su peor tragedia del año frente a Lampedusa, con al menos quince migrantes muertos tras encallar una patera procedente de Libia.",
+    "puntos_clave": [
+      "El Senado estadounidense despachó al Ejecutivo la ley agrícola quinquenal con una postergación de dos años a las exigencias de copago de SNAP para los estados.",
+      "El Bundesrat alemán aprobó con doce votos a favor crear una comisión federal-estatal para evaluar la posible ilegalización de AfD.",
+      "Al menos quince personas perecieron frente a la costa de Lampedusa en el naufragio más mortífero del año en la isla italiana.",
+      "Un bombardeo interrumpió de forma provisional el tráfico de trenes sobre el puente estratégico de Crimea que conecta con Rusia.",
+      "La economía de Irán registró una contracción del 10,8% semestral afectada por una caída del 31,2% en la producción de hidrocarburos."
+    ]
+  },
+  "tres_grandes_noticias": [
+    {
+      "categoria": "Instituciones",
+      "antetitulo": "CORDÓN SANITARIO",
+      "titular": "El Bundesrat alemán aprueba evaluar la ilegalización del partido de ultraderecha AfD",
+      "bajada": "La Cámara alta crea un grupo de trabajo federal y estatal para determinar si existen bases jurídicas ante el Tribunal Constitucional.",
+      "que_paso": "El Bundesrat de Alemania aprobó este viernes, con doce votos a favor de los dieciséis estados federados, dos abstenciones y dos en contra, la creación de un grupo de trabajo federal y estatal para evaluar la ilegalización del partido de ultraderecha Alternativa para Alemania (AfD).",
+      "por_que": "La resolución responde a la creciente inquietud por la radicalización del partido y sus tendencias contrarias a la Constitución, agravada tras la investidura de Ulrich Siegmund como primer ministro en Sajonia-Anhalt, cuya filial regional está catalogada formalmente como de extrema derecha por la inteligencia interior.",
+      "antecedentes": "En la República Federal de Alemania, la prohibición de un partido político está reservada exclusivamente al Tribunal Constitucional en Karlsruhe, que exige acreditar una actitud anticonstitucional militante y agresiva. Este procedimiento excepcional solo se ha aplicado con éxito en dos ocasiones desde 1945, en 1952 y 1956.",
+      "actores": "La iniciativa fue promovida por diez estados federados y respaldada por Brandeburgo y Turingia, mientras Siegmund calificó la votación en su primera intervención parlamentaria como una maniobra política y un ataque a la democracia.",
+      "importancia": "Supone el primer paso institucional formal a escala nacional para sentar las bases jurídicas que justifiquen apartar a AfD de la legalidad o suprimir su acceso a la financiación pública.",
+      "consecuencias": "El dictamen podría alterar el equilibrio político germano y somete a revisión los criterios de defensa de la democracia ante fuerzas con amplio respaldo en los estados federados del este del país.",
+      "que_observar": "Las conclusiones que el grupo conjunto deberá presentar ante el Bundesrat antes del 1 de noviembre de 2027.",
+      "seguimiento": {
+        "proceso_id": "gobierno-afd-sajonia-anhalt",
+        "es_continuacion": true,
+        "antes_sabiamos": "Ulrich Siegmund asumió la jefatura de gobierno en Sajonia-Anhalt como primer mandatario estatal de AfD y anunció planes de remigración.",
+        "novedad": "El Bundesrat aprobó crear un grupo de trabajo conjunto para evaluar la posible ilegalización de AfD y la pérdida de sus fondos públicos.",
+        "que_cambio": "La Cámara alta formaliza el inicio de los trámites legales y de recolección de pruebas orientados a un proceso de prohibición ante el Tribunal Constitucional.",
+        "incierto": "Si el material probatorio recopilado alcanzará el estricto umbral judicial requerido para justificar la proscripción del partido.",
+        "proximo_hito": "La presentación del informe de conclusiones del grupo de trabajo prevista para antes del 1 de noviembre de 2027."
+      },
+      "fuentes": [
+        {
+          "id": "F064",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+          "titulo": "German states back commission to assess possible ban on far-right AfD",
+          "publicado": "2026-12-18T15:51:58+00:00"
+        },
+        {
+          "id": "F152",
+          "nombre": "El País (Internacional)",
+          "url": "https://elpais.com/internacional/2026-12-18/la-camara-alta-del-parlamento-aleman-aprueba-crear-un-grupo-de-trabajo-que-estudie-la-ilegalizacion-de-afd.html",
+          "titulo": "La Cámara alta del Parlamento alemán aprueba crear un grupo de trabajo que estudie la ilegalización de AfD",
+          "publicado": "2026-12-18T11:37:31+00:00"
+        },
+        {
+          "id": "F154",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/alemania-bundesrat-aprueba-examinar-una-ilegalización-de-afd/a-80261619?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Alemania: Bundesrat aprueba examinar una ilegalización de AfD",
+          "publicado": "2026-12-18T11:29:00+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Bundesrat_Logo.svg/1920px-Bundesrat_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ancho": 1400,
+        "alto": 1217,
+        "descripcion": "Logo of the Bundesrat of the Federal Republic of Germany.",
+        "articulo_wikipedia": "German Bundesrat",
+        "autor": "Bundesrepublik Deutschland",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:Bundesrat_Logo.svg",
+        "fecha_original": "circa 1949 date QS:P,+1949-00-00T00:00:0",
+        "es_archivo": true
+      }
+    },
+    {
+      "categoria": "Economía",
+      "antetitulo": "POLÍTICA FISCAL Y ASISTENCIA",
+      "titular": "El Congreso de Estados Unidos aprueba la ley agrícola quinquenal y congela recortes al programa SNAP",
+      "bajada": "El Senado sella con respaldo bipartidista un paquete de 1.400 páginas que posterga dos años el copago estatal de la asistencia alimentaria.",
+      "que_paso": "El Senado de Estados Unidos aprobó por una abrumadora mayoría bipartidista de 88 votos a favor y 9 en contra la nueva ley agrícola quinquenal de casi 1.400 páginas, enviando el texto legislativo al escritorio del presidente Donald Trump para su promulgación definitiva.",
+      "por_que": "La iniciativa, pendiente desde el vencimiento de la legislación previa en 2023, superó el bloqueo parlamentario gracias a un compromiso que aplaza dos años la exigencia de que los estados asuman parte del costo del programa de cupones de alimentos SNAP.",
+      "antecedentes": "El Congreso renueva tradicionalmente cada cinco años la ley agrícola federal para fijar subsidios al campo y sostener la red de asistencia nutricional. La reforma tributaria republicana previa había impuesto un modelo de copago estatal vinculado a tasas de error en pagos, amenazando las arcas locales.",
+      "actores": "La demócrata Amy Klobuchar respaldó la prórroga para aliviar la presión sobre bancos de alimentos y presupuestos estatales, mientras el republicano John Boozman destacó la certidumbre económica brindada a los agricultores frente a los altos precios del combustible y los fertilizantes.",
+      "importancia": "El acuerdo destraba el marco presupuestario agrario y nutricional más relevante del país, protegiendo temporalmente a las administraciones estatales de un fuerte impacto en sus gastos sociales obligatorios.",
+      "consecuencias": "La prórroga de dos años posterga un ajuste fiscal severo para los estados, preserva la elegibilidad de los beneficiarios vulnerables y consolida el respaldo federal al sector agrícola ante la volatilidad de costos operativos y tensiones arancelarias externas.",
+      "que_observar": "La firma de Trump y la posterior reglamentación del Departamento de Agricultura sobre las metas de error en los pagos estatales.",
+      "seguimiento": {
+        "proceso_id": "aprobacion-farm-bill-eeuu",
+        "es_continuacion": false,
+        "antes_sabiamos": "",
+        "novedad": "El Senado de Estados Unidos aprobó por 88 votos a 9 la ley agrícola quinquenal tras acordar posponer dos años el copago estatal de SNAP.",
+        "que_cambio": "Se reactiva el marco legal de apoyo al agro y la red de asistencia alimentaria, congelando recortes inminentes para los presupuestos estatales.",
+        "incierto": "El impacto presupuestario final a medida que se acerque el fin de la prórroga de dos años y la aplicación de las tasas de error de pago.",
+        "proximo_hito": "La firma presidencial por parte de Donald Trump para que el texto entre en vigor."
+      },
+      "fuentes": [
+        {
+          "id": "F052",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/national/2026/12/senate-nearing-passage-of-5-year-farm-bill-to-bolster-food-and-agriculture-support/",
+          "titulo": "Senate passes 5-year farm bill to shore up food and agriculture support, sending it to Trump",
+          "publicado": "2026-12-18T16:04:36+00:00"
+        },
+        {
+          "id": "F061",
+          "nombre": "NPR (Politics)",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
+          "titulo": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
+          "publicado": "2026-12-18T15:53:15+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Seal_of_the_United_States_Senate.svg/1920px-Seal_of_the_United_States_Senate.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ancho": 1400,
+        "alto": 1400,
+        "descripcion": "The Seal of the United States Senate , the upper house of the United States Congress . See also the Seal of the United States House of Representatives .",
+        "articulo_wikipedia": "United States Senate",
+        "autor": "Louis Dreka designed the actual seal, first used in 1885 per here . Vectorized from a version in stained glass. Original: Maksim Vector: Ipankonin",
+        "licencia": "CC BY-SA 2.5",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/2.5",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:Seal_of_the_United_States_Senate.svg",
+        "fecha_original": "2008-01-17",
+        "es_archivo": true
+      }
+    },
+    {
+      "categoria": "Geopolítica",
+      "antetitulo": "TRAGEDIA EN EL MEDITERRÁNEO",
+      "titular": "Al menos quince migrantes mueren en un naufragio junto a las costas de Lampedusa",
+      "bajada": "Una embarcación procedente de Libia encalla frente a la isla italiana en una de las rutas migratorias más mortíferas del mundo.",
+      "que_paso": "Al menos quince migrantes murieron, entre ellos ocho mujeres y siete niños, al encallar y estrellarse una lancha neumática contra las rocas costeras de la isla italiana de Lampedusa, en el sector de Cala Maluk, durante la madrugada de este viernes.",
+      "por_que": "La precaria barcaza de ocho metros, que transportaba a unas cincuenta personas procedentes de países como Nigeria, Ghana, Etiopía, Sudán y Somalia, había zarpado el miércoles desde Zuwara en Libia y fue golpeada violentamente por el mar picado a escasos metros de tierra firme.",
+      "antecedentes": "La travesía marítima por el Mediterráneo central está considerada una de las rutas migratorias más mortíferas del planeta. El suceso se produjo en coincidencia con el Día Internacional de los Migrantes, mientras Italia mantiene una política estricta frente a las entradas irregulares.",
+      "actores": "El alcalde de Lampedusa, Filippo Mannino, relató consternado el hallazgo de los cuerpos en la costa, en tanto que la primera ministra italiana, Giorgia Meloni, expresó formalmente sus condolencias a los familiares de los fallecidos tras el siniestro.",
+      "importancia": "Representa el naufragio más trágico ocurrido este año en las costas de Lampedusa y evidencia la persistencia del tránsito clandestino de personas en el Mediterráneo a pesar de las medidas de control naval aplicadas por las autoridades italianas.",
+      "consecuencias": "El episodio reabre el debate sobre la seguridad en las rutas del Mediterráneo y exhibe los elevados costes que asumen migrantes vulnerables al pagar miles de euros a redes clandestinas en condiciones de extremo peligro.",
+      "que_observar": "El desarrollo de las operaciones de búsqueda de las personas desaparecidas desplegadas por la guardia costera y la atención médica de los treinta y dos supervivientes rescatados.",
+      "seguimiento": {
+        "proceso_id": "naufragio-migrantes-lampedusa",
+        "es_continuacion": false,
+        "antes_sabiamos": "",
+        "novedad": "Al menos 15 migrantes, entre ellos ocho mujeres y siete niños, murieron tras naufragar su lancha neumática frente a las costas de Lampedusa.",
+        "que_cambio": "Se registra el naufragio con mayor saldo de víctimas del año en la isla italiana coincidiendo con el Día Internacional de los Migrantes.",
+        "incierto": "El número definitivo de víctimas ante las labores de búsqueda de personas desaparecidas en la costa.",
+        "proximo_hito": "El resultado de las investigaciones judiciales italianas sobre las redes de tráfico de personas que operaron el traslado desde Libia."
+      },
+      "fuentes": [
+        {
+          "id": "F035",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+          "titulo": "At least 15 migrants dead as dinghy hits rocks off Italian island",
+          "publicado": "2026-12-18T16:24:32+00:00"
+        },
+        {
+          "id": "F056",
+          "nombre": "El País (Internacional)",
+          "url": "https://elpais.com/internacional/2026-12-18/mas-de-una-decena-de-muertos-seis-de-ellos-menores-en-el-peor-naufragio-de-migrantes-del-ano-en-lampedusa.html",
+          "titulo": "Dieciséis muertos, siete de ellos menores, en el peor naufragio de migrantes del año en Lampedusa",
+          "publicado": "2026-12-18T15:59:45+00:00"
+        },
+        {
+          "id": "F075",
+          "nombre": "DW (English)",
+          "url": "https://www.dw.com/en/at-least-15-people-drown-after-boat-capsizes-off-italy-s-lampedusa/a-80262717?maca=en-rss-en-all-1573-rdf",
+          "titulo": "At least 15 people drown after boat capsizes off Italy's Lampedusa",
+          "publicado": "2026-12-18T15:35:00+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Lampedusa_island.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "ancho": 1400,
+        "alto": 1050,
+        "descripcion": "Lampedusa island, Italy, part of the Pelagie Islands located in the central part of the Mediterranean Sea between Europe and Africa.",
+        "articulo_wikipedia": "Lampedusa",
+        "autor": "Luca Siragusa",
+        "licencia": "CC BY 2.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/2.0",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:Lampedusa_island.jpg",
+        "fecha_original": "2002-12-27",
+        "es_archivo": true
+      }
+    }
+  ],
+  "otras_noticias": [
+    {
+      "categoria": "Geopolítica y conflicto",
+      "titular": "Un bombardeo interrumpe el servicio ferroviario en el puente de Crimea",
+      "explicacion": "Un nuevo ataque contra el puente estratégico que enlaza Rusia con la península ocupada de Crimea forzó la suspensión temporal del paso de trenes. La ofensiva se produce un mes después de que otra operación dañara la infraestructura y cancelara el tráfico rodado de forma indefinida.",
+      "proceso_id": "escalada-rusia-ucrania-2026",
+      "fuentes": [
+        {
+          "id": "F082",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+          "titulo": "Ukraine strikes Russian bridge to Crimea, Russia says",
+          "publicado": "2026-12-18T15:16:26+00:00"
+        },
+        {
+          "id": "F143",
+          "nombre": "El País (Internacional)",
+          "url": "https://elpais.com/internacional/2026-12-18/un-nuevo-bombardeo-contra-el-puente-de-crimea-esencial-para-rusia-interrumpe-el-paso-de-trenes-a-la-peninsula-ocupada.html",
+          "titulo": "Un nuevo bombardeo contra el puente de Crimea, esencial para Rusia, interrumpe durante unas horas el paso de trenes",
+          "publicado": "2026-12-18T12:01:58+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Reino Unido",
+      "titular": "Burnham defiende ante el rey Carlos III la reforma de la Cámara de los Lores",
+      "explicacion": "El primer ministro británico, Andy Burnham, descartó tensiones con el monarca Carlos III tras su plan para abolir la Cámara de los Lores. Burnham afirmó que atenderá las observaciones de la Corona sobre la iniciativa constitucional, mientras la oposición cuestiona el alcance de la propuesta.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F042",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/world/2026/12/burnham-denies-rift-with-king-charles-iii-over-uk-leaders-plan-to-replace-house-of-lords/",
+          "titulo": "Burnham denies rift with King Charles III over plan to replace House of Lords",
+          "publicado": "2026-12-18T16:17:05+00:00"
+        },
+        {
+          "id": "F104",
+          "nombre": "El País (Internacional)",
+          "url": "https://elpais.com/internacional/2026-12-18/tension-entre-la-corona-y-el-gobierno-britanico-por-el-plan-de-burnham-para-abolir-la-camara-de-los-lores.html",
+          "titulo": "Tensión entre la Corona y el Gobierno británico por el plan de Burnham para abolir la Cámara de los Lores",
+          "publicado": "2026-12-18T14:15:16+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Medio Oriente",
+      "titular": "La economía iraní se contrae un 10,8% y afronta un severo déficit de gas",
+      "explicacion": "La economía de Irán retrocedió un 10,8% en el último semestre tras caer un 31,2% la extracción de hidrocarburos debido a la guerra y las sanciones estadounidenses. La crisis operativa obligó a las autoridades de Teherán a demandar un racionamiento urgente del consumo doméstico de gas.",
+      "proceso_id": "conflicto-eeuu-iran-ormuz",
+      "fuentes": [
+        {
+          "id": "F016",
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/america/mundo/2026/12/18/el-regimen-de-iran-le-exige-a-la-poblacion-que-ahorre-gas-en-medio-del-frio-y-la-escasez-producida-por-el-conflicto-con-eeuu/",
+          "titulo": "El régimen de Irán le exige a la población que ahorre gas en medio del frío y la escasez producida por el conflicto con EEUU",
+          "publicado": "2026-12-18T16:35:31+00:00"
+        },
+        {
+          "id": "F135",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/economía-iraní-se-contrae-un-10-8-en-seis-meses-en-plena-guerra/a-80260975?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Economía iraní se contrae un 10,8 % en seis meses en plena guerra",
+          "publicado": "2026-12-18T12:34:00+00:00"
+        }
+      ]
+    }
+  ],
+  "el_mundo_conectado": {
+    "titulo": "Geopolítica energética, tasas al alza y contención de riesgos fiscales locales",
+    "hechos": [
+      "La economía de Irán retrocedió un 10,8% en el último semestre tras caer un 31,2% la extracción de hidrocarburos debido a la guerra y las sanciones de Estados Unidos.",
+      "El precio del barril de crudo Brent se mantiene próximo a los 90 dólares tras extenderse los ataques contra petroleros más allá del estrecho de Ormuz.",
+      "El Banco de Japón incrementó sus tasas de interés a niveles no vistos en 31 años para responder al repunte de la inflación.",
+      "El Senado de Estados Unidos aprobó la ley agrícola quinquenal aplazando dos años el copago estatal de SNAP para proteger los presupuestos regionales frente a los altos precios del combustible y fertilizantes."
+    ],
+    "analisis": [
+      "La intensificación de las hostilidades en Medio Oriente y los ataques contra buques cisterna transmiten fricciones inmediatas a la economía internacional. Con el crudo Brent situado cerca de los noventa dólares y la extracción hidrocarburífera iraní hundida por las sanciones, la persistencia de costes elevados en combustibles y fertilizantes mantiene viva la presión sobre los índices de precios al consumidor.",
+      "Este entorno inflacionario condiciona la política macroeconómica a ambos lados del Pacífico. El Banco de Japón ha debido elevar sus tipos de interés a máximos de tres décadas para frenar el recalentamiento de precios. Al mismo tiempo, los gobiernos subnacionales experimentan una erosión de sus márgenes de maniobra, amenazados por mayores costes de financiación y crecientes gastos de asistencia obligatoria.",
+      "Bajo ese prisma, el acuerdo parlamentario en Washington para aprobar la ley agrícola quinquenal adquiere una lógica preventiva. Al congelar durante dos años el traspaso de costes de los cupones SNAP hacia los estados, el Congreso evita un estrés fiscal inmediato en las haciendas locales, aplazando el ajuste presupuestario ante una coyuntura productiva y monetaria aún exigente."
+    ],
+    "escenarios": [
+      "Una prolongación de las perturbaciones navales en el golfo podría mantener tensionado el precio del crudo y obligar a los bancos centrales a extender su sesgo contractivo, encareciendo el servicio de la deuda soberana.",
+      "De extinguirse la prórroga de dos años en SNAP sin un descenso en los costes de explotación agrícola, los presupuestos estatales podrían enfrentar fuertes tensiones de gasto social obligatorio.",
+      "Una estabilización paulatina de los corredores marítimos y energéticos permitiría enfriar los costes operativos en el campo, facilitando una consolidación de las finanzas regionales."
+    ]
+  },
+  "que_hay_que_seguir": [
+    {
+      "fecha": "2026-12-21",
+      "evento": "Paro nacional de actividades convocado por la CGT en Argentina",
+      "relevancia": "La huelga de cuatro horas medirá la fuerza sindical y la tensión laboral frente a las reformas económicas, generando cancelaciones en el transporte aéreo, bancos y servicios públicos.",
+      "fuentes": [
+        {
+          "id": "F037",
+          "nombre": "La Nación (Argentina)",
+          "url": "https://www.lanacion.com.ar/sociedad/la-cgt-endurece-el-paro-del-21-de-diciembre-habra-demoras-en-accesos-de-la-ciudad-y-rutas-nacionales-nid18122026/",
+          "titulo": "La CGT endurece el paro del 21 de diciembre: habrá demoras en accesos de la Ciudad y rutas nacionales",
+          "publicado": "2026-12-18T16:20:53+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "2027-01-04",
+      "evento": "Entrada en vigor del sistema digital RUNA Ciudadano para trámites del registro automotor en Argentina",
+      "relevancia": "La plataforma digital con aranceles reducidos pondrá a prueba la desregulación de trámites administrativos, buscando abaratar y agilizar la compraventa de vehículos en el mercado automotor nacional.",
+      "fuentes": [
+        {
+          "id": "F009",
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/economia/2026/12/18/transferencias-de-autos-usados-100-remotas-y-digitales-como-funcionara-la-nueva-plataforma-que-lanzo-el-gobierno/",
+          "titulo": "Transferencias de autos y motos usadas 100% remotas y digitales: cómo funcionará la nueva plataforma que lanzó el Gobierno",
+          "publicado": "2026-12-18T16:39:08+00:00"
+        },
+        {
+          "id": "F058",
+          "nombre": "La Nación (Argentina)",
+          "url": "https://www.lanacion.com.ar/autos/el-gobierno-presento-el-nuevo-registro-automotor-online-con-arancel-reducido-nid18122026/",
+          "titulo": "El Gobierno presentó el nuevo registro automotor online con arancel reducido",
+          "publicado": "2026-12-18T15:56:35+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "Sin fecha confirmada",
+      "evento": "Promulgación de la ley agrícola quinquenal por el presidente de Estados Unidos",
+      "relevancia": "La firma de Donald Trump formalizará la prórroga de dos años a los recortes de SNAP y brindará certidumbre financiera plurianual a los productores agropecuarios frente a los costos operativos.",
+      "fuentes": [
+        {
+          "id": "F052",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/national/2026/12/senate-nearing-passage-of-5-year-farm-bill-to-bolster-food-and-agriculture-support/",
+          "titulo": "Senate passes 5-year farm bill to shore up food and agriculture support, sending it to Trump",
+          "publicado": "2026-12-18T16:04:36+00:00"
+        },
+        {
+          "id": "F061",
+          "nombre": "NPR (Politics)",
+          "url": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts",
+          "titulo": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
+          "publicado": "2026-12-18T15:53:15+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "Sin fecha confirmada",
+      "evento": "Presentación de conclusiones sobre la posible ilegalización del partido AfD en Alemania",
+      "relevancia": "El grupo de trabajo federal y estatal deberá dictaminar si existen fundamentos constitucionales suficientes para solicitar al Tribunal Constitucional la ilegalización o el retiro de financiamiento público a AfD.",
+      "fuentes": [
+        {
+          "id": "F064",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+          "titulo": "German states back commission to assess possible ban on far-right AfD",
+          "publicado": "2026-12-18T15:51:58+00:00"
+        },
+        {
+          "id": "F152",
+          "nombre": "El País (Internacional)",
+          "url": "https://elpais.com/internacional/2026-12-18/la-camara-alta-del-parlamento-aleman-aprueba-crear-un-grupo-de-trabajo-que-estudie-la-ilegalizacion-de-afd.html",
+          "titulo": "La Cámara alta del Parlamento alemán aprueba crear un grupo de trabajo que estudie la ilegalización de AfD",
+          "publicado": "2026-12-18T11:37:31+00:00"
+        },
+        {
+          "id": "F154",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/alemania-bundesrat-aprueba-examinar-una-ilegalización-de-afd/a-80261619?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Alemania: Bundesrat aprueba examinar una ilegalización de AfD",
+          "publicado": "2026-12-18T11:29:00+00:00"
+        }
+      ]
+    }
+  ],
+  "washington_y_alrededores": {
+    "noticias_dmv": [
+      {
+        "tema": "Seguridad ciudadana en Washington D.C.",
+        "titular": "Caen los robos de vehículos y homicidios en la capital tras ajustes de detención preventiva",
+        "resumen": "El jefe interino de la policía capitalina, Jeffery Carroll, informó una reducción del 45 % en los robos de vehículos respecto al año anterior y una caída destacada en homicidios. Las autoridades atribuyen la tendencia a las medidas de detención preventiva extendidas recientemente por el Concejo de D.C. hasta agosto.",
+        "fuentes": [
+          {
+            "id": "F094",
+            "nombre": "WTOP (Local)",
+            "url": "https://wtop.com/dc/2026/12/interim-chief-carroll-looks-back-on-2026/",
+            "titulo": "Interim DC police chief Carroll looks back on 2026",
+            "publicado": "2026-12-18T14:43:55+00:00"
+          }
+        ]
+      },
+      {
+        "tema": "Nutrición escolar en Virginia",
+        "titular": "La gobernadora de Virginia propone alimentación gratuita universal para estudiantes de K-12",
+        "resumen": "La gobernadora de Virginia, Abigail Spanberger, incluyó en su propuesta presupuestaria un plan para garantizar comidas escolares gratuitas a todos los estudiantes de educación infantil, primaria y secundaria del estado. La iniciativa busca cubrir desde el nivel K-12 a través del paquete financiero estatal recientemente presentado.",
+        "fuentes": [
+          {
+            "id": "F208",
+            "nombre": "The Washington Post (Local)",
+            "url": "https://www.washingtonpost.com/dc-md-va/2026/12/17/spanberger-proposals-universal-school-meals-program-virginia/",
+            "titulo": "Spanberger pitches free school meals for all Virginia students",
+            "publicado": "2026-12-17T21:22:16+00:00"
+          }
+        ]
+      }
+    ],
+    "en_el_barrio": []
+  },
+  "rincon_millonario": {
+    "resumen": "River Plate afronta la final del Trofeo de Campeones ante Belgrano mientras la directiva planifica el mercado de pases y se consolida el protagonismo de los juveniles en el primer equipo.",
+    "items": [
+      {
+        "protagonista": "Nicolás Tagliafico",
+        "estado": "Confirmado",
+        "titular": "River Plate inicia negociaciones formales por Nicolás Tagliafico",
+        "detalle": "La dirigencia millonaria inició conversaciones con el entorno del defensor Nicolás Tagliafico para incorporarlo de cara a la Copa Libertadores 2027. El lateral del Olympique de Lyon es considerado una alternativa clave para reforzar tanto el costado izquierdo como la zaga central del equipo.",
+        "fuentes": [
+          {
+            "id": "F054",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/18/river-plate-quiere-romper-el-mercado-de-pases-negocia-por-un-campeon-del-mundo-en-qatar-2022-y-por-una-ex-figura-de-boca-juniors/",
+            "titulo": "River Plate quiere romper el mercado de pases: negocia por un campeón del mundo en Qatar 2022 y por una ex figura de Boca Juniors",
+            "publicado": "2026-12-18T16:00:51+00:00"
+          },
+          {
+            "id": "F085",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/nicolastagliafico-river-lyon-copalibertadores-alexarce-independienterivadavia_0_Eb9xt5vUeH.html",
+            "titulo": "River acelera: quiere a un campeón del mundo y al goleador de la Libertadores",
+            "publicado": "2026-12-18T15:01:21+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Santiago Espíndola",
+        "estado": "Confirmado",
+        "titular": "La consolidación de Santiago Espíndola modifica la planificación del mercado",
+        "detalle": "El juvenil de 18 años se afianzó en la alineación titular tras su debut en noviembre y la consagración en el Clausura. Su elevado nivel llevó al cuerpo técnico de Leonardo Ponzio a descartar la búsqueda prioritaria de un volante central para la próxima temporada.",
+        "fuentes": [
+          {
+            "id": "F031",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-plate-ponzio-santiago-espindola_0_YyX4w1SuRp.html",
+            "titulo": "Por qué River ya no prioriza tener un volante central",
+            "publicado": "2026-12-18T16:30:00+00:00"
+          },
+          {
+            "id": "F174",
+            "nombre": "Clarín (Deportes)",
+            "url": "https://www.clarin.com/deportes/santiago-espindola-pibe-revoluciono-river-45-dias-promesa-desconocida-figura-campeon-dueno-record_0_d2VzmTTUzB.html",
+            "titulo": "Santiago Espíndola, el pibe que revolucionó a River en 45 días: de promesa desconocida a figura del campeón y dueño de un récord",
+            "publicado": "2026-12-18T09:01:42+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Julián Álvarez",
+        "estado": "Confirmado",
+        "titular": "Atlético de Madrid rechazó una propuesta del Barcelona por Julián Álvarez",
+        "detalle": "El Atlético de Madrid declinó negociar la salida del delantero argentino ante un interés del Barcelona por 100 millones de euros. Tras la negativa del club madrileño, la entidad catalana ha comenzado a evaluar otras opciones en el mercado para reforzar su ataque.",
+        "fuentes": [
+          {
+            "id": "F226",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/17/tras-el-frustrado-fichaje-de-julian-alvarez-barcelona-tiene-en-carpeta-a-una-figura-del-manchester-city-ante-una-inminente-sancion-en-inglaterra/",
+            "titulo": "Tras el frustrado fichaje de Julián Álvarez, Barcelona tiene en carpeta a una figura del Manchester City ante una inminente sanción en Inglaterra",
+            "publicado": "2026-12-17T12:29:39+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Leonardo Ponzio",
+        "estado": "Confirmado",
+        "titular": "Leonardo Ponzio busca su segundo título como entrenador en la final ante Belgrano",
+        "detalle": "Tras conquistar el Clausura 2026, el director técnico de River alcanzará 19 títulos en el club entre su etapa de jugador y entrenador si vence a Belgrano en el Trofeo de Campeones. Un triunfo le permitiría disputar dos futuras definiciones oficiales ante Boca Juniors.",
+        "fuentes": [
+          {
+            "id": "F182",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/18/superclasicos-a-la-vista-los-dos-titulos-que-podria-definir-river-plate-ante-boca-juniors-si-gana-el-trofeo-de-campeones/",
+            "titulo": "Superclásicos a la vista: los dos títulos que podría definir River Plate ante Boca Juniors si gana el Trofeo de Campeones",
+            "publicado": "2026-12-18T05:12:02+00:00"
+          },
+          {
+            "id": "F204",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-plate-leonardo-ponzio-gallardo-labruna_0_wJh0Tgwbee.html",
+            "titulo": "Por qué Ponzio podría alcanzar a Gallardo y Labruna",
+            "publicado": "2026-12-18T01:40:49+00:00"
+          }
+        ]
+      }
+    ]
+  },
+  "diccionario_contextual": [],
+  "control_calidad": {
+    "modelo": "gemini-3.5-flash, gemini-3.8-flash",
+    "bloques": {
+      "grandes": {
+        "correcciones": 3,
+        "intentos": 4,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-18T12:08:56-05:00"
+      },
+      "otras": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-18T12:12:09-05:00"
+      },
+      "local": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.5-flash",
+        "aprobado": "2026-12-18T12:19:48-05:00"
+      },
+      "sintesis": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-18T12:23:47-05:00"
+      }
+    },
+    "llamadas_gemini": 12,
+    "ejecuciones": 1,
+    "avisos": [
+      "Diccionario no ampliado: presupuesto de llamadas agotado (12 hoy)",
+      "Edición extensa: 2510 palabras (objetivo 1.200–1.500). Condensa C, F y G y acorta frases sin perder hechos.",
+      "El diccionario contextual sólo tiene 0 términos válidos copiados literalmente del texto (mínimo 4; objetivo 12)."
+    ],
+    "elementos_retirados": [
+      "otras_noticias[0] «El Banco de Japón sube los tipos de interés a máximos de tres décadas»: el texto no coincide con las fuentes citadas ['F178', 'F198'] (no comparten nombres propios suficientes). Cita las fuentes correctas o corrige el texto.",
+      "Verificación de datos — otras_noticias[3]: «El cambio de gabinete se produce «frente al avance del desempleo» y «para afrontar la desocupación»» → Ninguna de las fuentes citadas menciona el desempleo ni la desocupación como motivo del ajuste ministerial. (no_respaldada). Corrige según las fuentes citadas o elimina la afirmación.",
+      "noticias_dmv[0] «El condado de Montgomery anticipa debate complejo por el presupuesto e»: cifras no presentes en las fuentes citadas: ['3960']. Elimínalas o cita la fuente que las contiene."
+    ],
+    "noticias_en_lote": 230,
+    "verificacion": "mecánica + verificador independiente por afirmación"
+  },
+  "correcciones": []
+}

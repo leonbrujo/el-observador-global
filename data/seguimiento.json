@@ -206,9 +206,19 @@
             "https://elpais.com/internacional/2026-12-16/macron-anuncia-para-enero-las-primeras-pruebas-del-sistema-antimisiles-europeo.html",
             "https://www.france24.com/es/video/20261216-freyja-el-sistema-antimisiles-europeo-ucraniano-tendr%C3%A1-su-primer-ensayo-a-comienzos-de-2027"
           ]
+        },
+        {
+          "fecha": "2026-12-18",
+          "edicion": 17,
+          "titular": "Un bombardeo interrumpe el servicio ferroviario en el puente de Crimea",
+          "resumen": "Un nuevo ataque contra el puente estratégico que enlaza Rusia con la península ocupada de Crimea forzó la suspensión temporal del paso de trenes. La ofensiva se produce un mes después de que otra operación dañara la infraestructura y cancelara el tráfico rodado de forma indefinida.",
+          "fuentes": [
+            "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+            "https://elpais.com/internacional/2026-12-18/un-nuevo-bombardeo-contra-el-puente-de-crimea-esencial-para-rusia-interrumpe-el-paso-de-trenes-a-la-peninsula-ocupada.html"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-16",
+      "ultima_fecha": "2026-12-18",
       "proximo_hito": "La ejecución de las siguientes fases del canje de prisioneros en los próximos días para alcanzar la cifra total convenida."
     },
     "supremo-eeuu-segunda-enmienda": {
@@ -573,9 +583,19 @@
             "https://www.dw.com/es/kuwait-condena-ataque-iraní-con-drones-y-amenaza-con-respuesta/a-80215515?maca=spa-rss-sp-all-1122-xml-mrss",
             "https://www.aljazeera.com/news/2026/12/14/why-has-iran-struck-kuwaits-airbase-again?traffic_source=rss"
           ]
+        },
+        {
+          "fecha": "2026-12-18",
+          "edicion": 17,
+          "titular": "La economía iraní se contrae un 10,8% y afronta un severo déficit de gas",
+          "resumen": "La economía de Irán retrocedió un 10,8% en el último semestre tras caer un 31,2% la extracción de hidrocarburos debido a la guerra y las sanciones estadounidenses. La crisis operativa obligó a las autoridades de Teherán a demandar un racionamiento urgente del consumo doméstico de gas.",
+          "fuentes": [
+            "https://www.infobae.com/america/mundo/2026/12/18/el-regimen-de-iran-le-exige-a-la-poblacion-que-ahorre-gas-en-medio-del-frio-y-la-escasez-producida-por-el-conflicto-con-eeuu/",
+            "https://www.dw.com/es/economía-iraní-se-contrae-un-10-8-en-seis-meses-en-plena-guerra/a-80260975?maca=spa-rss-sp-all-1122-xml-mrss"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-14",
+      "ultima_fecha": "2026-12-18",
       "proximo_hito": "El pronunciamiento formal del Departamento de Defensa estadounidense y las medidas de legítima defensa que adopte el gobierno kuwaití."
     },
     "ataque-separatista-reko-diq": {
@@ -715,10 +735,21 @@
             "https://www.dw.com/es/alemania-afd-anuncia-oficina-de-remigración-en-sajonia-anhalt/a-80230068?maca=spa-rss-sp-all-1122-xml-mrss",
             "https://elpais.com/internacional/2026-12-15/la-extrema-derecha-alemana-creara-una-oficina-para-la-remigracion-en-sajonia-anhalt.html"
           ]
+        },
+        {
+          "fecha": "2026-12-18",
+          "edicion": 17,
+          "titular": "El Bundesrat alemán aprueba evaluar la ilegalización del partido de ultraderecha AfD",
+          "resumen": "El Bundesrat aprobó crear un grupo de trabajo conjunto para evaluar la posible ilegalización de AfD y la pérdida de sus fondos públicos.",
+          "fuentes": [
+            "https://www.bbc.co.uk/news/articles/cm7022219kl4o?at_medium=RSS&at_campaign=rss",
+            "https://elpais.com/internacional/2026-12-18/la-camara-alta-del-parlamento-aleman-aprueba-crear-un-grupo-de-trabajo-que-estudie-la-ilegalizacion-de-afd.html",
+            "https://www.dw.com/es/alemania-bundesrat-aprueba-examinar-una-ilegalización-de-afd/a-80261619?maca=spa-rss-sp-all-1122-xml-mrss"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-15",
-      "proximo_hito": "La presentación del presupuesto estatal de Sajonia-Anhalt y las eventuales impugnaciones judiciales del Gobierno federal en Berlín."
+      "ultima_fecha": "2026-12-18",
+      "proximo_hito": "La presentación del informe de conclusiones del grupo de trabajo prevista para antes del 1 de noviembre de 2027."
     },
     "crisis-presupuesto-francia": {
       "titulo": "Francia aprueba por decreto el presupuesto social y queda al borde de una moción de censura",
@@ -1050,7 +1081,46 @@
       ],
       "ultima_fecha": "2026-12-17",
       "proximo_hito": "El vencimiento del plazo en mayo fijado por el Ejecutivo comunitario para aplicar los cambios de diseño."
+    },
+    "aprobacion-farm-bill-eeuu": {
+      "titulo": "El Congreso de Estados Unidos aprueba la ley agrícola quinquenal y congela recortes al programa SNAP",
+      "primera_fecha": "2026-12-18",
+      "estado": "activo",
+      "historial": [
+        {
+          "fecha": "2026-12-18",
+          "edicion": 17,
+          "titular": "El Congreso de Estados Unidos aprueba la ley agrícola quinquenal y congela recortes al programa SNAP",
+          "resumen": "El Senado de Estados Unidos aprobó por 88 votos a 9 la ley agrícola quinquenal tras acordar posponer dos años el copago estatal de SNAP.",
+          "fuentes": [
+            "https://wtop.com/national/2026/12/senate-nearing-passage-of-5-year-farm-bill-to-bolster-food-and-agriculture-support/",
+            "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts"
+          ]
+        }
+      ],
+      "ultima_fecha": "2026-12-18",
+      "proximo_hito": "La firma presidencial por parte de Donald Trump para que el texto entre en vigor."
+    },
+    "naufragio-migrantes-lampedusa": {
+      "titulo": "Al menos quince migrantes mueren en un naufragio junto a las costas de Lampedusa",
+      "primera_fecha": "2026-12-18",
+      "estado": "activo",
+      "historial": [
+        {
+          "fecha": "2026-12-18",
+          "edicion": 17,
+          "titular": "Al menos quince migrantes mueren en un naufragio junto a las costas de Lampedusa",
+          "resumen": "Al menos 15 migrantes, entre ellos ocho mujeres y siete niños, murieron tras naufragar su lancha neumática frente a las costas de Lampedusa.",
+          "fuentes": [
+            "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
+            "https://elpais.com/internacional/2026-12-18/mas-de-una-decena-de-muertos-seis-de-ellos-menores-en-el-peor-naufragio-de-migrantes-del-ano-en-lampedusa.html",
+            "https://www.dw.com/en/at-least-15-people-drown-after-boat-capsizes-off-italy-s-lampedusa/a-80262717?maca=en-rss-en-all-1573-rdf"
+          ]
+        }
+      ],
+      "ultima_fecha": "2026-12-18",
+      "proximo_hito": "El resultado de las investigaciones judiciales italianas sobre las redes de tráfico de personas que operaron el traslado desde Libia."
     }
   },
-  "ultima_actualizacion": "2026-12-17"
+  "ultima_actualizacion": "2026-12-18"
 }
