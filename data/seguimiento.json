@@ -504,9 +504,18 @@
             "https://www.ft.com/content/4a7b60ce-8637-4c85-abb7-44bde0c1fb9f?syn-25a6b1a6=1",
             "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia"
           ]
+        },
+        {
+          "fecha": "2026-12-19",
+          "edicion": 18,
+          "titular": "Washington incluye en su lista negra a Megaspeed Indonesia por el desvío de chips a China",
+          "resumen": "El Departamento de Comercio estadounidense incluyó en su lista negra a la firma Megaspeed Indonesia y a decenas de entidades. La decisión se produce tras la comparecencia senatorial de Howard Lutnick, en medio del escrutinio sobre el desvío de semiconductores avanzados de Nvidia hacia China.",
+          "fuentes": [
+            "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-17",
+      "ultima_fecha": "2026-12-19",
       "proximo_hito": "La presentación formal de la acusación contra Alice Huang y el análisis de la correspondencia oficial solicitada al Ejecutivo."
     },
     "tensiones-mercosur-cumbre-montevideo": {
@@ -1116,11 +1125,77 @@
             "https://elpais.com/internacional/2026-12-18/mas-de-una-decena-de-muertos-seis-de-ellos-menores-en-el-peor-naufragio-de-migrantes-del-ano-en-lampedusa.html",
             "https://www.dw.com/en/at-least-15-people-drown-after-boat-capsizes-off-italy-s-lampedusa/a-80262717?maca=en-rss-en-all-1573-rdf"
           ]
+        },
+        {
+          "fecha": "2026-12-19",
+          "edicion": 18,
+          "titular": "Aumentan a 17 los muertos tras el naufragio de una barcaza junto a Lampedusa",
+          "resumen": "Los equipos de rescate elevaron a 17 las víctimas mortales del naufragio frente a Lampedusa tras recuperar los cuerpos de una mujer y una niña. Las autoridades continúan las labores de rastreo en la zona ante el temor de que existan más migrantes desaparecidos en el agua.",
+          "fuentes": [
+            "https://www.dw.com/es/aumentan-a-17-los-muertos-por-naufragio-de-barcaza-en-lampedusa/a-80266071?maca=spa-rss-sp-all-1122-xml-mrss"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-18",
+      "ultima_fecha": "2026-12-19",
       "proximo_hito": "El resultado de las investigaciones judiciales italianas sobre las redes de tráfico de personas que operaron el traslado desde Libia."
+    },
+    "seguridad-eeuu-corea-defensa": {
+      "titulo": "Trump amenaza con retirar tropas de Corea del Sur y proyecta una cumbre con Kim Jong-un en 2027",
+      "primera_fecha": "2026-12-19",
+      "estado": "activo",
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "edicion": 18,
+          "titular": "Trump amenaza con retirar tropas de Corea del Sur y proyecta una cumbre con Kim Jong-un en 2027",
+          "resumen": "Trump plantea formalmente a Lee Jae-myung la retirada de tropas si no hay acuerdo de compensación comercial y avanza que prevé reunirse con Kim Jong-un en 2027.",
+          "fuentes": [
+            "https://www.dw.com/en/trump-eyes-talks-with-north-korea-s-kim-jong-un-next-year/a-80265667?maca=en-rss-en-all-1573-rdf",
+            "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss"
+          ]
+        }
+      ],
+      "ultima_fecha": "2026-12-19",
+      "proximo_hito": "El inicio de las rondas bilaterales de coordinación en defensa y comercio exterior entre ambos gobiernos."
+    },
+    "anulacion-veto-archivos-epstein": {
+      "titulo": "El Congreso de Estados Unidos anula el veto de Donald Trump a la ley sobre los archivos de Jeffrey Epstein",
+      "primera_fecha": "2026-12-19",
+      "estado": "activo",
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "edicion": 18,
+          "titular": "El Congreso de Estados Unidos anula el veto de Donald Trump a la ley sobre los archivos de Jeffrey Epstein",
+          "resumen": "El Congreso anula el veto de Donald Trump y convierte en ley la Epstein Files Transparency Act II pese a las advertencias de Todd Blanche.",
+          "fuentes": [
+            "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+            "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony"
+          ]
+        }
+      ],
+      "ultima_fecha": "2026-12-19",
+      "proximo_hito": "El inicio de las comparecencias judiciales sobre la validez de los artículos recurridos por el Ejecutivo."
+    },
+    "censura-china-dune-dalai-lama": {
+      "titulo": "China suspende proyecciones de «Dune: Part Three» tras alusiones al Dalai Lama",
+      "primera_fecha": "2026-12-19",
+      "estado": "activo",
+      "historial": [
+        {
+          "fecha": "2026-12-19",
+          "edicion": 18,
+          "titular": "China suspende proyecciones de «Dune: Part Three» tras alusiones al Dalai Lama",
+          "resumen": "China cancela el preestreno en Beijing y pases de «Dune: Part Three» tras declaraciones de Jacqueline West sobre el Dalai Lama.",
+          "fuentes": [
+            "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+            "https://wtop.com/world/2026/12/china-cancels-dune-part-three-premiere-and-some-screenings/"
+          ]
+        }
+      ],
+      "ultima_fecha": "2026-12-19",
+      "proximo_hito": "El pronunciamiento oficial de los reguladores de Beijing sobre la autorización del estreno en salas comerciales a finales de mes."
     }
   },
-  "ultima_actualizacion": "2026-12-18"
+  "ultima_actualizacion": "2026-12-19"
 }

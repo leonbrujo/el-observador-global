@@ -1,7 +1,20 @@
 {
-  "ultima_edicion": "2026-12-18",
-  "total_ediciones": 17,
+  "ultima_edicion": "2026-12-19",
+  "total_ediciones": 18,
   "ediciones": [
+    {
+      "fecha": "2026-12-19",
+      "fecha_legible": "Sábado, 19 de diciembre de 2026",
+      "numero_edicion": 18,
+      "publicado": "2026-12-19T08:48:53-05:00",
+      "titular_principal": "Trump amenaza con retirar tropas de Corea del Sur y proyecta una cumbre con Kim Jong-un en 2027",
+      "titulares": [
+        "Trump amenaza con retirar tropas de Corea del Sur y proyecta una cumbre con Kim Jong-un en 2027",
+        "El Congreso de Estados Unidos anula el veto de Donald Trump a la ley sobre los archivos de Jeffrey Epstein",
+        "China suspende proyecciones de «Dune: Part Three» tras alusiones al Dalai Lama"
+      ],
+      "archivo": "data/ediciones/2026-12-19.json"
+    },
     {
       "fecha": "2026-12-18",
       "fecha_legible": "Viernes, 18 de diciembre de 2026",

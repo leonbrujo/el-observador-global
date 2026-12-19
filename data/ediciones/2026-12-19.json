@@ -1,0 +1,658 @@
+{
+  "version_esquema": 2,
+  "fecha": "2026-12-19",
+  "fecha_legible": "Sábado, 19 de diciembre de 2026",
+  "numero_edicion": 18,
+  "publicado": "2026-12-19T08:48:53-05:00",
+  "cierre_informativo": "2026-12-19T08:27-05:00",
+  "palabras": 2500,
+  "tiempo_lectura_min": 12,
+  "el_mundo_hoy": {
+    "resumen_ejecutivo": "El presidente de Estados Unidos, Donald Trump, condicionó la permanencia militar estadounidense en Corea del Sur a un equilibrio comercial y compensaciones fiscales, al tiempo que planteó reunirse con Kim Jong-un en 2027. Paralelamente, el Congreso estadounidense asestó una contundente derrota al Ejecutivo al anular con amplia mayoría bipartidista el veto presidencial a la ley de transparencia sobre los archivos de Jeffrey Epstein. En el plano internacional, China frenó proyecciones del filme «Dune: Part Three» por alusiones al Dalai Lama, mientras Francia desplegó 70.000 agentes ante crecientes protestas por el encarecimiento de la vida.",
+    "puntos_clave": [
+      "Trump amenaza con retirar las tropas de Corea del Sur si Seúl no reduce el déficit comercial bilateral de 90.000 millones de dólares.",
+      "El Capitolio anula el veto presidencial a la ley de archivos sobre Jeffrey Epstein con respaldo mayoritario de ambos partidos.",
+      "China suspende el preestreno y proyecciones anticipadas de «Dune: Part Three» tras menciones de su vestuario al Dalai Lama.",
+      "Francia moviliza a 70.000 policías y prohíbe marchas céntricas ante nuevas protestas convocadas por el coste de la vida.",
+      "Washington incluye a Megaspeed Indonesia en su lista negra por el presunto desvío de chips avanzados hacia China."
+    ]
+  },
+  "tres_grandes_noticias": [
+    {
+      "categoria": "Geopolítica",
+      "antetitulo": "Tensión estratégica en Asia Oriental",
+      "titular": "Trump amenaza con retirar tropas de Corea del Sur y proyecta una cumbre con Kim Jong-un en 2027",
+      "bajada": "El mandatario estadounidense condiciona la presencia militar de 28.500 efectivos al déficit comercial de 90.000 millones de dólares y anticipa un diálogo directo con Pionyang.",
+      "que_paso": "El presidente de Estados Unidos, Donald Trump, recibió en Mar-a-Lago a su homólogo surcoreano, Lee Jae-myung, y advirtió de que podría retirar las tropas estadounidenses de Corea del Sur si Seúl no alcanza un pacto para compensar el gasto militar y equilibrar el comercio bilateral. Trump anticipó además una eventual reunión con el mandatario norcoreano, Kim Jong-un, durante 2027.",
+      "por_que": "La Administración republicana vinculó de manera explícita el despliegue militar con el déficit comercial bilateral de 90.000 millones de dólares, exigiendo mayores aportes financieros directos del gobierno de Seúl para sostener la presencia defensiva en la península.",
+      "antecedentes": "Estados Unidos mantiene cerca de 28.500 efectivos apostados en Corea del Sur desde el final de la Guerra de Corea (1950-1953). Aunque Trump sugirió reunirse con Kim en la reciente cumbre de la APEC en territorio chino, la cita no prosperó y el líder norcoreano viajó a Pekín.",
+      "actores": "Donald Trump busca reducir el gasto militar exterior; Lee Jae-myung procura preservar la estabilidad regional y la alianza estratégica; Kim Jong-un explora margen de maniobra diplomática.",
+      "importancia": "Cuestiona los compromisos de defensa colectiva en Asia Oriental y sujeta garantías estratégicas a transacciones comerciales y fiscales.",
+      "consecuencias": "Genera incertidumbre económica y bursátil en Seúl, eleva los costos presupuestarios de defensa para el Estado surcoreano y abre fisuras en la disuasión frente al arsenal norcoreano.",
+      "que_observar": "Las negociaciones sobre el reparto de costes militares, las restricciones del Congreso estadounidense a la retirada de tropas y los contactos preparatorios para una cumbre con Pionyang.",
+      "seguimiento": {
+        "proceso_id": "seguridad-eeuu-corea-defensa",
+        "es_continuacion": false,
+        "antes_sabiamos": "",
+        "novedad": "Trump plantea formalmente a Lee Jae-myung la retirada de tropas si no hay acuerdo de compensación comercial y avanza que prevé reunirse con Kim Jong-un en 2027.",
+        "que_cambio": "El gasto militar de la alianza queda formalmente supeditado al desequilibrio en la balanza comercial bilateral entre Washington y Seúl.",
+        "incierto": "La respuesta presupuestaria de Seúl y la viabilidad legal de una retirada frente a las restricciones del Congreso estadounidense.",
+        "proximo_hito": "El inicio de las rondas bilaterales de coordinación en defensa y comercio exterior entre ambos gobiernos."
+      },
+      "fuentes": [
+        {
+          "id": "F097",
+          "nombre": "DW (English)",
+          "url": "https://www.dw.com/en/trump-eyes-talks-with-north-korea-s-kim-jong-un-next-year/a-80265667?maca=en-rss-en-all-1573-rdf",
+          "titulo": "Trump eyes talks with North Korea's Kim Jong Un 'next year'",
+          "publicado": "2026-12-19T09:22:00+00:00"
+        },
+        {
+          "id": "F102",
+          "nombre": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss",
+          "titulo": "Trump threatens to pull US troops from South Korea over trade deficit",
+          "publicado": "2026-12-19T08:55:02+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/5/59/President_Lee_Jae_Myung_20260306.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "ancho": 1400,
+        "alto": 1867,
+        "descripcion": "이재명 대통령",
+        "articulo_wikipedia": "Lee Jae Myung",
+        "autor": "Republic of Korea/플리커 / 대한민국 청와대",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:President_Lee_Jae_Myung_20260306.jpg",
+        "fecha_original": "2026-03-06",
+        "es_archivo": true
+      }
+    },
+    {
+      "categoria": "Instituciones",
+      "antetitulo": "Rebelión legislativa en el Capitolio",
+      "titular": "El Congreso de Estados Unidos anula el veto de Donald Trump a la ley sobre los archivos de Jeffrey Epstein",
+      "bajada": "Las dos cámaras legislativas desafían a la Casa Blanca para forzar al Departamento de Justicia a entregar expedientes del agresor sexual a las supervivientes.",
+      "que_paso": "El Congreso de Estados Unidos revocó el veto del presidente Donald Trump a la ley Epstein Files Transparency Act II, aprobando de forma definitiva la norma con amplias mayorías bipartidistas en la Cámara de Representantes y el Senado para forzar la desclasificación de más documentos sobre el difunto agresor sexual Jeffrey Epstein.",
+      "por_que": "La iniciativa legislativa busca obligar al Department of Justice a divulgar registros retenidos sobre la red de abusos de Jeffrey Epstein y habilita formalmente a las víctimas supervivientes a demandar ante los tribunales federales al propio Department of Justice si incumple con la entrega de información.",
+      "antecedentes": "A finales de 2025, Donald Trump firmó una primera ley de transparencia que resultó insuficiente para las víctimas y motivó este nuevo texto impulsado por el congresista Thomas Massie. El fiscal general Todd Blanche advirtió de que la ley contiene disposiciones inconstitucionales que el Ejecutivo impugnará en tribunales.",
+      "actores": "Donald Trump y el fiscal general Todd Blanche intentan frenar litigios contra funcionarios judiciales; Thomas Massie y las víctimas de Jeffrey Epstein exigen transparencia total sobre sus cómplices.",
+      "importancia": "Constituye una inusual y contundente derrota política para Donald Trump frente a su propia base republicana en el Capitolio antes de la nueva legislatura.",
+      "consecuencias": "Abre una prolongada batalla judicial promovida por Todd Blanche en nombre del Gobierno y eleva la tensión institucional dentro del Partido Republicano.",
+      "que_observar": "La presentación formal de las primeras demandas judiciales por parte del Department of Justice y el inicio de los recursos civiles de las supervivientes.",
+      "seguimiento": {
+        "proceso_id": "anulacion-veto-archivos-epstein",
+        "es_continuacion": false,
+        "antes_sabiamos": "",
+        "novedad": "El Congreso anula el veto de Donald Trump y convierte en ley la Epstein Files Transparency Act II pese a las advertencias de Todd Blanche.",
+        "que_cambio": "Las víctimas de Jeffrey Epstein obtienen una vía legal directa para demandar al Department of Justice si no entrega los archivos.",
+        "incierto": "El alcance de las impugnaciones judiciales de inconstitucionalidad anunciadas por el fiscal general Todd Blanche.",
+        "proximo_hito": "El inicio de las comparecencias judiciales sobre la validez de los artículos recurridos por el Ejecutivo."
+      },
+      "fuentes": [
+        {
+          "id": "F152",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/cwx2e25pp62vo?at_medium=RSS&at_campaign=rss",
+          "titulo": "Release of new Epstein files faces uncertain path even with new law, legal experts say",
+          "publicado": "2026-12-19T03:33:24+00:00"
+        },
+        {
+          "id": "F224",
+          "nombre": "NPR (Politics)",
+          "url": "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony",
+          "titulo": "Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing",
+          "publicado": "2026-12-18T12:24:39+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/AG_Todd_Blanche_Official_Portrait.jpg/1920px-AG_Todd_Blanche_Official_Portrait.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ancho": 1400,
+        "alto": 1750,
+        "descripcion": "Todd Blanche's Official AG Portrait taken in 2026",
+        "articulo_wikipedia": "Todd Blanche",
+        "autor": "Ryan M. Biller",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:AG_Todd_Blanche_Official_Portrait.jpg",
+        "fecha_original": "2026-08-10",
+        "es_archivo": true
+      }
+    },
+    {
+      "categoria": "Geopolítica",
+      "antetitulo": "Censura ideológica en China",
+      "titular": "China suspende proyecciones de «Dune: Part Three» tras alusiones al Dalai Lama",
+      "bajada": "Salas de cine cancelan pases previos y el preestreno oficial en Beijing después de que la diseñadora Jacqueline West admitiera haberse inspirado en el líder tibetano.",
+      "que_paso": "Autoridades y salas de cine de China cancelaron el preestreno oficial y diversas funciones anticipadas de la película «Dune: Part Three» en ciudades como Beijing, Shanghai y Shenzhen, tras desatarse una controversia por comentarios de su diseñadora de vestuario, Jacqueline West, vinculados a la figura del Dalai Lama.",
+      "por_que": "En una entrevista previa, Jacqueline West reveló que el atuendo monacal del personaje interpretado por Timothée Chalamet estuvo inspirado en túnicas del Dalai Lama, líder espiritual tibetano al que Beijing califica de separatista, lo que detonó el veto de los reguladores sobre el filme dirigido por Denis Villeneuve.",
+      "antecedentes": "El preestreno estaba programado en Beijing con la asistencia prevista de Denis Villeneuve antes del estreno comercial del 31 de diciembre. La distribuidora Legendary se disculpó a través de Weibo, atribuyendo las declaraciones a una interpretación artística personal de Jacqueline West ajena al estudio.",
+      "actores": "Los reguladores cinematográficos de Beijing aplican censura ideológica; Legendary busca salvaguardar su negocio en China; Denis Villeneuve dirige la película protagonizada por el actor Timothée Chalamet.",
+      "importancia": "Evidencia la estricta vigilancia política de Beijing sobre el mercado cinematográfico y el riesgo financiero que afrontan las grandes producciones occidentales ante sensibilidades sobre el Tíbet.",
+      "consecuencias": "Peligra la taquilla de «Dune: Part Three» en China, segundo mercado cinematográfico mundial, y se endurece la autocensura de los estudios de Hollywood para evitar conflictos diplomáticos.",
+      "que_observar": "La confirmación sobre si el estreno comercial general de «Dune: Part Three» se mantendrá el 31 de diciembre en China o sufrirá una prohibición definitiva.",
+      "seguimiento": {
+        "proceso_id": "censura-china-dune-dalai-lama",
+        "es_continuacion": false,
+        "antes_sabiamos": "",
+        "novedad": "China cancela el preestreno en Beijing y pases de «Dune: Part Three» tras declaraciones de Jacqueline West sobre el Dalai Lama.",
+        "que_cambio": "El despliegue comercial del mayor estreno cinematográfico de Hollywood en China queda condicionado por líneas rojas políticas tibetanas.",
+        "incierto": "Si la disculpa pública de Legendary bastará para levantar el bloqueo antes del 31 de diciembre.",
+        "proximo_hito": "El pronunciamiento oficial de los reguladores de Beijing sobre la autorización del estreno en salas comerciales a finales de mes."
+      },
+      "fuentes": [
+        {
+          "id": "F035",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+          "titulo": "Dune apologises for costume designer's comments after China premiere cancelled",
+          "publicado": "2026-12-19T12:37:58+00:00"
+        },
+        {
+          "id": "F064",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/world/2026/12/china-cancels-dune-part-three-premiere-and-some-screenings/",
+          "titulo": "China cancels ‘Dune: Part Three’ screenings after comments by costume designer on the Dalai Lama",
+          "publicado": "2026-12-19T11:58:32+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Denis_Villeneuve_at_the_Dune_Part_Three_fan_event%2C_Paris-03_%28cropped%29.jpg/1920px-Denis_Villeneuve_at_the_Dune_Part_Three_fan_event%2C_Paris-03_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ancho": 1400,
+        "alto": 1757,
+        "descripcion": "Denis Villeneuve at the Dune Part Three fan event, Paris",
+        "articulo_wikipedia": "Denis Villeneuve",
+        "autor": "Elyot Boudart",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_at_the_Dune_Part_Three_fan_event,_Paris-03_(cropped).jpg",
+        "fecha_original": "2026-12-07 19:46:23",
+        "es_archivo": true
+      }
+    }
+  ],
+  "otras_noticias": [
+    {
+      "categoria": "Europa",
+      "titular": "Francia despliega a 70.000 policías ante nuevas protestas por el coste de la vida",
+      "explicacion": "Las autoridades francesas movilizaron a 70.000 agentes y prohibieron concentraciones en el centro urbano ante convocatorias de sindicatos y estudiantes. Comercios desde París hasta Marsella blindaron sus escaparates frente al riesgo de disturbios, en un clima de malestar social por la carestía de la vida.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F034",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/world/2026/12/france-deploys-70000-police-and-imposes-restrictions-ahead-of-cost-of-living-protests/",
+          "titulo": "France deploys 70,000 police and imposes restrictions ahead of cost of living protests",
+          "publicado": "2026-12-19T12:38:29+00:00"
+        },
+        {
+          "id": "F053",
+          "nombre": "DW (English)",
+          "url": "https://www.dw.com/en/france-braces-for-fresh-cost-of-living-protests-before-christmas/a-80266005?maca=en-rss-en-all-1573-rdf",
+          "titulo": "France braces for fresh cost-of-living protests before Christmas",
+          "publicado": "2026-12-19T12:16:00+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Estados Unidos",
+      "titular": "El Gobierno de Estados Unidos tramita la deportación de 4.400 refugiados somalíes",
+      "explicacion": "La Administración Trump inició los trámites para expulsar a 4.400 ciudadanos somalíes que llegaron como refugiados y carecen de residencia permanente. El Departamento de Estado argumentó riesgos de seguridad nacional, mientras organizaciones críticas denunciaron que las autoridades federales retrasaron deliberadamente la tramitación de las tarjetas de residencia solicitadas.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F107",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/c60qjqldx1kxo?at_medium=RSS&at_campaign=rss",
+          "titulo": "US says thousands of Somali refugees could be deported",
+          "publicado": "2026-12-19T07:27:23+00:00"
+        },
+        {
+          "id": "F111",
+          "nombre": "DW (English)",
+          "url": "https://www.dw.com/en/trump-administration-moves-to-deport-4-400-somali-refugees/a-80265534?maca=en-rss-en-all-1573-rdf",
+          "titulo": "Trump administration moves to deport 4,400 Somali refugees",
+          "publicado": "2026-12-19T07:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Migración",
+      "titular": "Aumentan a 17 los muertos tras el naufragio de una barcaza junto a Lampedusa",
+      "explicacion": "Los equipos de rescate elevaron a 17 las víctimas mortales del naufragio frente a Lampedusa tras recuperar los cuerpos de una mujer y una niña. Las autoridades continúan las labores de rastreo en la zona ante el temor de que existan más migrantes desaparecidos en el agua.",
+      "proceso_id": "naufragio-migrantes-lampedusa",
+      "fuentes": [
+        {
+          "id": "F067",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/aumentan-a-17-los-muertos-por-naufragio-de-barcaza-en-lampedusa/a-80266071?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Aumentan a 17 los muertos por naufragio de barcaza en Lampedusa",
+          "publicado": "2026-12-19T11:53:00+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Comercio internacional",
+      "titular": "Washington incluye en su lista negra a Megaspeed Indonesia por el desvío de chips a China",
+      "explicacion": "El Departamento de Comercio estadounidense incluyó en su lista negra a la firma Megaspeed Indonesia y a decenas de entidades. La decisión se produce tras la comparecencia senatorial de Howard Lutnick, en medio del escrutinio sobre el desvío de semiconductores avanzados de Nvidia hacia China.",
+      "proceso_id": "contrabando-chips-nvidia-china",
+      "fuentes": [
+        {
+          "id": "F180",
+          "nombre": "CNBC (World)",
+          "url": "https://www.cnbc.com/2026/12/18/commerce-megaspeed-indonesia-lutnick-nvidia.html",
+          "titulo": "Commerce blacklists Megaspeed Indonesia, dozens more entities after Lutnick Senate hearing",
+          "publicado": "2026-12-18T21:38:05+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Deportes",
+      "titular": "River Plate y Belgrano definen el Trofeo de Campeones en Córdoba",
+      "explicacion": "El conjunto dirigido por Leonardo Ponzio y Belgrano definen en el estadio Mario Alberto Kempes el último certamen del fútbol argentino de 2026. El encuentro reedita una marcada rivalidad histórica y concederá al ganador el pase para disputar otras dos finales contra Boca Juniors en 2027.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F021",
+          "nombre": "Infobae (Deportes)",
+          "url": "https://www.infobae.com/deportes/2026/12/19/river-plate-y-belgrano-disputaran-la-final-del-trofeo-de-campeones-en-cordoba-hora-tv-posibles-formaciones-y-lo-que-hay-que-saber/",
+          "titulo": "River Plate y Belgrano disputarán la final del Trofeo de Campeones en Córdoba: hora, TV, posibles formaciones y lo que hay que saber",
+          "publicado": "2026-12-19T13:00:33+00:00"
+        },
+        {
+          "id": "F101",
+          "nombre": "Clarín (Deportes)",
+          "url": "https://www.clarin.com/deportes/river-belgrano-final-cargada-morbo-fantasma-descenso-revancha-trofeo-campeones-boca-espera_0_eN1gPzAYOh.html",
+          "titulo": "River y Belgrano, otra final cargada de morbo: del fantasma del descenso a la revancha por el Trofeo de Campeones, con Boca a la espera",
+          "publicado": "2026-12-19T08:57:52+00:00"
+        },
+        {
+          "id": "F160",
+          "nombre": "Olé (River Plate)",
+          "url": "https://www.ole.com.ar/futbol-primera/river-belgrano-trofeo-campeones-dia-hora-claves-ponzio-zielinski_0_Idq1TBmJki.html",
+          "titulo": "River y Belgrano, cara a cara otra vez: definen al campeón de campeones",
+          "publicado": "2026-12-19T01:48:35+00:00"
+        }
+      ]
+    }
+  ],
+  "el_mundo_conectado": {
+    "titulo": "La diplomacia transaccional y la presión fiscal redefinen los equilibrios estratégicos",
+    "hechos": [
+      "Donald Trump condicionó la permanencia de 28.500 tropas en Corea del Sur a reducir el déficit comercial de 90.000 millones de dólares y aumentar los aportes de Seúl.",
+      "El Departamento de Comercio de Estados Unidos sancionó a la firma Megaspeed Indonesia por el trasvase de chips avanzados hacia territorio chino.",
+      "Francia desplegó a 70.000 agentes de policía ante movilizaciones sociales y sindicales motivadas por el encarecimiento de la vida."
+    ],
+    "analisis": [
+      "La subordinación de las garantías de seguridad militar a los saldos comerciales y fiscales representa una mutación profunda en la arquitectura internacional. Al condicionar la presencia de 28.500 tropas en Corea del Sur a la reducción de un déficit de 90.000 millones de dólares, Washington traslada una lógica mercantil a la disuasión estratégica. Este enfoque no solo erosiona la credibilidad de los pactos de defensa colectiva, sino que impone presiones inmediatas sobre el gasto público de sus aliados, forzándolos a ampliar sus presupuestos de defensa en detrimento de la consolidación fiscal.",
+      "Esta dinámica transaccional interactúa con el endurecimiento de los controles comerciales sobre tecnologías críticas, donde las restricciones a semiconductores buscan preservar la hegemonía industrial frente a competidores estratégicos. Sin embargo, la reconfiguración forzada de suministros y el aumento del gasto en defensa coinciden con un entorno global de malestar social por el encarecimiento de la vida, evidenciado en las protestas urbanas en Francia. Las presiones distributivas y el riesgo fiscal se entrelazan así en la gobernanza contemporánea."
+    ],
+    "escenarios": [
+      "Que Seúl incremente sustancialmente sus partidas presupuestarias de defensa para preservar el despliegue estadounidense, restringiendo su margen de maniobra fiscal.",
+      "Que la imposición de nuevas barreras comerciales y listas negras tecnológicas provoque represalias regulatorias que encarezcan los componentes industriales.",
+      "Que la persistencia del descontento ciudadano por el coste de la vida complique los programas de consolidación presupuestaria en economías europeas."
+    ]
+  },
+  "que_hay_que_seguir": [
+    {
+      "fecha": "2026-12-24",
+      "evento": "Cierre temporal del Servicio de Ciudadanía e Inmigración de Estados Unidos (USCIS)",
+      "relevancia": "Suspenderá entrevistas migratorias y gestiones de residencia permanente, alterando los calendarios consulares y elevando los plazos de espera para solicitantes.",
+      "fuentes": [
+        {
+          "id": "F027",
+          "nombre": "La Nación (Argentina)",
+          "url": "https://www.lanacion.com.ar/estados-unidos/visas-y-tramites/noticias-del-uscis-hoy-la-advertencia-del-dhs-sobre-green-cards-y-citas-migratorias-suspendidas-o-nid15122026/",
+          "titulo": "Noticias del Uscis hoy: la advertencia del DHS sobre green cards y citas migratorias suspendidas en diciembre 2026",
+          "publicado": "2026-12-19T12:45:24+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-31",
+      "evento": "Audiencia judicial sobre proyectos urbanos de la Administración Trump en Washington D.C.",
+      "relevancia": "El tribunal evaluará la legalidad del procedimiento acelerado que busca aprobar obras federales antes de la asunción legislativa demócrata.",
+      "fuentes": [
+        {
+          "id": "F161",
+          "nombre": "WTOP (Local)",
+          "url": "https://wtop.com/dc/2026/12/judge-dubious-of-timing-of-dec-31-commission-hearing-on-trumps-dc-projects/",
+          "titulo": "Judge dubious of timing of Dec. 31 commission hearing on Trump’s DC projects",
+          "publicado": "2026-12-19T01:30:26+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-31",
+      "evento": "Fecha fijada para el estreno comercial general de «Dune: Part Three» en salas de China",
+      "relevancia": "Determinará si los organismos de censura en Beijing levantan el veto preventivo tras las disculpas de los estudios o bloquean el filme definitivamente.",
+      "fuentes": [
+        {
+          "id": "F035",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+          "titulo": "Dune apologises for costume designer's comments after China premiere cancelled",
+          "publicado": "2026-12-19T12:37:58+00:00"
+        },
+        {
+          "id": "F064",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/world/2026/12/china-cancels-dune-part-three-premiere-and-some-screenings/",
+          "titulo": "China cancels ‘Dune: Part Three’ screenings after comments by costume designer on the Dalai Lama",
+          "publicado": "2026-12-19T11:58:32+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "Sin fecha confirmada",
+      "evento": "Encuentro bilateral proyectado entre Donald Trump y el mandatario norcoreano Kim Jong-un",
+      "relevancia": "La eventual cumbre abriría una nueva etapa diplomática en la península coreana mientras Washington presiona financieramente a Seúl por el reparto de costes.",
+      "fuentes": [
+        {
+          "id": "F087",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/trump-espera-reunirse-con-el-líder-norcoreano-kim-jong-un-en-2027/a-80265861?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Trump espera reunirse con el líder norcoreano Kim Jong-un en 2027",
+          "publicado": "2026-12-19T10:07:00+00:00"
+        },
+        {
+          "id": "F097",
+          "nombre": "DW (English)",
+          "url": "https://www.dw.com/en/trump-eyes-talks-with-north-korea-s-kim-jong-un-next-year/a-80265667?maca=en-rss-en-all-1573-rdf",
+          "titulo": "Trump eyes talks with North Korea's Kim Jong Un 'next year'",
+          "publicado": "2026-12-19T09:22:00+00:00"
+        }
+      ]
+    }
+  ],
+  "washington_y_alrededores": {
+    "noticias_dmv": [
+      {
+        "tema": "Gobierno local y prioridades en Washington D.C.",
+        "titular": "Janeese Lewis George detalla sus prioridades para los primeros cien días",
+        "resumen": "La alcaldesa electa de Washington D.C., Janeese Lewis George, presentó su informe de prioridades para los primeros cien días de mandato. Su programa contempla medidas sobre costes de vivienda, mejoras escolares, seguridad pública y la apertura de opciones comerciales de alimentos frescos.",
+        "fuentes": [
+          {
+            "id": "F090",
+            "nombre": "WTOP (Local)",
+            "url": "https://wtop.com/dc/2026/12/dcs-mayor-elect-lays-out-her-agenda-for-the-first-100-days-in-office/",
+            "titulo": "Housing costs, schools and rats: DC Mayor-elect Janeese Lewis George outlines first 100-day priorities",
+            "publicado": "2026-12-19T10:02:27+00:00"
+          },
+          {
+            "id": "F185",
+            "nombre": "The Washington Post (Local)",
+            "url": "https://www.washingtonpost.com/dc-md-va/2026/12/18/getting-rid-rats-ice-among-lewis-georges-first-dc-priorities/",
+            "titulo": "Getting rid of rats and ICE among Lewis George’s first D.C. priorities",
+            "publicado": "2026-12-18T21:00:00+00:00"
+          }
+        ]
+      },
+      {
+        "tema": "Infraestructura vial en Virginia",
+        "titular": "La reparación del derrumbe en la I-64 costará unos 5 millones de dólares",
+        "resumen": "Las obras para reparar el desprendimiento de rocas en Afton Mountain, sobre la autopista interestatal 64, demandarán aproximadamente cinco millones de dólares. Mientras la calzada hacia el este reabrirá el lunes, los carriles en sentido oeste podrían permanecer cerrados hasta cuatro semanas.",
+        "fuentes": [
+          {
+            "id": "F183",
+            "nombre": "WTOP (Local)",
+            "url": "https://wtop.com/virginia/2026/12/afton-mountain-rockslide-repairs-estimated-at-5-million-westbound-i-64-closure-could-last-weeks/",
+            "titulo": "Afton Mountain rockslide repairs estimated at $5 million, westbound I-64 closure could last weeks",
+            "publicado": "2026-12-18T21:22:48+00:00"
+          }
+        ]
+      }
+    ],
+    "en_el_barrio": [
+      {
+        "zona": "Tenleytown",
+        "detalle": "El restaurante Cava, situado en el 4237 de Wisconsin Avenue NW, anunció su reapertura para el lunes 21 de diciembre tras concluir obras integrales de renovación y ampliación de sus instalaciones interiores y exteriores.",
+        "fuentes": [
+          {
+            "id": "F190",
+            "nombre": "PoPville",
+            "url": "https://www.popville.com/2026/12/dc-cava-tenleytown-reopens-monday-north-cleveland-park/",
+            "titulo": "Praise Be – CAVA Tenleytown Reopens Monday after MAJOR Renovation/Expansion!!",
+            "publicado": "2026-12-18T20:00:09+00:00"
+          }
+        ]
+      },
+      {
+        "zona": "Tenleytown",
+        "detalle": "Se instaló la nueva cartelería de The Big Greek Cafe en el 4531 de Wisconsin Avenue NW, local comercial que previamente albergó establecimientos como Maman Joon, Beefsteak y una sucursal de Radio Shack.",
+        "fuentes": [
+          {
+            "id": "F202",
+            "nombre": "PoPville",
+            "url": "https://www.popville.com/2026/12/big-greek-cafe-signage-up-dc-tenleytown/",
+            "titulo": "JUST IN: Big Greek Cafe Signage Up in Tenleytown!",
+            "publicado": "2026-12-18T17:00:57+00:00"
+          }
+        ]
+      }
+    ]
+  },
+  "rincon_millonario": {
+    "resumen": "River Plate se instaló en Córdoba para disputar ante Belgrano la final del Trofeo de Campeones, mientras la dirigencia planifica incorporaciones de jerarquía de cara a la Copa Libertadores 2027.",
+    "items": [
+      {
+        "protagonista": "Leonardo Ponzio",
+        "estado": "Confirmado",
+        "titular": "River define el Trofeo de Campeones frente a Belgrano en Córdoba",
+        "detalle": "El equipo dirigido por Leonardo Ponzio disputa este sábado la final del Trofeo de Campeones ante Belgrano en el estadio Mario Alberto Kempes. La victoria clasificaría a River a la Supercopa Argentina y a la Supercopa Internacional, ambas frente a Boca Juniors.",
+        "fuentes": [
+          {
+            "id": "F021",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/19/river-plate-y-belgrano-disputaran-la-final-del-trofeo-de-campeones-en-cordoba-hora-tv-posibles-formaciones-y-lo-que-hay-que-saber/",
+            "titulo": "River Plate y Belgrano disputarán la final del Trofeo de Campeones en Córdoba: hora, TV, posibles formaciones y lo que hay que saber",
+            "publicado": "2026-12-19T13:00:33+00:00"
+          },
+          {
+            "id": "F101",
+            "nombre": "Clarín (Deportes)",
+            "url": "https://www.clarin.com/deportes/river-belgrano-final-cargada-morbo-fantasma-descenso-revancha-trofeo-campeones-boca-espera_0_eN1gPzAYOh.html",
+            "titulo": "River y Belgrano, otra final cargada de morbo: del fantasma del descenso a la revancha por el Trofeo de Campeones, con Boca a la espera",
+            "publicado": "2026-12-19T08:57:52+00:00"
+          },
+          {
+            "id": "F160",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/futbol-primera/river-belgrano-trofeo-campeones-dia-hora-claves-ponzio-zielinski_0_Idq1TBmJki.html",
+            "titulo": "River y Belgrano, cara a cara otra vez: definen al campeón de campeones",
+            "publicado": "2026-12-19T01:48:35+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Nicolás Tagliafico",
+        "estado": "Rumor",
+        "titular": "Gestiones abiertas para incorporar al lateral de la selección argentina",
+        "detalle": "La directiva de River Plate abrió negociaciones para contratar al defensor Nicolás Tagliafico, quien milita en el Olympique de Lyon, con el objetivo de reforzar la defensa para la Libertadores 2027. La secretaría técnica también mantiene en carpeta al volante Cristian Medina.",
+        "fuentes": [
+          {
+            "id": "F021",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/19/river-plate-y-belgrano-disputaran-la-final-del-trofeo-de-campeones-en-cordoba-hora-tv-posibles-formaciones-y-lo-que-hay-que-saber/",
+            "titulo": "River Plate y Belgrano disputarán la final del Trofeo de Campeones en Córdoba: hora, TV, posibles formaciones y lo que hay que saber",
+            "publicado": "2026-12-19T13:00:33+00:00"
+          },
+          {
+            "id": "F209",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/18/river-plate-quiere-romper-el-mercado-de-pases-negocia-por-un-campeon-del-mundo-en-qatar-2022-y-por-una-ex-figura-de-boca-juniors/",
+            "titulo": "River Plate quiere romper el mercado de pases: negocia por un campeón del mundo en Qatar 2022 y por una ex figura de Boca Juniors",
+            "publicado": "2026-12-18T16:00:51+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Lucas Beltrán",
+        "estado": "Confirmado",
+        "titular": "Beltrán destacó la exigencia histórica del club antes de la final",
+        "detalle": "El delantero Lucas Beltrán afirmó en conferencia de prensa que el plantel llega con hambre competitiva para medirse con Belgrano. Además, reconoció que la posibilidad de clasificar a dos definiciones directas frente a Boca Juniors representa una motivación añadida para el grupo.",
+        "fuentes": [
+          {
+            "id": "F163",
+            "nombre": "Clarín (Deportes)",
+            "url": "https://www.clarin.com/deportes/river-vs-belgrano-campeones-cara-cara-hambre-gloria-lucas-beltran-advertencia-lucas-zelarayan_0_cKmF0rRCd3.html",
+            "titulo": "River vs. Belgrano, dos campeones cara a cara: el hambre de gloria de Lucas Beltrán y la advertencia de Lucas Zelarayán",
+            "publicado": "2026-12-19T00:52:47+00:00"
+          },
+          {
+            "id": "F164",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/futbol-primera/lucasbeltran-lucaszelarayan-river-belgrano-kempes_0_AKQrh8TglZ.html",
+            "titulo": "Beltrán y Zelarayan palpitaron el duelo mirando de reojo a Boca: \"Es una motivación extra\"",
+            "publicado": "2026-12-19T00:41:42+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Gonzalo Montiel",
+        "estado": "Confirmado",
+        "titular": "Montiel integró la delegación millonaria que arribó a la concentración cordobesa",
+        "detalle": "El defensor Gonzalo Montiel formó parte de los veintiocho futbolistas que viajaron a Córdoba y fue recibido con gran entusiasmo por los hinchas en el hotel. Su condición física se evaluará hasta último momento para determinar si participa en el encuentro decisivo.",
+        "fuentes": [
+          {
+            "id": "F168",
+            "nombre": "Clarín (Deportes)",
+            "url": "https://www.clarin.com/deportes/river-desato-fiesta-cordoba-final-belgrano-bengalas-ilusion-pedido-hinchas-campeones-mundo_0_jggZcHoeCr.html",
+            "titulo": "River desató una fiesta en Córdoba antes de la final con Belgrano: bengalas, ilusión y un pedido de los hinchas por más campeones del mundo",
+            "publicado": "2026-12-18T23:51:29+00:00"
+          },
+          {
+            "id": "F170",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-plate-leonardo-ponzio-trofeo-campeones-recibimiento-cordoba_0_7JTWLYDclv.html",
+            "titulo": "Locura por el campeón: el espectacular recibimiento a River en Córdoba",
+            "publicado": "2026-12-18T23:44:42+00:00"
+          }
+        ]
+      }
+    ]
+  },
+  "diccionario_contextual": [
+    {
+      "termino": "Epstein Files Transparency Act II",
+      "categoria": "Instituciones",
+      "definicion": "Iniciativa legislativa aprobada por el Congreso estadounidense para obligar al Departamento de Justicia a desclasificar y entregar registros sobre la red de abusos de Jeffrey Epstein."
+    },
+    {
+      "termino": "Department of Justice",
+      "categoria": "Instituciones",
+      "definicion": "Agencia ejecutiva federal de Estados Unidos encargada de hacer cumplir la ley y administrar la justicia, la cual enfrenta demandas de las víctimas de Jeffrey Epstein."
+    },
+    {
+      "termino": "APEC",
+      "categoria": "Instituciones",
+      "definicion": "Foro de Cooperación Económica Asia-Pacífico que promueve el libre comercio y la cooperación económica entre los países de la cuenca del Pacífico, escenario de cumbres internacionales."
+    },
+    {
+      "termino": "Megaspeed Indonesia",
+      "categoria": "Instituciones",
+      "definicion": "Firma incluida en la lista negra del Departamento de Comercio de Estados Unidos por el presunto desvío de chips y semiconductores avanzados hacia China."
+    },
+    {
+      "termino": "Legendary",
+      "categoria": "Instituciones",
+      "definicion": "Estudio cinematográfico y productora audiovisual estadounidense responsable de la saga \"Dune\", encargada de emitir disculpas públicas en China tras una controversia ideológica."
+    },
+    {
+      "termino": "Weibo",
+      "categoria": "Instituciones",
+      "definicion": "Plataforma de redes sociales de origen chino, similar a Twitter, utilizada por distribuidores internacionales para emitir comunicados oficiales y disculpas a la audiencia local."
+    },
+    {
+      "termino": "USCIS",
+      "categoria": "Instituciones",
+      "definicion": "Servicio de Ciudadanía e Inmigración de Estados Unidos, organismo federal cuyo cierre temporal altera entrevistas migratorias y calendarios consulares para solicitantes de residencia."
+    },
+    {
+      "termino": "Olympique de Lyon",
+      "categoria": "Instituciones",
+      "definicion": "Club de fútbol profesional de la primera división francesa desde donde se gestionan posibles incorporaciones de jugadores hacia equipos sudamericanos."
+    },
+    {
+      "termino": "Trofeo de Campeones",
+      "categoria": "Tratados",
+      "definicion": "Certamen oficial del fútbol argentino que enfrenta a los ganadores de los torneos locales para definir un título anual y accesos a otras supercopas."
+    },
+    {
+      "termino": "Copa Libertadores",
+      "categoria": "Tratados",
+      "definicion": "Competición internacional de clubes de fútbol más importante de América del Sur, organizada por la Conmebol, que condiciona la planificación de fichajes de los equipos."
+    },
+    {
+      "termino": "Dalai Lama",
+      "categoria": "Términos geopolíticos",
+      "definicion": "Líder espiritual del Tíbet en el exilio, considerado un separatista por el gobierno de Beijing, cuyas menciones en vestuarios cinematográficos provocan censura en China."
+    },
+    {
+      "termino": "Lampedusa",
+      "categoria": "Regiones",
+      "definicion": "Isla italiana en el mar Mediterráneo situada cerca del norte de África, convertida frecuentemente en punto crítico de llegada y naufragios de barcazas con migrantes."
+    },
+    {
+      "termino": "Mar-a-Lago",
+      "categoria": "Regiones",
+      "definicion": "Residencia y club privado en Florida propiedad de Donald Trump, utilizada recurrentemente como sede para reuniones diplomáticas con mandatarios extranjeros."
+    },
+    {
+      "termino": "Pionyang",
+      "categoria": "Regiones",
+      "definicion": "Capital de Corea del Norte, centro de toma de decisiones del régimen de Kim Jong-un y objetivo de contactos diplomáticos y cumbres con Estados Unidos."
+    },
+    {
+      "termino": "Beijing",
+      "categoria": "Regiones",
+      "definicion": "Capital de la República Popular China y centro político donde los reguladores cinematográficos aplican censura ideológica y controlan los estrenos comerciales."
+    },
+    {
+      "termino": "Tenleytown",
+      "categoria": "Regiones",
+      "definicion": "Barrio residencial y comercial situado en Washington D.C., conocido por la actividad en su corredor principal a lo largo de Wisconsin Avenue."
+    }
+  ],
+  "control_calidad": {
+    "modelo": "gemini-3.8-flash",
+    "bloques": {
+      "grandes": {
+        "correcciones": 2,
+        "intentos": 3,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-19T08:41:52-05:00"
+      },
+      "otras": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-19T08:43:28-05:00"
+      },
+      "local": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-19T08:45:58-05:00"
+      },
+      "sintesis": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-19T08:48:49-05:00"
+      }
+    },
+    "llamadas_gemini": 11,
+    "ejecuciones": 1,
+    "avisos": [
+      "Edición extensa: 2506 palabras (objetivo 1.200–1.500). Condensa C, F y G y acorta frases sin perder hechos."
+    ],
+    "elementos_retirados": [
+      "noticias_dmv[1] «Montgomery advierte un escenario fiscal complejo ante la propuesta esc»: cifras no presentes en las fuentes citadas: ['3960']. Elimínalas o cita la fuente que las contiene."
+    ],
+    "noticias_en_lote": 230,
+    "verificacion": "mecánica + verificador independiente por afirmación"
+  },
+  "correcciones": []
+}
