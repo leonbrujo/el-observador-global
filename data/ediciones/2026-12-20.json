@@ -1,0 +1,584 @@
+{
+  "version_esquema": 2,
+  "fecha": "2026-12-20",
+  "fecha_legible": "Domingo, 20 de diciembre de 2026",
+  "numero_edicion": 19,
+  "publicado": "2026-12-20T11:28:33-05:00",
+  "cierre_informativo": "2026-12-20T11:06-05:00",
+  "palabras": 2499,
+  "tiempo_lectura_min": 12,
+  "el_mundo_hoy": {
+    "resumen_ejecutivo": "La jornada internacional registra una agudización de tensiones políticas y bélicas en múltiples frentes. En Israel, masivas protestas impulsadas por la oposición de Benjamín Netanyahu contra el Gobierno de Gadi Eisenkot culminaron en violentos disturbios en Tel Aviv con decenas de policías heridos. Paralelamente, una ofensiva masiva con drones y misiles ucranianos paralizó el tránsito ferroviario del estratégico puente de Crimea. En Líbano, Hezbollah desafió frontalmente al Ejecutivo de Beirut movilizando a decenas de miles de seguidores contra el plan de desarme de sus milicias tras la incautación judicial de explosivos.",
+    "puntos_clave": [
+      "Disturbios en Tel Aviv dejan 43 policías heridos tras protestas de la oposición de Netanyahu contra Eisenkot.",
+      "Ucrania suspende el tráfico ferroviario en el puente de Crimea tras un ataque masivo con drones y misiles.",
+      "Decenas de miles de simpatizantes de Hezbollah marchan en Beirut para rechazar la orden de desarme estatal.",
+      "El Senado de Estados Unidos aprueba por 73 votos contra 25 la extensión de los poderes de vigilancia FISA.",
+      "Brasil designa al diplomático Audo Faleiro como nuevo ministro de Relaciones Exteriores a partir de enero."
+    ]
+  },
+  "tres_grandes_noticias": [
+    {
+      "categoria": "Oriente Próximo",
+      "antetitulo": "Tensión institucional en Israel",
+      "titular": "Eisenkot advierte de que no capitulará ante la ola de disturbios liderada por la derecha",
+      "bajada": "El primer ministro israelí condena los graves choques en Tel Aviv convocados por Benjamín Netanyahu, que dejaron 43 policías heridos y decenas de detenidos.",
+      "que_paso": "Miles de partidarios de la derecha y de Benjamín Netanyahu protagonizaron en Tel Aviv la protesta más violenta contra el nuevo Gobierno de Gadi Eisenkot. Los choques en la autopista Ayalon dejaron 43 policías heridos y 45 detenidos tras el lanzamiento de piedras, pirotecnia y barricadas con fuego.",
+      "por_que": "Netanyahu desconoce la legitimidad del Ejecutivo de coalición encabezado por Eisenkot, al reprocharle que dependa del respaldo parlamentario de partidos de la minoría árabe israelí, llamando abiertamente a derrocar el mandato en el parlamento y las calles.",
+      "antecedentes": "Eisenkot asumió el cargo tras desplazar a Netanyahu después de años de dominio conservador. La incorporación de sectores árabes en la ecuación de gobernabilidad desató una agresiva resistencia de la derecha y colonos ultranacionalistas de Cisjordania.",
+      "actores": "Eisenkot afirmó en el Consejo de Ministros que no capitulará ante la violencia. Su ministro de Seguridad, Yair Golan, acusó a Netanyahu de incitar ataques contra la policía, mientras el exmandatario prometió sostener la resistencia callejera.",
+      "importancia": "El choque expone una fractura institucional crítica en Israel, donde la ultraderecha desafía la legalidad del Ejecutivo y utiliza la agitación urbana masiva para forzar un colapso gubernamental anticipado.",
+      "consecuencias": "La polarización eleva el riesgo de violencia comunitaria interna y desestabiliza el funcionamiento estatal. Asimismo, amenaza la frágil cohesión de una coalición heterogénea ante presupuestos de seguridad crecientes y tensiones civiles constantes.",
+      "que_observar": "La respuesta policial ante nuevas convocatorias de la oposición, la firmeza de los socios árabes de la coalición y la actividad legislativa en la Knéset.",
+      "seguimiento": {
+        "proceso_id": "cambio-gobierno-israel-eisenkot",
+        "es_continuacion": true,
+        "antes_sabiamos": "Gadi Eisenkot asumió como primer ministro de Israel tras desbancar a Benjamín Netanyahu y formó una comisión investigadora estatal con respaldo parlamentario árabe.",
+        "novedad": "Disturbios violentos encabezados por seguidores de Netanyahu en Tel Aviv dejan 43 policías heridos y derivan en una advertencia de Eisenkot de no ceder a presiones.",
+        "que_cambio": "La oposición conservadora traslada su impugnación política a una confrontación callejera directa para buscar la caída inmediata del Ejecutivo.",
+        "incierto": "La resistencia de la coalición gobernante frente a los episodios de desobediencia civil y la capacidad de las fuerzas de seguridad para contener la violencia.",
+        "proximo_hito": "El debate parlamentario sobre medidas de orden público y la comparecencia de los mandos policiales ante la Knéset."
+      },
+      "fuentes": [
+        {
+          "id": "F041",
+          "nombre": "DW (English)",
+          "url": "https://www.dw.com/en/israel-eisenkot-won-t-surrender-after-violent-far-right-protests/a-80267265?maca=en-rss-en-all-1573-rdf",
+          "titulo": "Israel: Eisenkot 'won't surrender' after violent far-right protests",
+          "publicado": "2026-12-20T15:15:00+00:00"
+        },
+        {
+          "id": "F078",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/world/2026/12/israels-prime-minister-condemns-tel-aviv-protest-that-turned-violent/",
+          "titulo": "Israel’s prime minister condemns anti-government protest that turned violent",
+          "publicado": "2026-12-20T13:53:12+00:00"
+        },
+        {
+          "id": "F107",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+          "titulo": "Israeli PM Eisenkot says government 'will not surrender' as protests turn violent",
+          "publicado": "2026-12-20T11:14:22+00:00"
+        },
+        {
+          "id": "F122",
+          "nombre": "BBC Mundo",
+          "url": "https://www.bbc.com/mundo/articles/ck1ll542jv61o?at_medium=RSS&at_campaign=rss",
+          "titulo": "Violencia y decenas de heridos en protestas contra el nuevo gobierno en Israel convocadas por Netanyahu",
+          "publicado": "2026-12-20T09:51:40+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Gadi_Eisenkot_2_%28cropped%29.jpg/1920px-Gadi_Eisenkot_2_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ancho": 1400,
+        "alto": 1865,
+        "descripcion": "גדי איזנקוט",
+        "articulo_wikipedia": "Gadi Eisenkot",
+        "autor": "יהב טרודלר (Yahav Trudler - Yahav Studio‬‏)",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped).jpg",
+        "fecha_original": "2026-06-07",
+        "es_archivo": true
+      }
+    },
+    {
+      "categoria": "Guerra en Ucrania",
+      "antetitulo": "Ataques de largo alcance en el estrecho de Kerch",
+      "titular": "Ucrania paraliza el tráfico ferroviario en el puente de Crimea tras una ofensiva masiva",
+      "bajada": "El lanzamiento de más de 200 drones y misiles contra la infraestructura estratégica debilita el abastecimiento de Moscú a pocos días del cese al fuego navideño.",
+      "que_paso": "Las Fuerzas Armadas de Ucrania lanzaron una masiva ofensiva nocturna combinada con más de 200 drones y misiles contra el estratégico puente de Crimea sobre el estrecho de Kerch. El ataque golpeó la sección ferroviaria, forzando a suspender por completo el transporte de trenes.",
+      "por_que": "Kiev busca estrangular la logística de las fuerzas de ocupación y encarecer el reabastecimiento militar ruso en el sur, concentrando sus impactos sobre las zonas más vulnerables de la infraestructura del viaducto.",
+      "antecedentes": "Inaugurado por Vladímir Putin en 2018 tras la anexión unilateral de 2014, el viaducto de 19 kilómetros ya tenía el paso carretero clausurado desde noviembre. La incursión se produjo a pocos días de los altos el fuego pactados.",
+      "actores": "El Estado Mayor de Kiev reportó más de veinte impactos en el tendido férreo mediante misiles FP-5 Flamingo. En contraparte, la administración prorrusa de Serguéi Aksiónov confirmó el ataque y ordenó peritajes técnicos urgentes sobre la estructura.",
+      "importancia": "La vía de Kerch representaba la última arteria ferroviaria directa para sostener el frente sur; degradar su capacidad condiciona el despliegue del Kremlin y evidencia vulnerabilidades defensivas en zonas estratégicas de retaguardia.",
+      "consecuencias": "La acción eleva el coste logístico de Moscú y aceleró represalias con bombardeos rusos sobre redes eléctricas en Zaporiyia y nodos ferroviarios en Nikópol, dejando cuatro civiles muertos y decenas de miles sin suministro de energía.",
+      "que_observar": "La magnitud real del daño en los pilares de hormigón, la duración de la suspensión del servicio y el respeto a la tregua navideña anunciada.",
+      "seguimiento": {
+        "proceso_id": "escalada-rusia-ucrania-2026",
+        "es_continuacion": true,
+        "antes_sabiamos": "Rusia y Ucrania acordaron treguas navideñas parciales e intercambios de prisioneros mediadas por Washington tras sucesivas ofensivas sobre el puente de Kerch.",
+        "novedad": "Un ataque ucraniano con más de 200 proyectiles y drones paraliza totalmente el tráfico de trenes en el puente de Crimea.",
+        "que_cambio": "El corredor de transporte ferroviario de Kerch queda completamente suspendido, intensificando la presión sobre la logística de retaguardia rusa.",
+        "incierto": "El alcance de los daños en los cimientos de hormigón y el impacto que la ofensiva tendrá sobre el cumplimiento de la tregua navideña.",
+        "proximo_hito": "La entrada en vigor del cese al fuego temporal previsto del 24 al 26 de diciembre."
+      },
+      "fuentes": [
+        {
+          "id": "F022",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+          "titulo": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+          "publicado": "2026-12-20T15:50:30+00:00"
+        },
+        {
+          "id": "F038",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/world/2026/12/russia-kills-4-in-ukraine-as-kyiv-attacks-crimeas-kerch-bridge-with-200-drones-and-missiles/",
+          "titulo": "Russia kills 4 in Ukraine as Kyiv attacks Crimea’s Kerch Bridge with 200 drones and missiles",
+          "publicado": "2026-12-20T15:19:56+00:00"
+        },
+        {
+          "id": "F066",
+          "nombre": "Clarín (Lo último)",
+          "url": "https://www.clarin.com/mundo/200-drones-misiles-ucrania-volvio-atacar-puente-crimea_0_m3sMUv7AnH.html",
+          "titulo": "Con más de 200 drones y misiles, Ucrania volvió a atacar el puente de Crimea",
+          "publicado": "2026-12-20T14:36:02+00:00"
+        },
+        {
+          "id": "F093",
+          "nombre": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss",
+          "titulo": "Russian attacks on Zaporizhzhia kill 4; Ukraine attacks Crimea bridge again",
+          "publicado": "2026-12-20T13:05:44+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_13_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0_%281%29.jpg/1920px-%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_13_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ancho": 1400,
+        "alto": 1016,
+        "descripcion": "Crimean Bridge",
+        "articulo_wikipedia": "Crimean Bridge",
+        "autor": "Росавтодор",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:%D0%9A%D1%80%D1%8B%D0%BC%D1%81%D0%BA%D0%B8%D0%B9_%D0%BC%D0%BE%D1%81%D1%82_13_%D1%81%D0%B5%D0%BD%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2019_%D0%B3%D0%BE%D0%B4%D0%B0_(1).jpg",
+        "fecha_original": "2019-09-13 10:27:03",
+        "es_archivo": true
+      }
+    },
+    {
+      "categoria": "Oriente Próximo",
+      "antetitulo": "Tensión política en Beirut",
+      "titular": "Hezbollah desafía al Gobierno de Líbano con una multitudinaria manifestación en Beirut",
+      "bajada": "Decenas de miles de simpatizantes protestan contra la orden de desarme y la remisión judicial de un cargamento de explosivos.",
+      "que_paso": "Decenas de miles de simpatizantes de Hezbollah se manifestaron en Beirut frente a la sede gubernamental, en la mayor protesta contra el Estado en semanas. La concentración desplegó banderas amarillas y retratos de Hassan Nasrallah, registrándose disparos que dejaron al menos una víctima mortal.",
+      "por_que": "La marcha estalló tras remitir el Gobierno del primer ministro Nawaf Salam un cargamento decomisado de explosivos al alto tribunal de seguridad nacional. Hezbollah exigió devolver el material y denunció una capitulación ante Israel auspiciada por Estados Unidos.",
+      "antecedentes": "Debilitada tras recientes conflictos bélicos con Israel que diezmaron a su cúpula, Hezbollah afronta una resolución inédita en Beirut. Las autoridades revocaron la política que toleró su milicia y fijaron el desarme total de las organizaciones no estatales del país.",
+      "actores": "El presidente Joseph Aoun y Nawaf Salam ratificaron el desarme. En contraste, el líder de Hezbollah, Naim Qassem, llamó a expulsar al embajador Michel Issa, advirtió que la movilización no tiene límites y demandó frenar el rumbo político oficial.",
+      "importancia": "El pulso marca la confrontación más grave entre el movimiento chií y las instituciones libanesas en dos décadas, poniendo a prueba la autoridad real del Estado y del ejército en Beirut.",
+      "consecuencias": "Semanas de bloqueos en avenidas clave y accesos al aeropuerto de Beirut asfixian la precaria economía local, intensifican las tensiones sectarias y amenazan la estabilidad política mientras prosiguen las negociaciones fronterizas.",
+      "que_observar": "La resolución del tribunal sobre el arsenal incautado y la actuación militar frente a nuevas convocatorias en la capital.",
+      "seguimiento": {
+        "proceso_id": "protestas-hezbola-libano-desarme",
+        "es_continuacion": false,
+        "antes_sabiamos": "",
+        "novedad": "Decenas de miles de partidarios de Hezbollah marchan en Beirut contra el plan gubernamental de desarme tras incautarse explosivos de la milicia.",
+        "que_cambio": "El conflicto escala a manifestaciones frente a la sede gubernamental y presiones explícitas de la milicia contra el Ejecutivo libanés.",
+        "incierto": "La capacidad del Estado para mantener el secuestro judicial del arsenal y aplicar el desarme sin provocar una ruptura armada interna.",
+        "proximo_hito": "El pronunciamiento del alto tribunal libanés de seguridad nacional sobre el cargamento de explosivos incautado."
+      },
+      "fuentes": [
+        {
+          "id": "F010",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+          "titulo": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
+          "publicado": "2026-12-20T15:59:49+00:00"
+        },
+        {
+          "id": "F029",
+          "nombre": "DW (English)",
+          "url": "https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf",
+          "titulo": "Lebanon: Hezbollah stages large anti-government protest in Beirut",
+          "publicado": "2026-12-20T15:40:00+00:00"
+        },
+        {
+          "id": "F065",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/world/2026/12/hezbollah-supporters-stream-into-beirut-in-biggest-anti-government-protest-in-weeks/",
+          "titulo": "Hezbollah supporters stream into Beirut in biggest anti-government protest in weeks",
+          "publicado": "2026-12-20T14:39:43+00:00"
+        }
+      ]
+    }
+  ],
+  "otras_noticias": [
+    {
+      "categoria": "América Latina",
+      "titular": "Lula designa a Audo Faleiro como nuevo ministro de Relaciones Exteriores",
+      "explicacion": "El presidente brasileño Luiz Inácio Lula da Silva nombró al diplomático Audo Faleiro, de 61 años, como nuevo canciller. Faleiro reemplazará en el cargo a Mauro Vieira a partir del 5 de enero, fecha en que el mandatario iniciará formalmente su cuarto mandato al frente del gigante sudamericano.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F018",
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/america/america-latina/2026/12/20/lula-da-silva-nombro-a-audo-faleiro-como-nuevo-canciller-de-brasil/",
+          "titulo": "Lula da Silva nombró a Audo Faleiro como nuevo canciller de Brasil",
+          "publicado": "2026-12-20T15:57:12+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Estados Unidos",
+      "titular": "El Congreso renueva los poderes de vigilancia de seguridad nacional",
+      "explicacion": "El Senado de Estados Unidos aprobó por 73 votos contra 25 una extensión a corto plazo de los controvertidos instrumentos de vigilancia FISA, tras recibir el visto bueno de la Cámara de Representantes. La iniciativa pasa al despacho del presidente Donald Trump antes del cierre legislativo anual.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F035",
+          "nombre": "NPR (Politics)",
+          "url": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress",
+          "titulo": "Senate burns the midnight oil in last gasp of 119th Congress",
+          "publicado": "2026-12-20T15:23:20+00:00"
+        },
+        {
+          "id": "F083",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/national/2026/12/senate-passes-short-term-renewal-of-key-surveillance-law-giving-final-congressional-approval/",
+          "titulo": "US spy powers set for temporary extension as Congress gives final approval",
+          "publicado": "2026-12-20T13:37:55+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Oriente Medio",
+      "titular": "Jordania ejecuta a nueve condenados por terrorismo en su mayor tanda desde 2017",
+      "explicacion": "Las autoridades de Jordania ejecutaron en la horca a nueve convictos por terrorismo, incluidos los tres acusados del mortífero ataque contra una iglesia registrado en octubre. La medida constituye la mayor ejecución coordinada en el reino hachemita desde marzo de 2017, cuando quince reos fueron ajusticiados.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F128",
+          "nombre": "El País (Internacional)",
+          "url": "https://elpais.com/internacional/2026-12-20/jordania-ejecuta-a-los-tres-autores-del-ataque-mortal-contra-una-iglesia-el-pasado-octubre.html",
+          "titulo": "Jordania ejecuta a los tres autores del ataque mortal contra una iglesia el pasado octubre",
+          "publicado": "2026-12-20T09:27:30+00:00"
+        },
+        {
+          "id": "F168",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/nueve-personas-ejecutadas-en-jordania-por-cargos-de-terrorismo/a-80267285?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Nueve personas ejecutadas en Jordania por cargos de terrorismo",
+          "publicado": "2026-12-20T04:13:00+00:00"
+        }
+      ]
+    }
+  ],
+  "el_mundo_conectado": {
+    "titulo": "Fragilidad estatal y disrupción de infraestructuras críticas en zonas de conflicto",
+    "hechos": [
+      "El tráfico ferroviario sobre el puente de Crimea quedó suspendido tras una ofensiva masiva ucraniana con más de 200 drones y misiles, a la que siguieron bombardeos rusos contra la red eléctrica en Zaporiyia.",
+      "Decenas de miles de partidarios de Hezbollah se movilizaron en Beirut frente a la sede del Gobierno en rechazo a las medidas estatales de desarme y al decomiso judicial de un cargamento de explosivos.",
+      "Disturbios violentos encabezados por seguidores de Benjamín Netanyahu en Tel Aviv causaron heridas a 43 agentes policiales y provocaron decenas de arrestos frente al gabinete de Gadi Eisenkot."
+    ],
+    "analisis": [
+      "La simultaneidad de agresiones contra infraestructuras críticas y la agudización de tensiones políticas internas en Europa del Este y Oriente Próximo subrayan la fragilidad operativa y presupuestaria de los Estados en escenarios de alta conflictividad. La interrupción del tráfico ferroviario en el puente de Crimea obliga a Moscú a reconfigurar costosas rutas de abastecimiento logístico, al tiempo que las represalias rusas contra redes eléctricas en Zaporiyia elevan las presiones de gasto urgente para la reconstrucción de servicios esenciales en Ucrania.",
+      "En paralelo, los pulsos de poder en Beirut y Tel Aviv exhiben cómo la polarización civil debilita la capacidad de gestión fiscal en Oriente Próximo. Las masivas movilizaciones de Hezbollah amenazan con paralizar arterias comerciales estratégicas en el Líbano, erosionando una recaudación fiscal sumamente precaria y alejando la posibilidad de estabilización institucional. Por su parte, la escalada de disturbios en Israel no solo desafía la legitimidad de la coalición gubernamental de Eisenkot, sino que fuerza un incremento en los gastos de seguridad pública y eleva la incertidumbre financiera ante una potencial parálisis parlamentaria duradera."
+    ],
+    "escenarios": [
+      "Una prolongada interrupción ferroviaria en el estrecho de Kerch podría forzar a Moscú a desviar suministros por vías logísticas más vulnerables y onerosas antes de cualquier tregua.",
+      "La intensificación de las movilizaciones de Hezbollah podría derivar en bloqueos prolongados en Beirut, agravando las restricciones de liquidez del Estado libanés.",
+      "La persistencia de protestas violentas de la oposición israelí podría comprometer la cohesión de la coalición gobernante y dilatar la tramitación de medidas presupuestarias clave."
+    ]
+  },
+  "que_hay_que_seguir": [
+    {
+      "fecha": "2026-12-21",
+      "evento": "Cese de tareas convocado por la CGT en Buenos Aires",
+      "relevancia": "La medida de fuerza evaluará la capacidad de los gremios de transporte para alterar la actividad económica y medirá el acatamiento a los servicios mínimos exigidos por el Gobierno porteño.",
+      "fuentes": [
+        {
+          "id": "F021",
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/politica/2026/12/20/paro-de-la-cgt-que-servicios-se-veran-afectados-y-que-gremios-no-adhirieron-a-la-medida-de-fuerza/",
+          "titulo": "Paro de la CGT: qué servicios se verán afectados y qué gremios no adhirieron a la medida de fuerza",
+          "publicado": "2026-12-20T15:55:07+00:00"
+        },
+        {
+          "id": "F056",
+          "nombre": "Clarín (Lo último)",
+          "url": "https://www.clarin.com/politica/ciudad-intimo-gremios-transporte-cumplan-servicio-minimo-cese-tareas-cgt_0_XOs7gp6vXo.html",
+          "titulo": "La Ciudad intimó a los gremios de transporte para que cumplan con un servicio mínimo durante el cese de tareas de la CGT",
+          "publicado": "2026-12-20T14:55:14+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-31",
+      "evento": "Finalización formal de las operaciones de la misión FINUL en Líbano",
+      "relevancia": "El repliegue de los cascos azules de la ONU marcará una fase crítica para la seguridad fronteriza libanesa en plena pugna institucional por el desarme de Hezbollah.",
+      "fuentes": [
+        {
+          "id": "F185",
+          "nombre": "France 24 (Español)",
+          "url": "https://www.france24.com/es/video/20261220-onu-firma-acuerdo-que-establece-par%C3%A1metros-para-la-retirada-de-los-cascos-azules-en-l%C3%ADbano",
+          "titulo": "ONU firma acuerdo que establece parámetros para la retirada de los cascos azules en Líbano",
+          "publicado": "2026-12-20T01:22:44+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "2027-01-05",
+      "evento": "Asunción formal de Audo Faleiro en la Cancillería de Brasil",
+      "relevancia": "El cambio ministerial coincidirá con el inicio del cuarto mandato de Luiz Inácio Lula da Silva, redefiniendo las prioridades diplomáticas y comerciales de Brasil en el escenario internacional.",
+      "fuentes": [
+        {
+          "id": "F018",
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/america/america-latina/2026/12/20/lula-da-silva-nombro-a-audo-faleiro-como-nuevo-canciller-de-brasil/",
+          "titulo": "Lula da Silva nombró a Audo Faleiro como nuevo canciller de Brasil",
+          "publicado": "2026-12-20T15:57:12+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "Sin fecha confirmada",
+      "evento": "Entrada en vigor del cese al fuego navideño entre Rusia y Ucrania",
+      "relevancia": "La tregua temporal auspiciada internacionalmente pondrá a prueba la voluntad de desescalada entre Kiev y Moscú tras los intensos ataques cruzados contra infraestructuras energéticas y de transporte.",
+      "fuentes": [
+        {
+          "id": "F080",
+          "nombre": "France 24 (Español)",
+          "url": "https://www.france24.com/es/europa/20261220-en-directo-ataques-rusos-dejan-cuatro-muertos-en-zaporizhia-y-mosc%C3%BA-reporta-otros-tres-en-ataques-atribuidos-a-ucrania",
+          "titulo": "En directo: ataques rusos dejan cuatro muertos en Zaporizhia y Moscú reporta otros tres en ataques atribuidos a Ucrania",
+          "publicado": "2026-12-20T13:48:27+00:00"
+        },
+        {
+          "id": "F089",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/national/2026/12/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-russia-ceasefire-in-ukraine/",
+          "titulo": "Pope welcomes Christmas initiatives of Cuba prisoner release and Russia ceasefire in Ukraine",
+          "publicado": "2026-12-20T13:22:53+00:00"
+        }
+      ]
+    }
+  ],
+  "washington_y_alrededores": {
+    "noticias_dmv": [
+      {
+        "tema": "Transporte y finanzas locales",
+        "titular": "VRE planea alzas de tarifas y recorte de trenes por déficit operativo",
+        "resumen": "La junta del Virginia Railway Express aprobó un plan presupuestario para el ejercicio fiscal 2028 destinado a recortar un déficit del 15%. La medida contempla un aumento tarifario del 5% desde julio de 2027 y la reducción de 26 a 18 servicios diarios en las líneas de cercanías.",
+        "fuentes": [
+          {
+            "id": "F217",
+            "nombre": "WTOP (Local)",
+            "url": "https://wtop.com/virginia/2026/12/vre-proposes-higher-fares-fewer-commuter-trains-in-northern-virginia/",
+            "titulo": "VRE proposes higher fares, fewer commuter trains in Northern Virginia",
+            "publicado": "2026-12-19T20:58:29+00:00"
+          }
+        ]
+      },
+      {
+        "tema": "Política fiscal",
+        "titular": "Debaten revocar exenciones fiscales a centros de datos en Maryland",
+        "resumen": "Un informe legislativo reveló que la exención fiscal del impuesto sobre ventas a centros de datos costó a Maryland 121,5 millones de dólares el pasado ejercicio. Diversos líderes políticos, entre ellos el gobernador Wes Moore, impulsan ahora restablecer el gravamen del 6% para proteger la estabilidad financiera.",
+        "fuentes": [
+          {
+            "id": "F211",
+            "nombre": "WTOP (Local)",
+            "url": "https://wtop.com/maryland/2026/12/maryland-isnt-charging-data-centers-certain-taxes-it-could-cost-the-state-billions/",
+            "titulo": "Maryland isn’t charging data centers certain taxes. It could cost the state billions",
+            "publicado": "2026-12-19T22:59:30+00:00"
+          }
+        ]
+      },
+      {
+        "tema": "Servicios públicos e infraestructura",
+        "titular": "D.C. Water cancela la recomendación de hervir agua en Langdon y Woodridge",
+        "resumen": "La empresa D.C. Water levantó el aviso preventivo de hervir agua que afectaba a 425 clientes en los vecindarios de Langdon y Woodridge, en el noreste del Distrito. Las pruebas de laboratorio confirmaron la ausencia de bacterias coliformes tras haberse registrado una baja de presión en la red.",
+        "fuentes": [
+          {
+            "id": "F194",
+            "nombre": "WTOP (Local)",
+            "url": "https://wtop.com/dc/2026/12/boil-water-advisory-in-effect-for-area-near-northeast-dcs-langdon-woodridge-neighborhoods/",
+            "titulo": "Boil water advisory lifted for area near Northeast DC’s Langdon, Woodridge neighborhoods",
+            "publicado": "2026-12-20T01:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "en_el_barrio": []
+  },
+  "rincon_millonario": {
+    "resumen": "River Plate coronó el cierre de 2026 con una contundente victoria 4-0 ante Belgrano en Córdoba para adjudicarse el Trofeo de Campeones, su segundo título en una semana bajo la dirección de Leonardo Ponzio, apoyado en el rendimiento de juveniles afianzados y marcas estadísticas históricas.",
+    "items": [
+      {
+        "protagonista": "Leonardo Ponzio",
+        "estado": "Confirmado",
+        "titular": "Bicampeonato en Córdoba y ratificación técnica para 2027",
+        "detalle": "River Plate superó con autoridad a Belgrano por 4-0 en el estadio Mario Alberto Kempes y conquistó el Trofeo de Campeones. El entrenador santafesino, confirmado para la próxima temporada por el presidente Stéfano Di Carlo, sumó dos coronas en apenas una semana al frente del equipo profesional.",
+        "fuentes": [
+          {
+            "id": "F169",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/20/el-bano-de-agua-helada-que-recibio-ponzio-tras-su-segundo-titulo-como-dt-de-river-su-desafiante-frase-sobre-las-finales-ante-boca/",
+            "titulo": "El baño de agua helada que recibió Ponzio tras su segundo título como DT de River: su desafiante frase sobre las finales ante Boca",
+            "publicado": "2026-12-20T03:22:20+00:00"
+          },
+          {
+            "id": "F182",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/20/estallaron-los-memes-por-la-brillante-actuacion-del-river-de-ponzio-en-la-goleada-4-0-sobre-belgrano-en-el-trofeo-de-campeones/",
+            "titulo": "Estallaron los memes por la brillante actuación del “River de Ponzio” en la goleada 4-0 sobre Belgrano en el Trofeo de Campeones",
+            "publicado": "2026-12-20T01:28:46+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Santiago Beltrán",
+        "estado": "Confirmado",
+        "titular": "Marca histórica de vallas invictas bajo los tres palos",
+        "detalle": "El arquero de 22 años completó su partido oficial número 50 en River alcanzando 23 vallas invictas, registro que igualó la marca que ostentaba Franco Armani en el club. Tras la coronación, el guardameta confirmó públicamente su firme voluntad de continuar defendiendo el arco millonario durante 2027.",
+        "fuentes": [
+          {
+            "id": "F070",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-santiagobeltran-francoarmani-trofeodecampeones-belgrano-cordoba-kempes_0_bacvb6H0lD.html",
+            "titulo": "El histórico récord que igualó Santiago Beltrán en el arco de River en Córdoba",
+            "publicado": "2026-12-20T14:07:07+00:00"
+          },
+          {
+            "id": "F172",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/santiago-lucas-beltran-river-trofeo-campeones-belgrano_0_2C5ysORFBv.html",
+            "titulo": "La tremenda pregunta de Lucas Beltrán a Santi Beltrán",
+            "publicado": "2026-12-20T02:14:19+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Santiago Espíndola",
+        "estado": "Confirmado",
+        "titular": "Consolidación indiscutida en el centro del campo",
+        "detalle": "El volante central de 18 años ratificó su notable presente en la final del Kempes, donde completó 38 de 40 pases y sumó seis recuperaciones. El juvenil mantiene un registro perfecto desde su debut en Primera División: acumula seis victorias y dos títulos oficiales en idéntica cantidad de presentaciones.",
+        "fuentes": [
+          {
+            "id": "F110",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-plate-santiago-espindola-partidos-titulos-numeros-elogios-campeon-trofeo-campeones_0_O200aFm5O5.html",
+            "titulo": "El nuevo partidazo de Espíndola: sus tremendos números en sólo seis partidos y los elogios de todo River",
+            "publicado": "2026-12-20T11:00:11+00:00"
+          },
+          {
+            "id": "F189",
+            "nombre": "Clarín (Deportes)",
+            "url": "https://www.clarin.com/deportes/1x1-river-vs-belgrano-correa-10-montiel-gigante-juveniles-brillaron-final_0_TrH82kkkBN.html",
+            "titulo": "El 1x1 de River vs. Belgrano: un Correa de 10, Montiel gigante y dos juveniles que brillaron en la final",
+            "publicado": "2026-12-20T01:08:27+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Lionel Messi",
+        "estado": "Confirmado",
+        "titular": "Amistoso internacional agendado frente a Inter Miami",
+        "detalle": "El club programó para el 19 de enero de 2027 un cotejo de exhibición en el Monumental frente al Inter Miami de Lionel Messi. El evento servirá para presentar ante los simpatizantes los trofeos del Clausura y del Trofeo de Campeones obtenidos en el tramo final del año.",
+        "fuentes": [
+          {
+            "id": "F026",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-monumental-lionelmessi-intermiami-torneoclausura-trofeodecampeones_0_8TUB3pcIPm.html",
+            "titulo": "Cuándo vuelve a jugar River tras los dos títulos en el cierre de este 2026",
+            "publicado": "2026-12-20T15:44:25+00:00"
+          }
+        ]
+      }
+    ]
+  },
+  "diccionario_contextual": [
+    {
+      "termino": "puente de Crimea",
+      "categoria": "Infraestructura estratégica",
+      "definicion": "Viaducto de diecinueve kilómetros que conecta Rusia con la península anexionada de Crimea. Su infraestructura ferroviaria y de carreteras es vital para el abastecimiento militar ruso en el sur, convirtiéndose en un objetivo clave de los ataques ucranianos."
+    },
+    {
+      "termino": "FISA",
+      "categoria": "Término jurídico",
+      "definicion": "Ley de vigilancia de inteligencia extranjera de Estados Unidos. Sus poderes otorgan instrumentos legales controvertidos que permiten a las agencias de seguridad nacional realizar escuchas y recopilar información de inteligencia con fines antiterroristas y de seguridad."
+    },
+    {
+      "termino": "Hezbollah",
+      "categoria": "Organización político-militar",
+      "definicion": "Movimiento político y milicia chií libanesa respaldada por Irán. Su presencia armada y su reciente enfrentamiento con el Gobierno de Beirut por planes de desarme y almacenamiento de explosivos generan una grave crisis institucional interna."
+    },
+    {
+      "termino": "estrecho de Kerch",
+      "categoria": "Región geográfica",
+      "definicion": "Paso marítimo estratégico que conecta el mar de Azov con el mar Negro. Su control y las vías de transporte que lo cruzan son fundamentales para las rutas logísticas y el suministro militar en el conflicto entre Rusia y Ucrania."
+    },
+    {
+      "termino": "Knéset",
+      "categoria": "Institución política",
+      "definicion": "Parlamento unicameral del Estado de Israel. En este recinto se debaten las leyes, se ejerce el control sobre el poder ejecutivo y se discuten las medidas de orden público y los presupuestos en un contexto de alta polarización."
+    },
+    {
+      "termino": "Zaporiyia",
+      "categoria": "Región",
+      "definicion": "Óblast y ciudad ucraniana situada en el sur del país. Es un punto neurálgico de tensiones bélicas donde las redes eléctricas y las infraestructuras esenciales sufren constantes bombardeos rusos en respuesta a ofensivas militares."
+    },
+    {
+      "termino": "FINUL",
+      "categoria": "Institución internacional",
+      "definicion": "Fuerza interina de las Naciones Unidas en el Líbano. Es la misión de cascos azules desplegada en la zona fronteriza cuyo repliegue marca un momento crítico para la seguridad nacional y el control militar del territorio libanés."
+    },
+    {
+      "termino": "Nikópol",
+      "categoria": "Región",
+      "definicion": "Localidad ucraniana situada en la zona de influencia del frente sur. Funciona como un nodo ferroviario y energético estratégico que frecuentemente resulta afectado por los ataques y bombardeos cruzados de la guerra."
+    },
+    {
+      "termino": "Cisjordania",
+      "categoria": "Región geográfica",
+      "definicion": "Territorio palestino ocupado donde se concentra una fuerte presencia de colonos ultranacionalistas israelíes. Su situación política alimenta la resistencia y la agitación contra la coalición de gobierno actual en Israel."
+    },
+    {
+      "termino": "Beirut",
+      "categoria": "Región geográfica",
+      "definicion": "Capital y centro político de Líbano. Sede de la principal actividad gubernamental, concentra las masivas protestas callejeras y los bloqueos que desafían la estabilidad económica y la autoridad del Estado."
+    },
+    {
+      "termino": "Tel Aviv",
+      "categoria": "Región geográfica",
+      "definicion": "Principal centro urbano y económico de Israel. Sus autopistas y calles han sido escenario de violentas protestas y disturbios protagonizados por la oposición conservadora en contra de las políticas del actual Ejecutivo."
+    },
+    {
+      "termino": "Virginia Railway Express",
+      "categoria": "Institución",
+      "definicion": "Sistema de trenes de cercanías estadounidense que opera en Virginia. Enfrenta un déficit operativo que la ha llevado a planificar aumentos de tarifas y recortes drásticos en sus servicios diarios para equilibrar sus finanzas."
+    }
+  ],
+  "control_calidad": {
+    "modelo": "gemini-3.8-flash",
+    "bloques": {
+      "grandes": {
+        "correcciones": 2,
+        "intentos": 3,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-20T11:19:55-05:00"
+      },
+      "otras": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-20T11:22:47-05:00"
+      },
+      "local": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-20T11:26:34-05:00"
+      },
+      "sintesis": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-20T11:28:28-05:00"
+      }
+    },
+    "llamadas_gemini": 10,
+    "ejecuciones": 1,
+    "avisos": [
+      "Edición extensa: 2504 palabras (objetivo 1.200–1.500). Condensa C, F y G y acorta frases sin perder hechos.",
+      "Sin fotografía libre y pertinente para «Hezbollah desafía al Gobierno de Líbano con una multitudinar»."
+    ],
+    "elementos_retirados": [
+      "otras_noticias[0] «River Plate conquista el Trofeo de Campeones tras golear a Belgrano»: cifras no presentes en las fuentes citadas: ['74']. Elimínalas o cita la fuente que las contiene.",
+      "Verificación de datos — otras_noticias[1]: «Belgrado pidió asistencia internacional para esclarecer el siniestro» → Ninguna de las fuentes citadas menciona que Belgrado haya solicitado asistencia internacional para esclarecer la explosión. (no_respaldada). Corrige según las fuentes citadas o elimina la afirmación."
+    ],
+    "noticias_en_lote": 230,
+    "verificacion": "mecánica + verificador independiente por afirmación"
+  },
+  "correcciones": []
+}

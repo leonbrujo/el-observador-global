@@ -1,7 +1,20 @@
 {
-  "ultima_edicion": "2026-12-19",
-  "total_ediciones": 18,
+  "ultima_edicion": "2026-12-20",
+  "total_ediciones": 19,
   "ediciones": [
+    {
+      "fecha": "2026-12-20",
+      "fecha_legible": "Domingo, 20 de diciembre de 2026",
+      "numero_edicion": 19,
+      "publicado": "2026-12-20T11:28:33-05:00",
+      "titular_principal": "Eisenkot advierte de que no capitulará ante la ola de disturbios liderada por la derecha",
+      "titulares": [
+        "Eisenkot advierte de que no capitulará ante la ola de disturbios liderada por la derecha",
+        "Ucrania paraliza el tráfico ferroviario en el puente de Crimea tras una ofensiva masiva",
+        "Hezbollah desafía al Gobierno de Líbano con una multitudinaria manifestación en Beirut"
+      ],
+      "archivo": "data/ediciones/2026-12-20.json"
+    },
     {
       "fecha": "2026-12-19",
       "fecha_legible": "Sábado, 19 de diciembre de 2026",

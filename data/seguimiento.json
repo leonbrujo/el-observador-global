@@ -216,10 +216,22 @@
             "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
             "https://elpais.com/internacional/2026-12-18/un-nuevo-bombardeo-contra-el-puente-de-crimea-esencial-para-rusia-interrumpe-el-paso-de-trenes-a-la-peninsula-ocupada.html"
           ]
+        },
+        {
+          "fecha": "2026-12-20",
+          "edicion": 19,
+          "titular": "Ucrania paraliza el tráfico ferroviario en el puente de Crimea tras una ofensiva masiva",
+          "resumen": "Un ataque ucraniano con más de 200 proyectiles y drones paraliza totalmente el tráfico de trenes en el puente de Crimea.",
+          "fuentes": [
+            "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
+            "https://wtop.com/world/2026/12/russia-kills-4-in-ukraine-as-kyiv-attacks-crimeas-kerch-bridge-with-200-drones-and-missiles/",
+            "https://www.clarin.com/mundo/200-drones-misiles-ucrania-volvio-atacar-puente-crimea_0_m3sMUv7AnH.html",
+            "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-18",
-      "proximo_hito": "La ejecución de las siguientes fases del canje de prisioneros en los próximos días para alcanzar la cifra total convenida."
+      "ultima_fecha": "2026-12-20",
+      "proximo_hito": "La entrada en vigor del cese al fuego temporal previsto del 24 al 26 de diciembre."
     },
     "supremo-eeuu-segunda-enmienda": {
       "titulo": "El Tribunal Supremo de Estados Unidos evalúa la constitucionalidad de las prohibiciones a los fusiles semiautomáticos",
@@ -880,10 +892,22 @@
             "https://www.aljazeera.com/news/2026/12/17/different-faces-same-policies-how-israel-approved-3000-west-bank-units?traffic_source=rss",
             "https://www.bbc.co.uk/news/articles/c5gm3327y983o?at_medium=RSS&at_campaign=rss"
           ]
+        },
+        {
+          "fecha": "2026-12-20",
+          "edicion": 19,
+          "titular": "Eisenkot advierte de que no capitulará ante la ola de disturbios liderada por la derecha",
+          "resumen": "Disturbios violentos encabezados por seguidores de Netanyahu en Tel Aviv dejan 43 policías heridos y derivan en una advertencia de Eisenkot de no ceder a presiones.",
+          "fuentes": [
+            "https://www.dw.com/en/israel-eisenkot-won-t-surrender-after-violent-far-right-protests/a-80267265?maca=en-rss-en-all-1573-rdf",
+            "https://wtop.com/world/2026/12/israels-prime-minister-condemns-tel-aviv-protest-that-turned-violent/",
+            "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
+            "https://www.bbc.com/mundo/articles/ck1ll542jv61o?at_medium=RSS&at_campaign=rss"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-17",
-      "proximo_hito": "La votación en el Consejo de Seguridad de la ONU sobre la renovación del mandato de la misión UNDOF."
+      "ultima_fecha": "2026-12-20",
+      "proximo_hito": "El debate parlamentario sobre medidas de orden público y la comparecencia de los mandos policiales ante la Knéset."
     },
     "dimision-primer-ministro-belgica": {
       "titulo": "Bart De Wever dimite como primer ministro de Bélgica tras fracasar la negociación del presupuesto",
@@ -1195,7 +1219,27 @@
       ],
       "ultima_fecha": "2026-12-19",
       "proximo_hito": "El pronunciamiento oficial de los reguladores de Beijing sobre la autorización del estreno en salas comerciales a finales de mes."
+    },
+    "protestas-hezbola-libano-desarme": {
+      "titulo": "Hezbollah desafía al Gobierno de Líbano con una multitudinaria manifestación en Beirut",
+      "primera_fecha": "2026-12-20",
+      "estado": "activo",
+      "historial": [
+        {
+          "fecha": "2026-12-20",
+          "edicion": 19,
+          "titular": "Hezbollah desafía al Gobierno de Líbano con una multitudinaria manifestación en Beirut",
+          "resumen": "Decenas de miles de partidarios de Hezbollah marchan en Beirut contra el plan gubernamental de desarme tras incautarse explosivos de la milicia.",
+          "fuentes": [
+            "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss",
+            "https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf",
+            "https://wtop.com/world/2026/12/hezbollah-supporters-stream-into-beirut-in-biggest-anti-government-protest-in-weeks/"
+          ]
+        }
+      ],
+      "ultima_fecha": "2026-12-20",
+      "proximo_hito": "El pronunciamiento del alto tribunal libanés de seguridad nacional sobre el cargamento de explosivos incautado."
     }
   },
-  "ultima_actualizacion": "2026-12-19"
+  "ultima_actualizacion": "2026-12-20"
 }
