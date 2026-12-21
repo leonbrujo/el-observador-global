@@ -3,7 +3,7 @@
     "la-derecha-alcanza-la-mayoria-absoluta-y-provoca-l": {
       "titulo": "La derecha alcanza la mayoría absoluta y provoca la dimisión de Pedro Sánchez",
       "primera_fecha": "2026-11-30",
-      "ultima_fecha": "2026-12-03",
+      "ultima_fecha": "2026-12-21",
       "estado": "activo",
       "historial": [
         {
@@ -24,8 +24,21 @@
             "https://www.lanacion.com.ar/el-mundo/nunez-feijoo-y-abascal-se-reunieron-por-primera-vez-para-formar-gobierno-lo-mas-pronto-posible-nid03122026/",
             "https://www.france24.com/es/europa/20261203-el-pp-y-vox-abren-las-negociaciones-para-formar-gobierno-en-espa%C3%B1a-tras-su-mayor%C3%ADa-parlamentaria"
           ]
+        },
+        {
+          "fecha": "2026-12-21",
+          "edicion": 20,
+          "titular": "Sánchez indulta al exfiscal general e intensifica la pugna institucional con el bloque de Feijóo",
+          "resumen": "El Gobierno saliente de Pedro Sánchez concedió un indulto parcial al exfiscal general del Estado Álvaro García Ortiz, condenado por revelación de secretos.",
+          "fuentes": [
+            "https://www.france24.com/es/europa/20261221-el-gobierno-de-s%C3%A1nchez-indulta-al-ex-fiscal-general-y-tensa-el-traspaso-de-poder-en-espa%C3%B1a",
+            "https://www.france24.com/es/video/20261221-espa%C3%B1a-pedro-s%C3%A1nchez-indulta-al-exfiscal-general-del-estado-%C3%A1lvaro-garc%C3%ADa-ortiz",
+            "https://www.ft.com/content/a825e21c-fd4d-4f74-bba3-a2dc296953e9?syn-25a6b1a6=1",
+            "https://elpais.com/economia/2026-12-21/el-gobierno-prorroga-el-triple-escudo-a-familias-y-empresas-que-pp-y-vox-deberan-convalidar.html"
+          ]
         }
-      ]
+      ],
+      "proximo_hito": "La sesión de constitución de las nuevas Cortes Generales el 23 de diciembre y el debate de investidura del nuevo Gobierno."
     },
     "el-tribunal-de-apelacion-ratifica-la-condena-de-ci": {
       "titulo": "El Tribunal de Apelación ratifica la condena de cinco años de prisión para Nicolas Sarkozy",
@@ -614,10 +627,21 @@
             "https://www.infobae.com/america/mundo/2026/12/18/el-regimen-de-iran-le-exige-a-la-poblacion-que-ahorre-gas-en-medio-del-frio-y-la-escasez-producida-por-el-conflicto-con-eeuu/",
             "https://www.dw.com/es/economía-iraní-se-contrae-un-10-8-en-seis-meses-en-plena-guerra/a-80260975?maca=spa-rss-sp-all-1122-xml-mrss"
           ]
+        },
+        {
+          "fecha": "2026-12-21",
+          "edicion": 20,
+          "titular": "El Senado bloquea el presupuesto de defensa por el conflicto con Irán en una votación sin precedentes en seis décadas",
+          "resumen": "El Senado estadounidense bloqueó la Ley de Autorización de Defensa Nacional de 1,1 billones de dólares debido al rechazo demócrata a financiar la guerra contra Irán.",
+          "fuentes": [
+            "https://www.aljazeera.com/news/2026/12/21/trump-says-iran-given-hope-certificate-after-pentagon-funding-bill-fails?traffic_source=rss",
+            "https://www.npr.org/2026/12/21/g-s1-160662/gop-led-congress-tackles-its-last-priorities-and-israels-protests-turn-violent",
+            "https://www.npr.org/2026/12/20/nx-s1-6081483/a-surge-of-productivity-in-the-senate-as-unified-republican-control-of-washington-ends"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-18",
-      "proximo_hito": "El pronunciamiento formal del Departamento de Defensa estadounidense y las medidas de legítima defensa que adopte el gobierno kuwaití."
+      "ultima_fecha": "2026-12-21",
+      "proximo_hito": "El inicio de sesiones del nuevo Congreso en enero con mayoría demócrata y el debate sobre los límites legales al financiamiento militar."
     },
     "ataque-separatista-reko-diq": {
       "titulo": "Un asalto separatista a una mina en Pakistán deja cinco muertos y rehenes internacionales",
@@ -904,10 +928,20 @@
             "https://www.bbc.co.uk/news/articles/cqp9d9l7lxr5o?at_medium=RSS&at_campaign=rss",
             "https://www.bbc.com/mundo/articles/ck1ll542jv61o?at_medium=RSS&at_campaign=rss"
           ]
+        },
+        {
+          "fecha": "2026-12-21",
+          "edicion": 20,
+          "titular": "Ataques israelíes contra un refugio de la ONU en Gaza dejan tres muertos y elevan la tensión humanitaria",
+          "resumen": "Ataques de artillería israelíes contra un refugio de la UNRWA en Ciudad de Gaza mataron a tres civiles, elevando a más de 40 los fallecidos bajo el mandato de Eisenkot, mientras dos bebés murieron por hipotermia.",
+          "fuentes": [
+            "https://elpais.com/internacional/2026-12-21/dos-bebes-mueren-por-hipotermia-en-gaza-y-ya-son-cinco-en-el-ultimo-mes.html",
+            "https://www.aljazeera.com/news/2026/12/21/at-least-three-killed-after-israel-shells-unrwa-building-in-gaza?traffic_source=rss"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-20",
-      "proximo_hito": "El debate parlamentario sobre medidas de orden público y la comparecencia de los mandos policiales ante la Knéset."
+      "ultima_fecha": "2026-12-21",
+      "proximo_hito": "El debate parlamentario sobre medidas de orden público en la Knéset y el seguimiento del plan de paz con intermediación egipcia."
     },
     "dimision-primer-ministro-belgica": {
       "titulo": "Bart De Wever dimite como primer ministro de Bélgica tras fracasar la negociación del presupuesto",
@@ -1241,5 +1275,5 @@
       "proximo_hito": "El pronunciamiento del alto tribunal libanés de seguridad nacional sobre el cargamento de explosivos incautado."
     }
   },
-  "ultima_actualizacion": "2026-12-20"
+  "ultima_actualizacion": "2026-12-21"
 }

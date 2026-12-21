@@ -1,7 +1,20 @@
 {
-  "ultima_edicion": "2026-12-20",
-  "total_ediciones": 19,
+  "ultima_edicion": "2026-12-21",
+  "total_ediciones": 20,
   "ediciones": [
+    {
+      "fecha": "2026-12-21",
+      "fecha_legible": "Lunes, 21 de diciembre de 2026",
+      "numero_edicion": 20,
+      "publicado": "2026-12-21T15:45:47-05:00",
+      "titular_principal": "El Senado bloquea el presupuesto de defensa por el conflicto con Irán en una votación sin precedentes en seis décadas",
+      "titulares": [
+        "El Senado bloquea el presupuesto de defensa por el conflicto con Irán en una votación sin precedentes en seis décadas",
+        "Ataques israelíes contra un refugio de la ONU en Gaza dejan tres muertos y elevan la tensión humanitaria",
+        "Sánchez indulta al exfiscal general e intensifica la pugna institucional con el bloque de Feijóo"
+      ],
+      "archivo": "data/ediciones/2026-12-21.json"
+    },
     {
       "fecha": "2026-12-20",
       "fecha_legible": "Domingo, 20 de diciembre de 2026",
