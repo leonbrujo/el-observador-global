@@ -1,0 +1,639 @@
+{
+  "version_esquema": 2,
+  "fecha": "2026-12-22",
+  "fecha_legible": "Martes, 22 de diciembre de 2026",
+  "numero_edicion": 21,
+  "publicado": "2026-12-22T13:46:15-05:00",
+  "cierre_informativo": "2026-12-22T12:57-05:00",
+  "palabras": 2636,
+  "tiempo_lectura_min": 13,
+  "el_mundo_hoy": {
+    "resumen_ejecutivo": "El Congreso de Estados Unidos aprobó un estricto paquete legislativo para blindar las exportaciones de semiconductores avanzados frente a China, imponiendo sistemas de rastreo y desatando caídas bursátiles en el sector tecnológico. En el plano diplomático, el nuevo primer ministro israelí, Gadi Eisenkot, mantuvo en Florida su primera reunión bilateral con Donald Trump para coordinar estrategias sobre Irán y Gaza. Simultáneamente, el Consejo de Seguridad de la ONU designó a Catherine Pollard como jefa interina tras meses de parálisis, y la justicia argentina condenó a seis miembros del equipo médico de Diego Maradona.",
+    "puntos_clave": [
+      "El Congreso estadounidense aprobó imponer rastreadores físicos y controles severos a las exportaciones de microchips hacia adversarios estratégicos.",
+      "Donald Trump y Gadi Eisenkot alinearon posturas en Florida sobre la crisis con Irán y el plan de paz para Gaza.",
+      "El Consejo de Seguridad de la ONU acordó encomendar la secretaría general de forma interina a la administradora guyanesa Catherine Pollard.",
+      "La justicia argentina impuso condenas de entre tres y diez años de prisión a seis integrantes del equipo médico de Diego Maradona.",
+      "El Tribunal Supremo de España ratificó la condena por agresión sexual impuesta a Luis Rubiales tras el Mundial femenino de 2023."
+    ]
+  },
+  "tres_grandes_noticias": [
+    {
+      "categoria": "Geopolítica y tecnología",
+      "antetitulo": "CONTROLES A LA EXPORTACIÓN DE TECNOLOGÍA",
+      "titular": "El Congreso de Estados Unidos aprueba blindar los chips avanzados frente a China",
+      "bajada": "La norma exige rastreadores obligatorios en semiconductores de inteligencia artificial y limita las ventas internacionales tras el escándalo de Nvidia.",
+      "que_paso": "La Cámara de Representantes de Estados Unidos aprobó por unanimidad un paquete legislativo que restringe severamente las exportaciones de semiconductores avanzados de inteligencia artificial y maquinaria especializada. Tras recibir el visto bueno del Senado durante el fin de semana, la norma quedó lista para la promulgación presidencial de Donald Trump.",
+      "por_que": "La medida busca bloquear el flujo de tecnología de vanguardia hacia adversarios geopolíticos, exigiendo la incorporación de localizadores en los componentes de cómputo y fijando cuotas más rígidas para evitar transferencias no autorizadas a través de terceros países.",
+      "antecedentes": "La iniciativa llevaba un año y medio paralizada por la presión del sector corporativo, pero cobró respaldo multipartidario decisivo después de que la dirección de Nvidia reconociera ante comisiones legislativas la filtración de procesadores de alto rendimiento hacia territorio chino.",
+      "actores": "El Congreso impulsó las restricciones con legisladores de ambos partidos como Elizabeth Warren y Jim Banks, mientras el fabricante neerlandés ASML alertó sobre distorsiones operativas globales y Nvidia afrontó el escrutinio tras admitir la desviación indebida de sus procesadores.",
+      "importancia": "Constituye la intervención legislativa más profunda de Washington sobre el comercio de tecnología crítica, orientada a impedir que Pekín acceda a la capacidad de cómputo necesaria para desarrollar capacidades estratégicas de inteligencia artificial.",
+      "consecuencias": "El mercado bursátil reaccionó con caídas generalizadas en las compañías de semiconductores, mientras S&P Global recortó la calificación crediticia de Nvidia al citar riesgos de supervisión ejecutiva y de incumplimiento legal ante eventuales represalias chinas sobre tierras raras.",
+      "que_observar": "La firma del presidente Donald Trump y las directrices técnicas que emitirá el Departamento de Comercio para verificar la localización de los equipos en servidores extranjeros.",
+      "seguimiento": {
+        "proceso_id": "contrabando-chips-nvidia-china",
+        "es_continuacion": true,
+        "antes_sabiamos": "El Departamento de Comercio había sancionado a firmas intermediarias tras declarar el consejero delegado de Nvidia sobre el desvío ilícito de microchips a China.",
+        "novedad": "El Congreso aprobó de forma bicameral la ley que impone rastreadores obligatorios en chips de IA y endurece las restricciones a las exportaciones.",
+        "que_cambio": "El esquema de supervisión pasa de medidas administrativas a un marco legislativo federal vinculante con trazabilidad física de los microchips.",
+        "incierto": "La efectividad real de las autoridades para auditar centros de datos internacionales sin limitar los ingresos comerciales del sector tecnológico estadounidense.",
+        "proximo_hito": "La firma y promulgación de la ley por parte de Donald Trump y las directivas de control del Departamento de Comercio."
+      },
+      "fuentes": [
+        {
+          "id": "F034",
+          "nombre": "CNBC (World)",
+          "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+          "titulo": "Nvidia credit rating cut by S&P Global due to ‘potential export-control violations’ and ‘executive oversight’",
+          "publicado": "2026-12-22T17:40:13+00:00"
+        },
+        {
+          "id": "F049",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/world/2026/12/asian-shares-mostly-fall-after-us-approves-chip-exports-controls-on-china/",
+          "titulo": "Drops for Nvidia and other chip stocks threaten Wall Street’s 4-day winning streak",
+          "publicado": "2026-12-22T17:24:26+00:00"
+        },
+        {
+          "id": "F213",
+          "nombre": "NPR (Politics)",
+          "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
+          "titulo": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
+          "publicado": "2026-12-21T22:29:58+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/2788-2888_San_Tomas_Expwy.jpg/1920px-2788-2888_San_Tomas_Expwy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ancho": 1400,
+        "alto": 942,
+        "descripcion": "NVIDIA headquarters at 2788-2888 San Tomas Expressway in Santa Clara, California.",
+        "articulo_wikipedia": "Nvidia",
+        "autor": "Coolcaesar",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:2788-2888_San_Tomas_Expwy.jpg",
+        "fecha_original": "2023-07-23 09:38:29",
+        "es_archivo": true
+      }
+    },
+    {
+      "categoria": "Oriente Próximo y diplomacia",
+      "antetitulo": "PRIMERA REUNIÓN BILATERAL EN FLORIDA",
+      "titular": "Eisenkot y Trump alinean posiciones sobre Irán y Gaza en Mar-a-Lago",
+      "bajada": "El nuevo primer ministro israelí viaja a Estados Unidos para recomponer la relación estratégica con Washington y discutir el plan de paz regional.",
+      "que_paso": "El primer ministro de Israel, Gadi Eisenkot, viajó a Florida para mantener en la residencia de Mar-a-Lago su primera reunión cara a cara con el mandatario estadounidense Donald Trump. El encuentro busca alinear la agenda bilateral respecto al conflicto bélico con Irán y la situación regional.",
+      "por_que": "Eisenkot intenta recomponer los vínculos con Washington tras el relevo gubernamental en Jerusalén, consolidar un frente común para impedir que Teherán alcance capacidades nucleares operativas y abordar la implementación del plan de paz estadounidense de veinte puntos propuesto para Gaza.",
+      "antecedentes": "El nuevo mandatario asumió la jefatura de Gobierno israelí el pasado 10 de diciembre tras desplazar a Benjamín Netanyahu. El cambio político abrió una etapa de cautela diplomática, diferenciándose del estilo confrontativo de su antecesor y buscando respaldo internacional coordinado.",
+      "actores": "Eisenkot, líder de la formación de centroderecha Yashar, procura ganar la confianza de Trump, quien respaldó electoralmente a Netanyahu pero manifestó estar en la misma sintonía estratégica con el nuevo primer ministro frente a Teherán.",
+      "importancia": "El diálogo redefine el eje de seguridad entre Washington e Israel en momentos de fragilidad diplomática y antes del recambio en el Congreso estadounidense, donde la bancada demócrata intensifica sus críticas hacia la asistencia militar.",
+      "consecuencias": "La cumbre condicionará las opciones operativas frente al programa atómico iraní, la gestión del alto el fuego en la Franja de Gaza y el esquema de estabilidad fronteriza que involucra también las tensiones con Líbano y Siria.",
+      "que_observar": "Los consensos públicos emanados de la reunión privada y la postura formal que adopte Israel respecto a los mecanismos de administración provisional para el territorio de Gaza.",
+      "seguimiento": {
+        "proceso_id": "cambio-gobierno-israel-eisenkot",
+        "es_continuacion": true,
+        "antes_sabiamos": "Gadi Eisenkot asumió el mando israelí con un perfil más moderado mientras afrontaba tensiones por la violencia de colonos y bombardeos en Gaza.",
+        "novedad": "Eisenkot viajó a Estados Unidos para reunirse en privado con Donald Trump en Mar-a-Lago y abordar conjuntamente la crisis con Irán y el plan de paz para Gaza.",
+        "que_cambio": "Israel intenta reemplazar la relación personalista de Netanyahu con Washington por una interlocución más coordinada ante el inminente cambio legislativo estadounidense.",
+        "incierto": "El grado de aceptación que dará el gabinete de Eisenkot al plan de paz de 20 puntos promovido por la Casa Blanca.",
+        "proximo_hito": "Las conclusiones oficiales del encuentro en Florida y las deliberaciones de seguridad nacional que encabezará Eisenkot a su regreso a Israel."
+      },
+      "fuentes": [
+        {
+          "id": "F071",
+          "nombre": "France 24 (Español)",
+          "url": "https://www.france24.com/es/video/20261222-luciano-zaccara-lo-que-tiene-que-hacer-eisenkot-es-recuperar-la-relaci%C3%B3n-de-israel-con-ee-uu",
+          "titulo": "Luciano Zaccara: \"Lo que tiene que hacer Eisenkot es recuperar la relación de Israel con EE. UU.\"",
+          "publicado": "2026-12-22T16:56:54+00:00"
+        },
+        {
+          "id": "F073",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/world/2026/12/trump-and-israels-eisenkot-to-discuss-iran-gaza-and-syria-in-their-first-face-to-face-talks/",
+          "titulo": "Trump and Israel’s Eisenkot to discuss Iran, Gaza and Syria in their first face-to-face talks",
+          "publicado": "2026-12-22T16:55:40+00:00"
+        },
+        {
+          "id": "F108",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/gadi-eisenkot-llega-a-florida-para-entrevistarse-con-donald-trump/a-80280233?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Gadi Eisenkot llega a Florida para entrevistarse con Donald Trump",
+          "publicado": "2026-12-22T15:42:00+00:00"
+        },
+        {
+          "id": "F153",
+          "nombre": "Financial Times (World)",
+          "url": "https://www.ft.com/content/2820d963-14c3-4d0d-b3c6-99745a234e26?syn-25a6b1a6=1",
+          "titulo": "Eisenkot to meet Trump in first foreign trip as Israeli PM",
+          "publicado": "2026-12-22T14:00:02+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Gadi_Eisenkot_2_%28cropped2%29.jpg/1920px-Gadi_Eisenkot_2_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ancho": 1400,
+        "alto": 1851,
+        "descripcion": "Gadi Eisenkot",
+        "articulo_wikipedia": "Gadi Eisenkot",
+        "autor": "יהב טרודלר (Yahav Trudler - Yahav Studio‬‏)",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped2).jpg",
+        "fecha_original": "2026-06-07",
+        "es_archivo": true
+      }
+    },
+    {
+      "categoria": "Organismos internacionales",
+      "antetitulo": "TRANSICIÓN EN NACIONES UNIDAS",
+      "titular": "La ONU nombra a Catherine Pollard como jefa interina tras el bloqueo diplomático",
+      "bajada": "El Consejo de Seguridad avaló la resolución 2846 para evitar un vacío institucional ante la imposibilidad de consensuar al sucesor de António Guterres.",
+      "que_paso": "El Consejo de Seguridad de las Naciones Unidas adoptó la resolución 2846, mediante la cual recomienda formalmente a la Asamblea General designar a la funcionaria guyanesa Catherine Pollard como secretaria general interina de la organización internacional, un mecanismo de relevo transitorio sin precedentes en seis décadas y media.",
+      "por_que": "La recomendación responde al estancamiento absoluto entre los cinco miembros permanentes del Consejo de Seguridad, cuyos vetos cruzados frustraron once votaciones consecutivas para acordar un reemplazo titular ante la finalización formal del mandato de António Guterres el 31 de diciembre.",
+      "antecedentes": "El organismo multilateral no recurría a un liderazgo interino desde 1961, tras el trágico fallecimiento en un accidente aéreo de Dag Hammarskjöld. La falta de consenso geopolítico actual obligó a la diplomacia mundial a pactar una salida institucional de emergencia administrativa.",
+      "actores": "Pollard, experimentada administradora vinculada a la ONU durante 37 años y actual responsable de gestión y presupuesto, fue promovida bajo la presidencia del embajador liberiano Lewis Brown, con el aval forzoso de las potencias vetantes del Consejo.",
+      "importancia": "Pollard se convertirá provisionalmente en la primera mujer al frente de la Secretaría General en los 81 años de historia de la ONU, asumiendo la conducción en una etapa de marcada fractura y parálisis multilateral internacional.",
+      "consecuencias": "El nombramiento regirá desde el 1 de enero hasta el 28 de febrero de 2027 e inhabilita a Pollard para disputar el cargo definitivo, obligando a las potencias a reactivar negociaciones bajo un plazo perentorio sumamente estrecho.",
+      "que_observar": "La votación de ratificación por parte de los 193 Estados miembros en la Asamblea General y la reapertura formal de las deliberaciones diplomáticas reservadas para la jefatura definitiva.",
+      "seguimiento": {
+        "proceso_id": "sucesion-secretaria-general-onu",
+        "es_continuacion": true,
+        "antes_sabiamos": "El Consejo de Seguridad se encaminaba a una jefatura interina tras fracasar la undécima votación sobre el relevo de Guterres por vetos cruzados.",
+        "novedad": "El Consejo de Seguridad recommended por resolución a Catherine Pollard como secretaria general interina desde el 1 de enero hasta el 28 de febrero de 2027.",
+        "que_cambio": "Se activó el primer mando provisional en la ONU desde 1961 y una mujer encabezará formalmente la secretaría general por primera vez en la historia.",
+        "incierto": "La capacidad de los cinco miembros permanentes para superar las discrepancies geopolíticas en apenas dos meses y elegir un titular permanente.",
+        "proximo_hito": "La votación de confirmación en la Asamblea General de las Naciones Unidas antes del traspaso efectivo de funciones el 31 de diciembre."
+      },
+      "fuentes": [
+        {
+          "id": "F091",
+          "nombre": "DW (English)",
+          "url": "https://www.dw.com/en/un-security-council-taps-first-interim-secretary-general-in-65-years/a-80279936?maca=en-rss-en-all-1573-rdf",
+          "titulo": "UN Security Council taps first interim secretary-general in 65 years",
+          "publicado": "2026-12-22T16:16:00+00:00"
+        },
+        {
+          "id": "F151",
+          "nombre": "Financial Times (World)",
+          "url": "https://www.ft.com/content/fb80eca0-df0d-4c52-9c37-a49ae3ea37ab?syn-25a6b1a6=1",
+          "titulo": "The twilight of a secretary-general — and the UN?",
+          "publicado": "2026-12-22T14:05:05+00:00"
+        },
+        {
+          "id": "F226",
+          "nombre": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169042",
+          "titulo": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
+          "publicado": "2026-12-21T12:00:00+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/Catherine_Pollard%2C_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "ancho": 1400,
+        "alto": 1867,
+        "descripcion": "Opening of the permanent exhibition and 70th Anniversary of Austria’s United Nation membership event held at the Agency headquarters in Vienna, Austria. 1 October 2025.",
+        "articulo_wikipedia": "Catherine Pollard",
+        "autor": "Dean Calma / IAEA",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:Catherine_Pollard,_2025.jpg",
+        "fecha_original": "2025-10-01",
+        "es_archivo": true
+      }
+    }
+  ],
+  "otras_noticias": [
+    {
+      "categoria": "Estados Unidos",
+      "titular": "Polémica en Washington por la venta de la sede de la Cruz Roja a Trump",
+      "explicacion": "El presidente Donald Trump anunció un acuerdo para adquirir la sede de la Cruz Roja en Washington con destino a la fundación de su biblioteca. Congresistas demócratas denunciaron que la transacción es ilegal, mientras la institución afirmó que no existen mecanismos para realizar la venta.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F018",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+          "titulo": "Trump announces deal to sell Red Cross building to his library foundation",
+          "publicado": "2026-12-22T17:49:16+00:00"
+        },
+        {
+          "id": "F106",
+          "nombre": "NPR (Politics)",
+          "url": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library",
+          "titulo": "Red Cross says there is 'no mechanism' to sell its D.C. HQ to Trump's foundation",
+          "publicado": "2026-12-22T15:48:40+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Geopolítica",
+      "titular": "Estados Unidos intensifica sus maniobras militares en las inmediaciones de Cuba",
+      "explicacion": "El Comando Sur de Estados Unidos confirmó la realización de ejercicios navales y anfibios en aguas del Caribe, acompañados del despliegue de más marines en la base naval de Guantánamo. La Habana advirtió sobre las probables consecuencias de una escalada militar en la región.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F009",
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/cuba/2026/12/22/estados-unidos-realiza-maniobras-militares-cerca-de-cuba-en-plena-escalada-de-presion-contra-el-regimen-de-miguel-diaz-canel/",
+          "titulo": "Estados Unidos realiza maniobras militares cerca de Cuba en plena escalada de presión contra el régimen de Miguel Díaz-Canel",
+          "publicado": "2026-12-22T17:51:14+00:00"
+        },
+        {
+          "id": "F046",
+          "nombre": "La Nación (Argentina)",
+          "url": "https://www.lanacion.com.ar/el-mundo/eeuu-desplegara-mas-marines-a-guantanamo-en-medio-de-la-creciente-tension-con-cuba-nid22122026/",
+          "titulo": "En plena tensión, EE.UU. anuncia ejercicios militares cerca de Cuba y desplegará más marines en Guantánamo",
+          "publicado": "2026-12-22T17:27:06+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Justicia",
+      "titular": "El Tribunal Supremo de España ratifica la condena contra Luis Rubiales",
+      "explicacion": "La justicia española confirmó la sentencia por agresión sexual contra el expresidente de la Real Federación Española de Fútbol. La resolución del Tribunal Supremo ratifica la responsabilidad de Luis Rubiales por el beso no consentido que dio a la futbolista Jenni Hermoso tras la final del Mundial femenino de 2023.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F083",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
+          "titulo": "Spain's Supreme Court upholds Luis Rubiales conviction over World Cup kiss",
+          "publicado": "2026-12-22T16:41:08+00:00"
+        },
+        {
+          "id": "F126",
+          "nombre": "France 24 (Español)",
+          "url": "https://www.france24.com/es/europa/20261222-espa%C3%B1a-el-supremo-ratifica-la-condena-a-rubiales-por-el-beso-no-consentido-a-jenni-hermoso",
+          "titulo": "España: el Supremo ratifica la condena a Rubiales por el beso no consentido a Jenni Hermoso",
+          "publicado": "2026-12-22T14:55:45+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Sociedad",
+      "titular": "Condenan a seis profesionales de la salud por la muerte de Diego Maradona",
+      "explicacion": "Un tribunal argentino condenó a seis integrantes del equipo médico del exfutbolista Diego Armando Maradona a penas de entre tres y diez años de prisión por su responsabilidad en su muerte en 2020. Entre los sancionados figura su médico de cabecera, Leopoldo Luque.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F022",
+          "nombre": "La Nación (Argentina)",
+          "url": "https://www.lanacion.com.ar/seguridad/la-justicia-condeno-al-neurocirujano-leopoldo-luque-por-la-muerte-de-diego-maradona-nid22122026/",
+          "titulo": "La Justicia condenó al neurocirujano Leopoldo Luque por la muerte de Diego Maradona",
+          "publicado": "2026-12-22T17:46:04+00:00"
+        },
+        {
+          "id": "F079",
+          "nombre": "DW (English)",
+          "url": "https://www.dw.com/en/maradona-death-trial-doctor-sentenced-to-10-years-prison/a-80280952?maca=en-rss-en-all-1573-rdf",
+          "titulo": "Maradona death trial: Doctor sentenced to 10 years prison",
+          "publicado": "2026-12-22T16:46:00+00:00"
+        }
+      ]
+    }
+  ],
+  "el_mundo_conectado": {
+    "titulo": "El cerco tecnológico a Pekín y la recomposición de alianzas bajo tensión global",
+    "hechos": [
+      "El Capitolio estadounidense aprobó la trazabilidad obligatoria y restricciones a la venta internacional de chips avanzados de inteligencia artificial.",
+      "El primer ministro israelí Gadi Eisenkot y Donald Trump mantuvieron su primer encuentro en Florida para definir estrategias conjuntas sobre Irán y Gaza.",
+      "El Consejo de Seguridad de Naciones Unidas recurrió por primera vez desde 1961 a una jefatura transitoria para evitar el colapso funcional del organismo."
+    ],
+    "analisis": [
+      "La imposición de controles legislativos al flujo de semiconductores avanzados hacia China y la cumbre estratégica en Mar-a-Lago entre Washington y el nuevo gobierno israelí ilustran cómo la política exterior estadounidense reconfigura simultáneamente los frentes tecnológico y militar. La conversión de componentes de inteligencia artificial en bienes estratégicos hiperregulados fragmenta deliberadamente las cadenas globales de valor, mientras la coordinación bilateral directa frente a Irán evidencia el desplazamiento de los foros de gobernanza colectiva.",
+      "Este repliegue hacia alianzas directas y medidas comerciales defensivas coincide con el agotamiento operativo de las instituciones multilaterales tradicionales, reflejado en la parálisis decisoria del Consejo de Seguridad de la ONU. Para los mercados financieros y la gestión fiscal soberana, este escenario de fragmentación amplifica los riesgos crediticios corporativos y eleva las primas por incertidumbre: la fiscalización de centros de cómputo genera fricciones normativas onerosas para la industria privada, al tiempo que la persistencia de tensiones geopolíticas y el elevado coste del financiamiento condicionan el margen presupuestario de las economías centrales."
+    ],
+    "escenarios": [
+      "Es posible que la imposición de rastreadores físicos en chips desencadene represalias comerciales selectivas por parte de Pekín sobre el suministro de minerales críticos o tierras raras.",
+      "Podría suceder que la falta de consensos multilaterales acelere acuerdos bilaterales de seguridad ad hoc, incrementando la dependencia militar y financiera regional respecto a Washington.",
+      "Existe la posibilidad de que los costes de cumplimiento normativo y la fragmentación tecnológica aceleren el desarrollo de arquitecturas de procesamiento independientes en Asia."
+    ]
+  },
+  "que_hay_que_seguir": [
+    {
+      "fecha": "Sin fecha confirmada",
+      "evento": "Promulgación de la ley de control de exportación de semiconductores por Donald Trump",
+      "relevancia": "Fijará la vigencia legal de los rastreadores en procesadores avanzados y pondrá en marcha la supervisión del Departamento de Comercio.",
+      "fuentes": [
+        {
+          "id": "F031",
+          "nombre": "CNBC (World)",
+          "url": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+          "titulo": "Chip stocks fall after House passes bill tightening AI export controls",
+          "publicado": "2026-12-22T17:41:51+00:00"
+        },
+        {
+          "id": "F213",
+          "nombre": "NPR (Politics)",
+          "url": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill",
+          "titulo": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
+          "publicado": "2026-12-21T22:29:58+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "Sin fecha confirmada",
+      "evento": "Votación en la Asamblea General de la ONU sobre la designación de Catherine Pollard",
+      "relevancia": "Los 193 Estados miembros deberán convalidar el mando transitorio de Pollard para impedir un vacío institucional al expirar el mandato de Guterres.",
+      "fuentes": [
+        {
+          "id": "F091",
+          "nombre": "DW (English)",
+          "url": "https://www.dw.com/en/un-security-council-taps-first-interim-secretary-general-in-65-years/a-80279936?maca=en-rss-en-all-1573-rdf",
+          "titulo": "UN Security Council taps first interim secretary-general in 65 years",
+          "publicado": "2026-12-22T16:16:00+00:00"
+        },
+        {
+          "id": "F226",
+          "nombre": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169042",
+          "titulo": "Security Council recommends Catherine Pollard as Caretaker UN Secretary-General",
+          "publicado": "2026-12-21T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "Sin fecha confirmada",
+      "evento": "Comparecencia de Pete Hegseth ante el Comité de Servicios Armados del Senado",
+      "relevancia": "El nuevo jefe del Pentágono responderá ante los legisladores sobre el alcance militar y la justificación estratégica de los ataques contra Irán.",
+      "fuentes": [
+        {
+          "id": "F001",
+          "nombre": "CNBC (World)",
+          "url": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
+          "titulo": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
+          "publicado": "2026-12-22T17:55:44+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "2027-01-19",
+      "evento": "Partido amistoso internacional entre River Plate e Inter Miami en Buenos Aires",
+      "relevancia": "El encuentro marcará el retorno de Lionel Messi al Monumental frente al conjunto millonario como parte del calendario preparatorio de inicio de año.",
+      "fuentes": [
+        {
+          "id": "F085",
+          "nombre": "Infobae (Deportes)",
+          "url": "https://www.infobae.com/deportes/2026/12/22/las-entradas-para-river-inter-miami-seran-hasta-un-41-mas-baratas-que-las-del-ultimo-partido-de-la-seleccion-en-el-monumental/",
+          "titulo": "Las entradas para River-Inter Miami serán hasta un 41% más baratas que las del último partido de la Selección en el Monumental",
+          "publicado": "2026-12-22T16:40:24+00:00"
+        }
+      ]
+    }
+  ],
+  "washington_y_alrededores": {
+    "noticias_dmv": [
+      {
+        "tema": "Seguridad vial",
+        "titular": "Montgomery incorporará 87 cámaras de control de velocidad y semáforos",
+        "resumen": "El condado de Montgomery instalará 87 nuevas cámaras de control vial desde la primavera de 2027, compuestas por 71 dispositivos de velocidad y 16 de semáforo. La medida reforzará corredores con alta siniestralidad y zonas escolares con límites de 20 millas por hora, tras pactarse con la empresa Vitronic.",
+        "fuentes": [
+          {
+            "id": "F119",
+            "nombre": "Bethesda Today",
+            "url": "https://bethesdamagazine.com/2026/12/22/montgomery-county-adding-traffic-cameras/",
+            "titulo": "Montgomery County adding 87 more speed, red-light cameras",
+            "publicado": "2026-12-22T15:05:28+00:00"
+          }
+        ]
+      },
+      {
+        "tema": "Educación y comunidad",
+        "titular": "Escuelas de Arlington implementan nuevo sistema de comidas para el receso invernal",
+        "resumen": "Las Escuelas Públicas de Arlington adoptaron un sistema de registro para distribuir unos 2.300 paquetes de comida a casi 1.200 familias durante las vacaciones invernales. Cada paquete provee 14 raciones entre desayunos y almuerzos para cubrir el periodo de receso comprendido entre el 23 de diciembre y el 1 de enero.",
+        "fuentes": [
+          {
+            "id": "F147",
+            "nombre": "ARLnow",
+            "url": "https://www.arlnow.com/2026/12/22/aps-introduces-new-system-to-get-families-meals-over-winter-break/",
+            "titulo": "APS introduces new system to get families meals over winter break",
+            "publicado": "2026-12-22T14:15:38+00:00"
+          }
+        ]
+      }
+    ],
+    "en_el_barrio": [
+      {
+        "zona": "Chevy Chase",
+        "detalle": "Un residente de Chevy Chase, D.C., registró el avistamiento fotográfico de un ejemplar de halcón en el área residencial urbana.",
+        "fuentes": [
+          {
+            "id": "F154",
+            "nombre": "PoPville",
+            "url": "https://www.popville.com/2026/12/today-in-hawks-around-town-back-to-hawk/",
+            "titulo": "Today* in Hawks*** Around Town – Back to HAWK!",
+            "publicado": "2026-12-22T13:55:11+00:00"
+          }
+        ]
+      },
+      {
+        "zona": "Tenleytown",
+        "detalle": "En el noroeste de Washington, una propiedad residencial en 4501 44th Street NW, cercana a la estación Tenleytown-AU, salió al mercado con planes de remodelación estructural de cinco habitaciones sobre una parcela de 4.059 pies cuadrados.",
+        "fuentes": [
+          {
+            "id": "F222",
+            "nombre": "PoPville",
+            "url": "https://www.popville.com/2026/12/dc-fresh-finds-for-december-21-2026-rea1/",
+            "titulo": "DC Fresh Finds for December 21, 2026",
+            "publicado": "2026-12-21T15:45:00+00:00"
+          }
+        ]
+      }
+    ]
+  },
+  "rincon_millonario": {
+    "resumen": "River Plate avanza en el proyecto de ampliación del Monumental con beneficios fiscales y consolida el patrimonio del plantel para 2027, mientras exjugadores riverplatenses se destacan en el fútbol internacional.",
+    "items": [
+      {
+        "protagonista": "Stefano Di Carlo",
+        "estado": "Confirmado",
+        "titular": "El Gobierno oficializa exención arancelaria para las obras de ampliación del Monumental",
+        "detalle": "Mediante el Decreto 1518/2026, el Gobierno nacional otorgó a River una franquicia aduanera que exime el pago de aranceles para importar materiales destinados a remodelar el Monumental. El proyecto encabezado por Stefano Di Carlo sumará una quinta bandeja para 16.000 personas, elevando la capacidad total a 101.000 localidades.",
+        "fuentes": [
+          {
+            "id": "F142",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-plate-boletin-oficial-exime-impuestos-materiales-obras-papa-noel_0_j0pm5vTbVA.html",
+            "titulo": "La buena noticia que el Boletín Oficial le dio a River",
+            "publicado": "2026-12-22T14:22:59+00:00"
+          },
+          {
+            "id": "F165",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-plate-vivo-conferencia-prensa-di-carlo-martes-22-diciembre_0_jK28jpUAj7.html",
+            "titulo": "River, hoy EN VIVO: hablan Di Carlo y Ponzio, lo último del mercado y más noticias del martes 22 de diciembre",
+            "publicado": "2026-12-22T12:32:05+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Tobías Andrada",
+        "estado": "Confirmado",
+        "titular": "River ejecutará la compra de un 15% adicional de la ficha de Tobías Andrada",
+        "detalle": "River adquirirá un 15% adicional del pase de Tobías Andrada a cambio de 2,5 millones de dólares, elevando su tenencia al 80% frente a Vélez Sarsfield. El mediocampista de 19 años mantiene vínculo hasta diciembre de 2030, respaldado por una cláusula de rescisión fijada en 100 millones de euros.",
+        "fuentes": [
+          {
+            "id": "F168",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/22/la-primera-decision-que-tomo-river-plate-de-cara-al-mercado-de-pases-para-la-temporada-2027/",
+            "titulo": "La primera decisión que tomó River Plate de cara al mercado de pases para la temporada 2027",
+            "publicado": "2026-12-22T12:21:35+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Lucas Martínez Quarta",
+        "estado": "Rumor",
+        "titular": "Independiente Medellín muestra interés en incorporar a préstamo a Martínez Quarta",
+        "detalle": "Independiente Medellín analiza solicitar el préstamo del zaguero Lucas Martínez Quarta, con un cargo de 200.000 dólares y asumiendo el 80% de su ficha salarial. Juan Fernando Quintero contactó al defensor para interiorizarse de su situación, aunque la intención primaria del futbolista apunta a continuar compitiendo en el club millonario.",
+        "fuentes": [
+          {
+            "id": "F109",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-plate-independiente-medellin-interes-lucas-martinez-quarta_0_FkH9V4Tneu.html",
+            "titulo": "El equipo de Juanfer Quintero y su interés por un referente de River",
+            "publicado": "2026-12-22T15:38:41+00:00"
+          },
+          {
+            "id": "F165",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-plate-vivo-conferencia-prensa-di-carlo-martes-22-diciembre_0_jK28jpUAj7.html",
+            "titulo": "River, hoy EN VIVO: hablan Di Carlo y Ponzio, lo último del mercado y más noticias del martes 22 de diciembre",
+            "publicado": "2026-12-22T12:32:05+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Claudio Echeverri",
+        "estado": "Confirmado",
+        "titular": "Echeverri anota en la victoria del Benfica mientras se debate su continuidad",
+        "detalle": "Claudio Echeverri anotó el cuarto tanto en la victoria 5-2 de Benfica frente a Rio Ave por la Primeira Liga de Portugal. El atacante de 20 años, cedido por Manchester City, consolida su titularidad y regularidad competitiva mientras la directiva del conjunto lisboeta evalúa adquirir su ficha definitiva.",
+        "fuentes": [
+          {
+            "id": "F215",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/21/control-de-pecho-y-toque-sutil-a-colocar-el-golazo-del-diablito-echeverri-en-el-triunfo-del-benfica/",
+            "titulo": "Control de pecho y toque sutil a colocar: el golazo del Diablito Echeverri en el triunfo del Benfica",
+            "publicado": "2026-12-21T22:05:21+00:00"
+          }
+        ]
+      }
+    ]
+  },
+  "diccionario_contextual": [
+    {
+      "termino": "Consejo de Seguridad",
+      "categoria": "Institución",
+      "definicion": "Organo principal de las Naciones Unidas responsable de mantener la paz y la seguridad internacional, compuesto por quince miembros, incluidos cinco permanentes con poder de veto."
+    },
+    {
+      "termino": "Asamblea General",
+      "categoria": "Institución",
+      "definicion": "Principal órgano deliberativo y representativo de las Naciones Unidas, integrado por los 193 Estados miembros para debatir cuestiones globales y tomar resoluciones."
+    },
+    {
+      "termino": "Departamento de Comercio",
+      "categoria": "Institución",
+      "definicion": "Organismo del gobierno federal de Estados Unidos encargado de fomentar el crecimiento económico, regular el comercio exterior y aplicar restricciones tecnológicas estratégicas."
+    },
+    {
+      "termino": "Tribunal Supremo",
+      "categoria": "Institución",
+      "definicion": "Máximo órgano jurisdiccional en España que encabeza el poder judicial y revisa en última instancia las sentencias dictadas por tribunales inferiores."
+    },
+    {
+      "termino": "Comando Sur",
+      "categoria": "Institución",
+      "definicion": "Unidad unificada del Departamento de Defensa de Estados Unidos responsable de la cooperación de seguridad y las operaciones militares en América Central, América del Sur y el Caribe."
+    },
+    {
+      "termino": "Real Federación Española de Fútbol",
+      "categoria": "Institución",
+      "definicion": "Entidad asociativa privada que rige, organiza y gestiona las competiciones oficiales de fútbol en España, así como las selecciones nacionales."
+    },
+    {
+      "termino": "resolución 2846",
+      "categoria": "Tratado",
+      "definicion": "Medida adoptada formalmente por el Consejo de Seguridad de la ONU para recomendar la designación interina de la secretaría general y superar el bloqueo institucional."
+    },
+    {
+      "termino": "Decreto 1518/2026",
+      "categoria": "Tratado",
+      "definicion": "Norma jurídica emitida por el Gobierno nacional argentino que otorga una franquicia aduanera y exenciones arancelarias para importar materiales de construcción destinados a obras deportivas."
+    },
+    {
+      "termino": "semiconductores",
+      "categoria": "Concepto económico o fiscal",
+      "definicion": "Componentes electrónicos esenciales fabricados con materiales como silicio, utilizados para procesar información en dispositivos tecnológicos avanzados y sistemas de inteligencia artificial."
+    },
+    {
+      "termino": "tierras raras",
+      "categoria": "Concepto económico o fiscal",
+      "definicion": "Conjunto de diecisiete elementos químicos críticos empleados en la fabricación de alta tecnología, equipos militares y componentes electrónicos avanzados debido a sus propiedades magnéticas."
+    },
+    {
+      "termino": "calificación crediticia",
+      "categoria": "Concepto económico o fiscal",
+      "definicion": "Evaluación financiera emitida por agencias especializadas sobre la solvencia y el riesgo de incumplimiento de pago de una empresa o país."
+    },
+    {
+      "termino": "Franja de Gaza",
+      "categoria": "Región",
+      "definicion": "Territorio palestino densamente poblado ubicado en la costa oriental del mar Mediterráneo, epicentro de conflictos bélicos recientes y negociaciones de paz internacionales."
+    },
+    {
+      "termino": "Mar-a-Lago",
+      "categoria": "Región",
+      "definicion": "Residencia privada y club social ubicado en Palm Beach, Florida, utilizada frecuentemente por Donald Trump para reuniones diplomáticas y cumbres políticas de alto nivel."
+    },
+    {
+      "termino": "Guantánamo",
+      "categoria": "Región",
+      "definicion": "Base naval estadounidense situada en territorio cubano, empleada para el despliegue militar estratégico y operaciones de defensa en el mar Caribe."
+    },
+    {
+      "termino": "adversarios geopolíticos",
+      "categoria": "Término geopolítico o jurídico",
+      "definicion": "Naciones o bloques estatales que mantienen rivalidades estratégicas, comerciales o ideológicas fundamentales con otra potencia, condicionando el comercio de tecnología crítica."
+    }
+  ],
+  "control_calidad": {
+    "modelo": "gemini-3.5-flash, gemini-3.8-flash",
+    "bloques": {
+      "grandes": {
+        "correcciones": 2,
+        "intentos": 3,
+        "modelo": "gemini-3.5-flash",
+        "aprobado": "2026-12-22T13:28:29-05:00"
+      },
+      "otras": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.5-flash",
+        "aprobado": "2026-12-22T13:42:33-05:00"
+      },
+      "local": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-22T13:44:45-05:00"
+      },
+      "sintesis": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-22T13:46:10-05:00"
+      }
+    },
+    "llamadas_gemini": 12,
+    "ejecuciones": 1,
+    "avisos": [
+      "La edición tiene 2641 palabras; el máximo es 2.600 (objetivo 1.200–1.500). Condensa."
+    ],
+    "elementos_retirados": [
+      "Verificación de datos — otras_noticias[1]: «tras un vertido de metales tóxicos procedente de la mina Los Bronces» → Las fuentes citadas califican el suceso como un vertido contaminante o crisis de contaminación del agua, pero no especifican que el vertido contuviera metales tóxicos. (no_respaldada). Corrige según las fuentes citadas o elimina la afirmación.",
+      "noticias_dmv[1] «Plan de corredores de autobuses metropolitanos enfrenta brecha de fina»: cifras no presentes en las fuentes citadas: ['1600']. Elimínalas o cita la fuente que las contiene."
+    ],
+    "noticias_en_lote": 230,
+    "verificacion": "mecánica + verificador independiente por afirmación"
+  },
+  "correcciones": []
+}

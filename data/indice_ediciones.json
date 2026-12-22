@@ -1,7 +1,20 @@
 {
-  "ultima_edicion": "2026-12-21",
-  "total_ediciones": 20,
+  "ultima_edicion": "2026-12-22",
+  "total_ediciones": 21,
   "ediciones": [
+    {
+      "fecha": "2026-12-22",
+      "fecha_legible": "Martes, 22 de diciembre de 2026",
+      "numero_edicion": 21,
+      "publicado": "2026-12-22T13:46:15-05:00",
+      "titular_principal": "El Congreso de Estados Unidos aprueba blindar los chips avanzados frente a China",
+      "titulares": [
+        "El Congreso de Estados Unidos aprueba blindar los chips avanzados frente a China",
+        "Eisenkot y Trump alinean posiciones sobre Irán y Gaza en Mar-a-Lago",
+        "La ONU nombra a Catherine Pollard como jefa interina tras el bloqueo diplomático"
+      ],
+      "archivo": "data/ediciones/2026-12-22.json"
+    },
     {
       "fecha": "2026-12-21",
       "fecha_legible": "Lunes, 21 de diciembre de 2026",
