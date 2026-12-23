@@ -1,7 +1,20 @@
 {
-  "ultima_edicion": "2026-12-22",
-  "total_ediciones": 21,
+  "ultima_edicion": "2026-12-23",
+  "total_ediciones": 22,
   "ediciones": [
+    {
+      "fecha": "2026-12-23",
+      "fecha_legible": "Miércoles, 23 de diciembre de 2026",
+      "numero_edicion": 22,
+      "publicado": "2026-12-23T13:44:09-05:00",
+      "titular_principal": "Rusia desata una masiva oleada de bombardeos sobre Ucrania en la víspera de la tregua navideña",
+      "titulares": [
+        "Rusia desata una masiva oleada de bombardeos sobre Ucrania en la víspera de la tregua navideña",
+        "Francia adelanta las elecciones presidenciales de 2027 para evitar coincidir con las protestas del Primero de Mayo",
+        "Hezbollah bloquea los accesos al aeropuerto de Beirut en protesta contra el plan estatal de desarme"
+      ],
+      "archivo": "data/ediciones/2026-12-23.json"
+    },
     {
       "fecha": "2026-12-22",
       "fecha_legible": "Martes, 22 de diciembre de 2026",

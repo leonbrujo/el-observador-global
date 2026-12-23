@@ -3,7 +3,7 @@
     "la-derecha-alcanza-la-mayoria-absoluta-y-provoca-l": {
       "titulo": "La derecha alcanza la mayoría absoluta y provoca la dimisión de Pedro Sánchez",
       "primera_fecha": "2026-11-30",
-      "ultima_fecha": "2026-12-21",
+      "ultima_fecha": "2026-12-23",
       "estado": "activo",
       "historial": [
         {
@@ -35,6 +35,16 @@
             "https://www.france24.com/es/video/20261221-espa%C3%B1a-pedro-s%C3%A1nchez-indulta-al-exfiscal-general-del-estado-%C3%A1lvaro-garc%C3%ADa-ortiz",
             "https://www.ft.com/content/a825e21c-fd4d-4f74-bba3-a2dc296953e9?syn-25a6b1a6=1",
             "https://elpais.com/economia/2026-12-21/el-gobierno-prorroga-el-triple-escudo-a-familias-y-empresas-que-pp-y-vox-deberan-convalidar.html"
+          ]
+        },
+        {
+          "fecha": "2026-12-23",
+          "edicion": 22,
+          "titular": "Cayetana Álvarez de Toledo es elegida presidenta del Congreso de los Diputados en España",
+          "resumen": "La representante del Partido Popular fue elegida como la tercera autoridad del Estado español tras obtener 186 votos, impulsada por el respaldo del PP y Vox. La votación marca el inicio de la nueva legislatura parlamentaria en la que la derecha asume la presidencia.",
+          "fuentes": [
+            "https://www.france24.com/es/europa/20261223-espa%C3%B1a-conforma-el-nuevo-poder-legislativo-con-el-pp-y-vox-a-la-cabeza",
+            "https://www.france24.com/es/video/20261223-informe-desde-madrid-cayetana-%C3%A1lvarez-de-toledo-es-la-nueva-presidenta-del-congreso-de-espa%C3%B1a"
           ]
         }
       ],
@@ -241,10 +251,21 @@
             "https://www.clarin.com/mundo/200-drones-misiles-ucrania-volvio-atacar-puente-crimea_0_m3sMUv7AnH.html",
             "https://www.aljazeera.com/news/2026/12/20/russian-attacks-on-zaporizhzhia-kill-4-ukraine-attacks-crimea-bridge-again?traffic_source=rss"
           ]
+        },
+        {
+          "fecha": "2026-12-23",
+          "edicion": 22,
+          "titular": "Rusia desata una masiva oleada de bombardeos sobre Ucrania en la víspera de la tregua navideña",
+          "resumen": "Rusia lanzó una masiva oleada de 36 misiles balísticos, 40 de crucero y más de 240 drones horas antes del inicio previsto de la tregua de Navidad.",
+          "fuentes": [
+            "https://wtop.com/world/2026/12/russian-missile-barrages-kill-civilians-in-ukrainian-cities-on-eve-of-christmas-ceasefire/",
+            "https://www.dw.com/es/al-menos-cinco-muertos-en-un-ataque-ruso-a-un-barrio-histórico-de-kiev/a-80289562?maca=spa-rss-sp-all-1122-xml-mrss",
+            "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-20",
-      "proximo_hito": "La entrada en vigor del cese al fuego temporal previsto del 24 al 26 de diciembre."
+      "ultima_fecha": "2026-12-23",
+      "proximo_hito": "El inicio formal del cese al fuego temporal a la medianoche del miércoles al jueves y las ventanas posteriores en Año Nuevo."
     },
     "supremo-eeuu-segunda-enmienda": {
       "titulo": "El Tribunal Supremo de Estados Unidos evalúa la constitucionalidad de las prohibiciones a los fusiles semiautomáticos",
@@ -1013,9 +1034,19 @@
             "https://wtop.com/national/2026/12/serbias-top-security-officials-meet-after-blasts-shatter-explosives-factory/",
             "https://www.dw.com/es/aumentan-a-13-los-muertos-en-serbia-que-declara-luto-nacional/a-80211996?maca=spa-rss-sp-all-1122-xml-mrss"
           ]
+        },
+        {
+          "fecha": "2026-12-23",
+          "edicion": 22,
+          "titular": "La Lista Estudiantil de Serbia elige a Dejan Soskic como candidato a primer ministro",
+          "resumen": "El economista y exgobernador del Banco Central Dejan Soskic fue seleccionado para encabezar el nuevo Gobierno en Serbia. La candidatura surge tras la victoria electoral del movimiento estudiantil contra la corrupción y la crisis provocada por las recientes explosiones en una fábrica de armamento.",
+          "fuentes": [
+            "https://elpais.com/internacional/2026-12-23/la-lista-estudiantil-de-serbia-elige-a-un-exgobernador-del-banco-central-como-candidato-a-primer-ministro.html",
+            "https://www.dw.com/es/dejan-soskic-candidato-a-primer-ministro-en-serbia/a-80288045?maca=spa-rss-sp-all-1122-xml-mrss"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-13",
+      "ultima_fecha": "2026-12-23",
       "proximo_hito": "El dictamen de la investigación oficial y las resoluciones de la reunión del Consejo de Seguridad Nacional."
     },
     "cumbre-g20-miami-2026": {
@@ -1303,11 +1334,41 @@
             "https://www.dw.com/en/lebanon-hezbollah-stages-large-anti-government-protest-in-beirut/a-80268112?maca=en-rss-en-all-1573-rdf",
             "https://wtop.com/world/2026/12/hezbollah-supporters-stream-into-beirut-in-biggest-anti-government-protest-in-weeks/"
           ]
+        },
+        {
+          "fecha": "2026-12-23",
+          "edicion": 22,
+          "titular": "Hezbollah bloquea los accesos al aeropuerto de Beirut en protesta contra el plan estatal de desarme",
+          "resumen": "Los manifestantes bloquearon accesos al aeropuerto internacional de Beirut y carreteras clave, desatando la orden del primer ministro Nawaf Salam de endurecer las medidas de seguridad.",
+          "fuentes": [
+            "https://wtop.com/national/2026/12/protests-in-beirut-intensify-and-israeli-strikes-kill-3-in-gaza-and-other-mideast-news/",
+            "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+            "https://www.ft.com/content/4ce136a0-2c9f-4519-9ffa-b7156afd94d0?syn-25a6b1a6=1"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-20",
-      "proximo_hito": "El pronunciamiento del alto tribunal libanés de seguridad nacional sobre el cargamento de explosivos incautado."
+      "ultima_fecha": "2026-12-23",
+      "proximo_hito": "El dictamen del tribunal de seguridad nacional sobre el decomiso de explosivos y el despliegue de fuerzas de seguridad en el aeropuerto."
+    },
+    "elecciones-presidenciales-francia-2027": {
+      "titulo": "Francia adelanta las elecciones presidenciales de 2027 para evitar coincidir con las protestas del Primero de Mayo",
+      "primera_fecha": "2026-12-23",
+      "estado": "activo",
+      "historial": [
+        {
+          "fecha": "2026-12-23",
+          "edicion": 22,
+          "titular": "Francia adelanta las elecciones presidenciales de 2027 para evitar coincidir con las protestas del Primero de Mayo",
+          "resumen": "El Elíseo fijó oficialmente el 11 y el 25 de abril de 2027 como las nuevas fechas para las dos rondas de las elecciones presidenciales francesas.",
+          "fuentes": [
+            "https://www.infobae.com/america/mundo/2026/12/23/el-gobierno-frances-adelanto-las-elecciones-presidenciales-de-2027/",
+            "https://www.dw.com/es/francia-adelanta-una-semana-las-elecciones-para-evitar-el-1º-de-mayo/a-80289693?maca=spa-rss-sp-all-1122-xml-mrss"
+          ]
+        }
+      ],
+      "ultima_fecha": "2026-12-23",
+      "proximo_hito": "La emisión de los decretos definitivos de convocatoria y la oficialización de los aspirantes a la jefatura del Estado."
     }
   },
-  "ultima_actualizacion": "2026-12-22"
+  "ultima_actualizacion": "2026-12-23"
 }

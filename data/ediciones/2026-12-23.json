@@ -1,0 +1,667 @@
+{
+  "version_esquema": 2,
+  "fecha": "2026-12-23",
+  "fecha_legible": "Miércoles, 23 de diciembre de 2026",
+  "numero_edicion": 22,
+  "publicado": "2026-12-23T13:44:09-05:00",
+  "cierre_informativo": "2026-12-23T12:53-05:00",
+  "palabras": 2496,
+  "tiempo_lectura_min": 12,
+  "el_mundo_hoy": {
+    "resumen_ejecutivo": "Horas antes de la tregua navideña pactada, Rusia intensificó sus ataques contra Ucrania lanzando decenas de misiles y más de 240 drones sobre Kiev y Zaporiyia, agravando las presiones financieras de la reconstrucción. En Líbano, partidarios de Hezbollah bloquearon los accesos al aeropuerto de Beirut tras la confiscación estatal de explosivos. Mientras Francia ajustó el calendario de sus elecciones presidenciales de 2027 al 11 y 25 de abril para evitar el Primero de Mayo, en España Cayetana Álvarez de Toledo asumió la presidencia del Congreso y Serbia nominó a Dejan Soskic.",
+    "puntos_clave": [
+      "Rusia lanzó 36 misiles balísticos, 40 de crucero y más de 240 drones sobre Ucrania antes del alto el fuego.",
+      "Francia fijó la primera y segunda vuelta presidencial para el 11 y 25 de abril de 2027.",
+      "Manifestantes de Hezbollah bloquearon carreteras y el aeropuerto de Beirut contra el desarme estatal.",
+      "Dejan Soskic, exgobernador del Banco Central, fue elegido candidato a primer ministro en Serbia.",
+      "Cayetana Álvarez de Toledo asumió la presidencia del Congreso de los Diputados en España con 186 votos."
+    ]
+  },
+  "tres_grandes_noticias": [
+    {
+      "categoria": "Seguridad Internacional",
+      "antetitulo": "ESCALADA EN EUROPA DEL ESTE",
+      "titular": "Rusia desata una masiva oleada de bombardeos sobre Ucrania en la víspera de la tregua navideña",
+      "bajada": "Ataques con decenas de misiles y más de 200 drones dejan víctimas en Kiev y Zaporiyia a pocas horas del cese al fuego de 48 horas.",
+      "que_paso": "Horas antes del inicio del primer cese al fuego de 48 horas acordado para la Navidad, Rusia lanzó una masiva oleada de ataques aéreos contra Ucrania empleando 36 misiles balísticos, 40 misiles de crucero y más de 240 drones de ataque, provocando múltiples víctimas mortales y graves destrozos en Kiev y Zaporiyia.",
+      "por_que": "El Gobierno ruso busca maximizar la presión militar sobre los centros urbanos y las infraestructuras energéticas ucranianas justo antes de la suspensión temporal de las hostilidades, buscando degradar la capacidad de resistencia del país invadido.",
+      "antecedentes": "Las partes en conflicto pactaron tres ventanas de tregua de dos días cada una para cubrir las festividades de Navidad, Año Nuevo y la Navidad ortodoxa. Estas pausas constituyen los primeros altos el fuego temporales concertados tras meses de intensos combates.",
+      "actores": "El presidente ruso Vladímir Putin comanda la estrategia militar ofensiva, mientras que el mandatario ucraniano Volodímir Zelenski encabeza la denuncia internacional y coordina la atención de emergencia para las zonas urbanas afectadas por los proyectiles.",
+      "importancia": "La agresión previa al inicio del cese del fuego evidencia la extrema precariedad de las garantías diplomáticas y subraya los continuos riesgos de desestabilización que afronta la región frente a acuerdos de paz duraderos.",
+      "consecuencias": "El ataque causó la muerte de civiles, destruyó vehículos y dañó edificaciones residenciales e infraestructuras estratégicas como presas hidroeléctricas. En términos fiscales, el episodio incrementa las necesidades financieras inmediatas del Estado ucraniano para responder a la emergencia de servicios básicos.",
+      "que_observar": "La efectividad real de la tregua a partir de la medianoche y el comportamiento de las fuerzas beligerantes durante los festivos de fin de año.",
+      "seguimiento": {
+        "proceso_id": "escalada-rusia-ucrania-2026",
+        "es_continuacion": true,
+        "antes_sabiamos": "Rusia y Ucrania habían acordado una serie de pausas temporales de 48 horas en los ataques durante las festividades navideñas y de fin de año.",
+        "novedad": "Rusia lanzó una masiva oleada de 36 misiles balísticos, 40 de crucero y más de 240 drones horas antes del inicio previsto de la tregua de Navidad.",
+        "que_cambio": "La intensificación de los bombardeos incrementa la desconfianza sobre la efectividad del cese al fuego pactado en el frente.",
+        "incierto": "Si ambas partes respetarán íntegramente la suspensión de hostilidades durante las 48 horas programadas.",
+        "proximo_hito": "El inicio formal del cese al fuego temporal a la medianoche del miércoles al jueves y las ventanas posteriores en Año Nuevo."
+      },
+      "fuentes": [
+        {
+          "id": "F041",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/world/2026/12/russian-missile-barrages-kill-civilians-in-ukrainian-cities-on-eve-of-christmas-ceasefire/",
+          "titulo": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine",
+          "publicado": "2026-12-23T17:29:09+00:00"
+        },
+        {
+          "id": "F059",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/al-menos-cinco-muertos-en-un-ataque-ruso-a-un-barrio-histórico-de-kiev/a-80289562?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Al menos cinco muertos en un ataque ruso a un barrio histórico de Kiev",
+          "publicado": "2026-12-23T17:00:00+00:00"
+        },
+        {
+          "id": "F142",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+          "titulo": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+          "publicado": "2026-12-23T13:37:26+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "ancho": 1400,
+        "alto": 1814,
+        "descripcion": "Official portrait of Ukrainian President Volodymyr Zelenskyy.",
+        "articulo_wikipedia": "Volodymyr Zelenskyy",
+        "autor": "Press Service of the President of Ukraine",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelensky_2022_official_portrait_(cropped).jpg",
+        "fecha_original": "2022",
+        "es_archivo": true
+      }
+    },
+    {
+      "categoria": "Política Internacional",
+      "antetitulo": "CALENDARIO ELECTORAL EN FRANCIA",
+      "titular": "Francia adelanta las elecciones presidenciales de 2027 para evitar coincidir con las protestas del Primero de Mayo",
+      "bajada": "El Ejecutivo de la República francesa modificó el calendario para que la primera vuelta se celebre el 11 de abril y el balotaje el 25 del mismo mes.",
+      "que_paso": "El gobierno de Francia anunció que adelantará una semana las elecciones presidenciales de 2027, programando la primera vuelta para el 11 de abril y la segunda vuelta para el 25 de abril, con el objetivo de evitar que el balotaje coincida inmediatamente con las movilizaciones y marchas sindicales del 1 de Mayo.",
+      "por_que": "La modificación del calendario electoral responde a las objeciones y reservas manifestadas por diversos partidos políticos frente a las fechas originales, que situaban la definición en plena resaca de las tradicionales protestas callejeras del Día del Trabajo.",
+      "antecedentes": "La Constitución francesa establece que la primera vuelta debe celebrarse entre 20 y 35 días antes del final del mandato vigente. Inicialmente, el Palacio del Elíseo había fijado los comicios para el 18 de abril y el 2 de mayo bajo el argumento de fomentar una mayor participación ciudadana considerando las vacaciones escolares.",
+      "actores": "El Palacio del Elíseo y las distintas formaciones políticas del país coordinaron las consultas necesarias para consensuar el nuevo cronograma, tras las advertencias sobre posibles incidentes y tensiones durante el periodo de cierre de campaña.",
+      "importancia": "La alteración de las fechas presidenciales previene potenciales altercados de orden público y protege el normal desarrollo institucional de la recta final de la campaña electoral en la República francesa.",
+      "consecuencias": "En el plano operativo y administrativo, las autoridades electorales deberán readecuar los plazos de la veda y la propaganda oficial, mientras que las nuevas fechas coincidirán plenamente con el receso de las zonas educativas del país.",
+      "que_observar": "La evolución de las candidaturas y el impacto que la coincidencia con las vacaciones escolares tendrá sobre los índices de participación en las urnas.",
+      "seguimiento": {
+        "proceso_id": "elecciones-presidenciales-francia-2027",
+        "es_continuacion": false,
+        "antes_sabiamos": "",
+        "novedad": "El Elíseo fijó oficialmente el 11 y el 25 de abril de 2027 como las nuevas fechas para las dos rondas de las elecciones presidenciales francesas.",
+        "que_cambio": "Se descartaron los días 18 de abril y 2 de mayo para desvincular la definición de la presidencia de las protestas sindicales del Primero de Mayo.",
+        "incierto": "El grado de repercusión que tendrá el período vacacional escolar sobre la movilización del electorado hacia los centros de votación.",
+        "proximo_hito": "La emisión de los decretos definitivos de convocatoria y la oficialización de los aspirantes a la jefatura del Estado."
+      },
+      "fuentes": [
+        {
+          "id": "F002",
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/america/mundo/2026/12/23/el-gobierno-frances-adelanto-las-elecciones-presidenciales-de-2027/",
+          "titulo": "El Gobierno francés adelantó las elecciones presidenciales de 2027",
+          "publicado": "2026-12-23T17:51:25+00:00"
+        },
+        {
+          "id": "F025",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/francia-adelanta-una-semana-las-elecciones-para-evitar-el-1º-de-mayo/a-80289693?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Francia adelanta una semana las elecciones para evitar el 1º de Mayo",
+          "publicado": "2026-12-23T17:39:00+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Secretary_Pompeo_Arrives_to_Meet_with_French_Foreign_Minister_Le_Drian_in_Paris_%2850610423656%29_%28cropped%29.jpg/1920px-Secretary_Pompeo_Arrives_to_Meet_with_French_Foreign_Minister_Le_Drian_in_Paris_%2850610423656%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ancho": 1400,
+        "alto": 713,
+        "descripcion": "Secretary of State Michael R. Pompeo arrives to meet with French Foreign Minister Jean-Yves Le Drian in Paris, France, on November 16, 2020. [State Department photo by Ron Przysucha/ Public Domain]",
+        "articulo_wikipedia": "Élysée Palace",
+        "autor": "U.S. Department of State from United States",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:Secretary_Pompeo_Arrives_to_Meet_with_French_Foreign_Minister_Le_Drian_in_Paris_(50610423656)_(cropped).jpg",
+        "fecha_original": "2020-11-16 05:56",
+        "es_archivo": true
+      }
+    },
+    {
+      "categoria": "Oriente Medio",
+      "antetitulo": "TENSIONES INSTITUCIONALES EN LÍBANO",
+      "titular": "Hezbollah bloquea los accesos al aeropuerto de Beirut en protesta contra el plan estatal de desarme",
+      "bajada": "Los partidarios de la milicia intensifican los cortes de carretera tras la remisión a la justicia de un cargamento decomisado de explosivos.",
+      "que_paso": "Partidarios del grupo armado Hezbollah intensificaron las protestas antigubernamentales en Beirut mediante el bloqueo de vías clave y quema de neumáticos, interrumpiendo el acceso al aeropuerto internacional de la capital libanesa y paralizando el tráfico urbano.",
+      "por_que": "Las manifestaciones responden al rechazo categórico de la milicia chií contra el plan de desarme impulsado por el Ejecutivo del primer ministro Nawaf Salam, tras la incautación judicial de media tonelada de explosivos pertenecientes a la organización.",
+      "antecedentes": "Tras tres semanas de movilizaciones en las calles, la tensión entre Hezbollah y las autoridades estatales escaló luego de que el Gobierno derivara el cargamento de explosivos decomisado al máximo tribunal de seguridad nacional, imputando a varios miembros del grupo.",
+      "actores": "El primer ministro libanés Nawaf Salam ordenó reforzar el despliegue de seguridad para restablecer el orden. Por su parte, la cúpula de Hezbollah organiza las movilizaciones exigiendo revertir los decretos que limitan sus actividades militares.",
+      "importancia": "El choque representa la crisis institucional y de seguridad más grave entre la milicia respaldada por Irán y el Gobierno central de Líbano en casi dos décadas, amenazando la gobernabilidad del país.",
+      "consecuencias": "Las interrupciones del tránsito forzaron a viajeros a caminar distancias prolongadas para ingresar al aeropuerto. En el plano de los riesgos fiscales e institucionales, la parálisis de la capital profundiza la inestabilidad económica libanesa y complica el control estatal sobre la infraestructura estratégica nacional.",
+      "que_observar": "El nivel de intervención de las fuerzas de seguridad para despejar las carreteras y las próximas decisiones del tribunal sobre los explosivos.",
+      "seguimiento": {
+        "proceso_id": "protestas-hezbola-libano-desarme",
+        "es_continuacion": true,
+        "antes_sabiamos": "Decenas de miles de partidarios de Hezbollah marchaban en Beirut contra el plan de desarme tras la incautación de un cargamento de explosivos.",
+        "novedad": "Los manifestantes bloquearon accesos al aeropuerto internacional de Beirut y carreteras clave, desatando la orden del primer ministro Nawaf Salam de endurecer las medidas de seguridad.",
+        "que_cambio": "Las protestas pasaron de concentraciones públicas a la parálisis directa de las vías de transporte estratégicas de la capital.",
+        "incierto": "Si el Ejecutivo mantendrá su postura inflexible de desarmar a la milicia sin desencadenar un conflicto interno mayor.",
+        "proximo_hito": "El dictamen del tribunal de seguridad nacional sobre el decomiso de explosivos y el despliegue de fuerzas de seguridad en el aeropuerto."
+      },
+      "fuentes": [
+        {
+          "id": "F035",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/national/2026/12/protests-in-beirut-intensify-and-israeli-strikes-kill-3-in-gaza-and-other-mideast-news/",
+          "titulo": "Protests in Beirut intensify and Israeli strikes kill 3 in Gaza, and other Mideast news",
+          "publicado": "2026-12-23T17:32:25+00:00"
+        },
+        {
+          "id": "F068",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+          "titulo": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+          "publicado": "2026-12-23T16:56:28+00:00"
+        },
+        {
+          "id": "F150",
+          "nombre": "Financial Times (World)",
+          "url": "https://www.ft.com/content/4ce136a0-2c9f-4519-9ffa-b7156afd94d0?syn-25a6b1a6=1",
+          "titulo": "Hizbollah blocks roads in Beirut as protests intensify",
+          "publicado": "2026-12-23T12:06:04+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Platinum_Tower_3_-_Beirut_-_Nabil_Gholam_Achitects.jpg/1920px-Platinum_Tower_3_-_Beirut_-_Nabil_Gholam_Achitects.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ancho": 1400,
+        "alto": 767,
+        "descripcion": "Platinum Tower - Beirut - Nabil Gholam Achitects",
+        "articulo_wikipedia": "Beirut",
+        "autor": "Richardsaad75",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:Platinum_Tower_3_-_Beirut_-_Nabil_Gholam_Achitects.jpg",
+        "fecha_original": "2018-08-09 18:47:35",
+        "es_archivo": true
+      }
+    }
+  ],
+  "otras_noticias": [
+    {
+      "categoria": "Europa",
+      "titular": "La Lista Estudiantil de Serbia elige a Dejan Soskic como candidato a primer ministro",
+      "explicacion": "El economista y exgobernador del Banco Central Dejan Soskic fue seleccionado para encabezar el nuevo Gobierno en Serbia. La candidatura surge tras la victoria electoral del movimiento estudiantil contra la corrupción y la crisis provocada por las recientes explosiones en una fábrica de armamento.",
+      "proceso_id": "explosiones-fabrica-explosivos-serbia",
+      "fuentes": [
+        {
+          "id": "F021",
+          "nombre": "El País (Internacional)",
+          "url": "https://elpais.com/internacional/2026-12-23/la-lista-estudiantil-de-serbia-elige-a-un-exgobernador-del-banco-central-como-candidato-a-primer-ministro.html",
+          "titulo": "La Lista Estudiantil de Serbia elige a un exgobernador del banco central como candidato a primer ministro",
+          "publicado": "2026-12-23T17:42:50+00:00"
+        },
+        {
+          "id": "F130",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/dejan-soskic-candidato-a-primer-ministro-en-serbia/a-80288045?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Dejan Soskic, candidato a primer ministro en Serbia",
+          "publicado": "2026-12-23T14:12:00+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Europa",
+      "titular": "Cayetana Álvarez de Toledo es elegida presidenta del Congreso de los Diputados en España",
+      "explicacion": "La representante del Partido Popular fue elegida como la tercera autoridad del Estado español tras obtener 186 votos, impulsada por el respaldo del PP y Vox. La votación marca el inicio de la nueva legislatura parlamentaria en la que la derecha asume la presidencia.",
+      "proceso_id": "la-derecha-alcanza-la-mayoria-absoluta-y-provoca-l",
+      "fuentes": [
+        {
+          "id": "F050",
+          "nombre": "France 24 (Español)",
+          "url": "https://www.france24.com/es/europa/20261223-espa%C3%B1a-conforma-el-nuevo-poder-legislativo-con-el-pp-y-vox-a-la-cabeza",
+          "titulo": "España conforma el nuevo Poder Legislativo con el PP y Vox a la cabeza",
+          "publicado": "2026-12-23T17:13:58+00:00"
+        },
+        {
+          "id": "F123",
+          "nombre": "France 24 (Español)",
+          "url": "https://www.france24.com/es/video/20261223-informe-desde-madrid-cayetana-%C3%A1lvarez-de-toledo-es-la-nueva-presidenta-del-congreso-de-espa%C3%B1a",
+          "titulo": "Informe desde Madrid: Cayetana Álvarez de Toledo es la nueva presidenta del congreso de España",
+          "publicado": "2026-12-23T14:30:05+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "América Latina",
+      "titular": "El presidente chileno Kast destituye al jefe de la petrolera estatal por nexos con una minera",
+      "explicacion": "El Ejecutivo chileno removió al máximo responsable de la empresa petrolera pública tras revelarse vínculos con la defensa jurídica de la minera Los Bronces. La compañía afronta acciones legales por el vertido contaminante sobre el río Mapocho, considerado un severo incidente ambiental.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F054",
+          "nombre": "Clarín (Lo último)",
+          "url": "https://www.clarin.com/mundo/chile-presidente-kast-echo-jefe-petrolera-estatal-chilena-nexos-minera-contamino-rio-mapocho_0_GrxqpgHznQ.html",
+          "titulo": "Chile: el presidente Kast echó al jefe de petrolera estatal chilena por nexos con la minera que contaminó el río Mapocho",
+          "publicado": "2026-12-23T17:09:54+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Economía internacional",
+      "titular": "Toyota fabrica por primera vez más coches híbridos que de gasolina convencional",
+      "explicacion": "El mayor fabricante automotriz del mundo logró sostener sus ganancias gracias al empuje de sus modelos híbridos, cuya producción superó a los vehículos exclusivamente a gasolina. El hito operativo contrarresta la caída de ventas en China y el impacto de las tarifas.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F184",
+          "nombre": "Financial Times (World)",
+          "url": "https://www.ft.com/content/3c6ab2ff-3239-46b0-8071-4d15968aff02?syn-25a6b1a6=1",
+          "titulo": "Toyota makes more hybrids than petrol cars for first time",
+          "publicado": "2026-12-23T07:31:55+00:00"
+        }
+      ]
+    }
+  ],
+  "el_mundo_conectado": {
+    "titulo": "Inestabilidad geopolítica, fricción social y los riesgos para las finanzas públicas",
+    "hechos": [
+      "Rusia atacó infraestructuras estratégicas en Ucrania con decenas de misiles y más de 240 drones.",
+      "Hezbollah paralizó los accesos al aeropuerto de Beirut en respuesta al plan gubernamental de desarme.",
+      "Francia modificó la fecha de sus presidenciales de 2027 para desvincular el balotaje de las marchas del Primero de Mayo."
+    ],
+    "analisis": [
+      "La intensificación de las agresiones militares en Europa del Este y la parálisis vial en Beirut ilustran cómo los shocks de seguridad vulneran de forma directa la estabilidad económica e institucional. En Ucrania, los daños a infraestructuras hidroeléctricas elevan la factura fiscal inmediata para la reparación de servicios públicos esenciales, tensionando las finanzas estatales. Simultáneamente, el bloqueo de los accesos al aeropuerto en Líbano no solo amenaza la gobernabilidad del Ejecutivo, sino que agrava el riesgo soberano al paralizar la actividad económica de la capital.",
+      "Frente a este entorno convulso, la toma de decisiones institucionales intenta contener el descontento social y mitigar riesgos políticos. El ajuste del calendario electoral en Francia responde al esfuerzo por desvincular el balotaje presidencial de las protestas sindicales, resguardando la estabilidad pública en momentos en que las tensiones del costo de vida condicionan las cuentas de la Eurozona. Asimismo, en Serbia la nominación del economista Dejan Soskic refleja el intento de ofrecer previsibilidad técnica ante escenarios de descontento social y fragilidad fiscal."
+    ],
+    "escenarios": [
+      "Un agravamiento de los cortes viales en Beirut podría deteriorar la recaudación fiscal y profundizar el colapso del transporte en Líbano.",
+      "La destrucción continuada de infraestructuras energéticas en Ucrania exigirá un mayor auxilio financiero internacional para sostener el gasto público.",
+      "El nuevo calendario electoral francés podría modificar los niveles de participación en la votación presidencial al coincidir con el periodo de vacaciones escolares."
+    ]
+  },
+  "que_hay_que_seguir": [
+    {
+      "fecha": "2027-04-11",
+      "evento": "Primera vuelta de las elecciones presidenciales en Francia",
+      "relevancia": "Determinará el apoyo inicial a las distintas fuerzas políticas tras el ajuste del calendario para evitar las protestas sindicales del Día del Trabajo.",
+      "fuentes": [
+        {
+          "id": "F002",
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/america/mundo/2026/12/23/el-gobierno-frances-adelanto-las-elecciones-presidenciales-de-2027/",
+          "titulo": "El Gobierno francés adelantó las elecciones presidenciales de 2027",
+          "publicado": "2026-12-23T17:51:25+00:00"
+        },
+        {
+          "id": "F025",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/francia-adelanta-una-semana-las-elecciones-para-evitar-el-1º-de-mayo/a-80289693?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Francia adelanta una semana las elecciones para evitar el 1º de Mayo",
+          "publicado": "2026-12-23T17:39:00+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "2027-04-25",
+      "evento": "Balotaje de las elecciones presidenciales de Francia",
+      "relevancia": "Definirá la Jefatura del Estado en un nuevo escenario electoral diseñado para esquivar la coincidencia con las movilizaciones del Primero de Mayo.",
+      "fuentes": [
+        {
+          "id": "F002",
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/america/mundo/2026/12/23/el-gobierno-frances-adelanto-las-elecciones-presidenciales-de-2027/",
+          "titulo": "El Gobierno francés adelantó las elecciones presidenciales de 2027",
+          "publicado": "2026-12-23T17:51:25+00:00"
+        },
+        {
+          "id": "F025",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/francia-adelanta-una-semana-las-elecciones-para-evitar-el-1º-de-mayo/a-80289693?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Francia adelanta una semana las elecciones para evitar el 1º de Mayo",
+          "publicado": "2026-12-23T17:39:00+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "Sin fecha confirmada",
+      "evento": "Dictamen del tribunal de seguridad nacional de Líbano sobre el cargamento de explosivos decomisado",
+      "relevancia": "Decisión clave sobre los miembros imputados de Hezbollah que podría agravar o destrabar la parálisis vial y las protestas en Beirut.",
+      "fuentes": [
+        {
+          "id": "F035",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/national/2026/12/protests-in-beirut-intensify-and-israeli-strikes-kill-3-in-gaza-and-other-mideast-news/",
+          "titulo": "Protests in Beirut intensify and Israeli strikes kill 3 in Gaza, and other Mideast news",
+          "publicado": "2026-12-23T17:32:25+00:00"
+        },
+        {
+          "id": "F068",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/cme33zrnk2ero?at_medium=RSS&at_campaign=rss",
+          "titulo": "Hezbollah supporters disrupt Beirut airport access as protests intensify",
+          "publicado": "2026-12-23T16:56:28+00:00"
+        },
+        {
+          "id": "F150",
+          "nombre": "Financial Times (World)",
+          "url": "https://www.ft.com/content/4ce136a0-2c9f-4519-9ffa-b7156afd94d0?syn-25a6b1a6=1",
+          "titulo": "Hizbollah blocks roads in Beirut as protests intensify",
+          "publicado": "2026-12-23T12:06:04+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "Sin fecha confirmada",
+      "evento": "Segunda y tercera ventana del cese al fuego de 48 horas en Ucrania",
+      "relevancia": "Pausas temporales pactadas para Año Nuevo y la Navidad ortodoxa que certificarán la viabilidad diplomática de los acuerdos humanitarios en el frente.",
+      "fuentes": [
+        {
+          "id": "F011",
+          "nombre": "El País (Internacional)",
+          "url": "https://elpais.com/internacional/2026-12-23/rusia-bombardea-ucrania-y-mata-al-menos-a-12-personas-en-visperas-de-la-tregua-de-navidad.html",
+          "titulo": "Rusia bombardea Ucrania y mata al menos a 15 personas horas antes de la tregua de Navidad",
+          "publicado": "2026-12-23T17:47:38+00:00"
+        },
+        {
+          "id": "F041",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/world/2026/12/russian-missile-barrages-kill-civilians-in-ukrainian-cities-on-eve-of-christmas-ceasefire/",
+          "titulo": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine",
+          "publicado": "2026-12-23T17:29:09+00:00"
+        },
+        {
+          "id": "F134",
+          "nombre": "France 24 (Español)",
+          "url": "https://www.france24.com/es/europa/20261223-en-directo-zelenski-arremete-contra-la-est%C3%BApida-maldad-de-rusia-tras-una-oleada-de-ataques-previa-al-alto-el-fuego",
+          "titulo": "Rusia y Ucrania se preparan para tres treguas navideñas en medio de una nueva escalada de ataques",
+          "publicado": "2026-12-23T14:00:40+00:00"
+        }
+      ]
+    }
+  ],
+  "washington_y_alrededores": {
+    "noticias_dmv": [
+      {
+        "tema": "Transporte y clima",
+        "titular": "Recomendaciones de viaje ante el temporal festivo en la región",
+        "resumen": "Las autoridades aeroportuarias de Washington instan a los viajeros a anticipar sus desplazamientos ante las fuertes lluvias y vientos previstos para Nochebuena. Sugieren utilizar las líneas de Metrorail hacia los aeropuertos Reagan National y Dulles para evitar las congestiones viales.",
+        "fuentes": [
+          {
+            "id": "F044",
+            "nombre": "WTOP",
+            "url": "https://wtop.com/transportation/2026/12/flying-for-christmas-dc-area-airports-offer-tips-to-beat-holiday-travel-headaches/",
+            "titulo": "Flying for Christmas? DC-area airports offer tips to beat holiday travel headaches",
+            "publicado": "2026-12-23T17:26:58+00:00"
+          },
+          {
+            "id": "F140",
+            "nombre": "WTOP (Local)",
+            "url": "https://wtop.com/weather-news/2026/12/heavy-rain-strong-winds-threaten-christmas-in-dc-region/",
+            "titulo": "Heavy rain, strong winds threaten Christmas in DC region",
+            "publicado": "2026-12-23T13:41:14+00:00"
+          }
+        ]
+      },
+      {
+        "tema": "Salud pública",
+        "titular": "Montgomery lanza un programa de atención urgente para no asegurados",
+        "resumen": "El condado de Montgomery anunció una alianza público-privada para financiar visitas de atención primaria y urgente a residentes sin seguro médico. El programa, respaldado por Adventist HealthCare con al menos 20 millones de dólares, busca aliviar la presión sobre las salas de emergencias tras cierres recientes.",
+        "fuentes": [
+          {
+            "id": "F082",
+            "nombre": "Bethesda Today",
+            "url": "https://bethesdamagazine.com/2026/12/23/program-launches-to-fund-urgent-care-uninsured-residents/",
+            "titulo": "New program launches to fund urgent care visits for uninsured Montgomery County residents",
+            "publicado": "2026-12-23T16:20:12+00:00"
+          }
+        ]
+      },
+      {
+        "tema": "Gobierno local y laboral",
+        "titular": "Acuerdo entre Montgomery y Marriott resuelve conflicto laboral en Bethesda",
+        "resumen": "El ejecutivo del condado de Montgomery, Will Jawando, confirmó que Marriott mantendrá la neutralidad sindical en el Centro de Conferencias Marriott de Bethesda North. El pacto pone fin a un conflicto laboral de meses y permite la posible sindicalización de hasta cien trabajadores del hotel.",
+        "fuentes": [
+          {
+            "id": "F032",
+            "nombre": "Bethesda Today",
+            "url": "https://bethesdamagazine.com/2026/12/23/montgomery-county-marriott-end-conference-center-dispute/",
+            "titulo": "Montgomery County, Marriott reach agreement, ending conference center dispute",
+            "publicado": "2026-12-23T17:35:05+00:00"
+          }
+        ]
+      }
+    ],
+    "en_el_barrio": [
+      {
+        "zona": "Chevy Chase",
+        "detalle": "Un residente capturó una fotografía de un halcón en Chevy Chase, D.C., la cual fue compartida a través de plataformas locales en el marco de iniciativas comunitarias sobre vida silvestre.",
+        "fuentes": [
+          {
+            "id": "F224",
+            "nombre": "PoPville",
+            "url": "https://www.popville.com/2026/12/today-in-hawks-around-town-back-to-hawk/",
+            "titulo": "Today* in Hawks*** Around Town – Back to HAWK!",
+            "publicado": "2026-12-22T13:55:11+00:00"
+          }
+        ]
+      }
+    ]
+  },
+  "rincon_millonario": {
+    "resumen": "River Plate confirmó la continuidad de Leonardo Ponzio hasta 2028 y avanza en gestiones de mercado, mientras sus exfiguras generan novedades internacionales.",
+    "items": [
+      {
+        "protagonista": "Leonardo Ponzio",
+        "estado": "Confirmado",
+        "titular": "Renovación del cuerpo técnico hasta 2028",
+        "detalle": "Leonardo Ponzio firmó su nuevo contrato como director técnico de River Plate hasta diciembre de 2028. De cara a la temporada 2027, el entrenador oficializó la incorporación de Ariel Rojas y Paulo Ferrari como ayudantes de campo en su equipo de trabajo.",
+        "fuentes": [
+          {
+            "id": "F114",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-plate-mercado-pases-di-carlo-martinez-quarta-borre-tagliafico_0_pHkieWO5yG.html",
+            "titulo": "El plan de River en el mercado: el #9 que interesa, Tagliafico, Bono y qué dijo Di Carlo sobre Martínez Quarta y Borré",
+            "publicado": "2026-12-23T14:44:00+00:00"
+          },
+          {
+            "id": "F210",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/boca-cuerpo-tecnico-ponzio-2028-campeones-america_0_eBV8RUWy7v.html",
+            "titulo": "El uno x uno del nuevo cuerpo técnico de Ponzio, con tres campeones de América",
+            "publicado": "2026-12-22T23:17:52+00:00"
+          },
+          {
+            "id": "F212",
+            "nombre": "Clarín (Deportes)",
+            "url": "https://www.clarin.com/deportes/leonardo-ponzio-firmo-renovacion-2028-dt-river-aviso-libertadores-gran-obsesion_0_y5AC86c6dD.html",
+            "titulo": "Leonardo Ponzio firmó la renovación hasta 2028 como DT de River y avisó: \"La Libertadores es la gran obsesión\"",
+            "publicado": "2026-12-22T22:41:10+00:00"
+          },
+          {
+            "id": "F214",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/22/leonardo-ponzio-renovo-contrato-con-river-plate-y-hablara-en-conferencia-con-stefano-di-carlo-y-enzo-francescoli/",
+            "titulo": "Leonardo Ponzio habló en conferencia de prensa después de renovar su contrato con River: “La Copa Libertadores es una obsesión”",
+            "publicado": "2026-12-22T22:00:35+00:00"
+          },
+          {
+            "id": "F215",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/22/river-plate-hizo-oficial-el-nuevo-cuerpo-tecnico-de-leonardo-ponzio-quienes-son-los-ex-jugadores-que-se-suman/",
+            "titulo": "River Plate hizo oficial el nuevo cuerpo técnico de Leonardo Ponzio: quiénes son los ex jugadores que se suman",
+            "publicado": "2026-12-22T21:59:32+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Álex Arce",
+        "estado": "Rumor",
+        "titular": "Negociaciones por el delantero paraguayo",
+        "detalle": "River Plate inició gestiones para incorporar al atacante paraguayo Álex Arce, de Independiente Rivadavia, autor de 20 goles en 35 partidos en 2026. El presidente del club mendocino, Daniel Vila, pretende 7 millones de dólares para concretar la transferencia del jugador.",
+        "fuentes": [
+          {
+            "id": "F114",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-plate-mercado-pases-di-carlo-martinez-quarta-borre-tagliafico_0_pHkieWO5yG.html",
+            "titulo": "El plan de River en el mercado: el #9 que interesa, Tagliafico, Bono y qué dijo Di Carlo sobre Martínez Quarta y Borré",
+            "publicado": "2026-12-23T14:44:00+00:00"
+          },
+          {
+            "id": "F147",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/23/river-plate-busca-dar-otro-golpe-en-el-mercado-de-pases-inicio-gestiones-por-un-goleador-que-disputo-el-mundial-2026/",
+            "titulo": "River Plate busca dar otro golpe en el mercado de pases : inició gestiones por un goleador que disputó el Mundial 2026",
+            "publicado": "2026-12-23T13:14:22+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Julián Álvarez",
+        "estado": "Rumor",
+        "titular": "Declaraciones sobre su futuro tras el Mundial",
+        "detalle": "El delantero del Atlético de Madrid, Julián Álvarez, afirmó tras la victoria de Argentina ante Austria que una transferencia sería lo mejor para todas las partes. El atacante reconoció haber conversado honestamente con el club sobre su deseo de cumplir sus metas profesionales.",
+        "fuentes": [
+          {
+            "id": "F117",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/06/22/la-inesperada-declaracion-de-julian-alvarez-sobre-su-futuro-tras-el-triunfo-de-argentina-quiero-cumplir-mi-sueno/",
+            "titulo": "La inesperada declaración de Julián Álvarez sobre su futuro tras el triunfo de Argentina: “Quiero cumplir mi sueño”",
+            "publicado": "2026-12-23T14:39:51+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Tobías Andrada",
+        "estado": "Confirmado",
+        "titular": "Compra de porcentaje adicional del pase",
+        "detalle": "River Plate avanzará en la adquisición de un 15% adicional de la ficha del mediocampista Tobías Andrada por 2,5 millones de dólares. Con esta operación acordada con Vélez Sarsfield, la institución de Núñez pasará a poseer el 80% de los derechos económicos del futbolista.",
+        "fuentes": [
+          {
+            "id": "F225",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/22/la-primera-decision-que-tomo-river-plate-de-cara-al-mercado-de-pases-para-la-temporada-2027/",
+            "titulo": "La primera decisión que tomó River Plate de cara al mercado de pases para la temporada 2027",
+            "publicado": "2026-12-22T12:21:35+00:00"
+          }
+        ]
+      }
+    ]
+  },
+  "diccionario_contextual": [
+    {
+      "termino": "Hezbollah",
+      "categoria": "Institución",
+      "definicion": "Organización político-militar chií libanesa que protagoniza protestas y bloqueos en el aeropuerto de Beirut tras un plan estatal de desarme y la confiscación de explosivos."
+    },
+    {
+      "termino": "Congreso de los Diputados",
+      "categoria": "Institución",
+      "definicion": "Cámara baja del Parlamento español donde Cayetana Álvarez de Toledo asumió la presidencia con 186 votos, marcando el inicio de una nueva legislatura."
+    },
+    {
+      "termino": "Palacio del Elíseo",
+      "categoria": "Institución",
+      "definicion": "Sede de la Presidencia de la República francesa, encargada de coordinar y fijar las nuevas fechas del calendario electoral para los comicios presidenciales de 2027."
+    },
+    {
+      "termino": "Banco Central",
+      "categoria": "Institución",
+      "definicion": "Entidad financiera soberana de Serbia cuyo exgobernador fue seleccionado como candidato a primer ministro para aportar previsibilidad técnica y económica."
+    },
+    {
+      "termino": "Partido Popular",
+      "categoria": "Institución",
+      "definicion": "Formación política española que impulsó y respaldó la elección de su representante para presidir el Congreso de los Diputados en la nueva legislatura parlamentaria."
+    },
+    {
+      "termino": "Kiev",
+      "categoria": "Región",
+      "definicion": "Capital de Ucrania que sufrió una masiva oleada de bombardeos con misiles y drones por parte de Rusia pocas horas antes del inicio de la tregua navideña."
+    },
+    {
+      "termino": "Zaporiyia",
+      "categoria": "Región",
+      "definicion": "Ciudad ucraniana afectada gravemente por los recientes ataques aéreos rusos, incrementando las urgencias fiscales y financieras para la reconstrucción de infraestructura."
+    },
+    {
+      "termino": "Beirut",
+      "categoria": "Región",
+      "definicion": "Capital de Líbano y principal centro urbano donde partidarios de Hezbollah bloquearon accesos viales y el aeropuerto internacional en protesta contra el desarme."
+    },
+    {
+      "termino": "Francia",
+      "categoria": "Región",
+      "definicion": "República europea que ajustó el calendario de sus elecciones presidenciales de 2027 al 11 y 25 de abril para evitar coincidir con las protestas del Primero de Mayo."
+    },
+    {
+      "termino": "Serbia",
+      "categoria": "Región",
+      "definicion": "País europeo donde el movimiento estudiantil y los sectores políticos nominaron a un exgobernador bancario como candidato a primer ministro tras recientes crisis."
+    },
+    {
+      "termino": "España",
+      "categoria": "Región",
+      "definicion": "Nación europea en cuyo parlamento se renovaron autoridades con la llegada de la derecha a la presidencia del Congreso de los Diputados."
+    },
+    {
+      "termino": "Líbano",
+      "categoria": "Región",
+      "definicion": "País de Oriente Medio que atraviesa una grave crisis institucional y de seguridad debido al enfrentamiento entre el Gobierno central y la milicia de Hezbollah."
+    },
+    {
+      "termino": "Primero de Mayo",
+      "categoria": "Concepto",
+      "definicion": "Día Internacional de los Trabajadores cuyas tradicionales movilizaciones y protestas sindicales motivaron a Francia a adelantar su calendario electoral presidencial."
+    },
+    {
+      "termino": "balotaje",
+      "categoria": "Concepto jurídico",
+      "definicion": "Segunda vuelta electoral establecida en Francia para el 25 de abril de 2027 con el fin de definir la jefatura del Estado tras la votación inicial."
+    },
+    {
+      "termino": "tregua navideña",
+      "categoria": "Término geopolítico",
+      "definicion": "Cese al fuego temporal de 48 horas acordado por las partes en conflicto en Ucrania para cubrir festividades, precedido por intensos ataques aéreos."
+    }
+  ],
+  "control_calidad": {
+    "modelo": "gemini-3.5-flash, gemini-3.5-flash-lite",
+    "bloques": {
+      "grandes": {
+        "correcciones": 1,
+        "intentos": 2,
+        "modelo": "gemini-3.5-flash-lite",
+        "aprobado": "2026-12-23T13:24:00-05:00"
+      },
+      "otras": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.5-flash",
+        "aprobado": "2026-12-23T13:31:29-05:00"
+      },
+      "local": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.5-flash",
+        "aprobado": "2026-12-23T13:39:21-05:00"
+      },
+      "sintesis": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.5-flash",
+        "aprobado": "2026-12-23T13:44:01-05:00"
+      }
+    },
+    "llamadas_gemini": 9,
+    "ejecuciones": 1,
+    "avisos": [
+      "Edición extensa: 2502 palabras (objetivo 1.200–1.500). Condensa C, F y G y acorta frases sin perder hechos."
+    ],
+    "elementos_retirados": [
+      "Verificación de datos — otras_noticias[2]: «La OMS y el Ministerio de Salud declaran a Kenia oficialmente libre de ébola» → Las fuentes indican que fue únicamente el Ministerio de Salud de Kenia el que declaró al país libre de ébola, mientras que la OMS felicitó y respaldó el logro, sin haber emitido la declaración oficial (no_respaldada). Corrige según las fuentes citadas o elimina la afirmación."
+    ],
+    "noticias_en_lote": 230,
+    "verificacion": "mecánica + verificador independiente por afirmación"
+  },
+  "correcciones": []
+}
