@@ -262,10 +262,20 @@
             "https://www.dw.com/es/al-menos-cinco-muertos-en-un-ataque-ruso-a-un-barrio-histórico-de-kiev/a-80289562?maca=spa-rss-sp-all-1122-xml-mrss",
             "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss"
           ]
+        },
+        {
+          "fecha": "2026-12-24",
+          "edicion": 23,
+          "titular": "Entra en vigor la tregua navideña en Ucrania entre escaramuzas locales y calma aérea",
+          "resumen": "Comenzó la primera tregua de 48 horas mediada por Washington, manteniéndose sin bombardeos estratégicos pese a incidentes de artillería en el frente.",
+          "fuentes": [
+            "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+            "https://elpais.com/internacional/2026-12-24/la-tregua-avanza-en-ucrania-pese-a-las-violaciones-denunciadas-por-kiev-y-moscu.html"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-23",
-      "proximo_hito": "El inicio formal del cese al fuego temporal a la medianoche del miércoles al jueves y las ventanas posteriores en Año Nuevo."
+      "ultima_fecha": "2026-12-24",
+      "proximo_hito": "La expiración de la primera fase a las 23:00 del día de Navidad y el inicio de la segunda ventana en la víspera de Año Nuevo."
     },
     "supremo-eeuu-segunda-enmienda": {
       "titulo": "El Tribunal Supremo de Estados Unidos evalúa la constitucionalidad de las prohibiciones a los fusiles semiautomáticos",
@@ -1002,9 +1012,19 @@
             "https://elpais.com/internacional/2026-12-12/el-primer-ministro-de-belgica-anuncia-su-dimision-tras-otro-fracaso-en-la-negociacion-presupuestaria.html",
             "https://wtop.com/world/2026/12/belgian-prime-minister-bart-de-wever-resigns-after-failing-to-break-budget-deadlock/"
           ]
+        },
+        {
+          "fecha": "2026-12-24",
+          "edicion": 23,
+          "titular": "El rey de Bélgica tilda de «fracaso colectivo» la caída del Gobierno",
+          "resumen": "En su discurso de Navidad, el rey Felipe calificó la caída del Gobierno de «fracaso colectivo» atribuido a intereses partidistas que primaron sobre el bien común. Su mensaje llega tras la renuncia del primer ministro belga ante la falta de consenso para aprobar el presupuesto del Estado.",
+          "fuentes": [
+            "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+            "https://www.dw.com/es/el-rey-de-bélgica-considera-fracaso-colectivo-la-caída-del-gobierno/a-80292786?maca=spa-rss-sp-all-1122-xml-mrss"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-12",
+      "ultima_fecha": "2026-12-24",
       "proximo_hito": "La decisión del Parlamento belga sobre la convocatoria de nuevas elecciones o la búsqueda de una nueva mayoría parlamentaria."
     },
     "explosiones-fabrica-explosivos-serbia": {
@@ -1147,9 +1167,18 @@
             "https://www.ft.com/content/fb80eca0-df0d-4c52-9c37-a49ae3ea37ab?syn-25a6b1a6=1",
             "https://news.un.org/feed/view/en/story/2026/12/1169042"
           ]
+        },
+        {
+          "fecha": "2026-12-24",
+          "edicion": 23,
+          "titular": "Catherine Pollard asumirá la secretaría general interina de la ONU",
+          "resumen": "La Asamblea General de las Naciones Unidas designó a Catherine Pollard como secretaria general interina a partir del 1 de enero de 2027. Pollard ejercerá funciones durante dos meses y será la primera mujer al frente de la organización, tras el estancamiento en la elección del sucesor de António Guterres.",
+          "fuentes": [
+            "https://news.un.org/feed/view/en/story/2026/12/1169065"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-22",
+      "ultima_fecha": "2026-12-24",
       "proximo_hito": "La votación de confirmación en la Asamblea General de las Naciones Unidas antes del traspaso efectivo de funciones el 31 de diciembre."
     },
     "demanda-estados-eeuu-ia": {
@@ -1368,7 +1397,45 @@
       ],
       "ultima_fecha": "2026-12-23",
       "proximo_hito": "La emisión de los decretos definitivos de convocatoria y la oficialización de los aspirantes a la jefatura del Estado."
+    },
+    "atentado-funeral-pakistan": {
+      "titulo": "Un atentado suicida durante un funeral en Pakistán causa al menos 27 muertos",
+      "primera_fecha": "2026-12-24",
+      "estado": "activo",
+      "historial": [
+        {
+          "fecha": "2026-12-24",
+          "edicion": 23,
+          "titular": "Un atentado suicida durante un funeral en Pakistán causa al menos 27 muertos",
+          "resumen": "Un atacante suicida detonó sus explosivos durante un funeral en Qambar Khel, causando al menos 27 muertos y decenas de heridos en Khyber Pakhtunkhwa.",
+          "fuentes": [
+            "https://elpais.com/internacional/2026-12-24/varios-muertos-en-un-atentado-suicida-durante-un-funeral-en-pakistan.html",
+            "https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-all-1573-rdf"
+          ]
+        }
+      ],
+      "ultima_fecha": "2026-12-24",
+      "proximo_hito": "El avance de las investigaciones policiales en Peshawar y los eventuales operativos militares en la zona fronteriza."
+    },
+    "regulacion-gafas-meta-paises-bajos": {
+      "titulo": "La justicia neerlandesa prohíbe la venta de gafas inteligentes de Meta por vulnerar la privacidad",
+      "primera_fecha": "2026-12-24",
+      "estado": "activo",
+      "historial": [
+        {
+          "fecha": "2026-12-24",
+          "edicion": 23,
+          "titular": "La justicia neerlandesa prohíbe la venta de gafas inteligentes de Meta por vulnerar la privacidad",
+          "resumen": "Un tribunal de Ámsterdam ordenó suspender la venta de gafas inteligentes de Meta y prohibió usar datos de residentes neerlandeses para entrenar inteligencia artificial.",
+          "fuentes": [
+            "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss",
+            "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss"
+          ]
+        }
+      ],
+      "ultima_fecha": "2026-12-24",
+      "proximo_hito": "El 18 de enero de 2027, cuando comenzarán a aplicarse las multas diarias de 100.000 euros en caso de incumplimiento."
     }
   },
-  "ultima_actualizacion": "2026-12-23"
+  "ultima_actualizacion": "2026-12-24"
 }

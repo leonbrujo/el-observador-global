@@ -1,6 +1,5 @@
 {
   "intentos": {
-    "2026-12-10": 1,
     "2026-12-11": 1,
     "2026-12-12": 1,
     "2026-12-13": 1,
@@ -13,7 +12,8 @@
     "2026-12-20": 1,
     "2026-12-21": 1,
     "2026-12-22": 1,
-    "2026-12-23": 1
+    "2026-12-23": 1,
+    "2026-12-24": 1
   },
   "historial": [
     {
@@ -4212,8 +4212,113 @@
           "tokens_salida": 1014
         }
       ]
+    },
+    {
+      "momento": "2026-12-24T13:00:56-05:00",
+      "fecha_edicion": "2026-12-24",
+      "resultado": "publicada",
+      "detalle": "Edición N.º 23: 2529 palabras, 9 llamadas a Gemini en 1 ejecuciones, 1 avisos, 2 elementos retirados.",
+      "rss": {
+        "noticias": 230,
+        "fuentes_ok": 32,
+        "fuentes_caidas": [
+          {
+            "fuente": "TyC Sports",
+            "error": "404 Client Error: Not Found for url: https://www.tycsports.com/rss.xml"
+          }
+        ],
+        "fuentes_vacias": [
+          "Federal Reserve (Press)",
+          "PoPville"
+        ]
+      },
+      "modelos": [
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "error_temporal",
+          "detalle": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "ok",
+          "segundos": 115,
+          "tokens_entrada": 99230,
+          "tokens_salida": 2136
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "ok",
+          "segundos": 181,
+          "tokens_entrada": 101518,
+          "tokens_salida": 2102
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "error_temporal",
+          "detalle": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "ok",
+          "segundos": 32,
+          "tokens_entrada": 3433,
+          "tokens_salida": 10
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "ok",
+          "segundos": 118,
+          "tokens_entrada": 30852,
+          "tokens_salida": 734
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "error_temporal",
+          "detalle": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "error_temporal",
+          "detalle": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "ok",
+          "segundos": 202,
+          "tokens_entrada": 4294,
+          "tokens_salida": 10
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "ok",
+          "segundos": 66,
+          "tokens_entrada": 29930,
+          "tokens_salida": 816
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "ok",
+          "segundos": 119,
+          "tokens_entrada": 3974,
+          "tokens_salida": 113
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "ok",
+          "segundos": 71,
+          "tokens_entrada": 32287,
+          "tokens_salida": 1374
+        },
+        {
+          "modelo": "gemini-3.5-flash-lite",
+          "resultado": "ok",
+          "segundos": 5,
+          "tokens_entrada": 3834,
+          "tokens_salida": 794
+        }
+      ]
     }
   ],
-  "ultima_ejecucion": "2026-12-23T13:44:09-05:00",
+  "ultima_ejecucion": "2026-12-24T13:00:56-05:00",
   "ultimo_resultado": "publicada"
 }

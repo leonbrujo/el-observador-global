@@ -1,0 +1,574 @@
+{
+  "version_esquema": 2,
+  "fecha": "2026-12-24",
+  "fecha_legible": "Jueves, 24 de diciembre de 2026",
+  "numero_edicion": 23,
+  "publicado": "2026-12-24T13:00:56-05:00",
+  "cierre_informativo": "2026-12-24T12:42-05:00",
+  "palabras": 2529,
+  "tiempo_lectura_min": 13,
+  "el_mundo_hoy": {
+    "resumen_ejecutivo": "La víspera navideña combina alivios diplomáticos frágiles y severos recordatorios de inestabilidad internacional. En Ucrania entró en vigor la primera pausa de 48 horas mediada por Washington, marcada por el cese de bombardeos estratégicos pese a escaramuzas en el frente. En paralelo, Washington y Pekín extendieron seis meses su tregua arancelaria hasta julio. En contraste, un atentado suicida dejó al menos 27 muertos durante un funeral en el noroeste de Pakistán, mientras la justicia neerlandesa asestó un duro golpe a Meta al prohibir la venta de sus gafas inteligentes por vulnerar normas de privacidad.",
+    "puntos_clave": [
+      "Ucrania y Rusia aplican una tregua humanitaria de 48 horas mediada por Estados Unidos, con cese de ataques aéreos masivos y entrega de 251 cuerpos.",
+      "Al menos 27 personas fallecen en un atentado suicida durante un funeral en la provincia noroccidental paquistaní de Khyber Pakhtunkhwa.",
+      "Estados Unidos y China extienden seis meses la tregua arancelaria acordada en el Acuerdo de Busan hasta julio.",
+      "Un tribunal de Ámsterdam prohíbe la comercialización de las gafas inteligentes de Meta y el uso de grabaciones locales para entrenar IA.",
+      "SpaceX limita la velocidad de la red Starlink en Ucrania tras alegar el uso no autorizado de su servicio en drones bélicos."
+    ]
+  },
+  "tres_grandes_noticias": [
+    {
+      "categoria": "Seguridad internacional",
+      "antetitulo": "Terrorismo en Asia meridional",
+      "titular": "Un atentado suicida durante un funeral en Pakistán causa al menos 27 muertos",
+      "bajada": "La explosión en la provincia de Khyber Pakhtunkhwa deja más de medio centenar de heridos en plena escalada con Afganistán.",
+      "que_paso": "Al menos 27 personas murieron y más de 50 resultaron heridas en un atentado suicida perpetrado durante una oración fúnebre en la aldea de Qambar Khel, en el subdistrito de Bara, dentro de la provincia noroccidental de Khyber Pakhtunkhwa, cerca de la frontera con Afganistán.",
+      "por_que": "El ataque tuvo como objetivo una congregación fúnebre multitudinaria en una zona tribal convulsa, donde las autoridades provinciales y comités de paz locales mantienen disputas operativas constantes frente a grupos insurgentes armados que operan en la franja fronteriza.",
+      "antecedentes": "La región experimenta una grave escalada de incidentes armados transfronterizos entre Pakistán y Afganistán, en medio de acusaciones reiteradas de Islamabad hacia el régimen talibán afgano por albergar bases logísticas y prestar apoyo a milicias extremistas clandestinas.",
+      "actores": "El ministro del Interior paquistaní, Mohsin Naqvi, y el presidente Asif Ali Zardari condenaron la masacre. Aunque las autoridades señalaron a facciones vinculadas a los talibanes locales, el grupo Tehrik-i-Taliban Pakistan negó formalmente cualquier responsabilidad en la explosión.",
+      "importancia": "Representa uno de los atentados más letales registrados en Pakistán en los últimos años, evidenciando el grave deterioro de la seguridad interna y la vulnerabilidad de la población civil ante tácticas de terror indiscriminado.",
+      "consecuencias": "La matanza obligó a declarar la emergencia médica en los hospitales de Peshawar y agrava las tensiones diplomáticas y militares con el gobierno talibán de Kabul, incrementando el gasto fiscal extraordinario destinado al despliegue fronterizo y la seguridad regional.",
+      "que_observar": "La evolución clínica de los heridos graves trasladados a Peshawar y las medidas de represalia militar que Islamabad pueda ordenar a lo largo de la frontera afgana.",
+      "seguimiento": {
+        "proceso_id": "atentado-funeral-pakistan",
+        "es_continuacion": false,
+        "antes_sabiamos": "",
+        "novedad": "Un atacante suicida detonó sus explosivos durante un funeral en Qambar Khel, causando al menos 27 muertos y decenas de heridos en Khyber Pakhtunkhwa.",
+        "que_cambio": "Se intensifica la crisis de seguridad en el noroeste paquistaní tras uno de los peores atentados recientes en la frontera con Afganistán.",
+        "incierto": "La autoría real del ataque tras el desmentido del TTP y las posibles operaciones de represalia del Ejército paquistaní.",
+        "proximo_hito": "El avance de las investigaciones policiales en Peshawar y los eventuales operativos militares en la zona fronteriza."
+      },
+      "fuentes": [
+        {
+          "id": "F091",
+          "nombre": "El País (Internacional)",
+          "url": "https://elpais.com/internacional/2026-12-24/varios-muertos-en-un-atentado-suicida-durante-un-funeral-en-pakistan.html",
+          "titulo": "Al menos 27 muertos y medio centenar de heridos en un atentado suicida durante un funeral en Pakistán",
+          "publicado": "2026-12-24T14:50:42+00:00"
+        },
+        {
+          "id": "F129",
+          "nombre": "DW (English)",
+          "url": "https://www.dw.com/en/pakistan-suicide-bombing-at-funeral-kills-at-least-27-people/a-80292052?maca=en-rss-en-all-1573-rdf",
+          "titulo": "Pakistan: Suicide bombing at funeral kills at least 27 people",
+          "publicado": "2026-12-24T12:52:00+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/River_Swat%2C_KPK.jpg/1920px-River_Swat%2C_KPK.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ancho": 1400,
+        "alto": 822,
+        "descripcion": "River Swat near Fizaghat, KPK.",
+        "articulo_wikipedia": "Khyber Pakhtunkhwa",
+        "autor": "Kashif Ghazi",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:River_Swat,_KPK.jpg",
+        "fecha_original": "2013-06-19 15:08:10",
+        "es_archivo": true
+      }
+    },
+    {
+      "categoria": "Geopolítica",
+      "antetitulo": "Conflicto en Europa oriental",
+      "titular": "Entra en vigor la tregua navideña en Ucrania entre escaramuzas locales y calma aérea",
+      "bajada": "Moscú y Kiev acatan la primera pausa de 48 horas mediada por Washington pese a registrar incidentes de artillería en el frente.",
+      "que_paso": "La tregua de 48 horas mediada por Estados Unidos entró en vigor formal en Ucrania. Volodímir Zelenski y Vladímir Putin confirmaron el cese de los bombardeos aéreos masivos y los ataques con proyectiles de largo alcance, aunque ambos bandos reportaron hostilidades y escaramuzas armadas en el frente.",
+      "por_que": "El pacto busca garantizar un respiro humanitario durante las festividades religiosas mediante tres ventanas consecutivas de dos días, que abarcan la Navidad occidental, Año Nuevo y la posterior celebración de la Navidad ortodoxa en enero.",
+      "antecedentes": "Apenas unas horas antes de comenzar la pausa el miércoles, Rusia lanzó una oleada masiva de proyectiles y drones que dejó al menos 17 fallecidos y graves daños en la infraestructura civil y eléctrica de Kiev y varias provincias.",
+      "actores": "Zelenski agradeció el acuerdo auspiciado por Washington pero denunció bajas por drones y artillería ligera. Putin consideró menores las irregularidades, mientras el mando militar ruso atribuyó 346 violaciones a las tropas ucranianas en las primeras horas.",
+      "importancia": "Supone el primer alivio operativo a gran escala en meses, permitiendo una desescalada en las grandes urbes ucranias y facilitando la repatriación inmediata de 251 cuerpos de ciudadanos y soldados fallecidos entregados por las autoridades rusas.",
+      "consecuencias": "La pausa mitiga el gasto de respuesta a emergencias y permite reparar redes energéticas críticas, aunque los incidentes locales demuestran las dificultades prácticas para consolidar una verificación efectiva sin un mecanismo internacional de control sobre el terreno.",
+      "que_observar": "La finalización del primer tramo de tregua este viernes y la respuesta del Kremlin a la propuesta europea de mantener un cese ininterrumpido hasta el 8 de enero.",
+      "seguimiento": {
+        "proceso_id": "escalada-rusia-ucrania-2026",
+        "es_continuacion": true,
+        "antes_sabiamos": "Rusia lanzó una masiva oleada de bombardeos sobre Ucrania en la víspera del cese al fuego temporal previsto para la Navidad.",
+        "novedad": "Comenzó la primera tregua de 48 horas mediada por Washington, manteniéndose sin bombardeos estratégicos pese a incidentes de artillería en el frente.",
+        "que_cambio": "Cesaron los ataques masivos con misiles sobre ciudades ucranias y se llevó a cabo la repatriación de 251 cuerpos entregados por Moscú.",
+        "incierto": "La disposición de Moscú a aceptar la extensión ininterrumpida de la tregua hasta el 8 de enero solicitada por Ucrania y los líderes europeos.",
+        "proximo_hito": "La expiración de la primera fase a las 23:00 del día de Navidad y el inicio de la segunda ventana en la víspera de Año Nuevo."
+      },
+      "fuentes": [
+        {
+          "id": "F030",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+          "titulo": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+          "publicado": "2026-12-24T17:14:35+00:00"
+        },
+        {
+          "id": "F115",
+          "nombre": "El País (Internacional)",
+          "url": "https://elpais.com/internacional/2026-12-24/la-tregua-avanza-en-ucrania-pese-a-las-violaciones-denunciadas-por-kiev-y-moscu.html",
+          "titulo": "La tregua avanza en Ucrania pese a las violaciones denunciadas por Kiev y Moscú",
+          "publicado": "2026-12-24T13:46:59+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "ancho": 1400,
+        "alto": 1814,
+        "descripcion": "Official portrait of Ukrainian President Volodymyr Zelenskyy.",
+        "articulo_wikipedia": "Volodymyr Zelenskyy",
+        "autor": "Press Service of the President of Ukraine",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelensky_2022_official_portrait_(cropped).jpg",
+        "fecha_original": "2022",
+        "es_archivo": true
+      }
+    },
+    {
+      "categoria": "Regulación y tecnología",
+      "antetitulo": "Fallo judicial en Países Bajos",
+      "titular": "La justicia neerlandesa prohíbe la venta de gafas inteligentes de Meta por vulnerar la privacidad",
+      "bajada": "Un tribunal de Ámsterdam ordena retirar los dispositivos del mercado y veta el uso de grabaciones de ciudadanos para entrenar modelos de IA.",
+      "que_paso": "El Tribunal de Distrito de Ámsterdam ordenó a Meta cesar de inmediato la venta de sus gafas inteligentes equipadas con cámara en Países Bajos. La resolución judicial prohíbe además a la multinacional utilizar grabaciones de personas residentes en ese país para entrenar sus modelos de inteligencia artificial.",
+      "por_que": "Los jueces atendieron las demandas de colectivos de consumidores, estimando que la similitud del dispositivo con gafas convencionales y sus discretas luces indicadoras facilitan filmaciones clandestinas que coartan la espontaneidad ciudadana en los espacios públicos.",
+      "antecedentes": "Los dispositivos vestibles con captura audiovisual afrontan un riguroso escrutinio en la Unión Europea bajo el Reglamento General de Protección de Datos, ante el riesgo de recopilación masiva de datos biométricos de transeúntes sin su consentimiento.",
+      "actores": "Organizaciones como Consumentenbond promovieron la demanda. Meta anunció que apelará el fallo provisional, al sostener que se basa en una evaluación incorrecta de sus productos y que sus salvaguardas superan a las de los teléfonos inteligentes.",
+      "importancia": "Constituye una de las mayores trabas regulatorias impuestas a escala global contra la tecnología corporal, sentando un precedente judicial directo para la protección de la privacidad y el uso de datos en el entrenamiento algorítmico.",
+      "consecuencias": "Meta se expone a multas diarias de 100.000 euros desde el 18 de enero si desobedece la orden, hasta un límite de 10 millones de euros, obstaculizando su despliegue comercial en el mercado comunitario.",
+      "que_observar": "La resolución del recurso de apelación presentado por Meta y la posible apertura de procedimientos análogos en otros tribunales europeos.",
+      "seguimiento": {
+        "proceso_id": "regulacion-gafas-meta-paises-bajos",
+        "es_continuacion": false,
+        "antes_sabiamos": "",
+        "novedad": "Un tribunal de Ámsterdam ordenó suspender la venta de gafas inteligentes de Meta y prohibió usar datos de residentes neerlandeses para entrenar inteligencia artificial.",
+        "que_cambio": "Meta debe frenar de inmediato la distribución de sus gafas en el país bajo apercibimiento de multas coercitivas a partir del 18 de enero.",
+        "incierto": "El resultado del recurso de apelación de Meta y la posible réplica de restricciones idénticas en otros Estados de la Unión Europea.",
+        "proximo_hito": "El 18 de enero de 2027, cuando comenzarán a aplicarse las multas diarias de 100.000 euros en caso de incumplimiento."
+      },
+      "fuentes": [
+        {
+          "id": "F037",
+          "nombre": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss",
+          "titulo": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
+          "publicado": "2026-12-24T17:00:29+00:00"
+        },
+        {
+          "id": "F058",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+          "titulo": "Sale of Meta smart glasses banned in Netherlands",
+          "publicado": "2026-12-24T16:40:54+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Meta_HQ_2023.png/1920px-Meta_HQ_2023.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ancho": 1400,
+        "alto": 757,
+        "descripcion": "An Aerial view of Meta's Main Headquarters with the famed sign in view. Taken on a DJI Mavic 3 Classic; screenshotted from a video.",
+        "articulo_wikipedia": "Meta Platforms",
+        "autor": "InvadingInvader",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:Meta_HQ_2023.png",
+        "fecha_original": "2023-01-27",
+        "es_archivo": true
+      }
+    }
+  ],
+  "otras_noticias": [
+    {
+      "categoria": "Comercio internacional",
+      "titular": "Estados Unidos y China prorrogan seis meses su tregua comercial",
+      "explicacion": "Washington y Pekín acordaron extender hasta julio su tregua arancelaria tras la reunión entre Donald Trump y Xi Jinping. El pacto prolonga el Acuerdo de Busan mientras la Casa Blanca analiza imponer restricciones adicionales a la exportación de semiconductores de inteligencia artificial hacia el mercado chino.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F061",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/national/2026/12/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/",
+          "titulo": "US and China agree to extend their trade truce for 6 months",
+          "publicado": "2026-12-24T16:36:17+00:00"
+        },
+        {
+          "id": "F100",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+          "titulo": "US and China agree to extend trade truce by six months",
+          "publicado": "2026-12-24T14:25:11+00:00"
+        },
+        {
+          "id": "F167",
+          "nombre": "Financial Times (World)",
+          "url": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
+          "titulo": "US and China agree 6-month extension to trade truce",
+          "publicado": "2026-12-24T05:28:15+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Organismos internacionales",
+      "titular": "Catherine Pollard asumirá la secretaría general interina de la ONU",
+      "explicacion": "La Asamblea General de las Naciones Unidas designó a Catherine Pollard como secretaria general interina a partir del 1 de enero de 2027. Pollard ejercerá funciones durante dos meses y será la primera mujer al frente de la organización, tras el estancamiento en la elección del sucesor de António Guterres.",
+      "proceso_id": "sucesion-secretaria-general-onu",
+      "fuentes": [
+        {
+          "id": "F226",
+          "nombre": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169065",
+          "titulo": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
+          "publicado": "2026-12-23T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Europa",
+      "titular": "El rey de Bélgica tilda de «fracaso colectivo» la caída del Gobierno",
+      "explicacion": "En su discurso de Navidad, el rey Felipe calificó la caída del Gobierno de «fracaso colectivo» atribuido a intereses partidistas que primaron sobre el bien común. Su mensaje llega tras la renuncia del primer ministro belga ante la falta de consenso para aprobar el presupuesto del Estado.",
+      "proceso_id": "dimision-primer-ministro-belgica",
+      "fuentes": [
+        {
+          "id": "F049",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/c65yyrjn18vno?at_medium=RSS&at_campaign=rss",
+          "titulo": "Belgium's king uses Christmas message to call for end to political crisis",
+          "publicado": "2026-12-24T16:58:08+00:00"
+        },
+        {
+          "id": "F105",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/el-rey-de-bélgica-considera-fracaso-colectivo-la-caída-del-gobierno/a-80292786?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "El rey de Bélgica considera \"fracaso colectivo\" la caída del Gobierno",
+          "publicado": "2026-12-24T14:18:00+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "América Latina",
+      "titular": "Rescatan con vida a 26 mineros atrapados en el norte de Bolivia",
+      "explicacion": "Equipos de emergencia rescataron con vida a 26 mineros que permanecían atrapados en un yacimiento de oro en el norte de La Paz tras una súbita inundación subterránea. El temporal de lluvias torrenciales causó el desbordamiento del agua y provocó la muerte por ahogamiento de un trabajador.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F060",
+          "nombre": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/24/aje-onl-nf_26-bolivian-miners-rescued-from-flooded-gold-mine-241226?traffic_source=rss",
+          "titulo": "26 miners rescued from flooded gold mine in northern Bolivia",
+          "publicado": "2026-12-24T16:36:17+00:00"
+        },
+        {
+          "id": "F102",
+          "nombre": "El País (América)",
+          "url": "https://elpais.com/america/2026-12-24/rescatados-con-vida-26-mineros-que-quedaron-atrapados-bajo-tierra-por-una-riada-en-bolivia.html",
+          "titulo": "Rescatados con vida 26 mineros que quedaron atrapados bajo tierra por una riada en Bolivia",
+          "publicado": "2026-12-24T14:20:09+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Tecnología y defensa",
+      "titular": "SpaceX restringe la velocidad de Starlink en Ucrania por operaciones con drones",
+      "explicacion": "SpaceX aplicó restricciones de velocidad a su red Starlink en Ucrania tras detectar un uso militar no autorizado del servicio para guiar drones. La compañía de Elon Musk sostuvo que las operaciones bélicas infringen sus normas de uso, destinadas exclusivamente a fines pacíficos y de conectividad civil.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F096",
+          "nombre": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/24/musk-confirms-ukraine-starlink-slowdown-did-kyiv-breach-spacex-contract?traffic_source=rss",
+          "titulo": "Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract?",
+          "publicado": "2026-12-24T14:36:36+00:00"
+        },
+        {
+          "id": "F128",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+          "titulo": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+          "publicado": "2026-12-24T12:52:12+00:00"
+        },
+        {
+          "id": "F205",
+          "nombre": "CNBC (World)",
+          "url": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+          "titulo": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+          "publicado": "2026-12-23T21:55:01+00:00"
+        }
+      ]
+    }
+  ],
+  "el_mundo_conectado": {
+    "titulo": "Treguas tácticas y el cerco regulatorio sobre la soberanía tecnológica",
+    "hechos": [
+      "Estados Unidos y China pactaron una prórroga de seis meses para su tregua comercial, mientras Washington evalúa endurecer restricciones a la exportación de microchips de inteligencia artificial.",
+      "La justicia de Países Bajos prohibió comercializar las gafas inteligentes de Meta e impidió emplear datos de ciudadanos locales para el entrenamiento de modelos de inteligencia artificial.",
+      "SpaceX restringió la velocidad de su servicio Starlink en Ucrania argumentando que el uso de terminales para operaciones con drones infringe su política de fines pacíficos."
+    ],
+    "analisis": [
+      "La confluencia de pausas tácticas y disputas tecnológicas subraya cómo la estabilidad económica contemporánea depende crecientemente de marcos regulatorios y de seguridad en constante fricción. La extensión de la tregua arancelaria entre Washington y Pekín concede un alivio transitorio al comercio global y a las previsiones de inflación; no obstante, coexiste con la intención de restringir componentes estratégicos de semiconductores para inteligencia artificial, evidenciando que la distensión comercial no disipa la pugna de fondo por el control tecnológico.",
+      "Simultáneamente, la decisión judicial neerlandesa contra Meta y los límites operativos impuestos por SpaceX en Ucrania demuestran que las herramientas tecnológicas de doble uso y recopilación masiva de datos enfrentan crecientes barreras normativas y de cumplimiento corporativo. Cuando las redes digitales chocan contra la soberanía de la información o las contingencias bélicas, emergen sobrecostos imprevistos de adaptación y riesgos de fragmentación que repercuten en la inversión privada y complican la planificación fiscal y de gasto público de los Estados en materia de conectividad estratégica y defensa territorial."
+    ],
+    "escenarios": [
+      "Que la prórroga comercial entre Washington y Pekín facilite una moderación transitoria en las presiones inflacionarias globales, sujeta a que no prosperen nuevas restricciones a la exportación de semiconductores avanzados.",
+      "Que la sentencia judicial en Países Bajos aliente litigios regulatorios similares en otros socios de la Unión Europea, obligando a las grandes tecnológicas a reformular el diseño y recopilación de datos de sus dispositivos vestibles.",
+      "Que las limitaciones de velocidad impuestas a la red Starlink aceleren la búsqueda de proveedores alternativos de comunicaciones satelitales en teatros de conflicto para evitar dependencias corporativas monopólicas."
+    ]
+  },
+  "que_hay_que_seguir": [
+    {
+      "fecha": "Sin fecha confirmada",
+      "evento": "Expiración de la tregua arancelaria bilateral entre Estados Unidos y China",
+      "relevancia": "Determinará el alcance del intercambio arancelario entre ambas potencias y pondrá a prueba la viabilidad de nuevos controles estadounidenses a la exportación de microchips para inteligencia artificial.",
+      "fuentes": [
+        {
+          "id": "F061",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/national/2026/12/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/",
+          "titulo": "US and China agree to extend their trade truce for 6 months",
+          "publicado": "2026-12-24T16:36:17+00:00"
+        },
+        {
+          "id": "F167",
+          "nombre": "Financial Times (World)",
+          "url": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5?syn-25a6b1a6=1",
+          "titulo": "US and China agree 6-month extension to trade truce",
+          "publicado": "2026-12-24T05:28:15+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "Sin fecha confirmada",
+      "evento": "Respuesta de Moscú a la propuesta de prolongar la tregua en Ucrania hasta enero",
+      "relevancia": "Definirá si el cese de bombardeos sobre infraestructuras civiles se consolida de forma continua o si el conflicto retorna a operaciones aéreas masivas tras las festividades religiosas.",
+      "fuentes": [
+        {
+          "id": "F030",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+          "titulo": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+          "publicado": "2026-12-24T17:14:35+00:00"
+        },
+        {
+          "id": "F112",
+          "nombre": "France 24 (Español)",
+          "url": "https://www.france24.com/es/europa/20261224-la-ue-y-los-l%C3%ADderes-europeos-respaldan-el-llamamiento-de-ucrania-a-una-tregua-continua-hasta-el-8-de-enero",
+          "titulo": "La UE y los líderes europeos respaldan el llamamiento de Ucrania a una tregua continua hasta el 8 de enero",
+          "publicado": "2026-12-24T13:58:41+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "2027-01-01",
+      "evento": "Asunción de Catherine Pollard como secretaria general interina de las Naciones Unidas",
+      "relevancia": "Pollard ejercerá el cargo durante dos meses tras el bloqueo entre potencias para consensuar al sucesor de António Guterres, convirtiéndose en la primera mujer al frente de la organización.",
+      "fuentes": [
+        {
+          "id": "F226",
+          "nombre": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169065",
+          "titulo": "UN General Assembly appoints Catherine Pollard as Caretaker Secretary-General",
+          "publicado": "2026-12-23T12:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "2027-01-18",
+      "evento": "Inicio de las multas coercitivas a Meta en los Países Bajos por la venta de gafas inteligentes",
+      "relevancia": "La compañía afrontará sanciones de 100.000 euros diarios si desobedece la prohibición judicial de vender gafas inteligentes con cámara y emplear grabaciones de ciudadanos para entrenar modelos de inteligencia artificial.",
+      "fuentes": [
+        {
+          "id": "F037",
+          "nombre": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss",
+          "titulo": "Dutch court orders Meta to halt sales of smart glasses over privacy fears",
+          "publicado": "2026-12-24T17:00:29+00:00"
+        },
+        {
+          "id": "F058",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+          "titulo": "Sale of Meta smart glasses banned in Netherlands",
+          "publicado": "2026-12-24T16:40:54+00:00"
+        }
+      ]
+    }
+  ],
+  "washington_y_alrededores": {
+    "noticias_dmv": [
+      {
+        "tema": "Políticas públicas de salud",
+        "titular": "Maryland recortará fondos y horas de cuidadores en su programa de discapacidad",
+        "resumen": "Los Centros de Medicare y Medicaid autorizaron modificaciones al programa estatal de servicios autodirigidos en Maryland, efectivas a partir de enero. La reestructuración reducirá sueldos de empleados y limitará las horas remuneradas a cuidadores familiares como medida de contención del gasto público.",
+        "fuentes": [
+          {
+            "id": "F034",
+            "nombre": "Bethesda Today",
+            "url": "https://bethesdamagazine.com/2026/12/24/particularly-mean-timing-disability-program-cuts-take-effect/",
+            "titulo": "‘Particularly mean timing’: Disability program cuts to take effect in new year",
+            "publicado": "2026-12-24T17:05:18+00:00"
+          }
+        ]
+      }
+    ],
+    "en_el_barrio": []
+  },
+  "rincon_millonario": {
+    "resumen": "La actualidad de River Plate conjuga definiciones institucionales de relevancia, reestructuraciones en el cuerpo técnico de Leonardo Ponzio, negociaciones de mercado para el frente de ataque y novedades sobre exfutbolistas del club en Europa.",
+    "items": [
+      {
+        "protagonista": "Paulo Ferrari",
+        "estado": "Confirmado",
+        "titular": "Paulo Ferrari se incorpora al cuerpo técnico de Leonardo Ponzio",
+        "detalle": "El exlateral confirmó su desvinculación como coordinador de juveniles en Rosario Central para integrarse al cuerpo técnico de Leonardo Ponzio en River Plate. Ferrari aclaró públicamente que comunicó su decisión a la dirigencia rosarina con anticipación para asumir este nuevo desafío profesional.",
+        "fuentes": [
+          {
+            "id": "F195",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/paulo-ferrari-hablo-salida-central-llegada-river-trabajar-ponzio_0_DbWUiEhjwt.html",
+            "titulo": "Ferrari habló de su salida de Central y su llegada a River para trabajar con Ponzio: \"Hubo desinformación que me dolió, se dijeron pavadas\"",
+            "publicado": "2026-12-24T02:11:31+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Franco Mastantuono",
+        "estado": "Rumor",
+        "titular": "Incertidumbre sobre la continuidad de Franco Mastantuono en la Fiorentina",
+        "detalle": "El mediocampista de 19 años manifestó su inconformidad por la pérdida de minutos en el conjunto italiano. Ante este escenario, la directiva de Fiorentina entabló contactos con Real Madrid, entidad dueña de su ficha federativa, para evaluar la interrupción del préstamo durante este receso de fichajes.",
+        "fuentes": [
+          {
+            "id": "F125",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/24/incertidumbre-por-el-futuro-de-franco-mastantuono-en-la-fiorentina-por-que-real-madrid-podria-decidir-que-cambie-de-club/",
+            "titulo": "Incertidumbre por el futuro de Franco Mastantuono en la Fiorentina: por qué Real Madrid podría decidir que cambie de club",
+            "publicado": "2026-12-24T12:59:07+00:00"
+          },
+          {
+            "id": "F206",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/23/estallo-la-crisis-entre-franco-mastantuono-y-fiorentina-por-la-falta-de-minutos-su-futuro-es-incierto/",
+            "titulo": "Estalló la crisis entre Franco Mastantuono y Fiorentina por la falta de minutos: \"Su futuro es incierto\"",
+            "publicado": "2026-12-23T21:50:52+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Álex Arce",
+        "estado": "Rumor",
+        "titular": "River sondea al atacante paraguayo Álex Arce para la Copa Libertadores",
+        "detalle": "La dirigencia millonaria inició conversaciones con Independiente Rivadavia para contratar al atacante guaraní de cara a la Copa Libertadores 2027. La operación demandaría una inversión importante, dado que el club mendocino tasó la salida de su máximo goleador en siete millones de dólares.",
+        "fuentes": [
+          {
+            "id": "F224",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/23/river-plate-busca-dar-otro-golpe-en-el-mercado-de-pases-inicio-gestiones-por-un-goleador-que-disputo-el-mundial-2026/",
+            "titulo": "River Plate busca dar otro golpe en el mercado de pases : inició gestiones por un goleador que disputó el Mundial 2026",
+            "publicado": "2026-12-23T13:14:22+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Stefano Di Carlo",
+        "estado": "Confirmado",
+        "titular": "Stefano Di Carlo ratifica el rechazo total de River a las SAD",
+        "detalle": "El presidente del club remarcó su postura histórica contra el ingreso de capitales privados en las instituciones deportivas. Di Carlo recordó que los estatutos de River fueron modificados oportunamente para blindar a la entidad, garantizando que el control social permanezca siempre en manos de sus socios.",
+        "fuentes": [
+          {
+            "id": "F210",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-stefanodicarlo-sad-estatuto-osvaldotitidicarlo-juansebastianveron-claudiochiquitapia_0_veoJKcbyYu.html",
+            "titulo": "Di Carlo, tajante contra las SAD: del legado de su abuelo al estatuto de River",
+            "publicado": "2026-12-23T21:13:53+00:00"
+          }
+        ]
+      }
+    ]
+  },
+  "diccionario_contextual": [
+    {
+      "termino": "Tehrik-i-Taliban Pakistan",
+      "categoria": "Organización insurgente",
+      "definicion": "Grupo insurgente armado que opera en la franja fronteriza entre Pakistán y Afganistán, el cual negó su responsabilidad en el atentado suicida registrado durante un funeral en la provincia noroccidental paquistaní."
+    },
+    {
+      "termino": "Starlink",
+      "categoria": "Tecnología de comunicaciones",
+      "definicion": "Red de internet por satélite operada por SpaceX cuya velocidad fue limitada en Ucrania tras detectarse un uso militar no autorizado de su servicio en drones bélicos durante el conflicto."
+    },
+    {
+      "termino": "Khyber Pakhtunkhwa",
+      "categoria": "Región geopolítica",
+      "definicion": "Provincia noroccidental paquistaní cercana a la frontera con Afganistán donde ocurrió un letal atentado suicida durante un funeral, intensificando la crisis de seguridad y las tensiones transfronterizas."
+    },
+    {
+      "termino": "Acuerdo de Busan",
+      "categoria": "Tratado comercial",
+      "definicion": "Pacto previo sobre aranceles acordado entre Estados Unidos y China que sirvió de base para que ambas potencias extendieran su tregua comercial durante seis meses adicionales hasta el mes de julio."
+    },
+    {
+      "termino": "Consumentenbond",
+      "categoria": "Organización social",
+      "definicion": "Colectivo y organización de consumidores de los Países Bajos que promovió la demanda judicial para prohibir la comercialización de las gafas inteligentes y proteger la privacidad de los ciudadanos locales."
+    },
+    {
+      "termino": "Tribunal de Distrito de Ámsterdam",
+      "categoria": "Institución jurídica",
+      "definicion": "Órgano judicial neerlandés que ordenó a Meta cesar de inmediato la venta de sus gafas inteligentes con cámara y prohibió utilizar grabaciones de residentes locales para entrenar modelos de inteligencia artificial."
+    },
+    {
+      "termino": "Reglamento General de Protección de Datos",
+      "categoria": "Marco regulatorio",
+      "definicion": "Normativa de la Unión Europea bajo la cual se evalúan los dispositivos vestibles con captura audiovisual, debido al alto riesgo de recopilar datos biométricos de los ciudadanos sin su consentimiento explícito."
+    },
+    {
+      "termino": "Qambar Khel",
+      "categoria": "Región geográfica",
+      "definicion": "Aldea ubicada en el subdistrito de Bara dentro de la provincia paquistaní de Khyber Pakhtunkhwa, escenario donde un atacante suicida perpetró una masacre durante una oración fúnebre multitudinaria."
+    },
+    {
+      "termino": "SpaceX",
+      "categoria": "Empresa tecnológica",
+      "definicion": "Compañía aeroespacial dirigida por Elon Musk que decidió restringir la velocidad de su red de internet satelital en Ucrania tras constatar que sus terminales eran empleadas para guiar drones militares."
+    },
+    {
+      "termino": "Meta",
+      "categoria": "Empresa tecnológica",
+      "definicion": "Multinacional tecnológica propietaria de dispositivos vestibles a la que la justicia de los Países Bajos prohibió vender gafas inteligentes y usar datos de residentes locales bajo amenaza de multas."
+    }
+  ],
+  "control_calidad": {
+    "modelo": "gemini-3.8-flash",
+    "bloques": {
+      "grandes": {
+        "correcciones": 1,
+        "intentos": 2,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-24T12:50:22-05:00"
+      },
+      "otras": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-24T12:56:35-05:00"
+      },
+      "local": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-24T12:59:40-05:00"
+      },
+      "sintesis": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-24T13:00:51-05:00"
+      }
+    },
+    "llamadas_gemini": 9,
+    "ejecuciones": 1,
+    "avisos": [
+      "Edición extensa: 2535 palabras (objetivo 1.200–1.500). Condensa C, F y G y acorta frases sin perder hechos."
+    ],
+    "elementos_retirados": [
+      "noticias_dmv[0] «Alerta climática y posibles demoras en el transporte por el temporal d»: el texto no coincide con las fuentes citadas ['F133', 'F207'] (no comparten nombres propios suficientes). Cita las fuentes correctas o corrige el texto.",
+      "Verificación de datos — noticias_dmv[1]: «el predio de tenis y pádel operará hasta fines de 2028» → La fuente especifica que el centro de deportes de raqueta cuenta con instalaciones de tenis, squash y pickleball («tennis, squash and pickleball center»), no de pádel. (contradicha). Corrige según las fuentes citadas o elimina la afirmación."
+    ],
+    "noticias_en_lote": 230,
+    "verificacion": "mecánica + verificador independiente por afirmación"
+  },
+  "correcciones": []
+}
