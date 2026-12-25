@@ -272,9 +272,19 @@
             "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
             "https://elpais.com/internacional/2026-12-24/la-tregua-avanza-en-ucrania-pese-a-las-violaciones-denunciadas-por-kiev-y-moscu.html"
           ]
+        },
+        {
+          "fecha": "2026-12-25",
+          "edicion": 24,
+          "titular": "Ucrania y Rusia mantienen la tregua navideña entre acusaciones mutuas",
+          "resumen": "Moscú y Kiev cruzaron denuncias de infracciones durante el primer cese el fuego de 48 horas auspiciado por Washington, en el que se reportaron al menos dos muertos. Pese a las escaramuzas y el despliegue de drones, el frente registró una desaceleración de los combates habituales.",
+          "fuentes": [
+            "https://wtop.com/world/2026/12/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/",
+            "https://www.france24.com/es/europa/20261225-rusia-y-ucrania-se-acusan-de-ataques-pero-mantienen-la-tregua-por-la-navidad-cat%C3%B3lica"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-24",
+      "ultima_fecha": "2026-12-25",
       "proximo_hito": "La expiración de la primera fase a las 23:00 del día de Navidad y el inicio de la segunda ventana en la víspera de Año Nuevo."
     },
     "supremo-eeuu-segunda-enmienda": {
@@ -580,10 +590,22 @@
             "https://wtop.com/world/2026/12/asian-shares-mostly-fall-after-us-approves-chip-exports-controls-on-china/",
             "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill"
           ]
+        },
+        {
+          "fecha": "2026-12-25",
+          "edicion": 24,
+          "titular": "Trump confirma que promulgará la ley de chips y China advierte de un «caos» en las cadenas globales",
+          "resumen": "Donald Trump confirmó que firmará la ley sin vetarla pese a sus reservas, mientras el Ministerio de Comercio chino advirtió de que la norma desatará un caos colosal en los suministros globales.",
+          "fuentes": [
+            "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
+            "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+            "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+            "https://www.dw.com/es/trump-descarta-vetar-proyecto-que-restringe-las-exportaciones-de-chips/a-80293708?maca=spa-rss-sp-all-1122-xml-mrss"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-22",
-      "proximo_hito": "La firma y promulgación de la ley por parte de Donald Trump y las directivas de control del Departamento de Comercio."
+      "ultima_fecha": "2026-12-25",
+      "proximo_hito": "La rúbrica formal del texto legislativo por el presidente estadounidense y la publicación de las directivas operativas de exportación del Departamento de Comercio."
     },
     "tensiones-mercosur-cumbre-montevideo": {
       "titulo": "Milei asume la presidencia del Mercosur bajo duras advertencias comerciales de Brasil",
@@ -1435,7 +1457,49 @@
       ],
       "ultima_fecha": "2026-12-24",
       "proximo_hito": "El 18 de enero de 2027, cuando comenzarán a aplicarse las multas diarias de 100.000 euros en caso de incumplimiento."
+    },
+    "incursion-misil-ruso-finlandia": {
+      "titulo": "Finlandia confirma el derribo de un misil de crucero ruso armado y convoca al embajador del Kremlin",
+      "primera_fecha": "2026-12-25",
+      "estado": "activo",
+      "historial": [
+        {
+          "fecha": "2026-12-25",
+          "edicion": 24,
+          "titular": "Finlandia confirma el derribo de un misil de crucero ruso armado y convoca al embajador del Kremlin",
+          "resumen": "Finlandia determinó que el objeto derribado en su espacio aéreo era con alta probabilidad un misil ruso de crucero Kh-101 armado con ojiva explosiva, convocando formalmente al embajador ruso.",
+          "fuentes": [
+            "https://www.infobae.com/america/agencias/2026/12/25/francia-vincula-a-acciones-irresponsables-de-rusia-violacion-del-espacio-aereo-finlandes/",
+            "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
+            "https://www.dw.com/es/finlandia-objeto-derribado-muy-probablemente-era-un-misil-ruso/a-80296152?maca=spa-rss-sp-all-1122-xml-mrss",
+            "https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962?maca=en-rss-en-all-1573-rdf"
+          ]
+        }
+      ],
+      "ultima_fecha": "2026-12-25",
+      "proximo_hito": "La comparecencia del embajador ruso ante la cancillería en Helsinki y el informe técnico definitivo sobre los restos del misil recuperados por peritos militares."
+    },
+    "retorno-sheikh-hasina-bangladesh": {
+      "titulo": "Bangladesh blinda su frontera ante el anunciado regreso de la ex primera ministra Sheikh Hasina",
+      "primera_fecha": "2026-12-25",
+      "estado": "activo",
+      "historial": [
+        {
+          "fecha": "2026-12-25",
+          "edicion": 24,
+          "titular": "Bangladesh blinda su frontera ante el anunciado regreso de la ex primera ministra Sheikh Hasina",
+          "resumen": "Sheikh Hasina confirmó planes para regresar del exilio en la India cruzando por tierra a Bangladesh, lo que llevó al Gobierno provisional a atrincherar la frontera y ordenar su arresto.",
+          "fuentes": [
+            "https://wtop.com/world/2026/12/bangladeshs-ousted-leader-hasina-plans-to-end-exile-in-india-and-return-home-saturday-aide-says/",
+            "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-all-1573-rdf",
+            "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss",
+            "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss"
+          ]
+        }
+      ],
+      "ultima_fecha": "2026-12-25",
+      "proximo_hito": "El desenlace del operativo especial de seguridad desplegado en el cruce de Benapole entre la noche del 26 y la mañana del 28 de diciembre."
     }
   },
-  "ultima_actualizacion": "2026-12-24"
+  "ultima_actualizacion": "2026-12-25"
 }

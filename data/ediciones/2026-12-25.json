@@ -1,0 +1,606 @@
+{
+  "version_esquema": 2,
+  "fecha": "2026-12-25",
+  "fecha_legible": "Viernes, 25 de diciembre de 2026",
+  "numero_edicion": 24,
+  "publicado": "2026-12-25T13:05:43-05:00",
+  "cierre_informativo": "2026-12-25T12:41-05:00",
+  "palabras": 2511,
+  "tiempo_lectura_min": 13,
+  "el_mundo_hoy": {
+    "resumen_ejecutivo": "La jornada navideña internacional queda marcada por el endurecimiento tecnológico y la fricción geopolítica. Donald Trump confirmó que promulgará la ley que restringe la exportación de semiconductores avanzados a China, desatando advertencias de Pekín sobre disrupciones globales. En el norte europeo, Finlandia denunció el derribo de un misil de crucero armado ruso tras sobrevolar su territorio, convocando al embajador del Kremlin. Paralelamente, Bangladesh militarizó su frontera ante el inminente retorno de la ex primera ministra Sheikh Hasina, mientras en América Latina, aludes en Perú dejaron al menos 73 fallecidos.",
+    "puntos_clave": [
+      "Donald Trump ratificó que firmará la ley que veta la venta de chips de inteligencia artificial a China pese a las advertencias de caos en la cadena global de suministros.",
+      "Finlandia confirmó el derribo de un misil de crucero ruso Kh-101 armado en su espacio aéreo y citó al embajador de Moscú.",
+      "Bangladesh reforzó los controles militares y colocó barricadas en su frontera con la India ante el anunciado regreso de la derrocada Sheikh Hasina.",
+      "Rusia y Ucrania cruzaron acusaciones de violaciones al cese el fuego de 48 horas coordinado por Estados Unidos por la Navidad.",
+      "Un deslizamiento de tierra en el departamento peruano de Puno dejó al menos 73 muertos y 71 heridos, bloqueando vías estratégicas."
+    ]
+  },
+  "tres_grandes_noticias": [
+    {
+      "categoria": "Geopolítica y tecnología",
+      "antetitulo": "Tensión comercial entre potencias",
+      "titular": "Trump confirma que promulgará la ley de chips y China advierte de un «caos» en las cadenas globales",
+      "bajada": "El mandatario estadounidense descarta el veto a la estricta regulación de semiconductores de IA, mientras Pekín denuncia que la norma socava el orden económico internacional y promete represalias.",
+      "que_paso": "El presidente Donald Trump confirmó desde Florida que promulgará la ley aprobada por el Congreso para restringir drásticamente la exportación de chips de inteligencia artificial a China. El Ministerio de Comercio chino reaccionó advirtiendo de que la medida provocará una disrupción masiva y caos en las cadenas de suministro internacionales, anticipando además contramedidas firmes para resguardar sus intereses nacionales.",
+      "por_que": "La iniciativa responde a la alarma de seguridad en Washington tras confirmarse el desvío irregular de procesadores punteros de Nvidia hacia entidades chinas, burlando los controles federales de exportación tecnológica.",
+      "antecedentes": "El Capitolio aprobó la legislación de forma unánime a principios de semana. Trump había mostrado recelos por temer una guerra comercial a gran escala, en días en que ambos gobiernos acordaron prorrogar seis meses su tregua comercial.",
+      "actores": "La Administración Trump y los legisladores estadounidenses buscan salvaguardar la supremacía tecnológica; Pekín y su Ministerio de Comercio acusan a Washington de quebrantar la soberanía y desestabilizar el comercio global.",
+      "importancia": "La regulación veta microprocesadores avanzados, exige rastreo físico de ubicaciones, bloquea el acceso remoto a centros de cómputo en el exterior e interviene en la venta internacional de equipos de fabricación de chips.",
+      "consecuencias": "Para los mercados financieros, la fractura tecnológica amenaza con encarecer suministros, provocar desajustes de capacidad fabril global y resquebrajar el entendimiento comercial recién prorrogado entre las dos mayores economías mundiales.",
+      "que_observar": "Las facultades discrecionales que Trump anunció que utilizará para autorizar ventas de otros semiconductores y el alcance de las medidas de represalia que implementará Pekín.",
+      "seguimiento": {
+        "proceso_id": "contrabando-chips-nvidia-china",
+        "es_continuacion": true,
+        "antes_sabiamos": "El Congreso de Estados Unidos aprobó una legislación bipartidista para restringir las exportaciones de semiconductores avanzados tras revelarse el desvío ilícito de chips de Nvidia hacia China.",
+        "novedad": "Donald Trump confirmó que firmará la ley sin vetarla pese a sus reservas, mientras el Ministerio de Comercio chino advirtió de que la norma desatará un caos colosal en los suministros globales.",
+        "que_cambio": "La ratificación presidencial transforma la iniciativa legislativa en marco normativo inminente, poniendo en jaque la frágil tregua comercial bilateral prorrogada esta misma semana.",
+        "incierto": "El margen de discrecionalidad ejecutiva que Trump planea reservarse para definir qué tipos de semiconductores secundarios mantendrán permiso de venta al exterior.",
+        "proximo_hito": "La rúbrica formal del texto legislativo por el presidente estadounidense y la publicación de las directivas operativas de exportación del Departamento de Comercio."
+      },
+      "fuentes": [
+        {
+          "id": "F067",
+          "nombre": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/economy/2026/12/25/supply-chain-chaos-china-warns-us-against-signing-export-bill?traffic_source=rss",
+          "titulo": "Supply chain ‘chaos’: China warns US against signing export bill",
+          "publicado": "2026-12-25T15:02:20+00:00"
+        },
+        {
+          "id": "F074",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+          "titulo": "China warns of global economic chaos over US chip law",
+          "publicado": "2026-12-25T14:01:20+00:00"
+        },
+        {
+          "id": "F118",
+          "nombre": "NPR (World)",
+          "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+          "titulo": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+          "publicado": "2026-12-25T10:56:42+00:00"
+        },
+        {
+          "id": "F171",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/trump-descarta-vetar-proyecto-que-restringe-las-exportaciones-de-chips/a-80293708?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Trump descarta vetar proyecto que restringe las exportaciones de chips",
+          "publicado": "2026-12-25T01:31:00+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "ancho": 1400,
+        "alto": 1750,
+        "descripcion": "Official Presidential Portrait of President Donald J. Trump in his second term",
+        "articulo_wikipedia": "Donald Trump",
+        "autor": "Daniel Torok",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "fecha_original": "2025-06-02",
+        "es_archivo": true
+      }
+    },
+    {
+      "categoria": "Seguridad y defensa",
+      "antetitulo": "Espacio aéreo de la OTAN",
+      "titular": "Finlandia confirma el derribo de un misil de crucero ruso armado y convoca al embajador del Kremlin",
+      "bajada": "El presidente Alexander Stubb advierte sobre el riesgo real de una escalada imprevista tras la primera interceptación de este tipo en la región nórdico-báltica.",
+      "que_paso": "El presidente de Finlandia, Alexander Stubb, afirmó este viernes que el artefacto aéreo derribado el miércoles por cazas F-18 sobre una zona boscosa central fue con gran probabilidad un misil de crucero ruso Kh-101 con ojiva explosiva. El proyectil sobrevoló el espacio aéreo soberano finlandés durante unos 35 minutos antes de ser abatido.",
+      "por_que": "Aunque las autoridades de Helsinki descartaron que existiera una agresión intencionada directa contra territorio finlandés, el Gobierno catalogó el episodio como extremadamente serio y convocó formalmente al embajador ruso para exigir explicaciones sobre la incursión.",
+      "antecedentes": "Desde el ingreso de Finlandia a la OTAN en 2023 tras la invasión rusa de Ucrania, se habían detectado cruces de drones en países vecinos, pero constituye la primera interceptación de un misil de crucero ruso en la región nórdico-báltica.",
+      "actores": "Stubb y el primer ministro Petteri Orpo coordinaron consultas con la Casa Blanca y la Unión Europea; el secretario general de la OTAN, Mark Rutte, comprometió el fortalecimiento de las defensas en el flanco este.",
+      "importancia": "El suceso pone en evidencia el riesgo tangible de una escalada imprevista entre la OTAN y Moscú por el desvío de armamento estratégico de largo alcance utilizado en el conflicto de Ucrania.",
+      "consecuencias": "El incidente impulsa mayores exigencias de gasto militar conjunto en la frontera europea oriental, eleva la tensión diplomática con Moscú y consolida la presión aliada para blindar la vigilancia sobre el Báltico.",
+      "que_observar": "Las aclaraciones oficiales que entregue el Kremlin a la cancillería finlandesa y el análisis pericial militar sobre los fragmentos del misil recuperados en los bosques del país nórdico.",
+      "seguimiento": {
+        "proceso_id": "incursion-misil-ruso-finlandia",
+        "es_continuacion": false,
+        "antes_sabiamos": "",
+        "novedad": "Finlandia determinó que el objeto derribado en su espacio aéreo era con alta probabilidad un misil ruso de crucero Kh-101 armado con ojiva explosiva, convocando formalmente al embajador ruso.",
+        "que_cambio": "Se trata de la primera interceptación y derribo de un misil de crucero ruso en el espacio soberano de un país miembro de la OTAN en la región nórdica y báltica.",
+        "incierto": "Si la trayectoria del artefacto respondió a una avería técnica en sus sistemas de navegación satelital o a un intento deliberado de calibrar las alertas tempranas finlandesas.",
+        "proximo_hito": "La comparecencia del embajador ruso ante la cancillería en Helsinki y el informe técnico definitivo sobre los restos del misil recuperados por peritos militares."
+      },
+      "fuentes": [
+        {
+          "id": "F009",
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/america/agencias/2026/12/25/francia-vincula-a-acciones-irresponsables-de-rusia-violacion-del-espacio-aereo-finlandes/",
+          "titulo": "Francia vincula a \"acciones irresponsables de Rusia\" violación del espacio aéreo finlandés",
+          "publicado": "2026-12-25T17:30:43+00:00"
+        },
+        {
+          "id": "F066",
+          "nombre": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss",
+          "titulo": "Finland says it likely shot down an armed Russian cruise missile",
+          "publicado": "2026-12-25T15:10:00+00:00"
+        },
+        {
+          "id": "F085",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/finlandia-objeto-derribado-muy-probablemente-era-un-misil-ruso/a-80296152?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Finlandia: objeto derribado “muy probablemente” era un misil ruso",
+          "publicado": "2026-12-25T13:58:00+00:00"
+        },
+        {
+          "id": "F087",
+          "nombre": "DW (English)",
+          "url": "https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962?maca=en-rss-en-all-1573-rdf",
+          "titulo": "Finland downed suspected Russian cruise missile, Stubb says",
+          "publicado": "2026-12-25T13:45:00+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Finnish_President_Alexander_Stubb_arrives_to_the_South_Portico_of_the_White_House_for_a_meeting_with_President_Donald_Trump_%2854732037329%29_%28cropped_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "ancho": 1400,
+        "alto": 1869,
+        "descripcion": "Finnish President Alexander Stubb arrives to the South Portico of the White House for a meeting with President Donald Trump, Ukraine’s President Volodymyr Zelensky, and other world leaders, Monday, August 18, 2025. (Offi",
+        "articulo_wikipedia": "Alexander Stubb",
+        "autor": "The White House",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:Finnish_President_Alexander_Stubb_arrives_to_the_South_Portico_of_the_White_House_for_a_meeting_with_President_Donald_Trump_(54732037329)_(cropped_2).jpg",
+        "fecha_original": "2025-08-18 12:31:39",
+        "es_archivo": true
+      }
+    },
+    {
+      "categoria": "Política y gobernanza",
+      "antetitulo": "Crisis política en el sur de Asia",
+      "titular": "Bangladesh blinda su frontera ante el anunciado regreso de la ex primera ministra Sheikh Hasina",
+      "bajada": "La líder derrocada desafía una condena a muerte en rebeldía, desatando enfrentamientos mortales y el despliegue de barricadas militares en los pasos limítrofes con la India.",
+      "que_paso": "El Gobierno provisional de Bangladesh desplegó un fuerte dispositivo de seguridad en la frontera con la India, instalando muros de sacos de arena y puestos de control militar ante el anunciado retorno de la ex primera ministra depuesta Sheikh Hasina.",
+      "por_que": "Hasina, de 79 años, anunció que pondrá fin a más de dos años de exilio en territorio indio regresando por un cruce terrestre, pese a carecer de pasaporte válido y enfrentar una condena a pena de muerte por crímenes de lesa humanidad.",
+      "antecedentes": "La exmandataria huyó a la India en agosto de 2024 tras una sublevación popular reprimida por fuerzas estatales, con un saldo estimado por la ONU en 1.400 muertos. Tras su derrocamiento, un tribunal especial dictó su condena en rebeldía.",
+      "actores": "Sus partidarios de la Liga Awami convocan movilizaciones masivas para recibirla en los límites fronterizos, mientras las autoridades y militantes del Partido Nacionalista de Bangladesh montan guardias nocturnas y exigen su arresto.",
+      "importancia": "La perspectiva de su regreso reavivó una ola de violencia interna que ya provocó al menos 26 víctimas mortales, poniendo en jaque la frágil transición institucional y crispando los vínculos diplomáticos entre Dhaka y Nueva Delhi.",
+      "consecuencias": "La inestabilidad política compromete la actividad productiva, paraliza pasos aduaneros estratégicos de mercancías y profundiza la incertidumbre fiscal sobre las finanzas públicas de un país de 170 millones de habitantes.",
+      "que_observar": "La fecha efectiva de su llegada por el cruce fronterizo de Benapole y la respuesta operativa de las fuerzas de seguridad para contener enfrentamientos armados entre facciones políticas rivales.",
+      "seguimiento": {
+        "proceso_id": "retorno-sheikh-hasina-bangladesh",
+        "es_continuacion": false,
+        "antes_sabiamos": "",
+        "novedad": "Sheikh Hasina confirmó planes para regresar del exilio en la India cruzando por tierra a Bangladesh, lo que llevó al Gobierno provisional a atrincherar la frontera y ordenar su arresto.",
+        "que_cambio": "La amenaza de retorno reactivó disturbios violentos que ya dejan decenas de fallecidos y colocó en máxima alerta operativa a las fuerzas armadas bangladesíes.",
+        "incierto": "Si el cruce fronterizo se ejecutará de forma directa en Benapole y si las fuerzas del orden indias permitirán la salida sin la documentación requerida por Dhaka.",
+        "proximo_hito": "El desenlace del operativo especial de seguridad desplegado en el cruce de Benapole entre la noche del 26 y la mañana del 28 de diciembre."
+      },
+      "fuentes": [
+        {
+          "id": "F042",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/world/2026/12/bangladeshs-ousted-leader-hasina-plans-to-end-exile-in-india-and-return-home-saturday-aide-says/",
+          "titulo": "Bangladesh’s ousted leader Hasina plans to end exile in India and return home Saturday, aide says",
+          "publicado": "2026-12-25T16:52:55+00:00"
+        },
+        {
+          "id": "F089",
+          "nombre": "DW (English)",
+          "url": "https://www.dw.com/en/bangladesh-braces-for-possible-return-of-ex-pm-sheikh-hasina/a-80295739?maca=en-rss-en-all-1573-rdf",
+          "titulo": "Bangladesh braces for possible return of ex-PM Sheikh Hasina",
+          "publicado": "2026-12-25T13:34:00+00:00"
+        },
+        {
+          "id": "F121",
+          "nombre": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/25/sandbags-and-diplomacy-bangladesh-on-alert-for-possible-hasina-return?traffic_source=rss",
+          "titulo": "Sandbags and diplomacy: Bangladesh on alert for possible Hasina return",
+          "publicado": "2026-12-25T10:48:41+00:00"
+        },
+        {
+          "id": "F181",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/cqj33m7vg8exo?at_medium=RSS&at_campaign=rss",
+          "titulo": "As Bangladesh's ousted leader says she'll return any minute, people fear violence",
+          "publicado": "2026-12-25T00:22:28+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Sheikh_Hasina_meets_Editors%27_Guild_Bangladesh_and_Journalists%27_Union_Ganabhaban_2024-01-03_%28PID-0011626%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "ancho": 1400,
+        "alto": 1759,
+        "descripcion": "Prime Minister Sheikh Hasina exchanged views with the leaders of Editors' Guild Bangladesh and Bangladesh Federal Union of Journalists at Ganabhaban on Wednesday, January 3, 2024. AI-translated English caption The Englis",
+        "articulo_wikipedia": "Sheikh Hasina",
+        "autor": "Press Information Department",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:Sheikh_Hasina_meets_Editors%27_Guild_Bangladesh_and_Journalists%27_Union_Ganabhaban_2024-01-03_(PID-0011626)_(cropped).jpg",
+        "fecha_original": "3 January 2024, 01:41:44 pm",
+        "es_archivo": true
+      }
+    }
+  ],
+  "otras_noticias": [
+    {
+      "categoria": "Europa del Este",
+      "titular": "Ucrania y Rusia mantienen la tregua navideña entre acusaciones mutuas",
+      "explicacion": "Moscú y Kiev cruzaron denuncias de infracciones durante el primer cese el fuego de 48 horas auspiciado por Washington, en el que se reportaron al menos dos muertos. Pese a las escaramuzas y el despliegue de drones, el frente registró una desaceleración de los combates habituales.",
+      "proceso_id": "escalada-rusia-ucrania-2026",
+      "fuentes": [
+        {
+          "id": "F036",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/world/2026/12/russian-attack-kills-2-as-moscow-and-kyiv-trade-accusations-of-christmas-truce-violations/",
+          "titulo": "Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations",
+          "publicado": "2026-12-25T17:05:47+00:00"
+        },
+        {
+          "id": "F177",
+          "nombre": "France 24 (Español)",
+          "url": "https://www.france24.com/es/europa/20261225-rusia-y-ucrania-se-acusan-de-ataques-pero-mantienen-la-tregua-por-la-navidad-cat%C3%B3lica",
+          "titulo": "Rusia y Ucrania se acusan de ataques, pero mantienen la tregua por la Navidad católica",
+          "publicado": "2026-12-25T01:12:21+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "América Latina",
+      "titular": "Colombia aplicará IVA del 19% a envíos de compras electrónicas internacionales",
+      "explicacion": "La Ley de Rescate Económico, sancionada por el presidente Abelardo de la Espriella tras su aprobación legislativa, gravará con una tarifa del 19% las compras postales y de mensajería desde enero de 2027. La medida ya genera reclamos anticipados de usuarios en plataformas como Amazon, Temu y Shein.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F001",
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/colombia/2026/12/25/usuarios-denuncian-cargos-por-iva-en-amazon-antes-de-que-empiece-a-regir-la-ley-de-rescate-economico/",
+          "titulo": "Usuarios denuncian cargos por IVA en Amazon antes de que empiece a regir la Ley de Rescate Económico",
+          "publicado": "2026-12-25T17:36:39+00:00"
+        },
+        {
+          "id": "F007",
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/colombia/2026/12/25/asi-subiran-los-precios-en-temu-shein-y-amazon-en-colombia-con-la-entrada-de-la-reforma-de-rescate-fiscal-todo-saldra-mas-caro/",
+          "titulo": "Así subirán los precios en Temu, Shein y Amazon en Colombia con la entrada de la reforma de rescate fiscal: todo saldrá más caro",
+          "publicado": "2026-12-25T17:31:09+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Economía internacional",
+      "titular": "Japón aprueba un presupuesto récord con 13 billones de yenes en defensa",
+      "explicacion": "El Gobierno de Japón aprobó un proyecto de presupuesto récord para el año fiscal 2027 que contempla un fuerte incremento en la partida de defensa, hasta alcanzar los 13 billones de yenes. El borrador presupuestario deberá ser remitido ahora al Parlamento nipón para su revisión y debate.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F111",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/japón-gobierno-aprueba-presupuesto-récord-para-el-año-fiscal-2027/a-80295452?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Japón: Gobierno aprueba presupuesto récord para el año fiscal 2027",
+          "publicado": "2026-12-25T11:05:00+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "América Latina",
+      "titular": "Aludes e inundaciones dejan al menos 73 muertos en el sur de Perú",
+      "explicacion": "Un gran deslizamiento de tierra en el departamento de Puno causó al menos 73 fallecidos y 71 heridos, mientras cuadrillas de rescate buscan a decenas de desaparecidos. Las intensas lluvias vinculadas al fenómeno de El Niño provocaron además el bloqueo de la Carretera Central y la Panamericana Sur.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F010",
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/peru/2026/12/25/huaicos-en-peru-en-vivo-carretera-central-panamericana-sur-y-otras-vias-bloqueadas-por-intensas-lluvias-este-25-de-diciembre/",
+          "titulo": "Huaicos en Perú EN VIVO: Carretera Central, Panamericana Sur y otras vías bloqueadas por intensas lluvias este 25 de diciembre",
+          "publicado": "2026-12-25T17:30:41+00:00"
+        },
+        {
+          "id": "F056",
+          "nombre": "Clarín (Lo último)",
+          "url": "https://www.clarin.com/mundo/73-muertos-gran-alud-sur-peru-ademas-71-heridos_0_1VtcC7LxkZ.html",
+          "titulo": "Ya son 73 los muertos por el gran alud en el sur de Perú: hay además 71 heridos",
+          "publicado": "2026-12-25T16:08:05+00:00"
+        }
+      ]
+    }
+  ],
+  "el_mundo_conectado": {
+    "titulo": "Seguridad nacional, rearme y disrupción en el comercio estratégico",
+    "hechos": [
+      "Donald Trump confirmó que promulgará la ley que restringe drásticamente la exportación de semiconductores punteros de inteligencia artificial a China.",
+      "Finlandia abatió sobre su territorio un misil de crucero armado ruso Kh-101, lo que llevó a la OTAN a comprometer mayores defensas en su flanco este.",
+      "El Gobierno de Japón aprobó un proyecto presupuestario récord para el año fiscal 2027 con 13 billones de yenes destinados al sector de defensa."
+    ],
+    "analisis": [
+      "Las decisiones regulatorias en Washington y las tensiones militares en el Báltico y Asia reflejan una aceleración hacia la fragmentación económica motivada por la seguridad nacional. El veto a los procesadores punteros de inteligencia artificial no solo profundiza el desacoplamiento tecnológico entre Estados Unidos y China, sino que induce presiones de costos operacionales en las cadenas de valor internacionales, forzando a las economías avanzadas a recalibrar sus presupuestos.",
+      "Al mismo tiempo, la incursión del misil ruso sobre Finlandia y la aprobación en Japón de una partida récord de 13 billones de yenes en defensa ilustran cómo el gasto militar desplaza prioridades de consolidación fiscal. En un entorno internacional donde las restricciones comerciales alteran los ingresos arancelarios y encarecen insumos estratégicos, los tesoros soberanos enfrentan el dilema de financiar mayores compromisos de defensa e infraestructura crítica bajo márgenes de endeudamiento cada vez más reducidos."
+    ],
+    "escenarios": [
+      "Que Pekín implemente contramedidas inmediatas sobre minerales o suministros tecnológicos críticos, debilitando el pacto de tregua comercial bilateral.",
+      "Que los socios de la OTAN y aliados asiáticos aceleren sus compras armamentísticas y eleven la presión sobre sus déficits fiscales soberanos.",
+      "Que la fricción en pasos aduaneros y corredores estratégicos encarezca insumos electrónicos, trasladando presiones sobre costos industriales e inflación mayorista."
+    ]
+  },
+  "que_hay_que_seguir": [
+    {
+      "fecha": "2026-12-26",
+      "evento": "Posible cruce fronterizo de Sheikh Hasina a Bangladesh",
+      "relevancia": "El eventual cruce de la ex primera ministra desafiará el operativo de seguridad en el paso de Benapole y definirá el rumbo de la frágil transición bangladesí.",
+      "fuentes": [
+        {
+          "id": "F042",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/world/2026/12/bangladeshs-ousted-leader-hasina-plans-to-end-exile-in-india-and-return-home-saturday-aide-says/",
+          "titulo": "Bangladesh’s ousted leader Hasina plans to end exile in India and return home Saturday, aide says",
+          "publicado": "2026-12-25T16:52:55+00:00"
+        },
+        {
+          "id": "F174",
+          "nombre": "France 24 (Español)",
+          "url": "https://www.france24.com/es/video/20261225-bangladesh-sheikh-hasina-planea-volver-del-exilio-pese-a-estar-condenada-a-muerte",
+          "titulo": "Bangladesh: Sheikh Hasina planea volver del exilio pese a estar condenada a muerte",
+          "publicado": "2026-12-25T01:23:55+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "2027-01-01",
+      "evento": "Entrada en vigor del IVA a envíos postales en Colombia",
+      "relevancia": "La aplicación de la tarifa del 19% gravará compras internacionales de comercio electrónico, afectando a plataformas de mensajería y ajustando la recaudación tributaria nacional.",
+      "fuentes": [
+        {
+          "id": "F001",
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/colombia/2026/12/25/usuarios-denuncian-cargos-por-iva-en-amazon-antes-de-que-empiece-a-regir-la-ley-de-rescate-economico/",
+          "titulo": "Usuarios denuncian cargos por IVA en Amazon antes de que empiece a regir la Ley de Rescate Económico",
+          "publicado": "2026-12-25T17:36:39+00:00"
+        },
+        {
+          "id": "F007",
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/colombia/2026/12/25/asi-subiran-los-precios-en-temu-shein-y-amazon-en-colombia-con-la-entrada-de-la-reforma-de-rescate-fiscal-todo-saldra-mas-caro/",
+          "titulo": "Así subirán los precios en Temu, Shein y Amazon en Colombia con la entrada de la reforma de rescate fiscal: todo saldrá más caro",
+          "publicado": "2026-12-25T17:31:09+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "Sin fecha confirmada",
+      "evento": "Promulgación presidencial de la ley estadounidense de chips de IA",
+      "relevancia": "La ratificación formalizará el veto tecnológico a semiconductores avanzados, delimitando las atribuciones ejecutivas discrecionales de la Casa Blanca frente al comercio exterior chino.",
+      "fuentes": [
+        {
+          "id": "F074",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+          "titulo": "China warns of global economic chaos over US chip law",
+          "publicado": "2026-12-25T14:01:20+00:00"
+        },
+        {
+          "id": "F118",
+          "nombre": "NPR (World)",
+          "url": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
+          "titulo": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
+          "publicado": "2026-12-25T10:56:42+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "Sin fecha confirmada",
+      "evento": "Debate parlamentario del presupuesto de defensa en Japón",
+      "relevancia": "La discusión legislativa del borrador presupuestario fiscal determinará el balance entre el elevado endeudamiento japonés y la histórica expansión de recursos militares proyectada para 2027.",
+      "fuentes": [
+        {
+          "id": "F111",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/japón-gobierno-aprueba-presupuesto-récord-para-el-año-fiscal-2027/a-80295452?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Japón: Gobierno aprueba presupuesto récord para el año fiscal 2027",
+          "publicado": "2026-12-25T11:05:00+00:00"
+        }
+      ]
+    }
+  ],
+  "washington_y_alrededores": {
+    "noticias_dmv": [
+      {
+        "tema": "Servicios públicos",
+        "titular": "Aviso de hervir agua para más de 3.700 usuarios en Prince George’s",
+        "resumen": "WSSC Water emitió una advertencia de hervir agua en Fort Washington tras la rotura de una tubería matriz de 10 pulgadas ocurrida durante la madrugada de Navidad. La medida preventiva afecta a más de 3.700 abonados debido a la pérdida de presión.",
+        "fuentes": [
+          {
+            "id": "F092",
+            "nombre": "WTOP (Local)",
+            "url": "https://wtop.com/maryland/2026/12/boil-water-advisory-issued-for-parts-of-prince-georges-co-after-main-break/",
+            "titulo": "Boil water advisory issued for parts of Prince George’s Co. after main break",
+            "publicado": "2026-12-25T13:07:47+00:00"
+          }
+        ]
+      },
+      {
+        "tema": "Infraestructura hídrica",
+        "titular": "D.C. Water concluye reparaciones críticas en el Potomac Interceptor",
+        "resumen": "La autoridad de aguas culminó las obras de emergencia en Pennyfield Lock, en el condado de Montgomery, reconectando una tubería cloacal de doce pulgadas mediante revestimiento curado. Con estos trabajos concluyen las refacciones prioritarias en cuatro tramos degradados tras el colapso ocurrido a comienzos de año.",
+        "fuentes": [
+          {
+            "id": "F113",
+            "nombre": "WTOP (Local)",
+            "url": "https://wtop.com/local/2026/12/crews-complete-work-on-potomac-interceptor-near-pennyfield-lock-in-montgomery-co/",
+            "titulo": "Crews complete work on Potomac Interceptor near Pennyfield Lock in Montgomery Co.",
+            "publicado": "2026-12-25T11:01:32+00:00"
+          }
+        ]
+      }
+    ],
+    "en_el_barrio": []
+  },
+  "rincon_millonario": {
+    "resumen": "River Plate disfruta de su descanso tras consagrarse campeón del Clausura y el Trofeo de Campeones, mientras planifica el regreso escalonado en Cantilo y reestructura sus divisiones formativas. En el plano internacional, surgen versiones sobre el futuro europeo de Mastantuono.",
+    "items": [
+      {
+        "protagonista": "Leonardo Ponzio",
+        "estado": "Confirmado",
+        "titular": "Cronograma escalonado para el inicio de la pretemporada en Cantilo",
+        "detalle": "El entrenador de River confirmó que los trabajos estivales se concentrarán íntegramente en el predio de Cantilo. Los juveniles comenzarán los exámenes físicos el martes 5 de enero, mientras que el plantel principal dispondrá de un día extra de descanso y se reincorporará el miércoles 6.",
+        "fuentes": [
+          {
+            "id": "F034",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-plantel-ponzio-pretemporada-inicio-descanso-cronograma-cantilo-premio-jugadores-vacaciones_0_hOTfasoWHs.html",
+            "titulo": "El premio que les dio Ponzio a los jugadores de River en el medio de las vacaciones",
+            "publicado": "2026-12-25T17:07:28+00:00"
+          },
+          {
+            "id": "F190",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-plate-leonardo-ponzio-fecha-inicio-pretemporada-cantilo_0_BEqlMewpU9.html",
+            "titulo": "Con fecha confirmada, así será el inicio de la pretemporada de River",
+            "publicado": "2026-12-24T21:48:03+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Franco Mastantuono",
+        "estado": "Especulación",
+        "titular": "Incertidumbre en Italia sobre su continuidad a préstamo en Fiorentina",
+        "detalle": "La directiva de la Fiorentina prevé contactar al Real Madrid para evaluar una cancelación anticipada de la cesión del mediapunta de 19 años. El exjugador de River manifestó disconformidad por la pérdida de protagonismo y minutos en las últimas fechas bajo la conducción de Paolo Vanoli.",
+        "fuentes": [
+          {
+            "id": "F204",
+            "nombre": "Clarín (Deportes)",
+            "url": "https://www.clarin.com/deportes/mal-trago-mastantuono-italia-disconformidad-minutos-posible-salida-anticipada-fiorentina_0_ZtozQCRDuu.html",
+            "titulo": "El mal trago de Mastantuono en Italia: disconformidad con sus minutos y una posible salida anticipada de Fiorentina",
+            "publicado": "2026-12-24T18:20:29+00:00"
+          },
+          {
+            "id": "F224",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/24/incertidumbre-por-el-futuro-de-franco-mastantuono-en-la-fiorentina-por-que-real-madrid-podria-decidir-que-cambie-de-club/",
+            "titulo": "Incertidumbre por el futuro de Franco Mastantuono en la Fiorentina: por qué Real Madrid podría decidir que cambie de club",
+            "publicado": "2026-12-24T12:59:07+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Fernando Batista",
+        "estado": "Rumor",
+        "titular": "Avanzan gestiones para que asuma la coordinación de divisiones inferiores",
+        "detalle": "La comisión directiva encabezada por Stefano Di Carlo mantiene conversaciones avanzadas para que el exentrenador de selecciones formativas asuma la dirección general de las inferiores en 2027. Batista cubriría la vacante dejada por Gabriel Rodríguez tras veintisiete años de labor formativa en el club de Núñez.",
+        "fuentes": [
+          {
+            "id": "F144",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/25/surgido-en-argentinos-juniors-y-ex-entrenador-de-selecciones-el-elegido-por-river-plate-para-coordinar-sus-divisiones-inferiores/",
+            "titulo": "Surgido en Argentinos Juniors y ex entrenador de selecciones: el elegido por River Plate para coordinar sus divisiones inferiores",
+            "publicado": "2026-12-25T05:27:36+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Enzo Fernández",
+        "estado": "Confirmado",
+        "titular": "Receso familiar en Finlandia antes de retomar la Premier League",
+        "detalle": "El mediocampista del Manchester City aprovechó el breve intervalo festivo para viajar junto a su familia a la localidad de Rovaniemi, en Finlandia. Fernández disputó recientemente el triunfo 2-1 ante Hull City, donde aportó una asistencia de gol a Erling Haaland antes del receso navideño.",
+        "fuentes": [
+          {
+            "id": "F198",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/24/el-album-de-las-vacaciones-de-navidad-de-enzo-fernandez-y-su-familia-las-tiernas-fotos-en-la-nieve/",
+            "titulo": "El álbum de las vacaciones de Navidad de Enzo Fernández y su familia: las tiernas fotos en la nieve",
+            "publicado": "2026-12-24T20:58:45+00:00"
+          }
+        ]
+      }
+    ]
+  },
+  "diccionario_contextual": [
+    {
+      "termino": "OTAN",
+      "categoria": "Institución",
+      "definicion": "Organización del Tratado del Atlántico Norte, alianza militar intergubernamental cuyo flanco este refuerza su vigilancia defensiva tras la incursión de un misil ruso en el espacio aéreo finlandés."
+    },
+    {
+      "termino": "Nvidia",
+      "categoria": "Institución",
+      "definicion": "Empresa tecnológica estadounidense de semiconductores cuyos procesadores avanzados de inteligencia artificial sufrieron desvíos ilícitos hacia entidades chinas, motivando nuevas restricciones legales."
+    },
+    {
+      "termino": "Liga Awami",
+      "categoria": "Institución",
+      "definicion": "Partido político de Bangladesh liderado por la ex primera ministra depuesta Sheikh Hasina, cuyos partidarios convocan movilizaciones masivas ante su anunciado regreso desde el exilio."
+    },
+    {
+      "termino": "Kh-101",
+      "categoria": "Término militar",
+      "definicion": "Modelo de misil de crucero estratégico ruso dotado con ojiva explosiva que fue derribado por cazas finlandeses tras sobrevolar el espacio aéreo soberano de dicho país."
+    },
+    {
+      "termino": "Carretera Central",
+      "categoria": "Región",
+      "definicion": "Vía de transporte terrestre estratégica en Perú que resultó bloqueada tras los graves aludes e inundaciones registrados en el departamento de Puno debido a intensas lluvias."
+    },
+    {
+      "termino": "Panamericana Sur",
+      "categoria": "Región",
+      "definicion": "Importante autopista peruana afectada por el cierre de tramos viales a consecuencia del deslizamiento de tierra y las inundaciones provocadas por el fenómeno climático en la zona sur."
+    },
+    {
+      "termino": "Puno",
+      "categoria": "Región",
+      "definicion": "Departamento peruano donde un fuerte deslizamiento de tierra dejó decenas de fallecidos y heridos, bloqueando además vías de comunicación fundamentales para la región."
+    },
+    {
+      "termino": "Benapole",
+      "categoria": "Región",
+      "definicion": "Paso fronterizo terrestre situado entre la India y Bangladesh donde se desplegó un fuerte operativo de seguridad militar ante el inminente y polémico retorno de Sheikh Hasina."
+    },
+    {
+      "termino": "región nórdico-báltica",
+      "categoria": "Región",
+      "definicion": "Área geográfica del norte de Europa donde se incrementó la tensión geopolítica tras la interceptación histórica de un misil ruso sobre el espacio aéreo soberano de Finlandia."
+    },
+    {
+      "termino": "Ley de Rescate Económico",
+      "categoria": "Término jurídico",
+      "definicion": "Normativa sancionada en Colombia bajo la presidencia de Abelardo de la Espriella que establece la aplicación de una tarifa de IVA del 19% a las compras electrónicas internacionales."
+    },
+    {
+      "termino": "semiconductores",
+      "categoria": "Concepto económico",
+      "definicion": "Componentes electrónicos esenciales para la computación avanzada y la inteligencia artificial cuya exportación hacia China fue drásticamente restringida por una nueva ley estadounidense."
+    }
+  ],
+  "control_calidad": {
+    "modelo": "gemini-3.8-flash",
+    "bloques": {
+      "grandes": {
+        "correcciones": 1,
+        "intentos": 2,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-25T12:49:18-05:00"
+      },
+      "otras": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-25T12:50:58-05:00"
+      },
+      "local": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-25T12:58:15-05:00"
+      },
+      "sintesis": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-25T13:05:38-05:00"
+      }
+    },
+    "llamadas_gemini": 10,
+    "ejecuciones": 1,
+    "avisos": [
+      "Edición extensa: 2517 palabras (objetivo 1.200–1.500). Condensa C, F y G y acorta frases sin perder hechos."
+    ],
+    "elementos_retirados": [
+      "Verificación de datos — otras_noticias[0]: «El nombramiento interino responde a la falta de consenso para acordar el relevo formal de António Guterres.» → La fuente citada no hace mención a António Guterres ni atribuye la designación interina a una falta de consenso para elegir un relevo formal. (no_respaldada). Corrige según las fuentes citadas o elimina la afirmación.",
+      "noticias_dmv[2] «El programa de empleo estival de D.C. eleva la graduación escolar»: el texto no coincide con las fuentes citadas ['F014'] (no comparten nombres propios suficientes). Cita las fuentes correctas o corrige el texto."
+    ],
+    "noticias_en_lote": 230,
+    "verificacion": "mecánica + verificador independiente por afirmación"
+  },
+  "correcciones": []
+}
