@@ -1,7 +1,20 @@
 {
-  "ultima_edicion": "2026-12-25",
-  "total_ediciones": 24,
+  "ultima_edicion": "2026-12-26",
+  "total_ediciones": 25,
   "ediciones": [
+    {
+      "fecha": "2026-12-26",
+      "fecha_legible": "Sábado, 26 de diciembre de 2026",
+      "numero_edicion": 25,
+      "publicado": "2026-12-26T12:38:24-05:00",
+      "titular_principal": "Rusia reanuda los bombardeos masivos sobre Kiev tras expirar la tregua",
+      "titulares": [
+        "Rusia reanuda los bombardeos masivos sobre Kiev tras expirar la tregua",
+        "Bangladesh queda semiparalizada por protestas ante el retorno aplazado de Sheikh Hasina",
+        "Un buque de guerra estadounidense opera frente a Cuba en plena escalada de tensiones"
+      ],
+      "archivo": "data/ediciones/2026-12-26.json"
+    },
     {
       "fecha": "2026-12-25",
       "fecha_legible": "Viernes, 25 de diciembre de 2026",

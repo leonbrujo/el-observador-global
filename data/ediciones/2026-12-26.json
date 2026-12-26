@@ -1,0 +1,660 @@
+{
+  "version_esquema": 2,
+  "fecha": "2026-12-26",
+  "fecha_legible": "Sábado, 26 de diciembre de 2026",
+  "numero_edicion": 25,
+  "publicado": "2026-12-26T12:38:24-05:00",
+  "cierre_informativo": "2026-12-26T11:50-05:00",
+  "palabras": 2352,
+  "tiempo_lectura_min": 12,
+  "el_mundo_hoy": {
+    "resumen_ejecutivo": "La jornada internacional queda marcada por el fin de la tregua navideña en Ucrania, donde los bombardeos rusos contra plantas térmicas en Kiev obligan a reorientar recursos fiscales hacia servicios básicos golpeados por el frío. En Asia del Sur, las protestas opositoras paralizan accesos clave en Bangladesh previo al regreso aplazado de Sheikh Hasina, amenazando la logística de suministros. Paralelamente, la presencia militar estadounidense en el Caribe intensifica la presión geopolítica sobre Cuba, mientras Pekín advierte sobre perturbaciones económicas globales si se aprueban las barreras a la exportación de chips en Washington.",
+    "puntos_clave": [
+      "Rusia reanuda los bombardeos masivos sobre Kiev con misiles y drones tras finalizar la tregua navideña de 48 horas.",
+      "Partidarios de Sheikh Hasina bloquean carreteras principales en Bangladesh ante el aplazamiento de su retorno al 28 de diciembre.",
+      "Estados Unidos incrementa su presencia naval frente a las costas cubanas con maniobras del Comando Sur cerca de Guantánamo.",
+      "China advierte de un potencial caos económico internacional si Washington promulga restricciones a la exportación de semiconductores.",
+      "Un asalto de Boko Haram en la provincia de Lago Chad provoca la muerte de 56 soldados chadianos."
+    ]
+  },
+  "tres_grandes_noticias": [
+    {
+      "categoria": "Guerra en Ucrania",
+      "antetitulo": "Fin del primer cese el fuego navideño",
+      "titular": "Rusia reanuda los bombardeos masivos sobre Kiev tras expirar la tregua",
+      "bajada": "Ataques con misiles balísticos y drones golpean plantas térmicas y cortan el suministro de agua y calefacción en la capital ucraniana.",
+      "que_paso": "Apenas una hora después de finalizar el cese el fuego de 48 horas auspiciado por Washington, Rusia reanudó los ataques aéreos contra Ucrania con misiles balísticos y 73 drones. En Kiev, los impactos contra una central termoeléctrica y una estación de bombeo causaron al menos un muerto, 13 hospitalizados y cortes generalizados de agua y calefacción en más de 3.000 edificios residenciales.",
+      "por_que": "Moscú rechazó ampliar la pausa festiva a todo el período navideño y busca mantener la degradación sistemática de la infraestructura energética ucraniana durante el invierno.",
+      "antecedentes": "La tregua, que rigió durante 48 horas desde la Nochebuena, fue el primer alto el fuego mediado diplomáticamente tras semanas de devastadores bombardeos contra las redes de servicios públicos en Ucrania.",
+      "actores": "El presidente ucraniano Volodímir Zelenski denunció el ataque deliberado a servicios civiles vitales, mientras el Ministerio de Defensa ruso justificó el bombardeo alegando que la planta termoeléctrica abastecía a las fuerzas militares.",
+      "importancia": "La inmediata reanudación de los proyectiles evidencia la fragilidad de las treguas puntuales y agrava la crisis humanitaria invernal en las grandes urbes ucranias.",
+      "consecuencias": "Los daños obligan a desviar ingentes recursos fiscales de emergencia para reparar tuberías y redes eléctricas bajo temperaturas gélidas, elevando el coste presupuestario de sostenimiento básico.",
+      "que_observar": "La respuesta de la defensa aérea ante la advertencia de nuevos ataques masivos previos a la segunda ventana de tregua fijada para el 31 de diciembre.",
+      "seguimiento": {
+        "proceso_id": "escalada-rusia-ucrania-2026",
+        "es_continuacion": true,
+        "antes_sabiamos": "Ambas partes mantenían con reservas la primera tregua de 48 horas mediada por Washington tras cruzarse denuncias de infracciones menores.",
+        "novedad": "Moscú lanzó misiles balísticos y drones contra infraestructuras de agua y calefacción en Kiev minutos después de expirar la tregua.",
+        "que_cambio": "El alivio temporal concluyó abruptamente, reactivando los daños críticos en la red urbana antes de las siguientes pausas previstas.",
+        "incierto": "Si se respetarán las dos ventanas de cese el fuego pactadas para Año Nuevo y la Navidad ortodoxa en enero.",
+        "proximo_hito": "El inicio de la segunda fase de tregua de 48 horas programada del 31 de diciembre al 2 de enero."
+      },
+      "fuentes": [
+        {
+          "id": "F038",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/world/2026/12/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1-and-wounding-13/",
+          "titulo": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+          "publicado": "2026-12-26T16:14:30+00:00"
+        },
+        {
+          "id": "F091",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
+          "titulo": "Russia resumes strikes across Ukraine after ceasefire ends",
+          "publicado": "2026-12-26T13:05:14+00:00"
+        },
+        {
+          "id": "F140",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/ataques-rusos-dejan-cuatro-muertos-y-20-heridos-en-ucrania/a-80297390?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Ataques rusos dejan cuatro muertos y 20 heridos en Ucrania",
+          "publicado": "2026-12-26T08:52:00+00:00"
+        },
+        {
+          "id": "F143",
+          "nombre": "DW (English)",
+          "url": "https://www.dw.com/en/ukraine-russian-missiles-hit-kyiv-as-christmas-truce-ends/live-80297150?maca=en-rss-en-all-1573-rdf",
+          "titulo": "Ukraine: Russian missiles hit Kyiv as Christmas truce ends",
+          "publicado": "2026-12-26T07:40:00+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Asia del Sur",
+      "antetitulo": "Crisis política y orden de arresto",
+      "titular": "Bangladesh queda semiparalizada por protestas ante el retorno aplazado de Sheikh Hasina",
+      "bajada": "Simpatizantes de la derrocada ex primera ministra cortan accesos a Daca mientras las autoridades refuerzan el cerco fronterizo.",
+      "que_paso": "Activistas de la ilegalizada Liga Awami bloquearon carreteras estratégicas en el distrito de Faridpur y cortaron las conexiones terrestres de más de 20 distritos con Daca. Las manifestaciones violentas, marcadas por el lanzamiento de cócteles molotov y daños en peajes, coincidieron con el aplazamiento oficial del regreso de la ex primera ministra Sheikh Hasina para el lunes 28 de diciembre.",
+      "por_que": "Hasina busca desafiar al Gobierno e impulsar su reinserción política desde el exilio en India, a pesar de enfrentar una condena a muerte dictada en rebeldía.",
+      "antecedentes": "La líder de 79 años huyó en 2024 tras una revuelta estudiantil que derrocó su régimen; recientemente la justicia la condenó por crímenes de lesa humanidad durante la represión.",
+      "actores": "Sheikh Hasina desafió la orden judicial alegando que no teme la pena capital, mientras el Gobierno de Tarique Rahman ordenó su captura inmediata si ingresa al país.",
+      "importancia": "La movilización partidaria pone a prueba la autoridad de las instituciones interinas y amenaza con desestabilizar la precaria seguridad civil en un país de 170 millones de habitantes.",
+      "consecuencias": "La interrupción de rutas comerciales estratégicas paraliza el transporte de mercancías hacia los centros urbanos, generando pérdidas logísticas e incrementando el riesgo inflacionario en bienes de consumo básico.",
+      "que_observar": "El operativo en el cruce de Benapole, donde las fuerzas de seguridad han instalado 43 puestos de control y cercados alambrados para interceptar la caravana.",
+      "seguimiento": {
+        "proceso_id": "retorno-sheikh-hasina-bangladesh",
+        "es_continuacion": true,
+        "antes_sabiamos": "El Gobierno provisional había blindado la frontera ante la intención de Hasina de retornar por vía terrestre desde la India.",
+        "novedad": "La Liga Awami postergó la llegada al 28 de diciembre y sus partidarios bloquearon carreteras clave, aislando más de 20 distritos de la capital.",
+        "que_cambio": "La tensión fronteriza se transformó en un bloqueo interno de rutas nacionales con disturbios y barricadas.",
+        "incierto": "Si Hasina finalmente intentará cruzar el paso de Benapole o si se producirán choques a gran escala con las fuerzas militares.",
+        "proximo_hito": "El desenlace del operativo de seguridad en el cruce de Benapole previsto para el lunes 28 de diciembre."
+      },
+      "fuentes": [
+        {
+          "id": "F040",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+          "titulo": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+          "publicado": "2026-12-26T16:14:23+00:00"
+        },
+        {
+          "id": "F059",
+          "nombre": "France 24 (Español)",
+          "url": "https://www.france24.com/es/asia-pac%C3%ADfico/20261226-sube-la-tensi%C3%B3n-en-bangladesh-mientras-los-seguidores-de-sheikh-hasina-esperan-su-regreso-en-las-calles",
+          "titulo": "Sube la tensión en Bangladesh, mientras los seguidores de Sheikh Hasina esperan su regreso en las calles",
+          "publicado": "2026-12-26T15:20:52+00:00"
+        },
+        {
+          "id": "F145",
+          "nombre": "DW (English)",
+          "url": "https://www.dw.com/en/sheikh-hasina-plans-to-return-to-bangladesh-on-december-28/a-80297105?maca=en-rss-en-all-1573-rdf",
+          "titulo": "Sheikh Hasina plans to return to Bangladesh on December 28",
+          "publicado": "2026-12-26T07:09:00+00:00"
+        },
+        {
+          "id": "F206",
+          "nombre": "France 24 (Español)",
+          "url": "https://www.france24.com/es/video/20261225-heikh-hasina-volver%C3%A1-a-bangladesh-pese-a-su-condena-a-muerte-anuncia-su-partido",
+          "titulo": "Sheikh Hasina volverá a Bangladesh pese a su condena a muerte, anuncia su partido",
+          "publicado": "2026-12-25T20:46:20+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Sheikh_Hasina_meets_Editors%27_Guild_Bangladesh_and_Journalists%27_Union_Ganabhaban_2024-01-03_%28PID-0011626%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "ancho": 1400,
+        "alto": 1759,
+        "descripcion": "Prime Minister Sheikh Hasina exchanged views with the leaders of Editors' Guild Bangladesh and Bangladesh Federal Union of Journalists at Ganabhaban on Wednesday, January 3, 2024. AI-translated English caption The Englis",
+        "articulo_wikipedia": "Sheikh Hasina",
+        "autor": "Press Information Department",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:Sheikh_Hasina_meets_Editors%27_Guild_Bangladesh_and_Journalists%27_Union_Ganabhaban_2024-01-03_(PID-0011626)_(cropped).jpg",
+        "fecha_original": "3 January 2024, 01:41:44 pm",
+        "es_archivo": true
+      }
+    },
+    {
+      "categoria": "Geopolítica regional",
+      "antetitulo": "Maniobras en el mar Caribe",
+      "titular": "Un buque de guerra estadounidense opera frente a Cuba en plena escalada de tensiones",
+      "bajada": "El despliegue naval y las maniobras del Comando Sur cerca de Guantánamo avivan la alarma ante posibles acciones de fuerza de Washington.",
+      "que_paso": "El avistamiento del buque militar estadounidense USS Hershel Woody Williams a 12 kilómetros de la costa de la provincia de Las Tunas confirmó el incremento de la presencia naval de Estados Unidos en el Caribe. La nave portaba helicópteros en cubierta mientras el Comando Sur realizaba ejercicios anfibios en las proximidades de la base naval de Guantánamo.",
+      "por_que": "Washington intensifica su estrategia de presión máxima contra el régimen de La Habana, al que acusa de constituir una amenaza extraordinaria y prestar auxilio estratégico a potencias rivales.",
+      "antecedentes": "Donald Trump declaró que evaluará en las próximas semanas la pertinencia de autorizar medidas de fuerza contra la isla, tras un año de cerco energético que estranguló el abastecimiento local de combustible.",
+      "actores": "Mientras la administración de Donald Trump sostiene la opción de una intervención militar, formaciones políticas regionales como el partido mexicano Morena han rechazado el bloqueo económico y cualquier amenaza de incursión armada en la isla.",
+      "importancia": "La concentración de activos bélicos tan cerca de aguas cubanas sitúa la fricción bilateral en su punto más crítico en décadas, alterando los equilibrios diplomáticos hemisféricos.",
+      "consecuencias": "La parálisis energética y el temor a choques armados frenan la actividad comercial caribeña, agravando la escasez de alimentos básicos e impulsando nuevas corrientes migratorias hacia el norte.",
+      "que_observar": "La decisión ejecutiva que Trump anunció tomará en las próximas semanas y la respuesta diplomática regional frente a las maniobras navales en el Caribe.",
+      "seguimiento": {
+        "proceso_id": "tension-eeuu-cuba",
+        "es_continuacion": false,
+        "antes_sabiamos": "",
+        "novedad": "El avistamiento a 12 kilómetros de la costa de Las Tunas del buque USS Hershel Woody Williams coincide con ejercicios militares del Comando Sur en Guantánamo.",
+        "que_cambio": "La presión retórica y comercial de Washington sumó un componente militar explícito en aguas adyacentes a la isla.",
+        "incierto": "Si la Casa Blanca ordenará un ataque militar directo o si mantendrá el despliegue como mecanismo de disuasión y asedio psicológico.",
+        "proximo_hito": "La determinación de Trump sobre el curso de acción militar prevista para las próximas semanas."
+      },
+      "fuentes": [
+        {
+          "id": "F002",
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/mexico/2026/12/26/morena-expresa-respaldo-a-cuba-condena-bloqueo-economico-y-amenazas-de-intervencion-militar/",
+          "titulo": "Morena expresa respaldo a Cuba: condena bloqueo económico y amenazas de intervención militar",
+          "publicado": "2026-12-26T16:46:49+00:00"
+        },
+        {
+          "id": "F079",
+          "nombre": "France 24 (Español)",
+          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261226-un-buque-de-guerra-de-ee-uu-es-avistado-frente-a-las-costas-de-cuba-en-medio-de-la-presi%C3%B3n-de-washington",
+          "titulo": "Un buque de guerra de EE. UU. es avistado frente a las costas de Cuba en medio de la presión de Washington",
+          "publicado": "2026-12-26T14:25:43+00:00"
+        },
+        {
+          "id": "F102",
+          "nombre": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/26/as-the-us-threatens-cuba-what-are-the-possible-scenarios?traffic_source=rss",
+          "titulo": "As the US threatens Cuba, what are the possible scenarios?",
+          "publicado": "2026-12-26T12:17:42+00:00"
+        },
+        {
+          "id": "F135",
+          "nombre": "El País (Internacional)",
+          "url": "https://elpais.com/america/2026-12-26/de-tomar-cuba-a-decidir-en-semanas-si-lanzara-un-ataque-militar-un-ano-de-amenazas-de-trump-a-la-isla.html",
+          "titulo": "De “tomar Cuba” a decidir “en semanas” si lanzará un ataque militar: un año de amenazas de Trump a la isla",
+          "publicado": "2026-12-26T09:30:00+00:00"
+        },
+        {
+          "id": "F179",
+          "nombre": "El País (Internacional)",
+          "url": "https://elpais.com/us/2026-12-26/los-pasajeros-de-un-crucero-avistan-un-buque-de-guerra-de-estados-unidos-frente-a-la-costa-de-cuba.html",
+          "titulo": "Los pasajeros de un crucero avistan un buque de guerra de Estados Unidos frente a la costa de Cuba",
+          "publicado": "2026-12-26T03:43:53+00:00"
+        },
+        {
+          "id": "F180",
+          "nombre": "France 24 (Español)",
+          "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261226-un-buque-de-guerra-de-ee-uu-fue-visto-frente-a-las-costas-de-cuba-en-medio-del-temor-a-un-ataque-militar",
+          "titulo": "Un buque de guerra de EE. UU. fue visto frente a las costas de Cuba en medio del temor a un ataque militar",
+          "publicado": "2026-12-26T03:05:15+00:00"
+        },
+        {
+          "id": "F216",
+          "nombre": "BBC News (Latin America)",
+          "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+          "titulo": "Why are tensions high between the US and Cuba right now?",
+          "publicado": "2026-12-25T14:55:53+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/USNS_Hershel_Woody_Williams_%28T-ESB-4%29_at_anchor_in_the_Chesapeake_Bay_on_15_September_2019_%28190915-N-OH262-0709%29.JPG/1920px-USNS_Hershel_Woody_Williams_%28T-ESB-4%29_at_anchor_in_the_Chesapeake_Bay_on_15_September_2019_%28190915-N-OH262-0709%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ancho": 1400,
+        "alto": 1000,
+        "descripcion": "The U.S. Military Sealift Command expeditionary sea base USNS Hershel \"Woody\" Williams (T-ESB-4) at anchor in Chesapeake Bay (USA) on 15 September 2019 during mine countermeasure equipment testing.",
+        "articulo_wikipedia": "USS Hershel \"Woody\" Williams",
+        "autor": "U.S. Navy photo by Bill Mesta",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:USNS_Hershel_Woody_Williams_(T-ESB-4)_at_anchor_in_the_Chesapeake_Bay_on_15_September_2019_(190915-N-OH262-0709).JPG",
+        "fecha_original": "Taken on 15 September 2019",
+        "es_archivo": true
+      }
+    }
+  ],
+  "otras_noticias": [
+    {
+      "categoria": "Economía internacional",
+      "titular": "Pekín advierte de un caos global si Washington restringe la exportación de chips",
+      "explicacion": "El Ministerio de Comercio de China alertó de un potencial colapso económico internacional si se promulga la restrictiva ley estadounidense de semiconductores. Las autoridades chinas advirtieron de que impondrán firmes contramedidas comerciales y regulatorias en defensa de sus intereses y el desarrollo tecnológico nacional.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F177",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/china-prevé-caos-si-trump-firma-la-ley-de-restricción-de-chips/a-80296674?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "China prevé \"caos\" si Trump firma la ley de restricción de chips",
+          "publicado": "2026-12-26T04:03:00+00:00"
+        },
+        {
+          "id": "F181",
+          "nombre": "BBC Mundo",
+          "url": "https://www.bbc.com/mundo/articles/cqd00edzlkgdo?at_medium=RSS&at_campaign=rss",
+          "titulo": "China advierte de un caos económico mundial por la ley estadounidense sobre chips",
+          "publicado": "2026-12-26T02:22:33+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Seguridad internacional",
+      "titular": "Un asalto de Boko Haram causa la muerte de 56 militares en Chad",
+      "explicacion": "Al menos 56 soldados chadianos murieron durante un ataque nocturno de Boko Haram en la provincia de Lago Chad, cerca de la frontera con Níger. La fuerza armada chadiana aseguró haber repelido a los atacantes y abatido a 200 insurgentes en la posterior contraofensiva.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F060",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+          "titulo": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+          "publicado": "2026-12-26T15:19:58+00:00"
+        },
+        {
+          "id": "F105",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/ofensiva-de-boko-haram-en-chad-deja-al-menos-56-soldados-muertos/a-80297890?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Ofensiva de Boko Haram en Chad deja al menos 56 soldados muertos",
+          "publicado": "2026-12-26T11:56:00+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Oriente Próximo",
+      "titular": "Irak despliega fuerzas en Bagdad ante las amenazas de una milicia a la embajada de EE. UU.",
+      "explicacion": "El Gobierno de Irak reforzó la seguridad en Bagdad con unidades tácticas y prometió actuar con mano dura tras las advertencias vertidas por Kataib Hezbolá. La milicia proiraní amenazó con atacar la embajada de Estados Unidos y activos vinculados al primer ministro Ali al Zaidi.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F052",
+          "nombre": "DW (English)",
+          "url": "https://www.dw.com/en/iraq-vows-iron-fist-response-as-militia-threatens-us-embassy/a-80298358?maca=en-rss-en-all-1573-rdf",
+          "titulo": "Iraq vows 'iron fist' response as militia threatens US embassy",
+          "publicado": "2026-12-26T15:45:00+00:00"
+        },
+        {
+          "id": "F097",
+          "nombre": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/26/iraq-tightens-security-as-kataib-hezbollah-warns-people-to-avoid-us-embassy?traffic_source=rss",
+          "titulo": "Iraq tightens security across Baghdad as Iran-backed fighters issue threats",
+          "publicado": "2026-12-26T12:38:46+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "América Latina",
+      "titular": "Un incendio en un asilo de ancianos causa al menos catorce muertos en el sur de Brasil",
+      "explicacion": "Al menos catorce personas murieron y varias resultaron heridas durante un incendio desatado en un hogar de ancianos en el estado de Santa Catarina, en el sur de Brasil, durante la noche navideña. Las autoridades locales lograron evacuar a varios residentes y abrieron pesquisas sobre el origen del fuego.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F103",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/cmy5530nvexxo?at_medium=RSS&at_campaign=rss",
+          "titulo": "At least 14 elderly people killed in retirement home fire in Brazil",
+          "publicado": "2026-12-26T12:10:29+00:00"
+        },
+        {
+          "id": "F141",
+          "nombre": "DW (English)",
+          "url": "https://www.dw.com/en/fire-at-retirement-home-in-brazil-leaves-several-dead/a-80296808?maca=en-rss-en-all-1573-rdf",
+          "titulo": "Fire at retirement home in Brazil leaves several dead",
+          "publicado": "2026-12-26T08:00:00+00:00"
+        }
+      ]
+    }
+  ],
+  "el_mundo_conectado": {
+    "titulo": "Inestabilidad logística, tensiones energéticas y presión sobre las cuentas públicas",
+    "hechos": [
+      "Rusia reanudó los ataques contra centrales termoeléctricas y estaciones de bombeo de agua en Kiev tras la expiración de la tregua navideña.",
+      "Simpatizantes de la Liga Awami cortaron accesos viales estratégicos en más de 20 distritos de Bangladesh ante el postergado retorno de Sheikh Hasina.",
+      "El avistamiento del buque USS Hershel Woody Williams a 12 kilómetros de la costa cubana coincide con ejercicios navales de Estados Unidos en Guantánamo.",
+      "China advirtió sobre un potencial colapso económico internacional si la Casa Blanca aplica una nueva ley de restricción a las exportaciones de semiconductores."
+    ],
+    "analisis": [
+      "Las perturbaciones físicas sobre infraestructuras esenciales y cadenas de suministro operan como un catalizador directo del deterioro fiscal y macroeconómico. El ataque sistemático a activos energéticos urbanos exige partidas presupuestarias extraordinarias de contingencia, reduciendo el margen de maniobra financiero de los Estados afectados y forzando reasignaciones de gasto operativo hacia reparaciones inmediatas de servicios públicos vitales.",
+      "A la vulnerabilidad de las cuentas públicas se suma el riesgo de presiones inflacionarias derivadas de la interrupción logística. La parálisis de accesos viales clave en centros poblados altera la distribución de mercancías y alimentos básicos, lo que suele encarecer las canastas de consumo y tensar el costo de la vida. Asimismo, la fricción comercial e industrial generada por barreras regulatorias en sectores de alta tecnología introduce volatilidad adicional en los mercados de capitales e inversión."
+    ],
+    "escenarios": [
+      "Es posible que la necesidad de destinar fondos de emergencia a la reconstrucción de infraestructura prioritaria aumente las necesidades de financiamiento soberano y altere las metas de déficit primario.",
+      "Podría producirse un desabastecimiento prolongado en mercados urbanos periféricos si los bloqueos de transporte no se despejan mediante acuerdos de seguridad o diálogo político.",
+      "Es factible que el incremento de disputas regulatorias sobre insumos tecnológicos promueva la fragmentación de las cadenas de valor y reajuste las primas de riesgo geopolítico."
+    ]
+  },
+  "que_hay_que_seguir": [
+    {
+      "fecha": "2026-12-28",
+      "evento": "Retorno previsto de Sheikh Hasina a Bangladesh y operativo fronterizo en Benapole",
+      "relevancia": "Evaluará la resistencia del gobierno interino y el impacto de los bloqueos viales sobre los precios de la canasta básica regional.",
+      "fuentes": [
+        {
+          "id": "F040",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+          "titulo": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+          "publicado": "2026-12-26T16:14:23+00:00"
+        },
+        {
+          "id": "F059",
+          "nombre": "France 24 (Español)",
+          "url": "https://www.france24.com/es/asia-pac%C3%ADfico/20261226-sube-la-tensi%C3%B3n-en-bangladesh-mientras-los-seguidores-de-sheikh-hasina-esperan-su-regreso-en-las-calles",
+          "titulo": "Sube la tensión en Bangladesh, mientras los seguidores de Sheikh Hasina esperan su regreso en las calles",
+          "publicado": "2026-12-26T15:20:52+00:00"
+        },
+        {
+          "id": "F145",
+          "nombre": "DW (English)",
+          "url": "https://www.dw.com/en/sheikh-hasina-plans-to-return-to-bangladesh-on-december-28/a-80297105?maca=en-rss-en-all-1573-rdf",
+          "titulo": "Sheikh Hasina plans to return to Bangladesh on December 28",
+          "publicado": "2026-12-26T07:09:00+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "2026-12-31",
+      "evento": "Inicio de la segunda ventana de cese el fuego de 48 horas en Ucrania",
+      "relevancia": "Servirá para comprobar si se frena temporalmente la destrucción de activos térmicos y la consiguiente exigencia de desembolsos fiscales extraordinarios.",
+      "fuentes": [
+        {
+          "id": "F038",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/world/2026/12/russia-hits-kyiv-with-missiles-after-christmas-truce-ends-killing-1-and-wounding-13/",
+          "titulo": "Russia hits Kyiv with missiles after Christmas truce ends, killing 1",
+          "publicado": "2026-12-26T16:14:30+00:00"
+        },
+        {
+          "id": "F143",
+          "nombre": "DW (English)",
+          "url": "https://www.dw.com/en/ukraine-russian-missiles-hit-kyiv-as-christmas-truce-ends/live-80297150?maca=en-rss-en-all-1573-rdf",
+          "titulo": "Ukraine: Russian missiles hit Kyiv as Christmas truce ends",
+          "publicado": "2026-12-26T07:40:00+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "Sin fecha confirmada",
+      "evento": "Determinación del Ejecutivo estadounidense sobre la política hacia Cuba",
+      "relevancia": "Permitirá anticipar el impacto diplomático y las consecuencias financieras sobre las rutas navales del Caribe y la estabilidad regional.",
+      "fuentes": [
+        {
+          "id": "F079",
+          "nombre": "France 24 (Español)",
+          "url": "https://www.france24.com/es/am%C3%A9rica-latina/20261226-un-buque-de-guerra-de-ee-uu-es-avistado-frente-a-las-costas-de-cuba-en-medio-de-la-presi%C3%B3n-de-washington",
+          "titulo": "Un buque de guerra de EE. UU. es avistado frente a las costas de Cuba en medio de la presión de Washington",
+          "publicado": "2026-12-26T14:25:43+00:00"
+        },
+        {
+          "id": "F135",
+          "nombre": "El País (Internacional)",
+          "url": "https://elpais.com/america/2026-12-26/de-tomar-cuba-a-decidir-en-semanas-si-lanzara-un-ataque-militar-un-ano-de-amenazas-de-trump-a-la-isla.html",
+          "titulo": "De “tomar Cuba” a decidir “en semanas” si lanzará un ataque militar: un año de amenazas de Trump a la isla",
+          "publicado": "2026-12-26T09:30:00+00:00"
+        },
+        {
+          "id": "F180",
+          "nombre": "France 24 (Español)",
+          "url": "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261226-un-buque-de-guerra-de-ee-uu-fue-visto-frente-a-las-costas-de-cuba-en-medio-del-temor-a-un-ataque-militar",
+          "titulo": "Un buque de guerra de EE. UU. fue visto frente a las costas de Cuba en medio del temor a un ataque militar",
+          "publicado": "2026-12-26T03:05:15+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "Sin fecha confirmada",
+      "evento": "Anuncio de la nueva conformación del gabinete gubernamental en Brasil",
+      "relevancia": "Señalizará la orientación de las políticas públicas y presupuestarias de la mayor economía sudamericana de cara al nuevo ejercicio anual.",
+      "fuentes": [
+        {
+          "id": "F010",
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/america/agencias/2026/12/26/lula-dice-que-tiene-casi-definido-su-gabinete-pero-guardara-anuncios-para-ano-nuevo/",
+          "titulo": "Lula dice que tiene casi definido su gabinete pero guardará anuncios para Año Nuevo",
+          "publicado": "2026-12-26T16:45:38+00:00"
+        }
+      ]
+    }
+  ],
+  "washington_y_alrededores": {
+    "noticias_dmv": [
+      {
+        "tema": "Clima y emergencias",
+        "titular": "Emiten vigilancia de inundaciones para el área metropolitana ante temporal invernal",
+        "resumen": "El Servicio Meteorológico Nacional emitió una vigilancia de inundación para Arlington, Falls Church y Washington ante el temporal que llegará el domingo por la noche. Se prevén precipitaciones de entre 1,5 y 3 pulgadas y vientos próximos a 40 mph sobre suelos ya saturados.",
+        "fuentes": [
+          {
+            "id": "F080",
+            "nombre": "ARLnow",
+            "url": "https://www.arlnow.com/2026/12/26/flood-watch-issued-for-arlington-ahead-of-noreaster-sunday-night-into-monday/",
+            "titulo": "Flood Watch issued for Arlington ahead of nor’easter Sunday night into Monday",
+            "publicado": "2026-12-26T14:15:09+00:00"
+          }
+        ]
+      },
+      {
+        "tema": "Servicios básicos",
+        "titular": "Levantan la orden de hervir agua tras incidente de red en Fort Washington",
+        "resumen": "WSSC Water levantó el aviso de hervir agua que afectó a más de 3.700 usuarios en Fort Washington tras la rotura de una tubería de 10 pulgadas en Navidad. La empresa confirmó la potabilidad del suministro e instó a purgar los grifos antes del consumo regular.",
+        "fuentes": [
+          {
+            "id": "F057",
+            "nombre": "WTOP (Local)",
+            "url": "https://wtop.com/maryland/2026/12/boil-water-advisory-lifted-in-prince-georges-co-heres-what-residents-need-to-do-next/",
+            "titulo": "Boil water advisory lifted in Prince George’s Co. Here’s what residents need to do next",
+            "publicado": "2026-12-26T15:28:10+00:00"
+          },
+          {
+            "id": "F194",
+            "nombre": "WTOP (Local)",
+            "url": "https://wtop.com/maryland/2026/12/boil-water-advisory-issued-for-parts-of-prince-georges-co-after-main-break/",
+            "titulo": "Boil water advisory lifted in Prince George’s Co. after main break",
+            "publicado": "2026-12-25T23:01:28+00:00"
+          }
+        ]
+      }
+    ],
+    "en_el_barrio": []
+  },
+  "rincon_millonario": {
+    "resumen": "River Plate planifica la temporada 2027 trasladando sus prácticas a Cantilo y gestionando refuerzos y salidas, mientras el exdelantero Lucas Pratto acuerda su llegada al fútbol peruano.",
+    "items": [
+      {
+        "protagonista": "Leonardo Ponzio",
+        "estado": "Confirmado",
+        "titular": "River mudará sus entrenamientos de Primera al predio de Cantilo en 2027",
+        "detalle": "El plantel profesional dirigido por Leonardo Ponzio mudará su centro de entrenamientos en enero de 2027 al predio de Cantilo, a un kilómetro del Monumental. La reestructuración busca centralizar la Primera en Núñez y reservar las instalaciones de Ezeiza para divisiones formativas y fútbol femenino.",
+        "fuentes": [
+          {
+            "id": "F122",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/26/tras-varios-anos-el-plantel-de-river-plate-tendra-un-nuevo-centro-de-operaciones-donde-esta-ubicado-y-cuales-son-los-motivos-del-cambio/",
+            "titulo": "Tras varios años, el plantel de River Plate tendrá un nuevo centro de operaciones: dónde está ubicado y cuáles son los motivos del cambio",
+            "publicado": "2026-12-26T10:12:52+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Mauro Arambarri",
+        "estado": "Rumor",
+        "titular": "Negociaciones avanzadas para la cesión de Mauro Arambarri a Osasuna",
+        "detalle": "El mediocampista uruguayo Mauro Arambarri tiene avanzada su salida a préstamo a Osasuna tras apenas seis meses en Núñez. La operación contempla una opción de compra de 2,5 millones de euros por la mitad de su ficha si el conjunto español finaliza entre los diez primeros de La Liga.",
+        "fuentes": [
+          {
+            "id": "F083",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-plate-mauro-arambarri-principio-acuerdo-osasuna-mercado-pases_0_qWSBqlc6xW.html",
+            "titulo": "La millonaria apuesta que casi no jugó en River y tiene avanzada su salida en este mercado de pases",
+            "publicado": "2026-12-26T13:54:00+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Álex Arce",
+        "estado": "Rumor",
+        "titular": "River inicia gestiones por el goleador paraguayo Álex Arce",
+        "detalle": "River Plate inició conversaciones formales para contratar al atacante paraguayo Álex Arce, figura de Independiente Rivadavia en 2026. La directiva del club mendocino tasó su desvinculación en 7 millones de dólares, en el marco del armado del plantel para la próxima Copa Libertadores bajo la conducción de Leonardo Ponzio.",
+        "fuentes": [
+          {
+            "id": "F205",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/23/river-plate-busca-dar-otro-golpe-en-el-mercado-de-pases-inicio-gestiones-por-un-goleador-que-disputo-el-mundial-2026/",
+            "titulo": "River Plate busca dar otro golpe en el mercado de pases: inició gestiones por un goleador que disputó el Mundial 2026",
+            "publicado": "2026-12-25T20:47:31+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Lucas Pratto",
+        "estado": "Confirmado",
+        "titular": "Lucas Pratto continuará su carrera deportiva en Sport Boys de Perú",
+        "detalle": "El experimentado delantero de 38 años, recordado por su rol en la final de Madrid en 2018, fue anunciado como nueva incorporación de Sport Boys de Perú. Tras coronarse campeón con Coquimbo Unido en Chile, firmará contrato por una temporada en condición de futbolista libre.",
+        "fuentes": [
+          {
+            "id": "F041",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/futbol-internacional/america/lucas-pratto-sportboys-anunciado-refuerzo-peru-delantero-coquimbounido_0_ArpitOH204.html",
+            "titulo": "Con guiños a la final de Madrid, Pratto fue anunciado como refuerzo de un club de Perú",
+            "publicado": "2026-12-26T16:09:39+00:00"
+          }
+        ]
+      }
+    ]
+  },
+  "diccionario_contextual": [
+    {
+      "termino": "Liga Awami",
+      "categoria": "Institución",
+      "definicion": "Partido político bangladesí actualmente ilegalizado cuyas protestas y bloqueos de carreteras en contra del aplazamiento del retorno de su líder generan inestabilidad logística y amenazan la seguridad civil del país asiático."
+    },
+    {
+      "termino": "Comando Sur",
+      "categoria": "Institución",
+      "definicion": "Componente del ejército de Estados Unidos que dirige las operaciones militares y los ejercicios anfibios recientes cerca de Guantánamo, incrementando la presión geopolítica y la tensión regional en el mar Caribe."
+    },
+    {
+      "termino": "Boko Haram",
+      "categoria": "Institución",
+      "definicion": "Grupo insurgente yihadista responsable de un asalto nocturno en la provincia de Lago Chad que provocó la muerte de decenas de soldados, alterando la seguridad y la estabilidad en la frontera con Níger."
+    },
+    {
+      "termino": "Kataib Hezbolá",
+      "categoria": "Institución",
+      "definicion": "Milicia proiraní en Irak que ha lanzado graves amenazas contra la embajada de Estados Unidos en Bagdad, obligando al gobierno local a desplegar unidades tácticas para reforzar la seguridad urbana."
+    },
+    {
+      "termino": "Morena",
+      "categoria": "Institución",
+      "definicion": "Formación política mexicana que ha rechazado públicamente el bloqueo económico y cualquier incursión armada contra Cuba en el contexto de la reciente escalada de tensiones en el mar Caribe."
+    },
+    {
+      "termino": "USS Hershel Woody Williams",
+      "categoria": "Tratado o Término jurídico",
+      "definicion": "Buque militar de Estados Unidos avistado frente a la costa cubana cuyas maniobras y presencia naval intensifican la presión y el asedio geopolítico sobre el régimen de La Habana."
+    },
+    {
+      "termino": "semiconductores",
+      "categoria": "Concepto económico o fiscal",
+      "definicion": "Componentes tecnológicos esenciales cuya restricción a la exportación por parte de Washington genera tensiones con Pekín, advirtiendo este último sobre un potencial colapso en la economía internacional."
+    },
+    {
+      "termino": "recursos fiscales",
+      "categoria": "Concepto económico o fiscal",
+      "definicion": "Fondos públicos que el gobierno ucraniano se ve obligado a reorientar de emergencia para reparar tuberías y redes eléctricas dañadas por los bombardeos rusos, afectando el presupuesto estatal básico."
+    },
+    {
+      "termino": "déficit primario",
+      "categoria": "Concepto económico o fiscal",
+      "definicion": "Indicador macroeconómico que puede verse alterado negativamente debido a la imperiosa necesidad de destinar fondos extraordinarios de contingencia para la reconstrucción de infraestructuras destruidas en los conflictos."
+    },
+    {
+      "termino": "Bangladesh",
+      "categoria": "Región",
+      "definicion": "País del sur asiático con 170 millones de habitantes donde las protestas opositoras y el bloqueo de rutas comerciales paralizan el transporte de mercancías y elevan el riesgo inflacionario."
+    },
+    {
+      "termino": "Lago Chad",
+      "categoria": "Región",
+      "definicion": "Provincia africana fronteriza con Níger que ha sido escenario de un violento asalto insurgente contra fuerzas militares, evidenciando los persistentes problemas de seguridad en la zona."
+    },
+    {
+      "termino": "Santa Catarina",
+      "categoria": "Región",
+      "definicion": "Estado brasileño donde se registró un trágico incendio en un hogar de ancianos durante la noche navideña, movilizando a las autoridades locales a realizar evacuaciones e investigaciones."
+    },
+    {
+      "termino": "Bagdad",
+      "categoria": "Región",
+      "definicion": "Capital de Irak donde el gobierno ha desplegado unidades tácticas especiales y fuerzas de seguridad para prevenir posibles atentados de milicias proiraníes contra embajadas extranjeras."
+    },
+    {
+      "termino": "Benapole",
+      "categoria": "Región",
+      "definicion": "Cruce fronterizo estratégico donde el gobierno provisional ha instalado múltiples puestos de control y cercados para interceptar la caravana terrestre de la oposición en el contexto de crisis política."
+    },
+    {
+      "termino": "cese el fuego",
+      "categoria": "Término geopolítico o jurídico",
+      "definicion": "Pausa temporal en las hostilidades militares pactada diplomáticamente entre Rusia y Ucrania, cuya extrema fragilidad queda demostrada por la inmediata reanudación de los bombardeos."
+    },
+    {
+      "termino": "crímenes de lesa humanidad",
+      "categoria": "Término geopolítico o jurídico",
+      "definicion": "Acusación judicial formal dictada en rebeldía contra la ex primera ministra Sheikh Hasina a raíz de la violenta represión policial durante la revuelta estudiantil que derrocó su régimen."
+    },
+    {
+      "termino": "Navidad ortodoxa",
+      "categoria": "Término geopolítico o jurídico",
+      "definicion": "Festividad religiosa celebrada en enero que marca una de las ventanas temporales previstas para posibles acuerdos de alto el fuego y pausas humanitarias en el conflicto de Ucrania."
+    }
+  ],
+  "control_calidad": {
+    "modelo": "gemini-3.5-flash, gemini-3.8-flash",
+    "bloques": {
+      "grandes": {
+        "correcciones": 1,
+        "intentos": 2,
+        "modelo": "gemini-3.5-flash",
+        "aprobado": "2026-12-26T12:12:10-05:00"
+      },
+      "otras": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-26T12:27:01-05:00"
+      },
+      "local": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-26T12:36:29-05:00"
+      },
+      "sintesis": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.5-flash",
+        "aprobado": "2026-12-26T12:38:19-05:00"
+      }
+    },
+    "llamadas_gemini": 10,
+    "ejecuciones": 1,
+    "avisos": [
+      "Edición extensa: 2359 palabras (objetivo 1.200–1.500). Condensa C, F y G y acorta frases sin perder hechos.",
+      "Sin fotografía libre y pertinente para «Rusia reanuda los bombardeos masivos sobre Kiev tras expirar»."
+    ],
+    "elementos_retirados": [
+      "otras_noticias[0] «Finlandia abre una investigación por una nueva incursión aérea militar»: el texto no coincide con las fuentes citadas ['F001', 'F038'] (no comparten nombres propios suficientes). Cita las fuentes correctas o corrige el texto.",
+      "Verificación de datos — noticias_dmv[1]: «El condado de Montgomery invertirá hasta 20 millones de dólares en diez años» → La fuente especifica que la inversión de 20 millones de dólares a 10 años (2 millones al año) la realizará Adventist HealthCare Shady Grove Medical Center, no el condado de Montgomery. (contradicha). Corrige según las fuentes citadas o elimina la afirmación."
+    ],
+    "noticias_en_lote": 230,
+    "verificacion": "mecánica + verificador independiente por afirmación"
+  },
+  "correcciones": []
+}
