@@ -1,0 +1,577 @@
+{
+  "version_esquema": 2,
+  "fecha": "2026-12-27",
+  "fecha_legible": "Domingo, 27 de diciembre de 2026",
+  "numero_edicion": 26,
+  "publicado": "2026-12-27T13:13:01-05:00",
+  "cierre_informativo": "2026-12-27T12:22-05:00",
+  "palabras": 2567,
+  "tiempo_lectura_min": 13,
+  "el_mundo_hoy": {
+    "resumen_ejecutivo": "La jornada exterior queda marcada por una intensificación simultánea de focos de fricción estratégica. En Líbano, un ataque aéreo israelí en el sur de Beirut eliminó al jefe del Estado Mayor de Hezbolá, Bilal Abu Issa, comprometiendo la tregua acordada en junio. Mientras tanto, Ucrania disparó por primera vez su misil balístico FP-7 contra instalaciones industriales militares en Rusia y un dron ruso cayó en territorio polaco. Paralelamente, el cerco naval estadounidense sobre Cuba se endureció con la incautación en República Dominicana de setenta mil galones de combustible destinados a la isla.",
+    "puntos_clave": [
+      "Israel abatió en Beirut a Bilal Abu Issa, máxima autoridad militar de Hezbolá tras la salida de Netanyahu.",
+      "Ucrania atacó territorio ruso con su nuevo misil balístico nacional FP-7 y un dron ruso cayó en Polonia.",
+      "República Dominicana y agencias estadounidenses confiscaron setenta mil galones de diésel rumbo a La Habana.",
+      "El brote epidémico de ébola en la República Democrática del Congo rebasó los catorce mil casos acumulados.",
+      "River Plate lideró la asistencia mundial de público en 2026 con más de ochenta y cinco mil asistentes por juego."
+    ]
+  },
+  "tres_grandes_noticias": [
+    {
+      "categoria": "Geopolítica",
+      "antetitulo": "Escalada militar en Oriente Próximo",
+      "titular": "Israel asesina en un ataque aéreo cerca de Beirut a Bilal Abu Issa, jefe del Estado Mayor de Hezbolá",
+      "bajada": "La operación militar al sur de la capital libanesa representa la acción de mayor envergadura contra el grupo chií desde que Gadi Eisenkot asumió la jefatura de Gobierno en Israel.",
+      "que_paso": "El Ejército de Israel ejecutó un ataque aéreo contra un edificio residencial en la zona de Doha al-Hoss, al sur de Beirut, matando a Bilal Abu Issa (también identificado como Mohammad Ali Sharaf), jefe del Estado Mayor de Hezbolá. La milicia proiraní confirmó la muerte de su alto comandante, cuyo funeral en Beirut provocó masivas movilizaciones de seguidores.",
+      "por_que": "Las fuerzas armadas israelíes justificaron el bombardeo señalando que buscaba neutralizar una amenaza inminente y frenar la reconstrucción de la capacidad militar del grupo. El presidente de Líbano, Joseph Aoun, condenó enérgicamente el ataque calificándolo de una escalada peligrosa y una violación flagrante del acuerdo de alto el fuego mediado por Estados Unidos en junio.",
+      "antecedentes": "Abu Issa ejercía la comandancia militar de Hezbolá desde hacía un año tras la muerte de sus dos antecesores. La incursión ocurre en medio de tres semanas de movilizaciones sociales promovidas por el grupo contra el desarme estatal y en paralelo a violentos disturbios políticos en Tel Aviv protagonizados por simpatizantes del ex primer ministro Benjamin Netanyahu.",
+      "actores": "El primer ministro israelí Gadi Eisenkot y su ministro de Defensa Avigdor Lieberman buscan desmantelar la estructura armada de Hezbolá, mientras el mandatario libanés Joseph Aoun promueve una solución diplomática e internacional para resguardar la soberanía del país.",
+      "importancia": "El ataque marca un quiebre en la frágil tregua vigente desde junio y tensiona los frágiles equilibrios políticos en la región, desafiando la gobernabilidad en Beirut y el control del orden público en la capital israelí.",
+      "consecuencias": "La acción militar arriesga reanudar los enfrentamientos directos en la frontera norte de Israel, entorpece las iniciativas de estabilización gubernamental libanesa e incrementa los riesgos de prima geopolítica sobre los activos financieros y energéticos del área.",
+      "que_observar": "Estará bajo escrutinio la reunión extraordinaria del Consejo de Seguridad Nacional de Israel y la eventual respuesta estratégica que determine la dirección de Hezbolá.",
+      "seguimiento": {
+        "proceso_id": "cambio-gobierno-israel-eisenkot",
+        "es_continuacion": true,
+        "antes_sabiamos": "Gadi Eisenkot asumió como primer ministro de Israel buscando estabilizar la seguridad nacional y abordar negociaciones sobre Gaza tras sustituir a Benjamín Netanyahu.",
+        "novedad": "El Ejército israelí eliminó en las afueras de Beirut al jefe del Estado Mayor de Hezbolá, Bilal Abu Issa.",
+        "que_cambio": "Es la primera gran incursión aérea contra la cúpula militar de Hezbolá ordenada por el Gobierno de Eisenkot y la más cercana a la capital libanesa desde junio.",
+        "incierto": "Si la operación desencadenará una respuesta bélica abierta por parte de Hezbolá o romperá definitivamente el marco del alto el fuego.",
+        "proximo_hito": "Las resoluciones sobre seguridad e incitación a la violencia que adopte el Consejo de Seguridad Nacional convocado por Eisenkot."
+      },
+      "fuentes": [
+        {
+          "id": "F035",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+          "titulo": "Funeral taking place for Hezbollah commander killed in Israeli strike",
+          "publicado": "2026-12-27T16:28:24+00:00"
+        },
+        {
+          "id": "F049",
+          "nombre": "BBC Mundo",
+          "url": "https://www.bbc.com/mundo/articles/ck2003991qd9o?at_medium=RSS&at_campaign=rss",
+          "titulo": "Israel mata al jefe militar de Hezbolá en un ataque aéreo cerca de Beirut",
+          "publicado": "2026-12-27T15:54:58+00:00"
+        },
+        {
+          "id": "F077",
+          "nombre": "NPR (World)",
+          "url": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
+          "titulo": "Israel kills Hezbollah military chief in major attack in Lebanon",
+          "publicado": "2026-12-27T14:56:47+00:00"
+        },
+        {
+          "id": "F147",
+          "nombre": "DW (English)",
+          "url": "https://www.dw.com/en/israel-kills-hezbollah-chief-of-staff-in-strike-south-of-beirut/a-80299524?maca=en-rss-en-all-1573-rdf",
+          "titulo": "Israel kills Hezbollah chief of staff in strike south of Beirut",
+          "publicado": "2026-12-27T06:17:00+00:00"
+        },
+        {
+          "id": "F200",
+          "nombre": "El País (Internacional)",
+          "url": "https://elpais.com/internacional/2026-12-26/el-ejercito-israeli-asegura-haber-matado-al-jefe-militar-de-hezbola-en-un-bombardeo-aereo-cerca-de-beirut.html",
+          "titulo": "Israel mata al jefe militar de Hezbolá en un bombardeo cerca de Beirut",
+          "publicado": "2026-12-26T22:39:30+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Gadi_Eisenkot_2_%28cropped2%29.jpg/1920px-Gadi_Eisenkot_2_%28cropped2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ancho": 1400,
+        "alto": 1851,
+        "descripcion": "Gadi Eisenkot",
+        "articulo_wikipedia": "Gadi Eisenkot",
+        "autor": "יהב טרודלר (Yahav Trudler - Yahav Studio‬‏)",
+        "licencia": "CC BY-SA 3.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped2).jpg",
+        "fecha_original": "2026-06-07",
+        "es_archivo": true
+      }
+    },
+    {
+      "categoria": "Conflictos internacionales",
+      "antetitulo": "Guerra entre Rusia y Ucrania",
+      "titular": "Ucrania emplea por primera vez su misil balístico FP-7 en territorio ruso en medio de nuevos bombardeos",
+      "bajada": "Las fuerzas ucranianas destruyeron la fábrica de componentes militares Elektrodetal en Briansk, mientras ataques de Moscú dejaron al menos 12 muertos en Ucrania y un dron cayó en Polonia.",
+      "que_paso": "El presidente Volodímir Zelenski confirmó que las fuerzas ucranianas utilizaron por primera vez el misil balístico de fabricación nacional FP-7, en combinación con proyectiles Neptune, Sapsán y FP-5, para golpear la planta militar Elektrodetal en la región rusa de Briansk. Simultáneamente, una oleada de ataques rusos causó al menos 12 muertos civiles en Ucrania, mientras autoridades de Polonia confirmaron la caída de un dron ruso cerca de la frontera.",
+      "por_que": "Kiev busca inutilizar la cadena de producción de armamento estratégico ruso atacando instalaciones de componentes críticos para misiles Iskander y Kinzhal. Por su parte, las fuerzas de Moscú reanudaron sus incursiones masivas con drones y bombas tras la expiración del cese el fuego de 48 horas.",
+      "antecedentes": "Poco después de finalizar la breve tregua de Navidad mediada por Washington, Rusia lanzó más de 1.750 drones y 1.000 bombas guiadas en una semana, afectando infraestructuras energéticas e inmuebles residenciales en Kiev, Donetsk y Kharkiv.",
+      "actores": "El presidente Volodímir Zelenski destaca el desarrollo de la balística propia como pilar defensivo, mientras que el Mando Operativo militar de Polonia y las fuerzas de la OTAN se mantienen en alerta por violaciones fronterizas.",
+      "importancia": "El empleo exitoso de misiles balísticos propios concede a Ucrania autonomía técnica para atacar la infraestructura militar profunda de Rusia sin depender exclusivamente de las condiciones de uso fijadas por sus aliados occidentales.",
+      "consecuencias": "La profundización del fuego cruzado de alta precisión incrementa la vulnerabilidad de las poblaciones civiles, eleva la tensión defensiva en el flanco este de la OTAN y presiona las necesidades presupuestarias ucranianas para abastecer su industria bélica.",
+      "que_observar": "Corresponderá seguir la evolución de la segunda tregua de 48 horas prevista para Año Nuevo y las eventuales medidas de vigilancia aérea en la frontera polaco-ucraniana.",
+      "seguimiento": {
+        "proceso_id": "escalada-rusia-ucrania-2026",
+        "es_continuacion": true,
+        "antes_sabiamos": "Rusia había retomado los ataques estratégicos contra infraestructuras en Kiev al expirar la primera pausa humanitaria de Navidad.",
+        "novedad": "Ucrania utilizó por primera vez su misil balístico nacional FP-7 en territorio ruso para destruir una fábrica de componentes de misiles en Briansk y un dron ruso cayó en suelo polaco.",
+        "que_cambio": "Ucrania alcanzó la capacidad operativa de realizar ataques balísticos de precisión con tecnología propia sobre objetivos industriales dentro de Rusia.",
+        "incierto": "La capacidad de las defensas aéreas de resistir las intensas oleadas de proyectiles rusos antes de la finalización del año.",
+        "proximo_hito": "El inicio de la segunda fase de tregua de 48 horas programada del 31 de diciembre al 2 de enero."
+      },
+      "fuentes": [
+        {
+          "id": "F034",
+          "nombre": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
+          "titulo": "Russian attacks kill at least 12 across Ukraine",
+          "publicado": "2026-12-27T16:30:35+00:00"
+        },
+        {
+          "id": "F083",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/ucrania-confirma-uso-de-misil-fp-7-en-ataque-a-fábrica-rusa/a-80301086?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Ucrania confirma uso de misil FP-7 en ataque a fábrica rusa",
+          "publicado": "2026-12-27T14:37:00+00:00"
+        },
+        {
+          "id": "F137",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/fiscalía-polaca-confirma-caída-de-dron-ruso-en-el-sureste-del-país/a-80300425?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Fiscalía polaca confirma caída de dron ruso en el sureste del país",
+          "publicado": "2026-12-27T09:15:00+00:00"
+        },
+        {
+          "id": "F205",
+          "nombre": "El País (Internacional)",
+          "url": "https://elpais.com/internacional/2026-12-26/cazas-polacos-interceptan-un-avion-militar-ruso-en-aguas-internacionales-del-baltico.html",
+          "titulo": "Polonia afirma que un dron ruso ha violado su espacio aéreo horas después de que cazas polacos interceptaran un avión militar de Moscú en el Báltico",
+          "publicado": "2026-12-26T21:02:56+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "ancho": 1400,
+        "alto": 1814,
+        "descripcion": "Official portrait of Ukrainian President Volodymyr Zelenskyy.",
+        "articulo_wikipedia": "Volodymyr Zelenskyy",
+        "autor": "Press Service of the President of Ukraine",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelensky_2022_official_portrait_(cropped).jpg",
+        "fecha_original": "2022",
+        "es_archivo": true
+      }
+    },
+    {
+      "categoria": "Relaciones internacionales",
+      "antetitulo": "Tensión Washington-La Habana",
+      "titular": "Estados Unidos estrecha el cerco sobre Cuba con maniobras militares e interceptación de suministros de combustible",
+      "bajada": "El avistamiento del buque de guerra USS Hershel 'Woody' Williams y la incautación de 70.000 galones de diésel en República Dominicana agudizan la crisis energética y diplomática.",
+      "que_paso": "Autoridades de la República Dominicana, con apoyo de agencias estadounidenses, decomisaron 70.000 galones de diésel a bordo del buque MV GRACE que se dirigía a Cuba desde el puerto de Haina. La incautación coincidió con la navegación del buque de guerra norteamericano USS Hershel 'Woody' Williams cerca de la costa cubana y de la bahía de Guantánamo, ante lo cual el presidente Miguel Díaz-Canel proclamó que su país no se rendirá.",
+      "por_que": "La administración de Donald Trump sostiene una estrategia de máxima presión contra el Gobierno comunista cubano mediante sanciones e inspecciones marítimas destinadas a ahogar los suministros energéticos de la isla. República Dominicana investiga el cargamento bajo leyes de contrabando por etiquetado falso.",
+      "antecedentes": "Las restricciones de combustible aplicadas por Washington desde principios de año han provocado graves desabastecimientos de energía, cortes eléctricos masivos y tensión social. En las últimas semanas, las fuerzas estadounidenses han intensificado sus ejercicios anfibios en el mar Caribe.",
+      "actores": "El presidente de Estados Unidos Donald Trump evalúa opciones de intervención militar para las próximas semanas, mientras que el presidente cubano Miguel Díaz-Canel convoca a la resistencia interna ante la amenaza exterior.",
+      "importancia": "El bloqueo físico a la importación de derivados del petróleo sitúa a la infraestructura de Cuba al borde del colapso operativo, al tiempo que abre un complejo precedente legal y diplomático sobre las rutas de navegación en la cuenca del Caribe.",
+      "consecuencias": "La parálisis energética empeora la coyuntura humanitaria en la isla, exacerba los riesgos de inestabilidad política interna e impulsa presiones migratorias hacia los países vecinos de la región.",
+      "que_observar": "Será determinante la definición oficial que anuncie Donald Trump sobre una eventual acción militar y las maniobras que adopten los países caribeños ante el conflicto.",
+      "seguimiento": {
+        "proceso_id": "tension-eeuu-cuba",
+        "es_continuacion": true,
+        "antes_sabiamos": "Un buque de guerra estadounidense fue avistado frente a las costas cubanas durante los ejercicios marítimos del Comando Sur en Guantánamo.",
+        "novedad": "Autoridades dominicanas y de EE. UU. incautaron 70.000 galones de diésel destinados a Cuba y Díaz-Canel rechazó cualquier rendición ante las amenazas bélicas.",
+        "que_cambio": "El cerco norteamericano sobre el suministro de hidrocarburos a Cuba evolucionó de la disuasión arancelaria a acciones directas de incautación portuaria.",
+        "incierto": "La determinación final de la Casa Blanca sobre el uso de la fuerza militar o el mantenimiento del bloqueo energético.",
+        "proximo_hito": "La determinación de Trump sobre el curso de acción militar prevista para las próximas semanas."
+      },
+      "fuentes": [
+        {
+          "id": "F014",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/national/2026/12/dominican-republic-seizes-70000-gallons-of-diesel-from-ship-headed-to-cuba/",
+          "titulo": "Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba",
+          "publicado": "2026-12-27T17:10:56+00:00"
+        },
+        {
+          "id": "F135",
+          "nombre": "BBC Mundo",
+          "url": "https://www.bbc.com/mundo/articles/cke88e7l3572o?at_medium=RSS&at_campaign=rss",
+          "titulo": "Un buque de guerra de EE.UU. es visto frente a las costas de Cuba en medio de tensiones con el gobierno de la isla",
+          "publicado": "2026-12-27T09:21:42+00:00"
+        },
+        {
+          "id": "F142",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+          "titulo": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+          "publicado": "2026-12-27T08:33:11+00:00"
+        },
+        {
+          "id": "F187",
+          "nombre": "DW (English)",
+          "url": "https://www.dw.com/en/cuba-s-president-vows-no-surrender-as-us-tensions-rise/a-80299523?maca=en-rss-en-all-1573-rdf",
+          "titulo": "Cuba's president vows 'no surrender' as US tensions rise",
+          "publicado": "2026-12-27T03:43:00+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Miguel_Diaz-Canel_on_July_7%2C_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "ancho": 1400,
+        "alto": 1859,
+        "descripcion": "Miguel Diaz-Canel, the First Secretary of the Communist Party of Cuba since 2021",
+        "articulo_wikipedia": "Miguel Díaz-Canel",
+        "autor": "El divo de placetas",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:Miguel_Diaz-Canel_on_July_7,_2025_(cropped).jpg",
+        "fecha_original": "2025-07-07",
+        "es_archivo": true
+      }
+    }
+  ],
+  "otras_noticias": [
+    {
+      "categoria": "África",
+      "titular": "Una estampida antes de un concierto causa más de veinte muertos en Camerún",
+      "explicacion": "Al menos 21 personas murieron en Yaundé tras una multitudinaria aglomeración a las puertas del estadio donde iba a actuar el rapero franco-congoleño Tiakola. Las autoridades abrieron una investigación para esclarecer los fallos de seguridad en el acceso al recinto.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F017",
+          "nombre": "DW (English)",
+          "url": "https://www.dw.com/en/cameroon-many-killed-in-tiakola-concert-crush/a-80301642?maca=en-rss-en-all-1573-rdf",
+          "titulo": "Cameroon: Many killed in Tiakola concert crush",
+          "publicado": "2026-12-27T17:10:00+00:00"
+        },
+        {
+          "id": "F053",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/world/2026/12/several-killed-in-stampede-ahead-of-french-rapper-tiakolas-concert-in-cameroon-authorities-say/",
+          "titulo": "At least 21 killed in stampede ahead of French rapper Tiakola’s concert in Cameroon, authorities say",
+          "publicado": "2026-12-27T15:48:06+00:00"
+        },
+        {
+          "id": "F061",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+          "titulo": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+          "publicado": "2026-12-27T15:37:15+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Salud global",
+      "titular": "El brote de ébola en Congo supera los 14.000 casos confirmados",
+      "explicacion": "Las autoridades sanitarias de la República Democrática del Congo informaron que el brote de ébola iniciado en mayo acumula ya 14.001 casos y 7.066 fallecidos. La provincia nororiental de Ituri se mantiene como el epicentro de la epidemia, que afecta a ocho provincias.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F063",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/national/2026/12/ebola-in-congo-tops-14000-confirmed-cases/",
+          "titulo": "Ebola in Congo tops 14,000 confirmed cases",
+          "publicado": "2026-12-27T15:31:14+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Deportes",
+      "titular": "River Plate repite por cuarto año como el club más convocante del mundo",
+      "explicacion": "Un relevamiento internacional del portal Transfermarkt ubicó a River Plate en el primer lugar global de asistencia de público durante 2026. El club de Núñez promedió 85.018 espectadores por partido en el Estadio Monumental, encabezando la nómina por cuarto año consecutivo.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F100",
+          "nombre": "Clarín (Deportes)",
+          "url": "https://www.clarin.com/deportes/river-monumental-volvio-club-convocante-mundo-cuarto-ano-consecutivo_0_ihResy0UdX.html",
+          "titulo": "River \"Monumental\": volvió a ser el club más convocante del mundo por cuarto año consecutivo",
+          "publicado": "2026-12-27T13:57:09+00:00"
+        },
+        {
+          "id": "F209",
+          "nombre": "Olé (River Plate)",
+          "url": "https://www.ole.com.ar/river-plate/river-estadio-monumental-club-convocante-mundo-ranking-di-carlo-frase-movimiento-popular_0_EYfXb78Flg.html",
+          "titulo": "El posteo especial de River por ser el club más convocante del mundo",
+          "publicado": "2026-12-26T20:27:00+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Europa",
+      "titular": "Polonia confirma la caída de un dron ruso en su territorio",
+      "explicacion": "La fiscalía polaca confirmó que un dron ruso violó su espacio aéreo durante dos minutos y medio antes de estrellarse en una zona agrícola del sureste del país, cerca de Hrubieszów. El incidente incrementa la tensión en la frontera oriental de la OTAN.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F137",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/fiscalía-polaca-confirma-caída-de-dron-ruso-en-el-sureste-del-país/a-80300425?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Fiscalía polaca confirma caída de dron ruso en el sureste del país",
+          "publicado": "2026-12-27T09:15:00+00:00"
+        },
+        {
+          "id": "F205",
+          "nombre": "El País (Internacional)",
+          "url": "https://elpais.com/internacional/2026-12-26/cazas-polacos-interceptan-un-avion-militar-ruso-en-aguas-internacionales-del-baltico.html",
+          "titulo": "Polonia afirma que un dron ruso ha violado su espacio aéreo horas después de que cazas polacos interceptaran un avión militar de Moscú en el Báltico",
+          "publicado": "2026-12-26T21:02:56+00:00"
+        }
+      ]
+    }
+  ],
+  "el_mundo_conectado": {
+    "titulo": "Geopolítica de la disrupción: cadenas energéticas, frentes de defensa y tensión soberana",
+    "hechos": [
+      "El Ejército de Israel abatió al jefe del Estado Mayor de Hezbolá en el sur de Beirut, amenazando la frágil tregua vigente desde junio.",
+      "Ucrania desplegó balística de fabricación propia para destruir infraestructura militar en Rusia, en paralelo a incidentes aéreos en Polonia.",
+      "Estados Unidos profundizó el estrangulamiento energético cubano interceptando cargamentos de diésel y desplegando medios navales en el Caribe."
+    ],
+    "analisis": [
+      "La reanudación simultánea de operaciones militares directas en Oriente Próximo y en Europa Oriental introduce una prima de riesgo adicional sobre los suministros globales y los presupuestos defensivos. El bombardeo israelí al sur de Beirut quebranta la estabilidad institucional libanesa y reaviva fricciones sobre corredores logísticos y petroleros adyacentes, mientras el empleo de balística autónoma por parte de Kiev traslada la presión directamente al corazón industrial y energético ruso, con roces colaterales en el espacio de la OTAN.",
+      "En el Caribe, la interceptación activa de combustibles consolida el recurso a la asfixia energética como instrumento de presión diplomática. Para los países importadores y las economías emergentes, la persistencia de estos conflictos incrementa la volatilidad en fletes, seguros marítimos y cotizaciones de hidrocarburos, entorpeciendo el descenso de la inflación. En términos de finanzas públicas, este panorama obliga a los tesoros soberanos a mantener partidas extraordinarias de subsidios y gasto militar, restringiendo el espacio fiscal necesario para encarar la consolidación de deuda."
+    ],
+    "escenarios": [
+      "Es posible que la respuesta de Hezbolá desate escaramuzas fronterizas que eleven la prima de riesgo sobre los hidrocarburos y compliquen las tasas de interés internacionales.",
+      "Podría ocurrir que la expansión de ataques profundos ucranianos acelere compromisos de gasto defensivo y endeudamiento extraordinario en los socios del este europeo.",
+      "Existe la posibilidad de que el desabastecimiento de diésel en Cuba detone una crisis de solvencia humanitaria que incremente presiones migratorias y costes fiscales regionales."
+    ]
+  },
+  "que_hay_que_seguir": [
+    {
+      "fecha": "2026-12-31",
+      "evento": "Audiencia judicial sobre los proyectos de obras capitales de la administración federal en Washington D.C.",
+      "relevancia": "El Departamento de Justicia busca recusar al juez de la causa, resolviendo un conflicto que incide en facultades presupuestarias e infraestructura urbana federal.",
+      "fuentes": [
+        {
+          "id": "F121",
+          "nombre": "WTOP (Local)",
+          "url": "https://wtop.com/us-politics/2026/12/justice-department-accuses-dc-of-judge-shopping-in-fight-over-trumps-capital-projects/",
+          "titulo": "Justice Department accuses DC of ‘judge-shopping’ in fight over Trump’s capital projects",
+          "publicado": "2026-12-27T10:57:32+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "2027-01-03",
+      "evento": "Instalación formal del nuevo Congreso de los Estados Unidos",
+      "relevancia": "El inicio de sesiones legislativas definirá las mayorías parlamentarias encargadas de autorizar asignaciones de defensa, supervisión comercial y límites de endeudamiento.",
+      "fuentes": [
+        {
+          "id": "F079",
+          "nombre": "WTOP (Local)",
+          "url": "https://wtop.com/today-on-the-hill/2026/12/the-big-move-preparing-for-the-120th-congress/",
+          "titulo": "A Capitol Hill moving frenzy: Hundreds of offices, one hard deadline",
+          "publicado": "2026-12-27T14:54:26+00:00"
+        },
+        {
+          "id": "F226",
+          "nombre": "NPR (Politics)",
+          "url": "https://www.npr.org/2026/12/26/nx-s1-6088738/week-in-politics-congress-passes-chips-export-bill-pelosi-and-mcconnell-retire",
+          "titulo": "Week in Politics:Congress passes chips export bill; Pelosi and McConnell retire",
+          "publicado": "2026-12-26T12:38:18+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "Sin fecha confirmada",
+      "evento": "Toma de posesión de Pablo Hernández de Cos en la presidencia del Banco Central Europeo",
+      "relevancia": "El nuevo titular asumirá en febrero la gestión monetaria europea bajo presiones derivadas del volumen de deuda soberana y dinámicas de inflación persistente.",
+      "fuentes": [
+        {
+          "id": "F154",
+          "nombre": "Financial Times (World)",
+          "url": "https://www.ft.com/content/b309b210-a415-445e-aaf2-13923d47ec46?syn-25a6b1a6=1",
+          "titulo": "New ECB president faces ‘baptism of fire’ over public debt and inflation",
+          "publicado": "2026-12-27T05:00:20+00:00"
+        }
+      ]
+    }
+  ],
+  "washington_y_alrededores": {
+    "noticias_dmv": [
+      {
+        "tema": "Meteorología y alertas",
+        "titular": "Alerta por tormenta invernal con intensas lluvias y ráfagas en la región de Washington",
+        "resumen": "El Servicio Meteorológico Nacional emitió alertas por inundaciones y fuertes vientos para el área metropolitana de Washington y Arlington. Se esperan entre 1,5 y 3 pulgadas de lluvia desde la noche del domingo, junto con ráfagas de viento de hasta 60 mph que podrían causar cortes eléctricos.",
+        "fuentes": [
+          {
+            "id": "F125",
+            "nombre": "WTOP (Local)",
+            "url": "https://wtop.com/weather-news/2026/12/noreaster-threatens-dc-region-with-flooding-damaging-winds-and-mountain-snow/",
+            "titulo": "Nor’easter threatens DC region with flooding, damaging winds and mountain snow",
+            "publicado": "2026-12-27T10:23:33+00:00"
+          },
+          {
+            "id": "F222",
+            "nombre": "ARLnow",
+            "url": "https://www.arlnow.com/2026/12/26/flood-watch-issued-for-arlington-ahead-of-noreaster-sunday-night-into-monday/",
+            "titulo": "UPDATED: High Wind Watch, Flood Watch issued for Arlington ahead of nor’easter",
+            "publicado": "2026-12-26T14:15:09+00:00"
+          }
+        ]
+      },
+      {
+        "tema": "Gobierno y planificación urbana",
+        "titular": "El Departamento de Justicia cuestiona la demanda de Washington sobre obras federales",
+        "resumen": "El Departamento de Justicia acusó a las autoridades del Distrito de Columbia de buscar conveniencia judicial en su demanda para frenar obras impulsadas por Donald Trump en el Tidal Basin, East Potomac Park y el Monumento a Lincoln, previo a la reunión de la comisión de planificación.",
+        "fuentes": [
+          {
+            "id": "F121",
+            "nombre": "WTOP (Local)",
+            "url": "https://wtop.com/us-politics/2026/12/justice-department-accuses-dc-of-judge-shopping-in-fight-over-trumps-capital-projects/",
+            "titulo": "Justice Department accuses DC of ‘judge-shopping’ in fight over Trump’s capital projects",
+            "publicado": "2026-12-27T10:57:32+00:00"
+          }
+        ]
+      }
+    ],
+    "en_el_barrio": []
+  },
+  "rincon_millonario": {
+    "resumen": "River Plate planifica el armado del plantel para 2027 tras culminar una temporada consagratoria con balance positivo en asistencia global, mientras resuelve el retorno de jugadores cedidos y evalúa alternativas selectivas en ataque.",
+    "items": [
+      {
+        "protagonista": "Sebastián Driussi",
+        "estado": "Confirmado",
+        "titular": "Sebastián Driussi cerró 2026 como el máximo artillero del plantel bicampeón",
+        "detalle": "Pese a superar seis lesiones a lo largo de la temporada, el delantero de 30 años finalizó el año con 11 goles en 33 partidos disputados entre competencias locales e internacionales. Tras consagrarse bajo la conducción de Leonardo Ponzio, fijó su meta en la Copa Libertadores 2027.",
+        "fuentes": [
+          {
+            "id": "F071",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-driussi-ponzio-lucasbeltran_0_kQNGHheeNr.html",
+            "titulo": "Sebastián Driussi, el goleador de la resiliencia en River: superó seis lesiones para ser bicampeón",
+            "publicado": "2026-12-27T15:08:46+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Álex Arce",
+        "estado": "Rumor",
+        "titular": "El entorno de Álex Arce aclara que aún no hay oferta formal de River",
+        "detalle": "Miguel Gareppe, representante del delantero paraguayo de Independiente Rivadavia, señaló que existieron contactos informales entre presidentes pero ninguna propuesta concreta sobre la ficha del jugador de 31 años, quien por ahora tiene previsto iniciar la pretemporada con el conjunto mendocino el próximo 7 de enero.",
+        "fuentes": [
+          {
+            "id": "F215",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-plate-alex-arce-independiente-rivadavia-agente-mercado-pases_0_8Z2Q0phDL6.html",
+            "titulo": "El mercado de pases de River: qué dijo el agente de Álex Arce, el #9 que está en el radar de Ponzio",
+            "publicado": "2026-12-26T17:37:00+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Santiago Espíndola",
+        "estado": "Confirmado",
+        "titular": "Santiago Espíndola regresó a su Rojas natal tras su consagración en Primera",
+        "detalle": "El mediocampista central de 18 años, figura revelación en la obtención del Torneo Clausura y del Trofeo de Campeones en apenas seis presentaciones oficiales con Leonardo Ponzio, pasó sus vacaciones familiares en Rojas, donde obsequió una camiseta oficial firmada a un emblemático almacén de su localidad.",
+        "fuentes": [
+          {
+            "id": "F046",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-espindola-rojas-ponzio_0_PmQGxG2xqe.html",
+            "titulo": "El lindo gesto de Espíndola en su pueblo tras ser figura en el campeón",
+            "publicado": "2026-12-27T16:01:14+00:00"
+          },
+          {
+            "id": "F114",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-plate-santiago-espindola_0_TmT4wr9YDQ.html",
+            "titulo": "Las anécdotas del formador de Santi Espíndola: \"Se iba a cazar liebres y llegaba tarde a los partidos, ja\"",
+            "publicado": "2026-12-27T12:23:48+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Matías Galarza Fonda",
+        "estado": "Confirmado",
+        "titular": "Matías Galarza Fonda debe regresar a River tras su préstamo en Inter Miami",
+        "detalle": "El mediocampista paraguayo tendrá que presentarse al inicio de la pretemporada en Núñez debido a que Inter Miami no ejecutó la opción de compra de tres millones de dólares por el 50% de su ficha, al no cumplirse el requisito de porcentaje mínimo de partidos disputados.",
+        "fuentes": [
+          {
+            "id": "F106",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-plate-prestamos_0_ZFCqdD6IEO.html",
+            "titulo": "Uno por uno, los jugadores de River que deben volver de préstamos",
+            "publicado": "2026-12-27T13:20:10+00:00"
+          }
+        ]
+      }
+    ]
+  },
+  "diccionario_contextual": [
+    {
+      "termino": "Hezbolá",
+      "categoria": "Organización político-militar",
+      "definicion": "Milicia islamista chií y partido político libanés proiraní cuyo jefe del Estado Mayor fue eliminado por un ataque aéreo israelí, tensionando la tregua regional."
+    },
+    {
+      "termino": "FP-7",
+      "categoria": "Armamento militar",
+      "definicion": "Misil balístico de fabricación nacional ucraniana empleado por primera vez para atacar instalaciones industriales y militares dentro del territorio de la Federación Rusa."
+    },
+    {
+      "termino": "OTAN",
+      "categoria": "Organización internacional",
+      "definicion": "Alianza militar intergubernamental cuyos países miembros del flanco este se mantienen en máxima alerta tras la caída de un dron ruso en territorio polaco."
+    },
+    {
+      "termino": "Consejo de Seguridad Nacional",
+      "categoria": "Institución gubernamental",
+      "definicion": "Órgano estratégico del gobierno de Israel convocado de urgencia para adoptar resoluciones sobre seguridad y evaluar la respuesta bélica tras el ataque en Beirut."
+    },
+    {
+      "termino": "Elektrodetal",
+      "categoria": "Instalación industrial",
+      "definicion": "Fábrica de componentes militares situada en la región rusa de Briansk que fue destruida por fuerzas ucranianas mediante el uso de misiles balísticos propios."
+    },
+    {
+      "termino": "USS Hershel 'Woody' Williams",
+      "categoria": "Buque militar",
+      "definicion": "Embarcación de guerra de la armada estadounidense cuyo avistamiento cerca de Cuba y Guantánamo forma parte de las maniobras de máxima presión contra la isla."
+    },
+    {
+      "termino": "Transfermarkt",
+      "categoria": "Plataforma de datos deportivos",
+      "definicion": "Portal internacional especializado en estadísticas de fútbol que ubicó al club River Plate como el de mayor asistencia de público a nivel mundial en 2026."
+    },
+    {
+      "termino": "Estadio Monumental",
+      "categoria": "Infraestructura deportiva",
+      "definicion": "Recinto futbolístico argentino perteneciente a River Plate que registró un promedio masivo de espectadores por partido, liderando la asistencia global."
+    }
+  ],
+  "control_calidad": {
+    "modelo": "gemini-3.5-flash, gemini-3.8-flash",
+    "bloques": {
+      "grandes": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.5-flash",
+        "aprobado": "2026-12-27T12:44:44-05:00"
+      },
+      "otras": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.5-flash",
+        "aprobado": "2026-12-27T12:59:00-05:00"
+      },
+      "local": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-27T13:10:59-05:00"
+      },
+      "sintesis": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-27T13:12:59-05:00"
+      }
+    },
+    "llamadas_gemini": 8,
+    "ejecuciones": 1,
+    "avisos": [
+      "Edición extensa: 2573 palabras (objetivo 1.200–1.500). Condensa C, F y G y acorta frases sin perder hechos."
+    ],
+    "elementos_retirados": [
+      "Verificación de datos — otras_noticias[0]: «Las urnas se abren tras la caída del Gobierno de Aleksandar Vučić» → Ninguna de las fuentes citadas menciona la caída del Gobierno de Aleksandar Vučić ni hace referencia a dicho líder político; solo indican que las elecciones se celebran tras las parlamentarias de octu (no_respaldada). Corrige según las fuentes citadas o elimina la afirmación.",
+      "noticias_dmv[2] «Operativo contrarreloj para trasladar más de 250 oficinas en el Capito»: el texto no coincide con las fuentes citadas ['F079'] (no comparten nombres propios suficientes). Cita las fuentes correctas o corrige el texto."
+    ],
+    "noticias_en_lote": 230,
+    "verificacion": "mecánica + verificador independiente por afirmación"
+  },
+  "correcciones": []
+}

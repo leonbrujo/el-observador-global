@@ -294,9 +294,21 @@
             "https://www.dw.com/es/ataques-rusos-dejan-cuatro-muertos-y-20-heridos-en-ucrania/a-80297390?maca=spa-rss-sp-all-1122-xml-mrss",
             "https://www.dw.com/en/ukraine-russian-missiles-hit-kyiv-as-christmas-truce-ends/live-80297150?maca=en-rss-en-all-1573-rdf"
           ]
+        },
+        {
+          "fecha": "2026-12-27",
+          "edicion": 26,
+          "titular": "Ucrania emplea por primera vez su misil balístico FP-7 en territorio ruso en medio de nuevos bombardeos",
+          "resumen": "Ucrania utilizó por primera vez su misil balístico nacional FP-7 en territorio ruso para destruir una fábrica de componentes de misiles en Briansk y un dron ruso cayó en suelo polaco.",
+          "fuentes": [
+            "https://www.aljazeera.com/news/2026/12/27/russian-attacks-kill-at-least-12-across-ukraine?traffic_source=rss",
+            "https://www.dw.com/es/ucrania-confirma-uso-de-misil-fp-7-en-ataque-a-fábrica-rusa/a-80301086?maca=spa-rss-sp-all-1122-xml-mrss",
+            "https://www.dw.com/es/fiscalía-polaca-confirma-caída-de-dron-ruso-en-el-sureste-del-país/a-80300425?maca=spa-rss-sp-all-1122-xml-mrss",
+            "https://elpais.com/internacional/2026-12-26/cazas-polacos-interceptan-un-avion-militar-ruso-en-aguas-internacionales-del-baltico.html"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-26",
+      "ultima_fecha": "2026-12-27",
       "proximo_hito": "El inicio de la segunda fase de tregua de 48 horas programada del 31 de diciembre al 2 de enero."
     },
     "supremo-eeuu-segunda-enmienda": {
@@ -1026,10 +1038,23 @@
             "https://www.dw.com/es/gadi-eisenkot-llega-a-florida-para-entrevistarse-con-donald-trump/a-80280233?maca=spa-rss-sp-all-1122-xml-mrss",
             "https://www.ft.com/content/2820d963-14c3-4d0d-b3c6-99745a234e26?syn-25a6b1a6=1"
           ]
+        },
+        {
+          "fecha": "2026-12-27",
+          "edicion": 26,
+          "titular": "Israel asesina en un ataque aéreo cerca de Beirut a Bilal Abu Issa, jefe del Estado Mayor de Hezbolá",
+          "resumen": "El Ejército israelí eliminó en las afueras de Beirut al jefe del Estado Mayor de Hezbolá, Bilal Abu Issa.",
+          "fuentes": [
+            "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+            "https://www.bbc.com/mundo/articles/ck2003991qd9o?at_medium=RSS&at_campaign=rss",
+            "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
+            "https://www.dw.com/en/israel-kills-hezbollah-chief-of-staff-in-strike-south-of-beirut/a-80299524?maca=en-rss-en-all-1573-rdf",
+            "https://elpais.com/internacional/2026-12-26/el-ejercito-israeli-asegura-haber-matado-al-jefe-militar-de-hezbola-en-un-bombardeo-aereo-cerca-de-beirut.html"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-22",
-      "proximo_hito": "Las conclusiones oficiales del encuentro en Florida y las deliberaciones de seguridad nacional que encabezará Eisenkot a su regreso a Israel."
+      "ultima_fecha": "2026-12-27",
+      "proximo_hito": "Las resoluciones sobre seguridad e incitación a la violencia que adopte el Consejo de Seguridad Nacional convocado por Eisenkot."
     },
     "dimision-primer-ministro-belgica": {
       "titulo": "Bart De Wever dimite como primer ministro de Bélgica tras fracasar la negociación del presupuesto",
@@ -1543,11 +1568,23 @@
             "https://www.france24.com/es/ee-uu-y-canad%C3%A1/20261226-un-buque-de-guerra-de-ee-uu-fue-visto-frente-a-las-costas-de-cuba-en-medio-del-temor-a-un-ataque-militar",
             "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss"
           ]
+        },
+        {
+          "fecha": "2026-12-27",
+          "edicion": 26,
+          "titular": "Estados Unidos estrecha el cerco sobre Cuba con maniobras militares e interceptación de suministros de combustible",
+          "resumen": "Autoridades dominicanas y de EE. UU. incautaron 70.000 galones de diésel destinados a Cuba y Díaz-Canel rechazó cualquier rendición ante las amenazas bélicas.",
+          "fuentes": [
+            "https://wtop.com/national/2026/12/dominican-republic-seizes-70000-gallons-of-diesel-from-ship-headed-to-cuba/",
+            "https://www.bbc.com/mundo/articles/cke88e7l3572o?at_medium=RSS&at_campaign=rss",
+            "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+            "https://www.dw.com/en/cuba-s-president-vows-no-surrender-as-us-tensions-rise/a-80299523?maca=en-rss-en-all-1573-rdf"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-26",
+      "ultima_fecha": "2026-12-27",
       "proximo_hito": "La determinación de Trump sobre el curso de acción militar prevista para las próximas semanas."
     }
   },
-  "ultima_actualizacion": "2026-12-26"
+  "ultima_actualizacion": "2026-12-27"
 }

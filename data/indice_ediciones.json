@@ -1,7 +1,20 @@
 {
-  "ultima_edicion": "2026-12-26",
-  "total_ediciones": 25,
+  "ultima_edicion": "2026-12-27",
+  "total_ediciones": 26,
   "ediciones": [
+    {
+      "fecha": "2026-12-27",
+      "fecha_legible": "Domingo, 27 de diciembre de 2026",
+      "numero_edicion": 26,
+      "publicado": "2026-12-27T13:13:01-05:00",
+      "titular_principal": "Israel asesina en un ataque aéreo cerca de Beirut a Bilal Abu Issa, jefe del Estado Mayor de Hezbolá",
+      "titulares": [
+        "Israel asesina en un ataque aéreo cerca de Beirut a Bilal Abu Issa, jefe del Estado Mayor de Hezbolá",
+        "Ucrania emplea por primera vez su misil balístico FP-7 en territorio ruso en medio de nuevos bombardeos",
+        "Estados Unidos estrecha el cerco sobre Cuba con maniobras militares e interceptación de suministros de combustible"
+      ],
+      "archivo": "data/ediciones/2026-12-27.json"
+    },
     {
       "fecha": "2026-12-26",
       "fecha_legible": "Sábado, 26 de diciembre de 2026",
