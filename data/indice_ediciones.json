@@ -1,7 +1,20 @@
 {
-  "ultima_edicion": "2026-12-27",
-  "total_ediciones": 26,
+  "ultima_edicion": "2026-12-28",
+  "total_ediciones": 27,
   "ediciones": [
+    {
+      "fecha": "2026-12-28",
+      "fecha_legible": "Lunes, 28 de diciembre de 2026",
+      "numero_edicion": 27,
+      "publicado": "2026-12-28T17:04:22-05:00",
+      "titular_principal": "Estados Unidos bombardea instalaciones navales en La Habana y Cuba rompe relaciones diplomáticas",
+      "titulares": [
+        "Estados Unidos bombardea instalaciones navales en La Habana y Cuba rompe relaciones diplomáticas",
+        "Putin pide disculpas a Finlandia y atribuye a una falla técnica la incursión de un misil de crucero",
+        "Singapur imputa a Megaspeed por el presunto desvío ilegal de servidores con chips de Nvidia"
+      ],
+      "archivo": "data/ediciones/2026-12-28.json"
+    },
     {
       "fecha": "2026-12-27",
       "fecha_legible": "Domingo, 27 de diciembre de 2026",

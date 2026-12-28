@@ -626,10 +626,20 @@
             "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips",
             "https://www.dw.com/es/trump-descarta-vetar-proyecto-que-restringe-las-exportaciones-de-chips/a-80293708?maca=spa-rss-sp-all-1122-xml-mrss"
           ]
+        },
+        {
+          "fecha": "2026-12-28",
+          "edicion": 27,
+          "titular": "Singapur imputa a Megaspeed por el presunto desvío ilegal de servidores con chips de Nvidia",
+          "resumen": "Singapur imputó formalmente a Megaspeed por la transferencia ilícita de 576 servidores de Nvidia tasados en 161,8 millones de dólares.",
+          "fuentes": [
+            "https://www.infobae.com/tecno/2026/12/28/quien-esta-detras-del-desvio-de-chips-de-nvidia-singapur-suma-a-megaspeed-a-la-lista-de-imputados/",
+            "https://elpais.com/economia/2026-12-28/singapur-imputa-a-megaspeed-en-el-centro-del-escandalo-de-nvidia.html"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-25",
-      "proximo_hito": "La rúbrica formal del texto legislativo por el presidente estadounidense y la publicación de las directivas operativas de exportación del Departamento de Comercio."
+      "ultima_fecha": "2026-12-28",
+      "proximo_hito": "El inicio de las audiencias judiciales en Singapur y la entrada en vigor formal de la legislación de control de exportaciones en Estados Unidos."
     },
     "tensiones-mercosur-cumbre-montevideo": {
       "titulo": "Milei asume la presidencia del Mercosur bajo duras advertencias comerciales de Brasil",
@@ -1051,9 +1061,19 @@
             "https://www.dw.com/en/israel-kills-hezbollah-chief-of-staff-in-strike-south-of-beirut/a-80299524?maca=en-rss-en-all-1573-rdf",
             "https://elpais.com/internacional/2026-12-26/el-ejercito-israeli-asegura-haber-matado-al-jefe-militar-de-hezbola-en-un-bombardeo-aereo-cerca-de-beirut.html"
           ]
+        },
+        {
+          "fecha": "2026-12-28",
+          "edicion": 27,
+          "titular": "La cifra de muertos en Gaza alcanza los 75.000 en medio de la ofensiva israelí",
+          "resumen": "El Ministerio de Salud de Gaza informó que las víctimas mortales palestinas ascendieron a 75.000 desde el inicio de la guerra en octubre de 2023. Las operaciones militares prosiguen bajo el Gobierno del primer ministro Gadi Eisenkot, a pesar del frágil alto el fuego en vigor.",
+          "fuentes": [
+            "https://wtop.com/national/2026/12/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000-gazas-health-ministry-says/",
+            "https://www.dw.com/es/el-balance-de-palestinos-muertos-en-la-guerra-en-gaza-sube-a-75-000/a-80309734?maca=spa-rss-sp-all-1122-xml-mrss"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-27",
+      "ultima_fecha": "2026-12-28",
       "proximo_hito": "Las resoluciones sobre seguridad e incitación a la violencia que adopte el Consejo de Seguridad Nacional convocado por Eisenkot."
     },
     "dimision-primer-ministro-belgica": {
@@ -1511,10 +1531,21 @@
             "https://www.dw.com/es/finlandia-objeto-derribado-muy-probablemente-era-un-misil-ruso/a-80296152?maca=spa-rss-sp-all-1122-xml-mrss",
             "https://www.dw.com/en/finland-downed-suspected-russian-cruise-missile-stubb-says/a-80295962?maca=en-rss-en-all-1573-rdf"
           ]
+        },
+        {
+          "fecha": "2026-12-28",
+          "edicion": 27,
+          "titular": "Putin pide disculpas a Finlandia y atribuye a una falla técnica la incursión de un misil de crucero",
+          "resumen": "Putin admitió telefónicamente ante Alexander Stubb la responsabilidad rusa, alegó un fallo técnico del misil y presentó disculpas oficiales.",
+          "fuentes": [
+            "https://www.france24.com/es/europa/20261228-finlandia-asegura-que-putin-admiti%C3%B3-la-gravedad-del-caso-del-misil-ruso-derribado-en-territorio-finland%C3%A9s",
+            "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-all-1573-rdf",
+            "https://www.dw.com/es/putin-promete-que-no-se-repetirá-un-incidente-como-el-de-finlandia/a-80309587?maca=spa-rss-sp-all-1122-xml-mrss"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-25",
-      "proximo_hito": "La comparecencia del embajador ruso ante la cancillería en Helsinki y el informe técnico definitivo sobre los restos del misil recuperados por peritos militares."
+      "ultima_fecha": "2026-12-28",
+      "proximo_hito": "El informe pericial definitivo de las fuerzas armadas finlandesas sobre los fragmentos balísticos examinados."
     },
     "retorno-sheikh-hasina-bangladesh": {
       "titulo": "Bangladesh blinda su frontera ante el anunciado regreso de la ex primera ministra Sheikh Hasina",
@@ -1544,9 +1575,19 @@
             "https://www.dw.com/en/sheikh-hasina-plans-to-return-to-bangladesh-on-december-28/a-80297105?maca=en-rss-en-all-1573-rdf",
             "https://www.france24.com/es/video/20261225-heikh-hasina-volver%C3%A1-a-bangladesh-pese-a-su-condena-a-muerte-anuncia-su-partido"
           ]
+        },
+        {
+          "fecha": "2026-12-28",
+          "edicion": 27,
+          "titular": "Sheikh Hasina fracasa en su intento de regresar a Bangladesh desde la India",
+          "resumen": "La ex primera ministra de Bangladesh Sheikh Hasina vio frustrado su intento de retornar al país desde su exilio en la India. Pese a afrontar una condena a muerte dictada en su contra, la exmandataria prometió volver a intentar su regreso durante el próximo mes.",
+          "fuentes": [
+            "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india?traffic_source=rss",
+            "https://www.ft.com/content/ce88ac63-65c9-454a-8104-867a8dd953ef?syn-25a6b1a6=1"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-26",
+      "ultima_fecha": "2026-12-28",
       "proximo_hito": "El desenlace del operativo de seguridad en el cruce de Benapole previsto para el lunes 28 de diciembre."
     },
     "tension-eeuu-cuba": {
@@ -1580,11 +1621,25 @@
             "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
             "https://www.dw.com/en/cuba-s-president-vows-no-surrender-as-us-tensions-rise/a-80299523?maca=en-rss-en-all-1573-rdf"
           ]
+        },
+        {
+          "fecha": "2026-12-28",
+          "edicion": 27,
+          "titular": "Estados Unidos bombardea instalaciones navales en La Habana y Cuba rompe relaciones diplomáticas",
+          "resumen": "Bombardeo estadounidense con cazas F-35 sobre el puerto de La Habana y ruptura total de lazos diplomáticos declarada por el régimen cubano.",
+          "fuentes": [
+            "https://wtop.com/national/2026/12/trump-says-us-has-launched-strikes-on-cubas-drone-and-missile-program/",
+            "https://elpais.com/america/2026-12-28/el-ataque-de-cuba-en-vivo.html",
+            "https://www.infobae.com/cuba/2026/12/28/cuba-rompio-relaciones-diplomaticas-con-estados-unidos-tras-la-operacion-militar-en-la-habana/",
+            "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+            "https://www.dw.com/es/ataques-de-ee-uu-contra-cuba-claves-para-entender-lo-ocurrido/a-80309659?maca=spa-rss-sp-all-1122-xml-mrss",
+            "https://www.bbc.com/mundo/articles/ck622q1qq5p5o?at_medium=RSS&at_campaign=rss"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-27",
-      "proximo_hito": "La determinación de Trump sobre el curso de acción militar prevista para las próximas semanas."
+      "ultima_fecha": "2026-12-28",
+      "proximo_hito": "El traspaso de mando en el Congreso de Estados Unidos el 3 de enero, donde la bancada demócrata buscará limitar los fondos para acciones bélicas."
     }
   },
-  "ultima_actualizacion": "2026-12-27"
+  "ultima_actualizacion": "2026-12-28"
 }

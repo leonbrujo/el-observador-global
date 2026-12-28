@@ -1,0 +1,607 @@
+{
+  "version_esquema": 2,
+  "fecha": "2026-12-28",
+  "fecha_legible": "Lunes, 28 de diciembre de 2026",
+  "numero_edicion": 27,
+  "publicado": "2026-12-28T17:04:22-05:00",
+  "cierre_informativo": "2026-12-28T16:28-05:00",
+  "palabras": 2722,
+  "tiempo_lectura_min": 14,
+  "el_mundo_hoy": {
+    "resumen_ejecutivo": "La jornada internacional queda marcada por una severa escalada en el Caribe tras los bombardeos estadounidenses con cazas F-35 contra astilleros navales en La Habana, acción que precipitó la ruptura diplomática total por parte de Cuba y la suspensión de acuerdos migratorios. En Europa, el presidente ruso Vladímir Putin ofreció una insólita disculpa oficial a Finlandia, atribuyendo a una falla técnica el desvío de un misil Kh-101 interceptado en espacio aéreo aliado. En el terreno tecnológico, los tribunales de Singapur formalizaron cargos penales contra la firma Megaspeed por triangular procesadores de inteligencia artificial de Nvidia.",
+    "puntos_clave": [
+      "Estados Unidos atacó instalaciones navales en La Habana y Cuba respondió rompiendo relaciones diplomáticas y suspendiendo vuelos migratorios.",
+      "Vladímir Putin reconoció la responsabilidad de Moscú y se disculpó formalmente ante Finlandia por la incursión de un misil de crucero.",
+      "La Fiscalía de Singapur imputó a Megaspeed por la presunta transferencia ilegal de 576 servidores con microchips Nvidia por 161,8 millones de dólares.",
+      "El Ministerio de Salud de Gaza situó en 75.000 la cifra de víctimas mortales registradas desde el comienzo del conflicto bélico.",
+      "Alemania completó el año 2026 con exportaciones de armamento que superaron los 20.000 millones de euros."
+    ]
+  },
+  "tres_grandes_noticias": [
+    {
+      "categoria": "Geopolítica",
+      "antetitulo": "Escalada bélica en el Caribe",
+      "titular": "Estados Unidos bombardea instalaciones navales en La Habana y Cuba rompe relaciones diplomáticas",
+      "bajada": "Washington alega la existencia de un arsenal de drones, mientras el régimen castrista denuncia una agresión injustificada y expulsa al cuerpo diplomático estadounidense.",
+      "que_paso": "Fuerzas militares estadounidenses ejecutaron un bombardeo con cazas furtivos F-35 contra un astillero naval y una instalación militar en el puerto de La Habana. Cuba reportó un herido, denunció daños en su infraestructura y rompió relaciones diplomáticas con Washington, ordenando la salida de los diplomáticos estadounidenses y cancelando los vuelos de repatriación migratoria.",
+      "por_que": "Donald Trump justificó los ataques argumentando la necesidad de neutralizar un supuesto programa secreto de drones y misiles ofensivos que amenazaba la seguridad de Estados Unidos, aunque reconoció la ausencia de datos sobre un ataque inminente y La Habana negó categóricamente poseer dicho armamento.",
+      "antecedentes": "La ofensiva ocurre tras meses de hostilidad y un bloqueo petrolero promovido por Washington que asfixió el suministro energético de Cuba, agravando los apagones en la isla tras la interrupción de los envíos de crudo subvencionado provenientes de Venezuela.",
+      "actores": "Donald Trump, respaldado por Marco Rubio y Pete Hegseth, defendió la operación militar y advirtió de que Washington responderá con fuerza si hay represalias; en La Habana, Miguel Díaz-Canel y el canciller Bruno Rodríguez denunciaron la agresión internacionalmente y convocaron movilizaciones de repudio.",
+      "importancia": "Es el ataque militar estadounidense más relevante contra la isla desde Bahía de Cochinos en 1961, fracturando décadas de contención diplomática en el continente.",
+      "consecuencias": "Múltiples aerolíneas internacionales cancelaron sus rutas a La Habana, las bolsas registraron caídas en valores turísticos y la bancada demócrata anunció resoluciones parlamentarias para frenar el conflicto bélico.",
+      "que_observar": "La instalación del nuevo Congreso en Washington el 3 de enero con mayoría demócrata y eventuales contactos diplomáticos para evitar una nueva escalada militar.",
+      "seguimiento": {
+        "proceso_id": "tension-eeuu-cuba",
+        "es_continuacion": true,
+        "antes_sabiamos": "Washington mantenía presencia naval frente a Las Tunas mediante el USS Hershel Woody Williams y coordinaba el embargo petrolero contra la isla.",
+        "novedad": "Bombardeo estadounidense con cazas F-35 sobre el puerto de La Habana y ruptura total de lazos diplomáticos declarada por el régimen cubano.",
+        "que_cambio": "La presión económica y el cerco marítimo derivaron en un choque armado directo sin precedentes en seis décadas, cancelando la cooperación migratoria.",
+        "incierto": "Si la Casa Blanca ordenará nuevas incursiones militares o si Cuba responderá bélicamente ante la advertencia de represalias masivas.",
+        "proximo_hito": "El traspaso de mando en el Congreso de Estados Unidos el 3 de enero, donde la bancada demócrata buscará limitar los fondos para acciones bélicas."
+      },
+      "fuentes": [
+        {
+          "id": "F007",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/national/2026/12/trump-says-us-has-launched-strikes-on-cubas-drone-and-missile-program/",
+          "titulo": "US strikes Cuba in a major escalation leading to a diplomatic rupture",
+          "publicado": "2026-12-28T21:21:37+00:00"
+        },
+        {
+          "id": "F014",
+          "nombre": "El País (Internacional)",
+          "url": "https://elpais.com/america/2026-12-28/el-ataque-de-cuba-en-vivo.html",
+          "titulo": "Ataque de EE UU a Cuba, en vivo | Trump no descarta nuevos ataques en Cuba y Díaz-Canel avisa de que no renunciarán a su derecho a defenderse",
+          "publicado": "2026-12-28T21:17:40+00:00"
+        },
+        {
+          "id": "F017",
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/cuba/2026/12/28/cuba-rompio-relaciones-diplomaticas-con-estados-unidos-tras-la-operacion-militar-en-la-habana/",
+          "titulo": "Cuba rompió relaciones diplomáticas con Estados Unidos tras la operación militar en La Habana",
+          "publicado": "2026-12-28T21:17:19+00:00"
+        },
+        {
+          "id": "F058",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
+          "titulo": "Why has the US struck Cuba and what do we know so far?",
+          "publicado": "2026-12-28T20:28:25+00:00"
+        },
+        {
+          "id": "F062",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/ataques-de-ee-uu-contra-cuba-claves-para-entender-lo-ocurrido/a-80309659?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Ataques de EE. UU. contra Cuba: claves para entender lo ocurrido",
+          "publicado": "2026-12-28T20:26:00+00:00"
+        },
+        {
+          "id": "F164",
+          "nombre": "BBC Mundo",
+          "url": "https://www.bbc.com/mundo/articles/ck622q1qq5p5o?at_medium=RSS&at_campaign=rss",
+          "titulo": "Cuba rompe relaciones diplomáticas con EE.UU. luego del ataque \"limitado\" que causó un herido",
+          "publicado": "2026-12-28T14:04:28+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/La_Habana_Nasa.jpg/1920px-La_Habana_Nasa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ancho": 1400,
+        "alto": 920,
+        "descripcion": "Satellite photo of en:Havana , Cuba. It covers the area from the Almenares River to the Bay of Havana, and eastward.",
+        "articulo_wikipedia": "Havana Harbor",
+        "autor": "U.S. Government, NASA - Upload User:Shaka",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:La_Habana_Nasa.jpg",
+        "fecha_original": "Upload 2005-10-14",
+        "es_archivo": true
+      }
+    },
+    {
+      "categoria": "Geopolítica",
+      "antetitulo": "Incidente balístico en el flanco norte de la OTAN",
+      "titular": "Putin pide disculpas a Finlandia y atribuye a una falla técnica la incursión de un misil de crucero",
+      "bajada": "En un gesto diplomático inusual, el Kremlin asume la responsabilidad del vuelo irregular del proyectil Kh-101 y promete medidas para evitar nuevas violaciones territoriales.",
+      "que_paso": "El presidente de Rusia, Vladímir Putin, mantuvo una conversación telefónica con su homólogo de Finlandia, Alexander Stubb, en la que reconoció la gravedad y asumió la responsabilidad de Moscú por la violación de su espacio aéreo, disculpándose formalmente tras el derribo de un misil de crucero KH-101.",
+      "por_que": "El mandatario ruso sostuvo que la incursión tuvo un carácter no deliberado y fue provocada por un fallo técnico del proyectil, el cual desvió su rumbo programado durante las operaciones militares, asegurando que su gobierno implementará medidas para que estos incidentes no se repitan.",
+      "antecedentes": "Las fuerzas aéreas finlandesas interceptaron y abatieron el proyectil KH-101 sobre la localidad rural de Pihtipudas el pasado 23 de diciembre, marcando la primera ocasión en que un país de la OTAN derriba un misil ruso sobre su propio territorio desde el inicio del conflicto en Ucrania.",
+      "actores": "Putin buscó desactivar un choque diplomático directo con la Alianza Atlántica mediante contactos al más alto nivel; en tanto, Stubb informó previamente de las conversaciones a los aliados de la OTAN y a sus socios en la Unión Europea.",
+      "importancia": "La disculpa explícita de Moscú constituye un hecho diplomático insólito en la conducta reciente del Kremlin frente a los socios occidentales, facilitando una contención momentánea en el flanco norte europeo.",
+      "consecuencias": "El reconocimiento público descomprime las tensiones bilaterales inmediatas con Helsinki, aunque mantiene en máxima alerta a las defensas antiaéreas y radares desplegados a lo largo de la extensa frontera oriental de la OTAN.",
+      "que_observar": "El dictamen pericial definitivo sobre los componentes del misil abatido y las deliberaciones de seguridad que sostendrán los mandos militares aliados en Bruselas.",
+      "seguimiento": {
+        "proceso_id": "incursion-misil-ruso-finlandia",
+        "es_continuacion": true,
+        "antes_sabiamos": "Finlandia determinó que el proyectil derribado en su espacio aéreo era un misil de crucero ruso Kh-101 y convocó al embajador del Kremlin.",
+        "novedad": "Putin admitió telefónicamente ante Alexander Stubb la responsabilidad rusa, alegó un fallo técnico del misil y presentó disculpas oficiales.",
+        "que_cambio": "Rusia pasó de la negación a una inusual asunción de culpa diplomática que desactiva de momento una represalia inmediata de la OTAN.",
+        "incierto": "La efectividad de las medidas preventivas rusas para evitar que fallos de navegación repitan incursiones en espacio aéreo aliado.",
+        "proximo_hito": "El informe pericial definitivo de las fuerzas armadas finlandesas sobre los fragmentos balísticos examinados."
+      },
+      "fuentes": [
+        {
+          "id": "F071",
+          "nombre": "France 24 (Español)",
+          "url": "https://www.france24.com/es/europa/20261228-finlandia-asegura-que-putin-admiti%C3%B3-la-gravedad-del-caso-del-misil-ruso-derribado-en-territorio-finland%C3%A9s",
+          "titulo": "Finlandia asegura que Putin admitió la \"gravedad\" del caso del misil ruso derribado en territorio finlandés",
+          "publicado": "2026-12-28T20:09:14+00:00"
+        },
+        {
+          "id": "F082",
+          "nombre": "DW (English)",
+          "url": "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-all-1573-rdf",
+          "titulo": "Putin 'apologizes' to Finland for Russian missile incursion",
+          "publicado": "2026-12-28T19:26:00+00:00"
+        },
+        {
+          "id": "F104",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/putin-promete-que-no-se-repetirá-un-incidente-como-el-de-finlandia/a-80309587?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Putin promete que no se repetirá un incidente como el de Finlandia",
+          "publicado": "2026-12-28T17:44:00+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Finnish_President_Alexander_Stubb_arrives_to_the_South_Portico_of_the_White_House_for_a_meeting_with_President_Donald_Trump_%2854732037329%29_%28cropped_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "ancho": 1400,
+        "alto": 1869,
+        "descripcion": "Finnish President Alexander Stubb arrives to the South Portico of the White House for a meeting with President Donald Trump, Ukraine’s President Volodymyr Zelensky, and other world leaders, Monday, August 18, 2025. (Offi",
+        "articulo_wikipedia": "Alexander Stubb",
+        "autor": "The White House",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:Finnish_President_Alexander_Stubb_arrives_to_the_South_Portico_of_the_White_House_for_a_meeting_with_President_Donald_Trump_(54732037329)_(cropped_2).jpg",
+        "fecha_original": "2025-08-18 12:31:39",
+        "es_archivo": true
+      }
+    },
+    {
+      "categoria": "Economía",
+      "antetitulo": "Controles a la inteligencia artificial",
+      "titular": "Singapur imputa a Megaspeed por el presunto desvío ilegal de servidores con chips de Nvidia",
+      "bajada": "La Fiscalía de la ciudad-estado acusa a la firma de conspirar para la transferencia no autorizada de 576 equipos informáticos avanzados hacia el mercado asiático.",
+      "que_paso": "La Fiscalía de Singapur imputó a Megaspeed International bajo la Ley contra la corrupción y delitos graves por conspirar junto a Aperia International en la transferencia ilegal de 576 servidores equipados con chips de Nvidia, valorados en 161,8 millones de dólares.",
+      "por_que": "Las investigaciones policiales señalan que los equipos, principalmente servidores Dell H800 diseñados tras los embargos iniciales de Washington, habrían sido desviados fraudulentamente hacia la firma Superphi mediante esquemas transnacionales con empresas pantalla, eludiendo las restricciones impuestas a las ventas de semiconductores avanzados hacia China.",
+      "antecedentes": "Megaspeed ya figuraba bajo el escrutinio de los reguladores estadounidenses y de su Departamento de Comercio. El escándalo cobró notoriedad pública tras revelarse la vinculación en la trama corporativa de Alice Huang, exdirectiva señalada por actividades de espionaje comercial y desvío ilícito de tecnología de inteligencia artificial.",
+      "actores": "La policía y los tribunales de Singapur lideran las acciones penales contra la trama corporativa transnacional; enfrente, las compañías intermediarias señaladas, incluidas Megaspeed, Aperia y Superphi, afrontan cargos por conspiración para transferencias ilegales y fraude mediante declaraciones falsas en la adquisición de servidores.",
+      "importancia": "Es una de las acciones penales más contundentes del sudeste asiático contra el contrabando de componentes estratégicos de IA, evidenciando cómo los centros de datos regionales enfrentan presiones para aplicar las sanciones tecnológicas.",
+      "consecuencias": "El procesamiento eleva sustancialmente el rigor sobre la cadena global de custodia de procesadores de Nvidia, intensifica la cooperación regulatoria entre Singapur y Estados Unidos y anticipa mayores controles legales para los proveedores tecnológicos globales.",
+      "que_observar": "El avance del juicio penal en los juzgados de Singapur y las medidas legislativas que Washington prevé aplicar para reforzar la trazabilidad de los semiconductores.",
+      "seguimiento": {
+        "proceso_id": "contrabando-chips-nvidia-china",
+        "es_continuacion": true,
+        "antes_sabiamos": "Estados Unidos sancionó a Megaspeed e impulsó una ley de rastreo obligatorio de microchips aprobada por el Congreso.",
+        "novedad": "Singapur imputó formalmente a Megaspeed por la transferencia ilícita de 576 servidores de Nvidia tasados en 161,8 millones de dólares.",
+        "que_cambio": "La controversia trasciende las listas negras del Departamento de Comercio y abre un frente judicial penal directo en el sudeste asiático.",
+        "incierto": "El destino final y la operatividad de los servidores Dell H800 transferidos a Superphi antes de su incautación o bloqueo.",
+        "proximo_hito": "El inicio de las audiencias judiciales en Singapur y la entrada en vigor formal de la legislación de control de exportaciones en Estados Unidos."
+      },
+      "fuentes": [
+        {
+          "id": "F003",
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/tecno/2026/12/28/quien-esta-detras-del-desvio-de-chips-de-nvidia-singapur-suma-a-megaspeed-a-la-lista-de-imputados/",
+          "titulo": "¿Quién está detrás del desvío de chips de Nvidia? Singapur suma a Megaspeed a la lista de imputados",
+          "publicado": "2026-12-28T21:24:13+00:00"
+        },
+        {
+          "id": "F204",
+          "nombre": "El País (Economía)",
+          "url": "https://elpais.com/economia/2026-12-28/singapur-imputa-a-megaspeed-en-el-centro-del-escandalo-de-nvidia.html",
+          "titulo": "Singapur imputa a Megaspeed, en el centro del escándalo de Nvidia, por comercio ilegal de chips",
+          "publicado": "2026-12-28T09:32:33+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/2788-2888_San_Tomas_Expwy.jpg/1920px-2788-2888_San_Tomas_Expwy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ancho": 1400,
+        "alto": 942,
+        "descripcion": "NVIDIA headquarters at 2788-2888 San Tomas Expressway in Santa Clara, California.",
+        "articulo_wikipedia": "Nvidia",
+        "autor": "Coolcaesar",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:2788-2888_San_Tomas_Expwy.jpg",
+        "fecha_original": "2023-07-23 09:38:29",
+        "es_archivo": true
+      }
+    }
+  ],
+  "otras_noticias": [
+    {
+      "categoria": "Oriente Próximo",
+      "titular": "La cifra de muertos en Gaza alcanza los 75.000 en medio de la ofensiva israelí",
+      "explicacion": "El Ministerio de Salud de Gaza informó que las víctimas mortales palestinas ascendieron a 75.000 desde el inicio de la guerra en octubre de 2023. Las operaciones militares prosiguen bajo el Gobierno del primer ministro Gadi Eisenkot, a pesar del frágil alto el fuego en vigor.",
+      "proceso_id": "cambio-gobierno-israel-eisenkot",
+      "fuentes": [
+        {
+          "id": "F044",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/national/2026/12/palestinian-death-toll-from-the-israel-hamas-war-has-reached-75000-gazas-health-ministry-says/",
+          "titulo": "Palestinian death toll from the Israel-Hamas war has reached 75,000, Gaza’s Health Ministry says",
+          "publicado": "2026-12-28T20:50:00+00:00"
+        },
+        {
+          "id": "F084",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/el-balance-de-palestinos-muertos-en-la-guerra-en-gaza-sube-a-75-000/a-80309734?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "El balance de palestinos muertos en la guerra en Gaza sube a 75.000",
+          "publicado": "2026-12-28T19:14:00+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Asia",
+      "titular": "Sheikh Hasina fracasa en su intento de regresar a Bangladesh desde la India",
+      "explicacion": "La ex primera ministra de Bangladesh Sheikh Hasina vio frustrado su intento de retornar al país desde su exilio en la India. Pese a afrontar una condena a muerte dictada en su contra, la exmandataria prometió volver a intentar su regreso durante el próximo mes.",
+      "proceso_id": "retorno-sheikh-hasina-bangladesh",
+      "fuentes": [
+        {
+          "id": "F059",
+          "nombre": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india?traffic_source=rss",
+          "titulo": "What difficulties does Sheikh Hasina pose for Bangladesh and India?",
+          "publicado": "2026-12-28T20:28:14+00:00"
+        },
+        {
+          "id": "F188",
+          "nombre": "Financial Times (World)",
+          "url": "https://www.ft.com/content/ce88ac63-65c9-454a-8104-867a8dd953ef?syn-25a6b1a6=1",
+          "titulo": "Bangladesh’s Sheikh Hasina blocked after attempting return from India",
+          "publicado": "2026-12-28T11:58:30+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Europa",
+      "titular": "Las ventas alemanas de armamento superan los 20.000 millones de euros en 2026",
+      "explicacion": "Alemania concluyó 2026 con ventas de armamento al exterior por más de 20.000 millones de euros. El ministro de Exteriores alemán, Johann Wadephul, consideró que estas transacciones forman parte de una política exterior bien concebida para atender las exigencias estratégicas del país.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F127",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/las-exportaciones-de-armas-terminan-2026-en-nivel-récord-en-alemania/a-80309506?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Las exportaciones de armas terminan 2026 en nivel récord en Alemania",
+          "publicado": "2026-12-28T16:28:00+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Economía",
+      "titular": "El Gobierno argentino aprueba al RIGI una inversión de 382 millones de dólares para Vaca Muerta",
+      "explicacion": "El proyecto Duplicar Norte, impulsado por la firma Oleoductos del Valle, obtuvo la aprobación para ingresar al Régimen de Incentivo para Grandes Inversiones. La iniciativa contempla desembolsos por 382 millones de dólares para construir un oleoducto que facilitará evacuar crudo hacia puertos de exportación.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F005",
+          "nombre": "La Nación (Argentina)",
+          "url": "https://www.lanacion.com.ar/economia/aprueban-el-ingreso-al-rigi-de-una-inversion-de-us382-millones-para-un-nuevo-oleoducto-en-vaca-nid28122026/",
+          "titulo": "Aprueban el ingreso al RIGI de una inversión de US$382 millones para un nuevo oleoducto en Vaca Muerta",
+          "publicado": "2026-12-28T21:22:29+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "América Latina",
+      "titular": "Piden indagar a 79 acusados por compras millonarias de dólares a cotización oficial",
+      "explicacion": "El fiscal federal Franco Picardi solicitó la indagatoria de 79 personas, entre ellas Elías Piccirillo y Martín Migueles, por compras de divisas al valor oficial bajo restricciones cambiarias. La causa investiga a directivos bancarios y de agencias bursátiles por maniobras con fondos de presunto origen ilícito.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F010",
+          "nombre": "Infobae",
+          "url": "https://www.infobae.com/judiciales/2026/12/28/pidieron-la-indagatoria-de-piccirillo-migueles-y-otras-77-personas-por-la-compra-de-dolares-a-valor-oficial/",
+          "titulo": "Pidieron la indagatoria de Piccirillo, Migueles y otras 77 personas por la compra de dólares a valor oficial",
+          "publicado": "2026-12-28T21:20:30+00:00"
+        },
+        {
+          "id": "F053",
+          "nombre": "Clarín (Lo último)",
+          "url": "https://www.clarin.com/politica/dolar-bluepiden-indagatoria-79-empresarios-funcionarios-bano-central-maniobras-gobierno-k_0_1QnChRudnd.html",
+          "titulo": "Dólar blue: piden la indagatoria de 79 empresarios y funcionarios del Banco Central por maniobras durante el gobierno K",
+          "publicado": "2026-12-28T20:35:49+00:00"
+        }
+      ]
+    }
+  ],
+  "el_mundo_conectado": {
+    "titulo": "Fragmentación estratégica y fricciones en las cadenas de valor",
+    "hechos": [
+      "Fuerzas militares de Estados Unidos ejecutaron bombardeos en el puerto de La Habana, desatando caídas en valores turísticos de Wall Street y suspensiones de vuelos comerciales.",
+      "La Fiscalía de Singapur presentó cargos penales por la triangulación no autorizada hacia Asia de 576 servidores con microchips Nvidia, valorados en 161,8 millones de dólares.",
+      "Alemania reportó ventas de armamento superiores a 20.000 millones de euros en 2026, mientras persisten tensiones militares activas en Europa y Oriente Próximo."
+    ],
+    "analisis": [
+      "La reactivación de confrontaciones militares directas y la judicialización de las cadenas globales de suministros estratégicos reflejan una fragmentación que altera las primas de riesgo internacionales. El ataque militar en el Caribe no solo quiebra la contención diplomática regional, sino que añade fricciones operativas inmediatas en los sectores de transporte, seguros y flujos migratorios, afectando las expectativas comerciales y financieras a corto plazo.",
+      "En paralelo, el cerco judicial sobre componentes críticos de inteligencia artificial en Singapur y la sostenida expansión de la industria armamentística en Europa evidencian cómo las prioridades de seguridad redefinen los flujos comerciales. Los Estados destinan crecientes recursos hacia defensa y control de infraestructuras estratégicas, lo que condiciona las metas de disciplina fiscal en un contexto internacional exigente de endeudamiento.",
+      "Para las economías abiertas y los mercados emergentes, estas perturbaciones simultáneas introducen incertidumbre sobre los costos logísticos y el acceso a tecnologías de vanguardia. La normalización de fricciones comerciales y geopolíticas reduce el margen de maniobra fiscal de los países, forzando a los tesoros a prever colchones ante eventuales impactos en balanzas externas y actividad económica."
+    ],
+    "escenarios": [
+      "Que la instalación del nuevo Congreso en Washington con mayoría demócrata introduzca límites regulatorios y presupuestarios sobre las operaciones militares de la Casa Blanca en el exterior.",
+      "Que el incremento de los controles aduaneros y penales sobre semiconductores acelere la fragmentación operativa en los centros de datos de Asia y encarezca la tecnología corporativa.",
+      "Que las presiones presupuestarias asociadas a compras militares en los países de la OTAN compliquen el cumplimiento de objetivos de consolidación fiscal en los próximos ejercicios."
+    ]
+  },
+  "que_hay_que_seguir": [
+    {
+      "fecha": "2027-01-03",
+      "evento": "Instalación del nuevo Congreso de Estados Unidos con mayoría demócrata",
+      "relevancia": "La bancada opositora prevé tramitar resoluciones legislativas inmediatas para fiscalizar y limitar las operaciones militares del Ejecutivo tras la ofensiva armada contra instalaciones en La Habana.",
+      "fuentes": [
+        {
+          "id": "F026",
+          "nombre": "La Nación (Argentina)",
+          "url": "https://www.lanacion.com.ar/estados-unidos/desintegracion-y-silencio-el-ataque-a-cuba-expone-la-paralisis-de-america-latina-nid28122026/",
+          "titulo": "Desintegración y silencio: el ataque a Cuba expone la parálisis de América Latina",
+          "publicado": "2026-12-28T21:10:01+00:00"
+        },
+        {
+          "id": "F152",
+          "nombre": "El País (Internacional)",
+          "url": "https://elpais.com/us/2026-12-28/los-democratas-cargan-contra-trump-por-su-operacion-en-cuba-sin-el-aval-del-congreso.html",
+          "titulo": "Los demócratas cargan contra Trump por su operación en Cuba sin el aval del Congreso: “EE UU no necesita otra guerra”",
+          "publicado": "2026-12-28T14:53:23+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "Sin fecha confirmada",
+      "evento": "Entrada en vigor de la ley estadounidense sobre rastreo y exportación de chips",
+      "relevancia": "El texto legislativo se convertirá automáticamente en norma legal sin la rúbrica presidencial si Donald Trump no ejerce veto en un plazo de diez días.",
+      "fuentes": [
+        {
+          "id": "F159",
+          "nombre": "CNBC (World)",
+          "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+          "titulo": "Trump says he will let export control bill become law without his signature",
+          "publicado": "2026-12-28T14:21:13+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "Sin fecha confirmada",
+      "evento": "Segundo intento de retorno a Bangladesh de Sheikh Hasina",
+      "relevancia": "Tras ser bloqueada en la frontera india, la ex primera ministra bangladesí buscará regresar el próximo mes a pesar de afrontar una condena de pena capital.",
+      "fuentes": [
+        {
+          "id": "F059",
+          "nombre": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/video/inside-story/2026/12/28/what-difficulties-does-sheikh-hasina-pose-for-bangladesh-and-india?traffic_source=rss",
+          "titulo": "What difficulties does Sheikh Hasina pose for Bangladesh and India?",
+          "publicado": "2026-12-28T20:28:14+00:00"
+        },
+        {
+          "id": "F188",
+          "nombre": "Financial Times (World)",
+          "url": "https://www.ft.com/content/ce88ac63-65c9-454a-8104-867a8dd953ef?syn-25a6b1a6=1",
+          "titulo": "Bangladesh’s Sheikh Hasina blocked after attempting return from India",
+          "publicado": "2026-12-28T11:58:30+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "Sin fecha confirmada",
+      "evento": "Peritaje balístico definitivo del misil ruso Kh-101 interceptado en Finlandia",
+      "relevancia": "Las conclusiones militares finlandesas examinarán los componentes técnicos del proyectil abatido para verificar la versión del Kremlin sobre una falla del sistema de navegación.",
+      "fuentes": [
+        {
+          "id": "F071",
+          "nombre": "France 24 (Español)",
+          "url": "https://www.france24.com/es/europa/20261228-finlandia-asegura-que-putin-admiti%C3%B3-la-gravedad-del-caso-del-misil-ruso-derribado-en-territorio-finland%C3%A9s",
+          "titulo": "Finlandia asegura que Putin admitió la \"gravedad\" del caso del misil ruso derribado en territorio finlandés",
+          "publicado": "2026-12-28T20:09:14+00:00"
+        },
+        {
+          "id": "F104",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/putin-promete-que-no-se-repetirá-un-incidente-como-el-de-finlandia/a-80309587?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Putin promete que no se repetirá un incidente como el de Finlandia",
+          "publicado": "2026-12-28T17:44:00+00:00"
+        }
+      ]
+    }
+  ],
+  "washington_y_alrededores": {
+    "noticias_dmv": [
+      {
+        "tema": "Clima e infraestructura",
+        "titular": "Un potente temporal invernal causa inundaciones y cortes de luz en el DMV",
+        "resumen": "El paso de un fuerte temporal invernal provocó intensas precipitaciones y ráfagas de hasta 60 mph en el área metropolitana de Washington, obligando al cierre temporal de puentes emblemáticos, anegamientos en autopistas y cortes en el suministro eléctrico para miles de residentes en la región.",
+        "fuentes": [
+          {
+            "id": "F111",
+            "nombre": "WTOP (Local)",
+            "url": "https://wtop.com/weather-news/2026/12/noreaster-slams-dc-region-with-damaging-winds-heavy-rain-and-flooding-threats/",
+            "titulo": "Nor’easter slams DC area with damaging winds, heavy rain and flooding threats",
+            "publicado": "2026-12-28T17:12:32+00:00"
+          },
+          {
+            "id": "F123",
+            "nombre": "Bethesda Today",
+            "url": "https://bethesdamagazine.com/2026/12/28/noreaster-weather-montgomery-county/",
+            "titulo": "Nor’easter leaves flooded roads, downed wires, power outages in Montgomery County",
+            "publicado": "2026-12-28T16:42:14+00:00"
+          }
+        ]
+      },
+      {
+        "tema": "Vivienda y costo de vida",
+        "titular": "Arlington cierra 2026 con los alquileres más elevados de la región metropolitana",
+        "resumen": "Arlington despidió el año 2026 con los alquileres medianos más elevados del área metropolitana de Washington, alcanzando los 2.390 dólares para apartamentos de un dormitorio y 3.270 para dos dormitorios, según un informe de cierre anual elaborado por la firma de análisis inmobiliario Zumper.",
+        "fuentes": [
+          {
+            "id": "F056",
+            "nombre": "ARLnow",
+            "url": "https://www.arlnow.com/2026/12/28/county-ends-2026-with-highest-apartment-rents-in-metro-region/",
+            "titulo": "County ends 2026 with highest apartment rents in metro region",
+            "publicado": "2026-12-28T20:30:05+00:00"
+          }
+        ]
+      },
+      {
+        "tema": "Transporte aéreo",
+        "titular": "La justicia anula cinco rutas de larga distancia en el Aeropuerto Nacional Reagan",
+        "resumen": "Un tribunal federal de apelaciones dejó en suspenso cinco rutas aéreas de largo alcance otorgadas en 2024 en el Aeropuerto Nacional Reagan tras fallar a favor de Frontier Airlines. Las conexiones diarias afectadas comprenden trayectos hacia San Diego, San Antonio, Seattle, Las Vegas y San Francisco.",
+        "fuentes": [
+          {
+            "id": "F182",
+            "nombre": "ARLnow",
+            "url": "https://www.arlnow.com/2026/12/28/morning-notes-for-december-28-2026/",
+            "titulo": "Morning Notes for December 28, 2026",
+            "publicado": "2026-12-28T12:30:32+00:00"
+          }
+        ]
+      }
+    ],
+    "en_el_barrio": [
+      {
+        "zona": "Chevy Chase, D.C.",
+        "detalle": "La publicación Bethesda Today destacó en su selección anual el taller de cerámica de Melina Selimbegovic, ubicado sobre Connecticut Avenue NW en Chevy Chase, D.C., un espacio orientado al aprendizaje artesanal en grupos de hasta diez participantes.",
+        "fuentes": [
+          {
+            "id": "F077",
+            "nombre": "Bethesda Today",
+            "url": "https://bethesdamagazine.com/2026/12/28/best-bethesda-arts-culture-editors/",
+            "titulo": "Best of Bethesda 2027 Editors’ Picks: Arts & Culture",
+            "publicado": "2026-12-28T19:34:45+00:00"
+          }
+        ]
+      }
+    ]
+  },
+  "rincon_millonario": {
+    "resumen": "River Plate planifica el armado de su plantilla para afrontar la temporada 2027 tras culminar el año con dos títulos, mientras monitorea opciones de mercado y sigue de cerca el presente de sus exjugadores en Europa.",
+    "items": [
+      {
+        "protagonista": "Leonardo Ponzio",
+        "estado": "Confirmado",
+        "titular": "Ponzio admitió gestiones por tres posibles incorporaciones para 2027",
+        "detalle": "El entrenador de River Plate confirmó en declaraciones a la prensa que el club tiene en el radar a Nicolás Tagliafico, Cristian Medina y el juvenil Álvaro Montoro para incorporarlos en el mercado de verano, priorizando incorporaciones de jerarquía tras cerrar el año con dos títulos.",
+        "fuentes": [
+          {
+            "id": "F087",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-alvaro-montoro-mercado-pases-gusta-interesa-oferta-botafogo-historia_0_QPIyacxKgX.html",
+            "titulo": "Montoro, el revulsivo de 16 millones que gusta en River: cómo juega y cuál sería el plan para ficharlo",
+            "publicado": "2026-12-28T18:45:56+00:00"
+          },
+          {
+            "id": "F132",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-leonardo-ponzio-mercado-pases-tagliafico-medina-montoro-futuro-objetivo_0_nUg11dUT8m.html",
+            "titulo": "Los tres nombres que Ponzio reconoció del mercado de River: \"Suenan y están en órbita...\"",
+            "publicado": "2026-12-28T16:02:59+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Franco Mastantuono",
+        "estado": "Confirmado",
+        "titular": "Fiorentina confirmó contactos con Real Madrid por el futuro de Mastantuono",
+        "detalle": "Fabio Paratici, director deportivo de la Fiorentina, ratificó que mantiene conversaciones abiertas con el Real Madrid respecto a Franco Mastantuono. El directivo enfatizó que la continuidad del mediocampista de 19 años dependerá de su compromiso y convencimiento para sostener el proyecto deportivo en Italia.",
+        "fuentes": [
+          {
+            "id": "F175",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/28/la-contundente-frase-de-un-directivo-de-fiorentina-sobre-el-futuro-de-franco-mastantuono-en-medio-de-las-charlas-con-el-real-madrid/",
+            "titulo": "La contundente frase de un directivo de Fiorentina sobre el futuro de Franco Mastantuono en medio de las charlas con el Real Madrid",
+            "publicado": "2026-12-28T13:47:34+00:00"
+          },
+          {
+            "id": "F178",
+            "nombre": "Clarín (Deportes)",
+            "url": "https://www.clarin.com/deportes/va-franco-mastantuono-fiorentina-debe-convencido-quedarse_0_SDieZRf5Vk.html",
+            "titulo": "¿Se va Franco Mastantuono de la Fiorentina?: “Debe estar convencido de quedarse”",
+            "publicado": "2026-12-28T13:03:41+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Cristian Medina",
+        "estado": "Rumor",
+        "titular": "River Plate inició gestiones para incorporar a Cristian Medina",
+        "detalle": "La directiva de River Plate activó sondeos para sumar al mediocampista de 24 años tras desvincularse de Botafogo como jugador libre. Aunque Leonardo Ponzio reconoció el interés, la negociación afronta cierta resistencia inicial en el entorno del futbolista debido a su pasado en Boca Juniors.",
+        "fuentes": [
+          {
+            "id": "F070",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-cristianmedina-botafogo-leonardoponzio-boca_0_9DSe7AQKkX.html",
+            "titulo": "Por qué lo de Cristian Medina a River está complicado",
+            "publicado": "2026-12-28T20:12:58+00:00"
+          },
+          {
+            "id": "F132",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-leonardo-ponzio-mercado-pases-tagliafico-medina-montoro-futuro-objetivo_0_nUg11dUT8m.html",
+            "titulo": "Los tres nombres que Ponzio reconoció del mercado de River: \"Suenan y están en órbita...\"",
+            "publicado": "2026-12-28T16:02:59+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Lucas Martínez Quarta",
+        "estado": "Confirmado",
+        "titular": "Martínez Quarta se entrenó en Kimberley durante el receso vacacional",
+        "detalle": "El defensor de River Plate aprovechó su receso en Mar del Plata para realizar tareas físicas en el gimnasio y la cancha de Kimberley, el club donde inició su formación futbolística, mientras aguarda el comienzo de la pretemporada 2027 bajo el mando de Leonardo Ponzio.",
+        "fuentes": [
+          {
+            "id": "F081",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-martinez-quarta-kimberley-mar-plata_0_F7kycj29k6.html",
+            "titulo": "Martínez Quarta se entrenó en el club en el que dio sus primeros pasos",
+            "publicado": "2026-12-28T19:26:13+00:00"
+          },
+          {
+            "id": "F184",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-plate-ultimas-noticias-vivo-lunes-28-diciembre-mercado-pases-amistoso_0_dEdfp9hgCD.html",
+            "titulo": "River, hoy EN VIVO: mercado de pases, amistoso y últimas noticias del lunes 28 de diciembre",
+            "publicado": "2026-12-28T12:20:24+00:00"
+          }
+        ]
+      }
+    ]
+  },
+  "diccionario_contextual": [],
+  "control_calidad": {
+    "modelo": "gemini-3.5-flash, gemini-3.8-flash",
+    "bloques": {
+      "grandes": {
+        "correcciones": 3,
+        "intentos": 4,
+        "modelo": "gemini-3.5-flash",
+        "aprobado": "2026-12-28T16:57:17-05:00"
+      },
+      "otras": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-28T16:59:21-05:00"
+      },
+      "local": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-28T17:03:23-05:00"
+      },
+      "sintesis": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-28T17:04:22-05:00"
+      }
+    },
+    "llamadas_gemini": 12,
+    "ejecuciones": 1,
+    "avisos": [
+      "Diccionario no ampliado: presupuesto de llamadas agotado (12 hoy)",
+      "La edición tiene 2728 palabras; el máximo es 2.600 (objetivo 1.200–1.500). Condensa.",
+      "El diccionario contextual sólo tiene 0 términos válidos copiados literalmente del texto (mínimo 4; objetivo 12)."
+    ],
+    "elementos_retirados": [],
+    "noticias_en_lote": 230,
+    "verificacion": "mecánica + verificador independiente por afirmación"
+  },
+  "correcciones": []
+}
