@@ -1,0 +1,594 @@
+{
+  "version_esquema": 2,
+  "fecha": "2026-12-29",
+  "fecha_legible": "Martes, 29 de diciembre de 2026",
+  "numero_edicion": 28,
+  "publicado": "2026-12-29T14:14:01-05:00",
+  "cierre_informativo": "2026-12-29T13:46-05:00",
+  "palabras": 2491,
+  "tiempo_lectura_min": 12,
+  "el_mundo_hoy": {
+    "resumen_ejecutivo": "El Consejo de Seguridad de la ONU debatió de emergencia el ataque aéreo de Estados Unidos contra una instalación militar y un astillero en La Habana, donde António Guterres advirtió sobre la violación del derecho internacional. En Europa, el rey Felipe VI encomendó a Alberto Núñez Feijóo la formación de Gobierno en España, fijando la investidura para el 12 y 13 de enero. En el plano militar, Rusia y Ucrania acordaron el canje de 1.400 prisioneros para el 30 y 31 de diciembre en Bielorrusia, mientras persistieron los bombardeos rusos en Zaporiyia.",
+    "puntos_clave": [
+      "La ONU analizó los bombardeos de Estados Unidos sobre La Habana en una sesión de emergencia sin acordar resoluciones.",
+      "Felipe VI propuso a Alberto Núñez Feijóo para el debate de investidura en España fijado para el 12 y 13 de enero.",
+      "Rusia y Ucrania pactaron la liberación conjunta de 1.400 prisioneros de guerra mediada por Washington.",
+      "Ataques rusos con drones y proyectiles causaron al menos cuatro muertos y nueve heridos en Zaporiyia.",
+      "Ejecutivos de las principales empresas de inteligencia artificial comparecerán ante el Congreso estadounidense el 9 de febrero."
+    ]
+  },
+  "tres_grandes_noticias": [
+    {
+      "categoria": "Geopolítica y Seguridad Internacional",
+      "antetitulo": "SESIÓN DE EMERGENCIA EN EL CONSEJO DE SEGURIDAD",
+      "titular": "La ONU debate el ataque de EE. UU. a Cuba mientras Washington defiende la ofensiva ante el rechazo global",
+      "bajada": "António Guterres advierte de que el bombardeo viola el derecho internacional, mientras Washington exhibe pruebas sobre drones y la comunidad internacional exige frenar la escalada.",
+      "que_paso": "El Consejo de Seguridad de las Naciones Unidas celebró una reunión de emergencia tras los ataques aéreos de Estados Unidos contra una instalación militar y un astillero naval en el puerto de La Habana. El secretario general António Guterres afirmó que la ofensiva viola el derecho internacional e instó a evitar cualquier escalada bélica en la región.",
+      "por_que": "Washington justificó la intervención aduciendo la existencia de un programa de misiles y drones que amenazaba la seguridad norteamericana, aunque La Habana desmintió haber adquirido o desarrollado armamento ofensivo.",
+      "antecedentes": "La acción militar representa la primera operación directa de Washington en la isla desde 1961, sucediendo a meses de cerco energético mediante un bloqueo de combustible que agravó la crisis humanitaria y económica de la población cubana.",
+      "actores": "El embajador estadounidense Mike Waltz exhibió imágenes de embarcaciones no tripuladas para justificar el ataque, mientras el diplomático cubano Ernesto Soberón Guzmán rechazó los señalamientos y denunció la ilegalidad de la agresión.",
+      "importancia": "El debate multilateral pone a prueba la vigencia del derecho internacional frente a acciones de fuerza unilaterales y agudiza la fractura geopolítica entre las potencias en los organismos globales.",
+      "consecuencias": "Rusia, China y varios países latinoamericanos condenaron la ofensiva armada, mientras la ruptura formal de lazos diplomáticos complica cualquier canal de entendimiento directo e incrementa la inestabilidad en el Caribe.",
+      "que_observar": "Resulta crucial monitorear la eventual salida del personal diplomático en La Habana y si la bancada opositora en el Congreso estadounidense impulsará límites presupuestarios a las operaciones militares.",
+      "seguimiento": {
+        "proceso_id": "tension-eeuu-cuba",
+        "es_continuacion": true,
+        "antes_sabiamos": "El 28 de diciembre de 2026, Estados Unidos lanzó bombardeos aéreos contra el puerto de La Habana, provocando la ruptura de lazos diplomáticos por parte de Cuba.",
+        "novedad": "El Consejo de Seguridad de la ONU concluyó una reunión de emergencia donde António Guterres calificó los ataques de violación al derecho internacional.",
+        "que_cambio": "La controversia por los bombardeos se trasladó al Consejo de Seguridad de las Naciones Unidas, concitando la condena explícita de múltiples países.",
+        "incierto": "La posible orden de evacuación definitiva de diplomáticos estadounidenses en La Habana y la eventual concreción de nuevos ataques.",
+        "proximo_hito": "El traspaso de mando parlamentario en el Congreso de Estados Unidos previsto para el 3 de enero de 2027."
+      },
+      "fuentes": [
+        {
+          "id": "F009",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/national/2026/12/the-latest-un-to-hold-emergency-meeting-over-us-attack-on-cuba/",
+          "titulo": "The Latest: US faces criticism at UN over Cuba strike but Security Council takes no action",
+          "publicado": "2026-12-29T18:39:56+00:00"
+        },
+        {
+          "id": "F019",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/national/2026/12/critics-around-the-globe-rebuke-us-attack-on-cuba-as-trump-seeks-to-reassert-american-dominance/",
+          "titulo": "Top US and Cuban diplomats spar over airstrikes at emergency UN Security Council meeting",
+          "publicado": "2026-12-29T18:36:51+00:00"
+        },
+        {
+          "id": "F041",
+          "nombre": "La Nación (Argentina)",
+          "url": "https://www.lanacion.com.ar/el-mundo/estados-unidos-ataco-a-cuba-en-vivo-la-habana-rompio-relaciones-con-washington-y-trump-no-descarto-nid29122026/",
+          "titulo": "Estados Unidos atacó a Cuba, EN VIVO: El Consejo de Seguridad de las Naciones Unidas convocó a una reunión de emergencia",
+          "publicado": "2026-12-29T18:21:00+00:00"
+        },
+        {
+          "id": "F063",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/tanto-rusia-como-china-muestran-su-apoyo-a-cuba/a-80317028?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Tanto Rusia como China muestran su apoyo a Cuba",
+          "publicado": "2026-12-29T17:49:00+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Emblem_of_the_United_Nations.svg/1920px-Emblem_of_the_United_Nations.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ancho": 1400,
+        "alto": 1192,
+        "descripcion": "The emblem of the United Nations",
+        "articulo_wikipedia": "United Nations Security Council",
+        "autor": "Joowwww",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:Emblem_of_the_United_Nations.svg",
+        "fecha_original": "2008-07-27",
+        "es_archivo": true
+      }
+    },
+    {
+      "categoria": "Política Internacional y Gobernanza",
+      "antetitulo": "CANDIDATURA OFICIAL TRAS LAS ELECCIONES ANTICIPADAS",
+      "titular": "El rey Felipe VI nombra a Alberto Núñez Feijóo candidato a la presidencia del Gobierno de España",
+      "bajada": "La investidura parlamentaria se celebrará los días 12 y 13 de enero tras garantizarse la mayoría absoluta mediante la alianza entre el Partido Popular y Vox.",
+      "que_paso": "El rey Felipe VI de España propuso formalmente al líder del conservador Partido Popular, Alberto Núñez Feijóo, como candidato a la presidencia del Gobierno tras cerrar la ronda de consultas políticas. La presidenta del Congreso de los Diputados, Cayetana Álvarez de Toledo, fijó el debate de investidura para el 12 y 13 de enero de 2027.",
+      "por_que": "El Partido Popular obtuvo 132 escaños en las elecciones del 29 de noviembre y sumará el respaldo de los 52 diputados de Vox, alcanzando una mayoría absoluta combinada de 184 bancas en el hemiciclo de 350 escaños.",
+      "antecedentes": "La designación culmina el proceso institucional abierto tras unos comicios generales que pusieron fin a más de ocho años de mandato socialista bajo el liderazgo de Pedro Sánchez, quien se encuentra al frente del Gobierno en funciones.",
+      "actores": "Feijóo trasladó su deseo de superar la investidura antes de la cumbre europea del 21 y 22 de enero en Bruselas, mientras el líder de Vox, Santiago Abascal, ratificó su respaldo a la votación sin aclarar todavía si formarán una coalición formal.",
+      "importancia": "El proceso sella un giro político de gran calado en España y abre el camino para el retorno del PP al poder tras ocho años de oposición, incorporando a la derecha en la gobernabilidad.",
+      "consecuencias": "Sánchez permanecerá en funciones hasta el traspaso de mando, mientras los partidos de la nueva mayoría negocian las bases programáticas del futuro Ejecutivo y la distribución de responsabilidades en la administración pública.",
+      "que_observar": "Conviene observar si las negociaciones entre el PP y Vox culminan en un gabinete de coalición bipartito o en un Ejecutivo en minoría con apoyos parlamentarios externos durante la votación de enero.",
+      "seguimiento": {
+        "proceso_id": "la-derecha-alcanza-la-mayoria-absoluta-y-provoca-l",
+        "es_continuacion": true,
+        "antes_sabiamos": "El Partido Popular y Vox constituyeron las Cortes Generales tras las elecciones anticipadas del 29 de noviembre de 2026.",
+        "novedad": "El rey Felipe VI encargó a Alberto Núñez Feijóo la formación de Gobierno y se fijó el debate de investidura para el 12 y 13 de enero de 2027.",
+        "que_cambio": "Se oficializó la candidatura de Feijóo a la jefatura del Gobierno con fecha concreta para el debate de investidura parlamentaria.",
+        "incierto": "La modalidad de la alianza entre el PP y Vox, pendiente de definir si será una coalición de gobierno o un acuerdo de apoyo externo.",
+        "proximo_hito": "El debate y la votación de investidura en el Congreso de los Diputados el 12 y 13 de enero de 2027."
+      },
+      "fuentes": [
+        {
+          "id": "F030",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/national/2026/12/spains-king-nominates-feijoo-for-prime-minister-after-wrapping-up-political-consultations/",
+          "titulo": "Spain’s king nominates Feijóo for prime minister after wrapping up political consultations",
+          "publicado": "2026-12-29T18:31:04+00:00"
+        },
+        {
+          "id": "F106",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/españa-alberto-núñez-feijóo-recibe-el-encargo-de-formar-gobierno/a-80316509?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "España: Alberto Núñez Feijóo recibe el encargo de formar gobierno",
+          "publicado": "2026-12-29T16:15:00+00:00"
+        },
+        {
+          "id": "F126",
+          "nombre": "DW (English)",
+          "url": "https://www.dw.com/en/spain-s-king-felipe-asks-conservative-leader-feijoo-to-form-government/a-80316036?maca=en-rss-en-all-1573-rdf",
+          "titulo": "Spain's King Felipe asks conservative leader Feijoo to form government",
+          "publicado": "2026-12-29T15:07:00+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/ALBERTO_N%C3%9A%C3%91EZ_FEIJ%C3%93O.jpg/1920px-ALBERTO_N%C3%9A%C3%91EZ_FEIJ%C3%93O.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "ancho": 1400,
+        "alto": 2100,
+        "descripcion": "Alberto Núñez Feijóo",
+        "articulo_wikipedia": "Alberto Núñez Feijóo",
+        "autor": "Partido Popular PP",
+        "licencia": "CC0",
+        "licencia_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:ALBERTO_N%C3%9A%C3%91EZ_FEIJ%C3%93O.jpg",
+        "fecha_original": "2025-05-14",
+        "es_archivo": true
+      }
+    },
+    {
+      "categoria": "Geopolítica y Conflictos Armados",
+      "antetitulo": "NEGOCIACIONES HUMANITARIAS Y HOSTILIDADES",
+      "titular": "Rusia y Ucrania acuerdan el canje de 1.400 prisioneros en Bielorrusia ante el riesgo de nuevos ataques",
+      "bajada": "Washington media la mayor liberación conjunta de capturados antes de Fin de Año, mientras bombardeos rusos causan cuatro muertos y nueve heridos en Zaporiyia.",
+      "que_paso": "Estados Unidos confirmó un acuerdo diplomático mediante el cual Rusia y Ucrania realizarán un canje de 1.400 prisioneros de guerra, entregando 700 retenidos cada parte los días 30 y 31 de diciembre a través de Bielorrusia. De forma paralela, ataques rusos con drones y proyectiles contra la ciudad de Zaporiyia provocaron al menos cuatro muertos y nueve heridos.",
+      "por_que": "El canje culminará el mayor intercambio de combatientes registrado en casi cinco años de conflicto bélico, totalizando 3.404 militares liberados, aunque el entendimiento humanitario no ha frenado los enfrentamientos armados en los centros urbanos próximos a la línea del frente.",
+      "antecedentes": "Las liberaciones acordadas coinciden con una seguidilla de ataques aéreos rusos contra infraestructuras energéticas de Ucrania, en vísperas de la segunda fase de tregua temporal programada con motivo de las celebraciones de Año Nuevo.",
+      "actores": "El presidente Volodímir Zelenski denunció que Moscú alista una nueva oleada de bombardeos masivos con misiles antes del cese el fuego, al tiempo que Donald Trump anunció el pacto humanitario a través de sus redes sociales destacando la mediación de Washington.",
+      "importancia": "El canje demuestra que la diplomacia humanitaria preserva cierta capacidad operativa mediante la facilitación estadounidense, a pesar de que la confrontación militar en tierra mantiene niveles extremos de violencia e incertidumbre.",
+      "consecuencias": "La ofensiva sobre Zaporiyia provocó víctimas civiles y destruyó edificaciones residenciales e industriales, mientras ambos ejércitos coordinan el transporte y las revisiones médicas de los prisioneros que regresarán a sus hogares antes de Año Nuevo.",
+      "que_observar": "Habrá que seguir la efectiva llegada de los 1.400 prisioneros a sus respectivos países y la verificación en el terreno de si ambas fuerzas armadas respetan la tregua pactada a partir del miércoles por la noche.",
+      "seguimiento": {
+        "proceso_id": "escalada-rusia-ucrania-2026",
+        "es_continuacion": true,
+        "antes_sabiamos": "Ucrania empleó misiles FP-7 contra objetivos en Rusia y las partes cruzaron denuncias tras el vencimiento de la primera tregua de 48 horas.",
+        "novedad": "Se anunció un canje mediado de 1.400 prisioneros para el 30 y 31 de diciembre en Bielorrusia, mientras bombardeos rusos causaron al menos cuatro muertos en Zaporiyia.",
+        "que_cambio": "Se acordó la liberación de 700 cautivos por bando previa a Año Nuevo, aunque persisten los ataques contra Zaporiyia y el riesgo de nuevos bombardeos.",
+        "incierto": "La efectividad del cese el fuego anunciado para Año Nuevo y la estabilidad del frente en el sur ucraniano.",
+        "proximo_hito": "La ejecución del canje de prisioneros los días 30 y 31 de diciembre y el inicio de la segunda fase de tregua."
+      },
+      "fuentes": [
+        {
+          "id": "F049",
+          "nombre": "France 24 (Español)",
+          "url": "https://www.france24.com/es/europa/20261229-rusia-y-ucrania-preparan-un-nuevo-intercambio-de-1-400-prisioneros-antes-de-fin-de-a%C3%B1o",
+          "titulo": "Rusia y Ucrania preparan un nuevo intercambio de 1.400 prisioneros antes de fin de año",
+          "publicado": "2026-12-29T18:09:59+00:00"
+        },
+        {
+          "id": "F052",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/ucrania-bombardeos-rusos-dejan-al-menos-cuatro-muertos-en-zaporiyia/a-80317097?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Ucrania: bombardeos rusos dejan al menos cuatro muertos en Zaporiyia",
+          "publicado": "2026-12-29T18:02:00+00:00"
+        },
+        {
+          "id": "F099",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/donald-trump-anuncia-nuevo-intercambio-de-prisioneros-en-ucrania/a-80316765?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Donald Trump anuncia nuevo intercambio de prisioneros en Ucrania",
+          "publicado": "2026-12-29T16:34:00+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "ancho": 1400,
+        "alto": 1814,
+        "descripcion": "Official portrait of Ukrainian President Volodymyr Zelenskyy.",
+        "articulo_wikipedia": "Volodymyr Zelenskyy",
+        "autor": "Press Service of the President of Ukraine",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelensky_2022_official_portrait_(cropped).jpg",
+        "fecha_original": "2022",
+        "es_archivo": true
+      }
+    }
+  ],
+  "otras_noticias": [
+    {
+      "categoria": "Tecnología",
+      "titular": "Los líderes de la inteligencia artificial comparecerán ante el Congreso de EE. UU.",
+      "explicacion": "Los principales directores ejecutivos del sector de inteligencia artificial, entre ellos Dario Amodei de Anthropic, Sundar Pichai de Google, Mark Zuckerberg de Meta y Elon Musk, comparecerán el 9 de febrero ante la Cámara de Representantes estadounidense para declarar sobre seguridad y riesgos tecnológicos.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F006",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/national/2026/12/leaders-of-top-ai-companies-are-set-to-testify-before-congress-in-february-as-security-fears-grow/",
+          "titulo": "Leaders of top AI companies are set to testify before Congress in February as security fears grow",
+          "publicado": "2026-12-29T18:40:49+00:00"
+        },
+        {
+          "id": "F045",
+          "nombre": "Financial Times (World)",
+          "url": "https://www.ft.com/content/95cdc2e7-8a9b-42e8-a7fa-c4ef2da41c7c?syn-25a6b1a6=1",
+          "titulo": "Tech CEOs to testify in Democrats’ first big hearing on AI safety",
+          "publicado": "2026-12-29T18:15:47+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Geopolítica",
+      "titular": "Finlandia refuerza sus defensas tras disculpas de Moscú por un misil",
+      "explicacion": "Tras interceptar un misil ruso, Finlandia aprobó la compra de un sistema avanzado de radar para detección de drones por 85 millones de dólares. En paralelo, el presidente finlandés, Alexander Stubb, reveló que Vladímir Putin le ofreció disculpas por el proyectil derribado.",
+      "proceso_id": "incursion-misil-ruso-finlandia",
+      "fuentes": [
+        {
+          "id": "F095",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+          "titulo": "Finland's president tells BBC how Putin apologised for downed Russian missile",
+          "publicado": "2026-12-29T16:44:33+00:00"
+        },
+        {
+          "id": "F112",
+          "nombre": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss",
+          "titulo": "Finland boosts air defences after shooting down Russian missile",
+          "publicado": "2026-12-29T15:53:32+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Internacional",
+      "titular": "Mongolia entroniza a un menor como líder budista frente al recelo chino",
+      "explicacion": "Mongolia entronizó formalmente como nuevo líder budista a un niño de 11 años nacido en Estados Unidos, identificado como A. Altannar y avalado por el Dalái Lama. La ceremonia suscitó críticas de Pekín, que objeta el respaldo del dirigente tibetano en asuntos religiosos regionales.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F076",
+          "nombre": "NPR (World)",
+          "url": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism",
+          "titulo": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
+          "publicado": "2026-12-29T17:36:55+00:00"
+        },
+        {
+          "id": "F138",
+          "nombre": "DW (English)",
+          "url": "https://www.dw.com/en/an-11-year-old-takes-mongolia-s-highest-buddhist-throne/a-80314543?maca=en-rss-en-all-1573-rdf",
+          "titulo": "An 11-year-old takes Mongolia's highest Buddhist throne",
+          "publicado": "2026-12-29T14:14:00+00:00"
+        },
+        {
+          "id": "F157",
+          "nombre": "El País (Internacional)",
+          "url": "https://elpais.com/internacional/2026-12-29/mongolia-entroniza-a-un-nino-de-11-anos-como-lider-budista-espiritual.html",
+          "titulo": "Mongolia entroniza a un niño de 11 años como líder budista espiritual",
+          "publicado": "2026-12-29T12:39:39+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Oriente Medio",
+      "titular": "Trump afirma controlar el estrecho de Ormuz e Irán exige condiciones",
+      "explicacion": "Donald Trump sostuvo que Estados Unidos tiene bajo «control total» el estrecho de Ormuz tras los ataques a decenas de navíos iniciados a mediados de diciembre. Por su parte, Teherán cuestionó la voluntad de diálogo de la Casa Blanca y supeditó conversaciones al cumplimiento de sus exigencias.",
+      "proceso_id": "conflicto-eeuu-iran-ormuz",
+      "fuentes": [
+        {
+          "id": "F156",
+          "nombre": "CNBC (World)",
+          "url": "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html",
+          "titulo": "Trump says U.S. has 'total control' of Hormuz as Iran questions Washington's commitment to talks",
+          "publicado": "2026-12-29T13:00:11+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Organismos internacionales",
+      "titular": "La falta de fondos obliga al PMA a reducir raciones en Sudán",
+      "explicacion": "El Programa Mundial de Alimentos de la ONU debió recortar la asistencia alimentaria a 900.000 personas en el devastado territorio de Sudán durante el último mes debido a un déficit financiero. La agencia advirtió de que la reducción castiga a zonas en inminente riesgo de hambruna.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F165",
+          "nombre": "UN News",
+          "url": "https://news.un.org/feed/view/en/story/2026/12/1169086",
+          "titulo": "Sudan: WFP reaches fewer people as funding falls short",
+          "publicado": "2026-12-29T12:00:00+00:00"
+        }
+      ]
+    }
+  ],
+  "el_mundo_conectado": {
+    "titulo": "Tensión geopolítica, diplomacia pragmática y reconfiguración de equilibrios institucionales",
+    "hechos": [
+      "Estados Unidos atacó instalaciones militares en La Habana, desencadenando una sesión de emergencia en la ONU sobre la legalidad internacional del ataque.",
+      "Alberto Núñez Feijóo recibió el encargo formal de formar Gobierno en España tras asegurar el respaldo de los 52 diputados de Vox.",
+      "Rusia y Ucrania acordaron el canje de 1.400 prisioneros de guerra antes de Año Nuevo mientras continúan los bombardeos en Zaporiyia."
+    ],
+    "analisis": [
+      "La acción militar unilateral de Estados Unidos en el puerto de La Habana ha reactivado las tensiones geopolíticas continentales y ha trasladado la controversia sobre el uso de la fuerza al Consejo de Seguridad de las Naciones Unidas. La advertencia del secretario general António Guterres sobre la estricta observancia del derecho internacional refleja la persistente fragilidad de los marcos multilaterales frente a intervenciones de fuerza unilaterales, un factor que incrementa la volatilidad institucional y la incertidumbre en la región del Caribe.",
+      "En Europa Oriental, la mediación diplomática para el canje masivo de prisioneros demuestra la existencia de canales operativos de negociación entre las partes en conflicto, aunque la continuidad de las ofensivas aéreas sobre infraestructuras de Zaporiyia dificulta traducir entendimientos de carácter humanitario en un cese el fuego duradero. Simultáneamente, la alternancia política en España tras la nominación formal de Alberto Núñez Feijóo abre un periodo de recomposición gubernamental que impactará en la gobernanza fiscal y en la representación española ante las cumbres de la Unión Europea."
+    ],
+    "escenarios": [
+      "Es posible que el endurecimiento de la fricción diplomática en el Caribe complique la coordinación multilateral en organismos internacionales y altere las previsiones de riesgo en las rutas comerciales regionales.",
+      "Un eventual incremento de los ataques aéreos sobre infraestructura urbana en Ucrania podría comprometer el cumplimiento de los acuerdos de tregua proyectados para el periodo festivo posterior al canje de detenidos."
+    ]
+  },
+  "que_hay_que_seguir": [
+    {
+      "fecha": "2026-12-30",
+      "evento": "Ejecución del canje de 1.400 prisioneros entre Rusia y Ucrania",
+      "relevancia": "Constituye la mayor liberación conjunta de combatientes en casi cinco años de conflicto, testeando la viabilidad de la mediación estadounidense en el terreno.",
+      "fuentes": [
+        {
+          "id": "F049",
+          "nombre": "France 24 (Español)",
+          "url": "https://www.france24.com/es/europa/20261229-rusia-y-ucrania-preparan-un-nuevo-intercambio-de-1-400-prisioneros-antes-de-fin-de-a%C3%B1o",
+          "titulo": "Rusia y Ucrania preparan un nuevo intercambio de 1.400 prisioneros antes de fin de año",
+          "publicado": "2026-12-29T18:09:59+00:00"
+        },
+        {
+          "id": "F099",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/donald-trump-anuncia-nuevo-intercambio-de-prisioneros-en-ucrania/a-80316765?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Donald Trump anuncia nuevo intercambio de prisioneros en Ucrania",
+          "publicado": "2026-12-29T16:34:00+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "2027-01-03",
+      "evento": "Inicio del nuevo periodo de sesiones en el Congreso de Estados Unidos",
+      "relevancia": "Marcará el traspaso de mando parlamentario y determinará la capacidad de la oposición para discutir límites presupuestarios a las recientes operaciones militares.",
+      "fuentes": [
+        {
+          "id": "F009",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/national/2026/12/the-latest-un-to-hold-emergency-meeting-over-us-attack-on-cuba/",
+          "titulo": "The Latest: US faces criticism at UN over Cuba strike but Security Council takes no action",
+          "publicado": "2026-12-29T18:39:56+00:00"
+        },
+        {
+          "id": "F181",
+          "nombre": "NPR (Politics)",
+          "url": "https://www.npr.org/2026/12/29/nx-s1-6068146/what-the-first-muslim-u-s-senator-will-mean-to-these-american-muslims",
+          "titulo": "What the first Muslim U.S. senator will mean to these American Muslims",
+          "publicado": "2026-12-29T10:00:00+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "2027-01-12",
+      "evento": "Debate de investidura parlamentaria de Alberto Núñez Feijóo en España",
+      "relevancia": "Definirá la articulación del nuevo Gobierno tras la alianza entre el Partido Popular y Vox, antes de la cumbre de la Unión Europea en Bruselas.",
+      "fuentes": [
+        {
+          "id": "F030",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/national/2026/12/spains-king-nominates-feijoo-for-prime-minister-after-wrapping-up-political-consultations/",
+          "titulo": "Spain’s king nominates Feijóo for prime minister after wrapping up political consultations",
+          "publicado": "2026-12-29T18:31:04+00:00"
+        },
+        {
+          "id": "F106",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/españa-alberto-núñez-feijóo-recibe-el-encargo-de-formar-gobierno/a-80316509?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "España: Alberto Núñez Feijóo recibe el encargo de formar gobierno",
+          "publicado": "2026-12-29T16:15:00+00:00"
+        },
+        {
+          "id": "F126",
+          "nombre": "DW (English)",
+          "url": "https://www.dw.com/en/spain-s-king-felipe-asks-conservative-leader-feijoo-to-form-government/a-80316036?maca=en-rss-en-all-1573-rdf",
+          "titulo": "Spain's King Felipe asks conservative leader Feijoo to form government",
+          "publicado": "2026-12-29T15:07:00+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "2027-02-09",
+      "evento": "Comparecencia de ejecutivos de inteligencia artificial ante el Congreso estadounidense",
+      "relevancia": "Evaluará las políticas de seguridad y la regulación del sector tecnológico con los testimonios de los máximos responsables de Anthropic, Google, Meta y Elon Musk.",
+      "fuentes": [
+        {
+          "id": "F006",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/national/2026/12/leaders-of-top-ai-companies-are-set-to-testify-before-congress-in-february-as-security-fears-grow/",
+          "titulo": "Leaders of top AI companies are set to testify before Congress in February as security fears grow",
+          "publicado": "2026-12-29T18:40:49+00:00"
+        },
+        {
+          "id": "F045",
+          "nombre": "Financial Times (World)",
+          "url": "https://www.ft.com/content/95cdc2e7-8a9b-42e8-a7fa-c4ef2da41c7c?syn-25a6b1a6=1",
+          "titulo": "Tech CEOs to testify in Democrats’ first big hearing on AI safety",
+          "publicado": "2026-12-29T18:15:47+00:00"
+        }
+      ]
+    }
+  ],
+  "washington_y_alrededores": {
+    "noticias_dmv": [
+      {
+        "tema": "Infraestructura y emergencias",
+        "titular": "Declaran estado de emergencia en Virginia por cortes de energía",
+        "resumen": "La gobernadora de Virginia, Abigail Spanberger, declaró el estado de emergencia tras un fuerte temporal invernal que dejó a más de 175.000 clientes sin suministro eléctrico en el estado, mientras las cuadrillas trabajan para reestablecer el servicio en la región afectada.",
+        "fuentes": [
+          {
+            "id": "F028",
+            "nombre": "WTOP",
+            "url": "https://wtop.com/national/2026/12/monster-storms-take-aim-at-california-with-huge-amounts-of-rain-and-snow-possible/",
+            "titulo": "Monster storms take aim at California with huge amounts of rain and snow possible",
+            "publicado": "2026-12-29T18:33:49+00:00"
+          }
+        ]
+      }
+    ],
+    "en_el_barrio": [
+      {
+        "zona": "Chevy Chase",
+        "detalle": "El tramo de Chevy Chase Lake Terrace en el paso superior cerrará alrededor del 11 de enero debido a los trabajos de construcción de la Línea Morada. Las autoridades locales informaron que la medida permitirá continuar las obras del tren ligero en la zona.",
+        "fuentes": [
+          {
+            "id": "F090",
+            "nombre": "Bethesda Today",
+            "url": "https://bethesdamagazine.com/2026/12/29/purple-line-roadway-closures-testing-new-year/",
+            "titulo": "Purple Line roadway closures, testing coming to MoCo in the new year",
+            "publicado": "2026-12-29T16:48:33+00:00"
+          }
+        ]
+      }
+    ]
+  },
+  "rincon_millonario": {
+    "resumen": "Actualidad de River Plate marcada por la preparación de partidos amistosos internacionales y novedades en el mercado de pases que involucran tanto al plantel principal como a exjugadores del club en el exterior.",
+    "items": [
+      {
+        "protagonista": "Alex Arce",
+        "estado": "Rumor",
+        "titular": "Interés por el delantero Alex Arce",
+        "detalle": "Sebastián Peratta, director deportivo de Independiente Rivadavia, confirmó que River Plate mantiene conversaciones por el atacante Alex Arce. El delantero paraguayo, máximo goleador de la última Copa Libertadores, figura como una opción relevante para reforzar el plantel conducido por Leonardo Ponzio.",
+        "fuentes": [
+          {
+            "id": "F082",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-alex-arce-mercado-pases-independiente-rivadavia_0_9nZ8JkOONJ.html",
+            "titulo": "La postura de Independiente Rivadavia ante el interés de River por Alex Arce: \"Quizá es lo que le falte...\"",
+            "publicado": "2026-12-29T17:26:00+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Franco Mastantuono",
+        "estado": "Confirmado",
+        "titular": "Conversaciones entre Fiorentina y Real Madrid",
+        "detalle": "El director deportivo de la Fiorentina, Fabio Paratici, confirmó diálogos con el Real Madrid sobre la situación de Franco Mastantuono. El directivo explicó que la permanencia del joven mediocampista en el club italiano está condicionada a su conformidad con el proyecto futbolístico.",
+        "fuentes": [
+          {
+            "id": "F229",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/28/la-contundente-frase-de-un-directivo-de-fiorentina-sobre-el-futuro-de-franco-mastantuono-en-medio-de-las-charlas-con-el-real-madrid/",
+            "titulo": "La contundente frase de un directivo de Fiorentina sobre el futuro de Franco Mastantuono en medio de las charlas con el Real Madrid",
+            "publicado": "2026-12-28T13:47:34+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Julián Álvarez",
+        "estado": "Confirmado",
+        "titular": "Respaldo del vestuario a Julián Álvarez",
+        "detalle": "Marcos Llorente elogió la conducta y el profesionalismo de Julián Álvarez en el Atlético de Madrid. El volante destacó que el delantero cordobés es un compañero ejemplar en el vestuario y que su rendimiento ha comenzado a recuperarse de forma positiva tras un tramo exigente.",
+        "fuentes": [
+          {
+            "id": "F219",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/28/la-contundente-defensa-de-una-figura-del-atletico-de-madrid-a-julian-alvarez-tras-su-frustrada-venta-al-barcelona-es-maravilloso/",
+            "titulo": "La contundente defensa de una figura del Atlético de Madrid a Julián Álvarez tras su frustrada venta al Barcelona: “Es maravilloso”",
+            "publicado": "2026-12-28T21:56:46+00:00"
+          }
+        ]
+      }
+    ]
+  },
+  "diccionario_contextual": [
+    {
+      "termino": "Consejo de Seguridad",
+      "categoria": "Institución",
+      "definicion": "Organo principal de la ONU responsable de mantener la paz y la seguridad internacional, el cual debatio de emergencia los recientes ataques aereos de Estados Unidos en La Habana."
+    },
+    {
+      "termino": "Congreso de los Diputados",
+      "categoria": "Institución",
+      "definicion": "Camara baja del Parlamento de Espana encargada de albergar el debate de investidura de Alberto Nunez Feijoo fijado para mediados de enero tras los comicios generales."
+    },
+    {
+      "termino": "Partido Popular",
+      "categoria": "Organización política",
+      "definicion": "Partido politico conservador espanol cuyo lider, Alberto Nunez Feijoo, fue propuesto para formar Gobierno tras lograr una mayoria absoluta combinada en el hemiciclo."
+    },
+    {
+      "termino": "Vox",
+      "categoria": "Organización política",
+      "definicion": "Formacion politica espanola de derecha cuya alianza con el Partido Popular resulta clave para asegurar los escaños necesarios en la investidura presidencial."
+    },
+    {
+      "termino": "Zaporiyia",
+      "categoria": "Región",
+      "definicion": "Ciudad y oblast ucraniano golpeado por recientes bombardeos rusos con drones y proyectiles que dejaron multiples victimas civiles en medio del conflicto armado."
+    },
+    {
+      "termino": "Bielorrusia",
+      "categoria": "Región",
+      "definicion": "Pais europeo que sirve como territorio geografico de transito para concretar el importante canje de 1.400 prisioneros de guerra acordado entre Rusia y Ucrania."
+    },
+    {
+      "termino": "estrecho de Ormuz",
+      "categoria": "Término geopolítico",
+      "definicion": "Paso maritimo estrategico para el transporte mundial de petroleo que, segun Washington, se encuentra bajo control estadounidense tras ataques a multiples navios."
+    },
+    {
+      "termino": "Programa Mundial de Alimentos",
+      "categoria": "Institución",
+      "definicion": "Organizacion de la ONU que debio recortar drásticamente su asistencia alimentaria en Sudan debido a un severo deficit financiero que agrava el riesgo de hambruna."
+    },
+    {
+      "termino": "Cortes Generales",
+      "categoria": "Institución",
+      "definicion": "Organo legislativo bicameral de Espana constituido por los partidos politicos tras las recientes elecciones anticipadas de noviembre."
+    },
+    {
+      "termino": "Congreso estadounidense",
+      "categoria": "Institución",
+      "definicion": "Poder legislativo de Estados Unidos ante el cual compareceran proximamente destacados directivos de empresas lideres en inteligencia artificial para debatir seguridad."
+    }
+  ],
+  "control_calidad": {
+    "modelo": "gemini-3.5-flash, gemini-3.8-flash",
+    "bloques": {
+      "grandes": {
+        "correcciones": 2,
+        "intentos": 3,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-29T13:56:14-05:00"
+      },
+      "otras": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-29T14:00:19-05:00"
+      },
+      "local": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.5-flash",
+        "aprobado": "2026-12-29T14:07:45-05:00"
+      },
+      "sintesis": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.5-flash",
+        "aprobado": "2026-12-29T14:13:38-05:00"
+      }
+    },
+    "llamadas_gemini": 12,
+    "ejecuciones": 1,
+    "avisos": [
+      "Edición extensa: 2500 palabras (objetivo 1.200–1.500). Condensa C, F y G y acorta frases sin perder hechos."
+    ],
+    "elementos_retirados": [
+      "noticias_dmv[0] «Metro ofrecerá viajes gratuitos y horario extendido por Nochevieja»: cifras no presentes en las fuentes citadas: ['0']. Elimínalas o cita la fuente que las contiene.",
+      "noticias_dmv[1] «Washington D.C. registra marcada disminución en la cifra anual de homi»: el texto no coincide con las fuentes citadas ['F109'] (no comparten nombres propios suficientes). Cita las fuentes correctas o corrige el texto.",
+      "Verificación de datos — rincon_millonario[1]: «El cuerpo técnico liderado por Leonardo Ponzio confirmó un partido amistoso frente a Peñarol de Montevideo» → La fuente señala que fue Peñarol (el club uruguayo) quien confirmó el encuentro y por iniciativa suya, no el cuerpo técnico de River Plate ni Leonardo Ponzio. (contradicha). Corrige según las fuentes citadas o elimina la afirmación."
+    ],
+    "noticias_en_lote": 230,
+    "verificacion": "mecánica + verificador independiente por afirmación"
+  },
+  "correcciones": []
+}

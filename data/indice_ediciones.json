@@ -1,7 +1,20 @@
 {
-  "ultima_edicion": "2026-12-28",
-  "total_ediciones": 27,
+  "ultima_edicion": "2026-12-29",
+  "total_ediciones": 28,
   "ediciones": [
+    {
+      "fecha": "2026-12-29",
+      "fecha_legible": "Martes, 29 de diciembre de 2026",
+      "numero_edicion": 28,
+      "publicado": "2026-12-29T14:14:01-05:00",
+      "titular_principal": "La ONU debate el ataque de EE. UU. a Cuba mientras Washington defiende la ofensiva ante el rechazo global",
+      "titulares": [
+        "La ONU debate el ataque de EE. UU. a Cuba mientras Washington defiende la ofensiva ante el rechazo global",
+        "El rey Felipe VI nombra a Alberto Núñez Feijóo candidato a la presidencia del Gobierno de España",
+        "Rusia y Ucrania acuerdan el canje de 1.400 prisioneros en Bielorrusia ante el riesgo de nuevos ataques"
+      ],
+      "archivo": "data/ediciones/2026-12-29.json"
+    },
     {
       "fecha": "2026-12-28",
       "fecha_legible": "Lunes, 28 de diciembre de 2026",

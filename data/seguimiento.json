@@ -3,7 +3,7 @@
     "la-derecha-alcanza-la-mayoria-absoluta-y-provoca-l": {
       "titulo": "La derecha alcanza la mayoría absoluta y provoca la dimisión de Pedro Sánchez",
       "primera_fecha": "2026-11-30",
-      "ultima_fecha": "2026-12-23",
+      "ultima_fecha": "2026-12-29",
       "estado": "activo",
       "historial": [
         {
@@ -46,9 +46,20 @@
             "https://www.france24.com/es/europa/20261223-espa%C3%B1a-conforma-el-nuevo-poder-legislativo-con-el-pp-y-vox-a-la-cabeza",
             "https://www.france24.com/es/video/20261223-informe-desde-madrid-cayetana-%C3%A1lvarez-de-toledo-es-la-nueva-presidenta-del-congreso-de-espa%C3%B1a"
           ]
+        },
+        {
+          "fecha": "2026-12-29",
+          "edicion": 28,
+          "titular": "El rey Felipe VI nombra a Alberto Núñez Feijóo candidato a la presidencia del Gobierno de España",
+          "resumen": "El rey Felipe VI encargó a Alberto Núñez Feijóo la formación de Gobierno y se fijó el debate de investidura para el 12 y 13 de enero de 2027.",
+          "fuentes": [
+            "https://wtop.com/national/2026/12/spains-king-nominates-feijoo-for-prime-minister-after-wrapping-up-political-consultations/",
+            "https://www.dw.com/es/españa-alberto-núñez-feijóo-recibe-el-encargo-de-formar-gobierno/a-80316509?maca=spa-rss-sp-all-1122-xml-mrss",
+            "https://www.dw.com/en/spain-s-king-felipe-asks-conservative-leader-feijoo-to-form-government/a-80316036?maca=en-rss-en-all-1573-rdf"
+          ]
         }
       ],
-      "proximo_hito": "La sesión de constitución de las nuevas Cortes Generales el 23 de diciembre y el debate de investidura del nuevo Gobierno."
+      "proximo_hito": "El debate y la votación de investidura en el Congreso de los Diputados el 12 y 13 de enero de 2027."
     },
     "el-tribunal-de-apelacion-ratifica-la-condena-de-ci": {
       "titulo": "El Tribunal de Apelación ratifica la condena de cinco años de prisión para Nicolas Sarkozy",
@@ -306,10 +317,21 @@
             "https://www.dw.com/es/fiscalía-polaca-confirma-caída-de-dron-ruso-en-el-sureste-del-país/a-80300425?maca=spa-rss-sp-all-1122-xml-mrss",
             "https://elpais.com/internacional/2026-12-26/cazas-polacos-interceptan-un-avion-militar-ruso-en-aguas-internacionales-del-baltico.html"
           ]
+        },
+        {
+          "fecha": "2026-12-29",
+          "edicion": 28,
+          "titular": "Rusia y Ucrania acuerdan el canje de 1.400 prisioneros en Bielorrusia ante el riesgo de nuevos ataques",
+          "resumen": "Se anunció un canje mediado de 1.400 prisioneros para el 30 y 31 de diciembre en Bielorrusia, mientras bombardeos rusos causaron al menos cuatro muertos en Zaporiyia.",
+          "fuentes": [
+            "https://www.france24.com/es/europa/20261229-rusia-y-ucrania-preparan-un-nuevo-intercambio-de-1-400-prisioneros-antes-de-fin-de-a%C3%B1o",
+            "https://www.dw.com/es/ucrania-bombardeos-rusos-dejan-al-menos-cuatro-muertos-en-zaporiyia/a-80317097?maca=spa-rss-sp-all-1122-xml-mrss",
+            "https://www.dw.com/es/donald-trump-anuncia-nuevo-intercambio-de-prisioneros-en-ucrania/a-80316765?maca=spa-rss-sp-all-1122-xml-mrss"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-27",
-      "proximo_hito": "El inicio de la segunda fase de tregua de 48 horas programada del 31 de diciembre al 2 de enero."
+      "ultima_fecha": "2026-12-29",
+      "proximo_hito": "La ejecución del canje de prisioneros los días 30 y 31 de diciembre y el inicio de la segunda fase de tregua."
     },
     "supremo-eeuu-segunda-enmienda": {
       "titulo": "El Tribunal Supremo de Estados Unidos evalúa la constitucionalidad de las prohibiciones a los fusiles semiautomáticos",
@@ -736,9 +758,18 @@
             "https://www.npr.org/2026/12/21/g-s1-160662/gop-led-congress-tackles-its-last-priorities-and-israels-protests-turn-violent",
             "https://www.npr.org/2026/12/20/nx-s1-6081483/a-surge-of-productivity-in-the-senate-as-unified-republican-control-of-washington-ends"
           ]
+        },
+        {
+          "fecha": "2026-12-29",
+          "edicion": 28,
+          "titular": "Trump afirma controlar el estrecho de Ormuz e Irán exige condiciones",
+          "resumen": "Donald Trump sostuvo que Estados Unidos tiene bajo «control total» el estrecho de Ormuz tras los ataques a decenas de navíos iniciados a mediados de diciembre. Por su parte, Teherán cuestionó la voluntad de diálogo de la Casa Blanca y supeditó conversaciones al cumplimiento de sus exigencias.",
+          "fuentes": [
+            "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-21",
+      "ultima_fecha": "2026-12-29",
       "proximo_hito": "El inicio de sesiones del nuevo Congreso en enero con mayoría demócrata y el debate sobre los límites legales al financiamiento militar."
     },
     "ataque-separatista-reko-diq": {
@@ -1542,9 +1573,19 @@
             "https://www.dw.com/en/putin-apologizes-to-finland-for-russian-missile-incursion/a-80309654?maca=en-rss-en-all-1573-rdf",
             "https://www.dw.com/es/putin-promete-que-no-se-repetirá-un-incidente-como-el-de-finlandia/a-80309587?maca=spa-rss-sp-all-1122-xml-mrss"
           ]
+        },
+        {
+          "fecha": "2026-12-29",
+          "edicion": 28,
+          "titular": "Finlandia refuerza sus defensas tras disculpas de Moscú por un misil",
+          "resumen": "Tras interceptar un misil ruso, Finlandia aprobó la compra de un sistema avanzado de radar para detección de drones por 85 millones de dólares. En paralelo, el presidente finlandés, Alexander Stubb, reveló que Vladímir Putin le ofreció disculpas por el proyectil derribado.",
+          "fuentes": [
+            "https://www.bbc.co.uk/news/videos/c64gg0w0x2j3o?at_medium=RSS&at_campaign=rss",
+            "https://www.aljazeera.com/news/2026/12/29/finland-boosts-air-defences-after-shooting-down-russian-missile?traffic_source=rss"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-28",
+      "ultima_fecha": "2026-12-29",
       "proximo_hito": "El informe pericial definitivo de las fuerzas armadas finlandesas sobre los fragmentos balísticos examinados."
     },
     "retorno-sheikh-hasina-bangladesh": {
@@ -1635,11 +1676,23 @@
             "https://www.dw.com/es/ataques-de-ee-uu-contra-cuba-claves-para-entender-lo-ocurrido/a-80309659?maca=spa-rss-sp-all-1122-xml-mrss",
             "https://www.bbc.com/mundo/articles/ck622q1qq5p5o?at_medium=RSS&at_campaign=rss"
           ]
+        },
+        {
+          "fecha": "2026-12-29",
+          "edicion": 28,
+          "titular": "La ONU debate el ataque de EE. UU. a Cuba mientras Washington defiende la ofensiva ante el rechazo global",
+          "resumen": "El Consejo de Seguridad de la ONU concluyó una reunión de emergencia donde António Guterres calificó los ataques de violación al derecho internacional.",
+          "fuentes": [
+            "https://wtop.com/national/2026/12/the-latest-un-to-hold-emergency-meeting-over-us-attack-on-cuba/",
+            "https://wtop.com/national/2026/12/critics-around-the-globe-rebuke-us-attack-on-cuba-as-trump-seeks-to-reassert-american-dominance/",
+            "https://www.lanacion.com.ar/el-mundo/estados-unidos-ataco-a-cuba-en-vivo-la-habana-rompio-relaciones-con-washington-y-trump-no-descarto-nid29122026/",
+            "https://www.dw.com/es/tanto-rusia-como-china-muestran-su-apoyo-a-cuba/a-80317028?maca=spa-rss-sp-all-1122-xml-mrss"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-28",
-      "proximo_hito": "El traspaso de mando en el Congreso de Estados Unidos el 3 de enero, donde la bancada demócrata buscará limitar los fondos para acciones bélicas."
+      "ultima_fecha": "2026-12-29",
+      "proximo_hito": "El traspaso de mando parlamentario en el Congreso de Estados Unidos previsto para el 3 de enero de 2027."
     }
   },
-  "ultima_actualizacion": "2026-12-28"
+  "ultima_actualizacion": "2026-12-29"
 }
