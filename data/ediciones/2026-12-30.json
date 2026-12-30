@@ -1,0 +1,574 @@
+{
+  "version_esquema": 2,
+  "fecha": "2026-12-30",
+  "fecha_legible": "Miércoles, 30 de diciembre de 2026",
+  "numero_edicion": 29,
+  "publicado": "2026-12-30T13:56:51-05:00",
+  "cierre_informativo": "2026-12-30T13:25-05:00",
+  "palabras": 2474,
+  "tiempo_lectura_min": 12,
+  "el_mundo_hoy": {
+    "resumen_ejecutivo": "La jornada internacional está marcada por la profundización de la tensión en el Caribe, donde Cuba rechazó las exigencias de Washington y la administración estadounidense advirtió con desviar deportaciones de cubanos hacia terceros países. En Europa oriental, Rusia y Ucrania canjearon 700 prisioneros de guerra bajo mediación bilateral previa a una tregua festiva, pese a nuevos bombardeos sobre Kiev. En el ámbito corporativo, la matriz de Snapchat acordó un desembolso de hasta 500 millones de dólares para zanjar demandas por adicción en menores, consolidando el escrutinio sobre plataformas digitales.",
+    "puntos_clave": [
+      "Díaz-Canel ratificó que Cuba no cederá ante Washington mientras EE. UU. amenaza con deportar inmigrantes cubanos a África o Sudamérica.",
+      "Moscú y Kiev intercambiaron 700 prisioneros de guerra con mediación de Estados Unidos y Emiratos Árabes Unidos en vísperas de una tregua de 48 horas.",
+      "Snap Inc. aceptó pagar hasta 500 millones de dólares para cerrar litigios estatales por diseño adictivo y falta de protección a menores.",
+      "Irán atribuyó a Israel la muerte selectiva de dos científicos tras una detonación en las inmediaciones de Teherán.",
+      "Turquía inició el retiro de sus baterías rusas S-400 para desbloquear la adquisición de cazas F-35 estadounidenses."
+    ]
+  },
+  "tres_grandes_noticias": [
+    {
+      "categoria": "GEOPOLÍTICA",
+      "antetitulo": "ESCALADA EN EL CARIBE",
+      "titular": "Díaz-Canel rechaza someterse a Washington mientras Estados Unidos amenaza con deportar cubanos a África",
+      "bajada": "La Habana niega que sus drones fueran una amenaza bélica y rechaza ceder ante la presión de la Casa Blanca.",
+      "que_paso": "El presidente cubano, Miguel Díaz-Canel, afirmó que su país no se arrodillará ante Estados Unidos tras el ataque contra un astillero en La Habana. En simultáneo, Washington advirtió de que enviará a inmigrantes cubanos hacia África o Sudamérica si la isla no reactiva las repatriaciones directas.",
+      "por_que": "La Habana suspendió las devoluciones migratorias tras romper relaciones diplomáticas en respuesta al bombardeo. Frente a ello, la administración estadounidense decidió no tolerar la permanencia de indocumentados con orden judicial de expulsión y buscar terceros países para su traslado.",
+      "antecedentes": "Donald Trump justificó la operación militar alegando la destrucción de un supuesto arsenal de drones y misiles. El gobierno cubano calificó la acusación de infundada, asegurando que las instalaciones albergaban talleres civiles y aparatos comerciales sin ninguna capacidad bélica.",
+      "actores": "Díaz-Canel encabeza la resistencia política cubana, mientras que en Washington el funcionario migratorio Tom Homan defiende las expulsiones forzosas. Por su parte, socios europeos como Alemania cuestionaron que la incursión militar se ajuste al derecho internacional.",
+      "importancia": "El conflicto agrava la inestabilidad en el Caribe y abre un foco de discordia jurídica entre Estados Unidos y sus aliados tradicionales sobre el uso unilateral de la fuerza.",
+      "consecuencias": "La interrupción de las vías consulares encarece la gestión migratoria norteamericana y profundiza las penurias sociales en la isla antillana, que afronta un mayor aislamiento exterior.",
+      "que_observar": "Resta observar los debates en foros multilaterales y la postura que adopte el nuevo Congreso estadounidense ante la escalada en el Caribe.",
+      "seguimiento": {
+        "proceso_id": "tension-eeuu-cuba",
+        "es_continuacion": true,
+        "antes_sabiamos": "EE. UU. realizó un bombardeo defensivo sobre el puerto de La Habana y Cuba rompió lazos diplomáticos.",
+        "novedad": "Díaz-Canel declaró que la isla no se arrodillará ante Washington y EE. UU. amenazó con deportar cubanos a África o Sudamérica.",
+        "que_cambio": "La parálisis diplomática se extiende a la política migratoria y a la disputa sobre la legalidad internacional de la ofensiva.",
+        "incierto": "Si Washington ejecutará los desvíos migratorios hacia terceros países y la postura final de los aliados de la OTAN.",
+        "proximo_hito": "El traspaso de mando parlamentario en el Congreso de Estados Unidos previsto para el 3 de enero de 2027."
+      },
+      "fuentes": [
+        {
+          "id": "F023",
+          "nombre": "Clarín (Lo último)",
+          "url": "https://www.clarin.com/mundo/estados-unidos-deportara-inmigrantes-cubanos-paises-habana-niega-recibirlos_0_LkzL9s1Wzs.html",
+          "titulo": "Estados Unidos deportará inmigrantes cubanos a otros países si La Habana se niega a recibirlos",
+          "publicado": "2026-12-30T18:09:36+00:00"
+        },
+        {
+          "id": "F027",
+          "nombre": "La Nación (Argentina)",
+          "url": "https://www.lanacion.com.ar/estados-unidos/diaz-canel-arremetio-contra-milei-y-aseguro-que-cuba-no-se-arrodillara-ante-estados-unidos-nid30122026/",
+          "titulo": "Díaz-Canel arremetió contra Milei y aseguró que Cuba no se arrodillará ante Estados Unidos",
+          "publicado": "2026-12-30T18:06:00+00:00"
+        },
+        {
+          "id": "F098",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+          "titulo": "Cuba 'will not kneel before the empire', President Díaz-Canel says",
+          "publicado": "2026-12-30T16:12:12+00:00"
+        },
+        {
+          "id": "F125",
+          "nombre": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/30/germany-questions-legality-of-us-strikes-on-cuba?traffic_source=rss",
+          "titulo": "Germany questions legality of US strikes on Cuba",
+          "publicado": "2026-12-30T15:02:12+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Miguel_Diaz-Canel_on_July_7%2C_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "ancho": 1400,
+        "alto": 1859,
+        "descripcion": "Miguel Diaz-Canel, the First Secretary of the Communist Party of Cuba since 2021",
+        "articulo_wikipedia": "Miguel Díaz-Canel",
+        "autor": "El divo de placetas",
+        "licencia": "CC BY-SA 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:Miguel_Diaz-Canel_on_July_7,_2025_(cropped).jpg",
+        "fecha_original": "2025-07-07",
+        "es_archivo": true
+      }
+    },
+    {
+      "categoria": "CONFLICTO INTERNACIONAL",
+      "antetitulo": "GUERRA EN UCRANIA",
+      "titular": "Moscú y Kiev completan el intercambio de 700 prisioneros tras una oleada de ataques cruzados",
+      "bajada": "El canje mediado por Washington y los Emiratos Árabes se ejecuta en vísperas de una breve tregua de Año Nuevo.",
+      "que_paso": "Rusia y Ucrania intercambiaron 700 prisioneros de guerra, a razón de 350 soldados por cada bando, en una operación realizada en la frontera de Bielorrusia. El canje coincidió con una oleada de ataques que causó cortes de luz y agua en Kiev y decenas de víctimas en la región rusa de Kursk.",
+      "por_que": "La liberación responde a un acuerdo mediado por Estados Unidos y los Emiratos Árabes Unidos para aliviar la situación de los cautivos antes del fin de año, pactado de forma previa a una breve tregua festiva de 48 horas.",
+      "antecedentes": "Pese a los contactos bilaterales sobre temas humanitarios, la confrontación armada continúa en niveles de alta intensidad. Las fuerzas rusas han concentrado sus proyectiles sobre la infraestructura básica urbana, mientras Ucrania ha respondido con incursiones de drones sobre localidades fronterizas.",
+      "actores": "El presidente ucraniano Volodymyr Zelenskyy y el diputado David Arajamia confirmaron la entrega de soldados y un próximo canje de 500 efectivos adicionales, mientras que Donald Trump declaró tener la impresión de que Vladímir Putin desea alcanzar la paz.",
+      "importancia": "El proceso demuestra que los canales de negociación humanitaria siguen funcionando de manera pragmática y logran resultados concretos al margen de los bombardeos mutuos sobre zonas pobladas.",
+      "consecuencias": "La recuperación de combatientes eleva la moral interna de ambos contendientes, pero la destrucción de redes energéticas en Kiev amplía la emergencia de suministros para miles de civiles durante el invierno.",
+      "que_observar": "Habrá que vigilar el respeto a la tregua de Año Nuevo y la concreción del canje adicional previsto para el 7 de enero.",
+      "seguimiento": {
+        "proceso_id": "escalada-rusia-ucrania-2026",
+        "es_continuacion": true,
+        "antes_sabiamos": "Moscú y Kiev negociaron un canje masivo de prisioneros mediado en Bielorrusia tras episodios de ataques balísticos.",
+        "novedad": "Se ejecutó la primera fase con la liberación de 700 prisioneros en total, con un anuncio de 500 adicionales para enero.",
+        "que_cambio": "El acuerdo humanitario avanza según lo previsto a pesar de los severos bombardeos cruzados previos al cese al fuego.",
+        "incierto": "La sostenibilidad del alto el fuego festivo frente a las continuas violaciones denunciadas por ambos bandos.",
+        "proximo_hito": "La ejecución de la segunda fase de intercambio de 350 prisioneros el 31 de diciembre y el inicio de la tregua."
+      },
+      "fuentes": [
+        {
+          "id": "F045",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/world/2026/12/russia-hits-ukrainian-military-and-energy-sites-ahead-of-pow-swap-and-brief-ceasefire/",
+          "titulo": "Russia and Ukraine swap more prisoners despite mutual attacks and before brief ceasefire begins",
+          "publicado": "2026-12-30T17:55:20+00:00"
+        },
+        {
+          "id": "F057",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/cm4gg0113lwwo?at_medium=RSS&at_campaign=rss",
+          "titulo": "Russia and Ukraine carry out deadly strikes ahead of new year ceasefire",
+          "publicado": "2026-12-30T17:46:28+00:00"
+        },
+        {
+          "id": "F087",
+          "nombre": "France 24 (Español)",
+          "url": "https://www.france24.com/es/europa/20261230-rusia-y-ucrania-intercambian-700-prisioneros-mientras-intensifican-sus-ataques-antes-de-la-tregua",
+          "titulo": "Rusia y Ucrania intercambian 700 prisioneros, mientras intensifican sus ataques antes de la tregua",
+          "publicado": "2026-12-30T16:30:12+00:00"
+        },
+        {
+          "id": "F111",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/trump-habló-con-putin-y-parece-querer-terminar-la-guerra-en-ucrania/a-80322514?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Trump habló con Putin y parece querer terminar la guerra en Ucrania",
+          "publicado": "2026-12-30T15:39:00+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "ancho": 1400,
+        "alto": 1814,
+        "descripcion": "Official portrait of Ukrainian President Volodymyr Zelenskyy.",
+        "articulo_wikipedia": "Volodymyr Zelenskyy",
+        "autor": "Press Service of the President of Ukraine",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelensky_2022_official_portrait_(cropped).jpg",
+        "fecha_original": "2022",
+        "es_archivo": true
+      }
+    },
+    {
+      "categoria": "TECNOLOGÍA Y REGULACIÓN",
+      "antetitulo": "REGULACIÓN DIGITAL EN EE. UU.",
+      "titular": "Snap pacta pagar hasta 500 millones de dólares para cerrar demandas por adicción digital en menores",
+      "bajada": "La propietaria de Snapchat limitará el tiempo de uso e incorporará controles parentales tras un acuerdo judicial.",
+      "que_paso": "La firma Snap Inc., dueña de Snapchat, acordó pagar hasta 500 millones de dólares en Estados Unidos para resolver demandas que la acusaban de diseñar su aplicación para provocar adicción en menores de edad y engañar sobre sus estándares de seguridad.",
+      "por_que": "Las investigaciones estatales señalaron que la red social aplicó prácticas destinadas a retener a los jóvenes de forma nociva, desatendiendo los riesgos para su bienestar psicológico y las alertas sobre la seguridad de los usuarios adolescentes.",
+      "antecedentes": "El acuerdo llega cuatro meses después de que Meta pactara el pago de más de 18.000 millones de dólares por litigios similares, en un contexto en el que rivales como TikTok también enfrentaron procesos legales por adicción digital.",
+      "actores": "Zachary Briers, director jurídico de Snap Inc., confirmó la adopción de salvaguardas técnicas y mayor supervisión parental, tras las acciones judiciales coordinadas por los fiscales estatales para frenar los abusos en la red social.",
+      "importancia": "La resolución profundiza la presión regulatoria sobre la industria tecnológica, obligando a las plataformas a modificar sus modelos operativos para priorizar la protección infantil frente a las mecánicas de retención algorítmica.",
+      "consecuencias": "Snapchat aplicará límites de uso diario de 90 minutos a menores, restringirá notificaciones nocturnas, prohibirá filtros cosméticos a menores de 18 años y reforzará la verificación de edad y el control paterno en los chats.",
+      "que_observar": "Convendrá observar la aplicación práctica de estas herramientas a partir del 1 de febrero de 2027 y la posible adhesión de nuevos estados.",
+      "seguimiento": {
+        "proceso_id": "acuerdo-snapchat-seguridad-menores",
+        "es_continuacion": false,
+        "antes_sabiamos": "",
+        "novedad": "Snap acuerda pagar hasta 500 millones de dólares y fijar restricciones a adolescentes tras el pacto con decenas de estados.",
+        "que_cambio": "Las redes sociales aceleran la adopción de controles de pantalla y verificaciones obligatorias por la vía de acuerdos judiciales.",
+        "incierto": "La adopción de medidas homogéneas a escala nacional si competidores como TikTok no equiparan los límites de uso.",
+        "proximo_hito": "La entrada en vigor de los nuevos parámetros de seguridad en Snapchat fijada para el 1 de febrero de 2027."
+      },
+      "fuentes": [
+        {
+          "id": "F030",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+          "titulo": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+          "publicado": "2026-12-30T18:02:06+00:00"
+        },
+        {
+          "id": "F043",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/snapchat-llega-a-un-acuerdo-en-el-caso-por-adicción-a-redes-sociales/a-80323095?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Snapchat llega a un acuerdo en el caso por adicción a redes sociales",
+          "publicado": "2026-12-30T17:57:00+00:00"
+        }
+      ]
+    }
+  ],
+  "otras_noticias": [
+    {
+      "categoria": "Oriente Medio",
+      "titular": "Irán atribuye a Israel el asesinato de dos científicos cerca de Teherán",
+      "explicacion": "Las autoridades iraníes acusaron a Israel de estar tras una explosión cerca de Teherán que causó la muerte de dos personas y heridas a varias. El suceso fue calificado como un asesinato selectivo, acompañado del arresto de un grupo armado de saboteadores.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F084",
+          "nombre": "Financial Times (World)",
+          "url": "https://www.ft.com/content/f2d9760e-312f-456b-bc14-cfa251d2a426?syn-25a6b1a6=1",
+          "titulo": "Iran accuses Israel of assassinating scientist",
+          "publicado": "2026-12-30T16:46:02+00:00"
+        },
+        {
+          "id": "F086",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/irán-afirma-que-israel-estuvo-detrás-del-asesinato-de-dos-científicos/a-80322882?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Irán afirma que Israel estuvo detrás del asesinato de dos científicos",
+          "publicado": "2026-12-30T16:33:00+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Geopolítica",
+      "titular": "Turquía retira sus misiles rusos S-400 para facilitar la compra de cazas F-35 estadounidenses",
+      "explicacion": "Ankara comenzó el retiro del sistema de defensa antiaérea de fabricación rusa con el objetivo de resolver la fricción diplomática con Washington. La medida busca desbloquear la compra de aviones de combate F-35 para la Fuerza Aérea turca tras años de discrepancias bilaterales.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F145",
+          "nombre": "Financial Times (World)",
+          "url": "https://www.ft.com/content/dbfcb8c8-cc6e-4e2b-8559-e4dfa7d7841e?syn-25a6b1a6=1",
+          "titulo": "Turkey removes Russian missiles in bid to secure US F-35 jets",
+          "publicado": "2026-12-30T12:36:22+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "América Latina",
+      "titular": "México despliega fuerzas especiales en Sinaloa ante el repunte de la violencia entre cárteles",
+      "explicacion": "El Gobierno encabezado por Claudia Sheinbaum envió unos 100 efectivos del ejército mexicano al estado de Sinaloa para frenar una ola de enfrentamientos entre facciones criminales. La violencia reciente ha dejado más de 20 víctimas mortales en medio de disputas territoriales dentro de la región.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F051",
+          "nombre": "France 24 (Español)",
+          "url": "https://www.france24.com/es/video/20261230-m%C3%A9xico-despliega-fuerzas-especiales-ante-la-ola-de-violencia-en-sinaloa",
+          "titulo": "México despliega fuerzas especiales ante la ola de violencia en Sinaloa",
+          "publicado": "2026-12-30T17:52:22+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Economía de América Latina",
+      "titular": "El boliviano registra la mayor depreciación global en 2026 ante una severa crisis económica",
+      "explicacion": "La divisa de Bolivia finaliza el año como la moneda más devaluada del mundo, marcando el fin de un periodo de estabilidad financiera. La inflación ascendente y la recesión imponen un complejo panorama para la gestión del nuevo presidente Rodrigo Paz.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F067",
+          "nombre": "BBC Mundo",
+          "url": "https://www.bbc.com/mundo/articles/cq0mmznynl1lo?at_medium=RSS&at_campaign=rss",
+          "titulo": "Por qué la moneda de Bolivia fue la que más se depreció en el mundo en 2026 (y qué revela sobre la economía del país)",
+          "publicado": "2026-12-30T17:30:49+00:00"
+        }
+      ]
+    }
+  ],
+  "el_mundo_conectado": {
+    "titulo": "Pragmatismo transaccional, gasto defensivo y tensión fiscal en el tablero global",
+    "hechos": [
+      "Turquía inició la retirada de los misiles antiaéreos rusos S-400 para facilitar la compra de aviones de combate estadounidenses F-35.",
+      "Rusia y Ucrania completaron un intercambio de 700 prisioneros con mediación de Washington y Abu Dabi antes de una tregua temporal.",
+      "La crisis entre Estados Unidos y Cuba escaló a represalias migratorias y discrepancias jurídicas con socios europeos tras el bombardeo en La Habana."
+    ],
+    "analisis": [
+      "La reactivación de canales transaccionales —evidenciada en el retiro turco de misiles rusos para acceder a cazas estadounidenses y en los canjes humanitarios entre Moscú y Kiev— ilustra una diplomacia pragmática orientada a negociaciones directas. Sin embargo, este modelo convive con el uso unilateral de la fuerza militar en el Caribe, una dinámica que profundiza las fricciones jurídicas con aliados tradicionales y perpetúa la volatilidad geopolítica.",
+      "Desde una óptica de finanzas públicas, la proliferación de focos de inestabilidad impone severas rigideces presupuestarias en las economías centrales. Los mayores requerimientos de gasto en defensa y seguridad fronteriza complican los esfuerzos de consolidación fiscal, en un entorno donde los costos de financiamiento soberano permanecen elevados ante expectativas de tasas de interés restrictivas durante un período más prolongado.",
+      "Para los mercados emergentes vulnerables, la transmisión resulta inmediata y gravosa. Fenómenos como la fuerte depreciación del boliviano y la aceleración inflacionaria demuestran la fragilidad de los marcos macroeconómicos ante perturbaciones externas, reduciendo la recaudación real, encareciendo el servicio de la deuda externa y estrechando al mínimo el margen de maniobra fiscal de las autoridades."
+    ],
+    "escenarios": [
+      "Un endurecimiento de las medidas de expulsión hacia terceros países podría abrir controversias legales internacionales y sobrecostos operativos para las finanzas federales de Estados Unidos.",
+      "La convergencia de canales de negociación pragmáticos en Europa del Este podría estabilizar las treguas temporales, facilitando acuerdos humanitarios adicionales sin garantizar una distensión definitiva.",
+      "La persistencia de presiones devaluatorias e inflación en emisores emergentes podría forzar ajustes fiscales contractivos para contener la pérdida de reservas y el riesgo de insolvencia."
+    ]
+  },
+  "que_hay_que_seguir": [
+    {
+      "fecha": "2026-12-31",
+      "evento": "Inicio de la tregua de Año Nuevo e intercambio complementario de prisioneros entre Rusia y Ucrania",
+      "relevancia": "La pausa de 48 horas pondrá a prueba la viabilidad de los canales diplomáticos mediados por Washington y Abu Dabi tras intensos bombardeos recíprocos.",
+      "fuentes": [
+        {
+          "id": "F045",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/world/2026/12/russia-hits-ukrainian-military-and-energy-sites-ahead-of-pow-swap-and-brief-ceasefire/",
+          "titulo": "Russia and Ukraine swap more prisoners despite mutual attacks and before brief ceasefire begins",
+          "publicado": "2026-12-30T17:55:20+00:00"
+        },
+        {
+          "id": "F087",
+          "nombre": "France 24 (Español)",
+          "url": "https://www.france24.com/es/europa/20261230-rusia-y-ucrania-intercambian-700-prisioneros-mientras-intensifican-sus-ataques-antes-de-la-tregua",
+          "titulo": "Rusia y Ucrania intercambian 700 prisioneros, mientras intensifican sus ataques antes de la tregua",
+          "publicado": "2026-12-30T16:30:12+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "2027-01-19",
+      "evento": "Partido amistoso entre River Plate e Inter Miami en el estadio Monumental de Buenos Aires",
+      "relevancia": "El encuentro marcará el inicio competitivo del año para el club argentino ante el conjunto estadounidense liderado por Lionel Messi, con alta demanda de localidades.",
+      "fuentes": [
+        {
+          "id": "F046",
+          "nombre": "Olé (River Plate)",
+          "url": "https://www.ole.com.ar/river-plate/river-plate-lionel-messi-inter-miami-amistoso-monumental-venta-entradas_0_rRIDFZUvKT.html",
+          "titulo": "Furor por ver a River y a Messi en el Monumental: qué sector queda disponible en medio de la preventa",
+          "publicado": "2026-12-30T17:54:39+00:00"
+        },
+        {
+          "id": "F225",
+          "nombre": "Infobae (Deportes)",
+          "url": "https://www.infobae.com/deportes/2026/12/29/river-plate-abre-otra-etapa-de-venta-de-entradas-para-el-esperado-amistoso-ante-el-inter-miami-de-lionel-messi-en-el-monumental/",
+          "titulo": "River Plate abre otra etapa de venta de entradas para el esperado amistoso ante el Inter Miami de Lionel Messi en el Monumental",
+          "publicado": "2026-12-29T15:41:14+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "2027-02-01",
+      "evento": "Entrada en vigor de las nuevas salvaguardas de seguridad para menores en Snapchat",
+      "relevancia": "La red social comenzará a aplicar un tope de pantalla diario de noventa minutos y controles parentales reforzados tras resolver litigios con fiscales estatales estadounidenses.",
+      "fuentes": [
+        {
+          "id": "F025",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/national/2026/12/snap-to-pay-states-350-million-and-strengthen-teen-safety-measures-on-snapchat/",
+          "titulo": "Snap to pay states $350 million and strengthen teen safety measures on Snapchat",
+          "publicado": "2026-12-30T18:07:37+00:00"
+        },
+        {
+          "id": "F030",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+          "titulo": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+          "publicado": "2026-12-30T18:02:06+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "Sin fecha confirmada",
+      "evento": "Comparecencia de directores ejecutivos de inteligencia artificial ante el Congreso de Estados Unidos",
+      "relevancia": "La Comisión de Energía y Comercio convocará a líderes tecnológicos clave para evaluar riesgos algorítmicos, marcando la agenda legislativa de la nueva mayoría demócrata en febrero.",
+      "fuentes": [
+        {
+          "id": "F213",
+          "nombre": "CNBC (World)",
+          "url": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+          "titulo": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+          "publicado": "2026-12-29T21:53:43+00:00"
+        }
+      ]
+    }
+  ],
+  "washington_y_alrededores": {
+    "noticias_dmv": [
+      {
+        "tema": "Transporte público",
+        "titular": "Metro aumentará las frecuencias en cuatro líneas a partir del domingo",
+        "resumen": "La Autoridad de Tránsito del Área Metropolitana de Washington anunció que desde el domingo reducirá los tiempos de espera fuera de horas pico y nocturnas en las líneas Naranja, Plateada, Azul y Roja, brindando frecuencias de diez minutos o menos en varias rutas clave.",
+        "fuentes": [
+          {
+            "id": "F020",
+            "nombre": "WTOP",
+            "url": "https://wtop.com/transportation/2026/12/metro-riders-to-see-shorter-wait-times-on-the-orange-silver-blue-and-red-lines-in-january/",
+            "titulo": "Metro riders to see shorter wait times on the Orange, Silver, Blue and Red lines in January",
+            "publicado": "2026-12-30T18:10:10+00:00"
+          }
+        ]
+      },
+      {
+        "tema": "Infraestructura y recreación",
+        "titular": "NOVA Parks prohíbe las bicicletas eléctricas de alta velocidad en el sendero W&OD",
+        "resumen": "La autoridad NOVA Parks actualizó la normativa para el sendero Washington & Old Dominion, prohibiendo motocicletas eléctricas y bicicletas eléctricas Clase 3 a lo largo de sus 45 millas de recorrido, mientras mantiene permitidos los modelos de Clase 1 y 2 regulados a 20 mph.",
+        "fuentes": [
+          {
+            "id": "F085",
+            "nombre": "ARLnow",
+            "url": "https://www.arlnow.com/2026/12/30/as-e-bike-rules-change-on-wod-trail-enforcement-remains-a-challenge/",
+            "titulo": "As e-bike rules change on W&OD Trail, enforcement remains a challenge",
+            "publicado": "2026-12-30T16:45:47+00:00"
+          }
+        ]
+      }
+    ],
+    "en_el_barrio": [
+      {
+        "zona": "Friendship Heights / Chevy Chase",
+        "detalle": "La revista Bethesda Magazine destacó al Chevy Chase Athletic Club, ubicado en el piso 18 del edificio Barlow en Friendship Heights (5454 Wisconsin Ave., Chevy Chase), resaltando su superficie de 20.000 pies cuadrados y su extenso programa de squash para la comunidad.",
+        "fuentes": [
+          {
+            "id": "F036",
+            "nombre": "Bethesda Today",
+            "url": "https://bethesdamagazine.com/article/gyms/",
+            "titulo": "From Bethesda Magazine: 16 places to stay fit in Montgomery County",
+            "publicado": "2026-12-30T18:00:00+00:00"
+          }
+        ]
+      }
+    ]
+  },
+  "rincon_millonario": {
+    "resumen": "El receso estival de River Plate deja definiciones sobre el plantel con la confirmación de la salida de Fausto Vera, mientras exfutbolistas del club como Claudio Echeverri en Portugal, Franco Mastantuono en Italia y Fernando Cavenaghi en Uruguay concentran la atención internacional.",
+    "items": [
+      {
+        "protagonista": "Franco Mastantuono",
+        "estado": "Rumor",
+        "titular": "Interés de Napoli y Como por Mastantuono ante su situación en Fiorentina",
+        "detalle": "Ante los escasos minutos y el desacuerdo táctico con Paolo Vanoli en la Fiorentina, Real Madrid contempla interrumpir la cesión del atacante de 19 años para buscarle mayor rodaje en Italia, escenario que despertó el interés concreto tanto de Napoli como de Como.",
+        "fuentes": [
+          {
+            "id": "F219",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/29/el-cambio-de-club-que-puede-modificar-la-situacion-de-franco-mastantuono-en-la-seleccion-argentina/",
+            "titulo": "El cambio de club que puede modificar la situación de Franco Mastantuono en la selección argentina",
+            "publicado": "2026-12-29T19:38:10+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Claudio Echeverri",
+        "estado": "Confirmado",
+        "titular": "Echeverri asiste en el triunfo clásico del Benfica",
+        "detalle": "El exfutbolista de River aportó una asistencia para Gianluca Prestianni en la victoria 3-1 del Benfica frente al Sporting de Lisboa en el Estadio Da Luz. La destacada actuación individual del volante argentino permitió consolidar la remontada del conjunto encarnado en la liga portuguesa.",
+        "fuentes": [
+          {
+            "id": "F207",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/29/la-asistencia-del-diablito-echeverri-y-el-gol-de-gianluca-prestianni-en-la-victoria-del-benfica-en-el-clasico-frente-al-sporting-lisboa/",
+            "titulo": "La asistencia del Diablito Echeverri y el gol de Gianluca Prestianni en la victoria del Benfica en el clásico frente al Sporting Lisboa",
+            "publicado": "2026-12-29T23:27:37+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Fausto Vera",
+        "estado": "Confirmado",
+        "titular": "Fausto Vera no continuará en River y despierta sondeos de Independiente",
+        "detalle": "El volante concluirá su préstamo el 31 de diciembre y deberá retornar al Atlético Mineiro tras no ejecutarse su opción de compra en River. El director deportivo de Independiente, Damián Albil, confirmó el interés por el mediocampista, aunque admitió dificultades económicas para concretar la operación.",
+        "fuentes": [
+          {
+            "id": "F123",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/independiente/faustovera-independiente-interesa-river-damianalbil-buen-jugador-mercadodepases_0_8bg0lPnnoI.html",
+            "titulo": "El futbolista que no seguirá en River e interesa en Independiente: \"Es un muy buen jugador\"",
+            "publicado": "2026-12-30T15:09:20+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Fernando Cavenaghi",
+        "estado": "Confirmado",
+        "titular": "Cavenaghi renunció a sus cargos directivos en Racing de Montevideo",
+        "detalle": "El exgoleador de River presentó su renuncia como presidente y director deportivo de la SAD del club uruguayo debido a motivos personales. Cavenaghi concluye una etapa iniciada en 2021, que incluyó el ascenso a la máxima categoría y la obtención de su primer título oficial en Primera.",
+        "fuentes": [
+          {
+            "id": "F120",
+            "nombre": "Clarín (Deportes)",
+            "url": "https://www.clarin.com/deportes/fernando-cavenaghi-renuncio-racing-montevideo-negocio-bayern-munich-hectareas-estadio-propio-maldonado_0_xTchgPZHPi.html",
+            "titulo": "Fernando Cavenaghi renunció a Racing de Montevideo: del negocio con el Bayern Múnich a las cinco hectáreas para un estadio propio en Maldonado",
+            "publicado": "2026-12-30T15:17:20+00:00"
+          }
+        ]
+      }
+    ]
+  },
+  "diccionario_contextual": [
+    {
+      "termino": "Snap Inc.",
+      "categoria": "Institución",
+      "definicion": "Empresa matriz propietaria de la red social Snapchat, la cual acordó un millonario pago para resolver demandas judiciales relacionadas con la adicción digital en menores."
+    },
+    {
+      "termino": "S-400",
+      "categoria": "Término militar",
+      "definicion": "Sistema de defensa antiaérea de fabricación rusa que Turquía comenzó a retirar para destrabar la adquisición de cazas F-35 estadounidenses."
+    },
+    {
+      "termino": "F-35",
+      "categoria": "Término militar",
+      "definicion": "Modelo de avión de combate avanzado de fabricación estadounidense cuya compra por parte de Turquía quedó desbloqueada tras retirar sistemas rusos."
+    },
+    {
+      "termino": "OTAN",
+      "categoria": "Institución",
+      "definicion": "Organización del Tratado del Atlántico Norte, cuyos aliados tradicionales observan con preocupación y debate la legalidad de las recientes incursiones militares."
+    },
+    {
+      "termino": "Emiratos Árabes Unidos",
+      "categoria": "Región",
+      "definicion": "País de Oriente Medio que participó en labores de mediación diplomática junto a Washington para concretar el intercambio de prisioneros entre Rusia y Ucrania."
+    },
+    {
+      "termino": "Bielorrusia",
+      "categoria": "Región",
+      "definicion": "Nación de Europa oriental en cuya frontera se llevó a cabo el canje físico de los setecientos prisioneros de guerra entre los ejércitos ruso y ucraniano."
+    },
+    {
+      "termino": "Kursk",
+      "categoria": "Región",
+      "definicion": "Región rusa fronteriza mencionada en la noticia debido a que sufrió una oleada de ataques y enfrentamientos en el contexto del conflicto bélico actual."
+    },
+    {
+      "termino": "Meta",
+      "categoria": "Institución",
+      "definicion": "Corporación tecnológica propietaria de plataformas como Facebook e Instagram, citada por haber alcanzado un acuerdo económico previo por litigios de adicción."
+    },
+    {
+      "termino": "TikTok",
+      "categoria": "Institución",
+      "definicion": "Red social de origen asiático que también ha enfrentado procesos legales y presión regulatoria en Estados Unidos por el diseño adictivo destinado a jóvenes."
+    },
+    {
+      "termino": "boliviano",
+      "categoria": "Concepto económico",
+      "definicion": "Moneda oficial de Bolivia, la cual registró la mayor depreciación global durante el año 2026 en medio de una severa crisis inflacionaria y recesiva."
+    },
+    {
+      "termino": "Sinaloa",
+      "categoria": "Región",
+      "definicion": "Estado mexicano donde el gobierno federal desplegó un centenar de efectivos militares para frenar una ola de violencia desatada por disputas entre cárteles."
+    },
+    {
+      "termino": "Congreso estadounidense",
+      "categoria": "Institución",
+      "definicion": "Poder legislativo de Estados Unidos que enfrenta debates sobre la escalada en el Caribe y próximas comparecencias regulatorias sobre inteligencia artificial."
+    }
+  ],
+  "control_calidad": {
+    "modelo": "gemini-3.5-flash, gemini-3.8-flash",
+    "bloques": {
+      "grandes": {
+        "correcciones": 1,
+        "intentos": 2,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-30T13:33:55-05:00"
+      },
+      "otras": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.5-flash",
+        "aprobado": "2026-12-30T13:42:38-05:00"
+      },
+      "local": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-30T13:48:03-05:00"
+      },
+      "sintesis": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-30T13:56:45-05:00"
+      }
+    },
+    "llamadas_gemini": 9,
+    "ejecuciones": 1,
+    "avisos": [
+      "Edición extensa: 2480 palabras (objetivo 1.200–1.500). Condensa C, F y G y acorta frases sin perder hechos.",
+      "Sin fotografía libre y pertinente para «Snap pacta pagar hasta 500 millones de dólares para cerrar d»."
+    ],
+    "elementos_retirados": [
+      "otras_noticias[1] «El grupo japonés SMFG toma el control de Yes Bank en India por 5.700 m»: cifras no presentes en las fuentes citadas: ['5700']. Elimínalas o cita la fuente que las contiene.",
+      "otras_noticias[2] «Alemania acusa a Rusia de tramar un sabotaje contra un fabricante de c»: el texto no coincide con las fuentes citadas ['F154'] (no comparten nombres propios suficientes). Cita las fuentes correctas o corrige el texto.",
+      "noticias_dmv[2] «Celebraciones familiares de Año Nuevo anticipadas en The Yards»: cifras no presentes en las fuentes citadas: ['0', '13']. Elimínalas o cita la fuente que las contiene.",
+      "en_el_barrio[0] «La Comisión Asesora Vecinal 3F confirmó una reunión presencial el miér»: cifras no presentes en las fuentes citadas: ['19']. Elimínalas o cita la fuente que las contiene."
+    ],
+    "noticias_en_lote": 230,
+    "verificacion": "mecánica + verificador independiente por afirmación"
+  },
+  "correcciones": []
+}

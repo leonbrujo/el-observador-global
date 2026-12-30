@@ -1,7 +1,20 @@
 {
-  "ultima_edicion": "2026-12-29",
-  "total_ediciones": 28,
+  "ultima_edicion": "2026-12-30",
+  "total_ediciones": 29,
   "ediciones": [
+    {
+      "fecha": "2026-12-30",
+      "fecha_legible": "Miércoles, 30 de diciembre de 2026",
+      "numero_edicion": 29,
+      "publicado": "2026-12-30T13:56:51-05:00",
+      "titular_principal": "Díaz-Canel rechaza someterse a Washington mientras Estados Unidos amenaza con deportar cubanos a África",
+      "titulares": [
+        "Díaz-Canel rechaza someterse a Washington mientras Estados Unidos amenaza con deportar cubanos a África",
+        "Moscú y Kiev completan el intercambio de 700 prisioneros tras una oleada de ataques cruzados",
+        "Snap pacta pagar hasta 500 millones de dólares para cerrar demandas por adicción digital en menores"
+      ],
+      "archivo": "data/ediciones/2026-12-30.json"
+    },
     {
       "fecha": "2026-12-29",
       "fecha_legible": "Martes, 29 de diciembre de 2026",
