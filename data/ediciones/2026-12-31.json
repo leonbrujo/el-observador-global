@@ -1,0 +1,591 @@
+{
+  "version_esquema": 2,
+  "fecha": "2026-12-31",
+  "fecha_legible": "Jueves, 31 de diciembre de 2026",
+  "numero_edicion": 30,
+  "publicado": "2026-12-31T13:56:56-05:00",
+  "cierre_informativo": "2026-12-31T13:39-05:00",
+  "palabras": 2460,
+  "tiempo_lectura_min": 12,
+  "el_mundo_hoy": {
+    "resumen_ejecutivo": "La jornada de fin de año queda marcada por la intensificación de las fricciones geopolíticas y comerciales. Donald Trump evalúa reanudar ataques contra Irán, provocando un salto superior al 5% en el crudo y elevando el bono del Tesoro estadounidense a diez años por encima del 5,1%. En paralelo, Washington promulgó un arancel del 15% al cobre refinado y vetó vehículos chinos por quince años. Entretanto, Rusia y Ucrania activaron una tregua de 48 horas y canjearon 700 prisioneros con mediación estadounidense, completando la repatriación de 1.400 combatientes en la semana.",
+    "puntos_clave": [
+      "Trump sopesa retomar operaciones militares contra Irán, impulsando el petróleo más de un 5% y el rendimiento del Tesoro a diez años sobre el 5,1%.",
+      "Estados Unidos fija un gravamen del 15% a las importaciones de cobre refinado desde 2027, con un alza al 30% prevista para 2028.",
+      "Moscú y Kiev aplican un alto el fuego de 48 horas y liberan a 350 prisioneros por bando bajo mediación de la Casa Blanca.",
+      "Washington prohíbe por al menos quince años la importación y venta de vehículos vinculados a China y otros países rivales.",
+      "Concluye el mandato de la misión de cascos azules de la ONU en el sur de Líbano tras casi medio siglo de despliegue."
+    ]
+  },
+  "tres_grandes_noticias": [
+    {
+      "categoria": "Geopolítica",
+      "antetitulo": "Guerra en Ucrania",
+      "titular": "Moscú y Kiev activan una tregua de Año Nuevo e intercambian otros 700 prisioneros",
+      "bajada": "El segundo cese al fuego de las festividades permite la liberación de 350 soldados por bando en Bielorrusia bajo mediación de Washington.",
+      "que_paso": "Rusia y Ucrania iniciaron una tregua de 48 horas por Año Nuevo y canjearon 700 prisioneros de guerra adicionales en Bielorrusia, a razón de 350 combatientes por bando, en una operación negociada con mediación de Estados Unidos.",
+      "por_que": "El acuerdo busca generar confianza mutua para desatascar las conversaciones de paz estancadas, aprovechando el receso de fin de año impulsado por gestiones diplomáticas directas entre Washington, Moscú y Kiev.",
+      "antecedentes": "La invasión rusa cumplirá cinco años en febrero en un virtual estancamiento estratégico. Tras una tregua navideña, este traspaso completa un ciclo de 1.400 militares liberados en la semana y eleva a 3.400 los soldados repatriados durante el mes.",
+      "actores": "Vladímir Putin y Volodímir Zelenski autorizaron las liberaciones mientras sus mandos denuncian violaciones al alto el fuego; enviados de Estados Unidos auspiciaron el entendimiento, y Bielorrusia facilitó el aterrizaje de aeronaves y el cruce fronterizo en Gómel.",
+      "importancia": "Representa el mayor canje de cautivos desde el inicio de la invasión y demuestra que subsisten canales de entendimiento pragmático, pese a la persistencia del fuego de artillería, los ataques con drones y el recelo mutuo.",
+      "consecuencias": "La entrega alivia el drama de cientos de familias, pero no disipa la tensión militar ni frena el gasto bélico. Los daños a la infraestructura energética y las bajas civiles continúan presionando los presupuestos y la asistencia exterior.",
+      "que_observar": "El cumplimiento de la tregua hasta la noche del 1 de enero y los preparativos para un canje de 500 prisioneros hacia la Navidad ortodoxa.",
+      "seguimiento": {
+        "proceso_id": "escalada-rusia-ucrania-2026",
+        "es_continuacion": true,
+        "antes_sabiamos": "Ambos bandos habían pactado un canje escalonado de prisioneros para fin de año tras la tregua navideña.",
+        "novedad": "Entró en vigor un alto el fuego de 48 horas y se liberaron 350 militares por bando en Bielorrusia bajo mediación de Washington.",
+        "que_cambio": "Se completó la entrega de 1.400 prisioneros en la semana, consolidando el mayor canje desde el inicio de la invasión.",
+        "incierto": "La sostenibilidad del cese de hostilidades ante reportes de violaciones en el frente y ataques en Járkov.",
+        "proximo_hito": "La tercera tregua y un intercambio adicional de 500 prisioneros previstos para la Navidad ortodoxa en enero."
+      },
+      "fuentes": [
+        {
+          "id": "F052",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/world/2026/12/russia-and-ukraine-enter-2-day-new-year-ceasefire-set-to-swap-more-prisoners/",
+          "titulo": "Russia and Ukraine enter 2-day New Year’s ceasefire and swap hundreds more prisoners",
+          "publicado": "2026-12-31T17:40:29+00:00"
+        },
+        {
+          "id": "F113",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+          "titulo": "Russia and Ukraine swap hundreds more prisoners as new year ceasefire under way",
+          "publicado": "2026-12-31T14:55:56+00:00"
+        },
+        {
+          "id": "F142",
+          "nombre": "DW (English)",
+          "url": "https://www.dw.com/en/russia-ukraine-exchange-350-pows-each-in-latest-swap/a-80325254?maca=en-rss-en-all-1573-rdf",
+          "titulo": "Russia, Ukraine exchange 350 POWs each in latest swap",
+          "publicado": "2026-12-31T12:27:00+00:00"
+        },
+        {
+          "id": "F145",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/pese-a-violar-la-tregua-rusia-y-ucrania-intercambian-350-prisioneros/a-80325268?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Pese a violar la tregua: Rusia y Ucrania intercambian 350 prisioneros",
+          "publicado": "2026-12-31T12:18:00+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Volodymyr_Zelensky_2022_official_portrait_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "ancho": 1400,
+        "alto": 1814,
+        "descripcion": "Official portrait of Ukrainian President Volodymyr Zelenskyy.",
+        "articulo_wikipedia": "Volodymyr Zelenskyy",
+        "autor": "Press Service of the President of Ukraine",
+        "licencia": "CC BY 4.0",
+        "licencia_url": "https://creativecommons.org/licenses/by/4.0",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:Volodymyr_Zelensky_2022_official_portrait_(cropped).jpg",
+        "fecha_original": "2022",
+        "es_archivo": true
+      }
+    },
+    {
+      "categoria": "Oriente Próximo",
+      "antetitulo": "Tensión en el golfo Pérsico",
+      "titular": "Trump evalúa nuevos ataques contra Irán y desata un repunte del petróleo y de la deuda soberana",
+      "bajada": "El crudo avanza más de un 5% y el rendimiento del bono a diez años supera el 5,1% tras advertir Teherán que sus tropas están preparadas.",
+      "que_paso": "Los precios del crudo subieron más del 5% y el rendimiento del bono del Tesoro estadounidense a diez años superó el 5,1%, tras reportarse que Donald Trump evalúa reanudar operaciones de combate contra Irán.",
+      "por_que": "La Casa Blanca analiza retomar bombardeos ante la falta de avances en las negociaciones de paz y los crecientes ataques iraníes contra buques comerciales en el estrecho de Ormuz, según reportaron medios en Washington.",
+      "antecedentes": "El conflicto regional se intensificó en febrero con la muerte de Alí Jamenei en un ataque militar. El acuerdo preliminar de junio para reabrir el estrecho colapsó rápidamente tras la reanudación de los ataques y el bloqueo naval estadounidense.",
+      "actores": "Trump evaluó la ofensiva con sus asesores de seguridad nacional; en Teherán, el ministro de Asuntos Exteriores, Abás Araqchí, replicó que las fuerzas armadas iraníes están preparadas ante cualquier nueva agresión de Washington.",
+      "importancia": "La posibilidad de una ofensiva militar reaviva la volatilidad en el mercado energético internacional, amenaza rutas neurálgicas del comercio marítimo y endurece las condiciones de crédito global al empujar la rentabilidad de la deuda soberana.",
+      "consecuencias": "El crudo Brent trepó a 89,46 dólares y el West Texas Intermediate alcanzó 81,12 dólares por barril, lastrando a Wall Street. El encarecimiento del financiamiento soberano añade presiones fiscales a las economías que enfrentan elevados vencimientos de deuda.",
+      "que_observar": "La decisión ejecutiva de la Casa Blanca sobre el reinicio de bombardeos y las medidas defensivas o de represalia militar que despliegue Teherán en Ormuz.",
+      "seguimiento": {
+        "proceso_id": "conflicto-eeuu-iran-ormuz",
+        "es_continuacion": true,
+        "antes_sabiamos": "Washington sostenía tener bajo control el estrecho de Ormuz mientras Teherán condicionaba eventuales negociaciones.",
+        "novedad": "Trascendió que Trump evalúa ataques mayores contra Irán y el canciller Araqchí advirtió que su país está preparado para la guerra.",
+        "que_cambio": "El precio del petróleo y las tasas de los bonos soberanos repuntaron abruptamente ante el riesgo de una ofensiva militar inminente.",
+        "incierto": "Si la Casa Blanca ordenará bombardeos o mantendrá la presión como elemento de negociación disuasoria.",
+        "proximo_hito": "El inicio del nuevo período legislativo en el Congreso estadounidense y posibles resoluciones operativas en el Golfo."
+      },
+      "fuentes": [
+        {
+          "id": "F025",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/world/2026/12/tokyo-and-some-other-asian-markets-are-closed-for-a-holiday-while-those-that-are-open-trade-mixed/",
+          "titulo": "Markets dip, oil prices soar and Treasury yields rise to close out a turbulent 2026",
+          "publicado": "2026-12-31T18:23:42+00:00"
+        },
+        {
+          "id": "F061",
+          "nombre": "CNBC (World)",
+          "url": "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+          "titulo": "10-year Treasury yield jumps above 5.1% as oil rallies on Iran report",
+          "publicado": "2026-12-31T17:19:31+00:00"
+        },
+        {
+          "id": "F140",
+          "nombre": "BBC News (World)",
+          "url": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
+          "titulo": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
+          "publicado": "2026-12-31T12:33:17+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Comercio internacional",
+      "antetitulo": "Proteccionismo en Estados Unidos",
+      "titular": "Washington impone un arancel del 15% al cobre refinado e impacta en las cadenas industriales",
+      "bajada": "La medida entra en vigor el 1 de enero y aumentará al 30% en 2028, disparando las cotizaciones internacionales del metal rojo.",
+      "que_paso": "Donald Trump firmó una orden para imponer un arancel del 15% a las importaciones de cobre refinado desde el 1 de enero de 2027, gravamen que aumentará al 30% en enero de 2028.",
+      "por_que": "La administración estadounidense justificó la medida aduciendo riesgos para la seguridad nacional, con el objetivo de reducir la dependencia del suministro externo e incentivar la capacidad de extracción y procesamiento dentro del territorio nacional.",
+      "antecedentes": "En julio de 2025, Washington fijó derechos del 50% sobre productos semielaborados de cobre, empujando a las empresas industriales a sustituirlos por cobre refinado importado y elevando de forma sustancial las reservas almacenadas en Estados Unidos.",
+      "actores": "La medida emana de la Casa Blanca; entre los países exportadores más afectados destacan Chile —que concentra el 46% de estas importaciones en Estados Unidos—, además de Canadá, la República Democrática del Congo, Perú y México.",
+      "importancia": "El metal rojo es un insumo estratégico indispensable para las redes eléctricas y la infraestructura de centros de datos de inteligencia artificial; su encarecimiento eleva las presiones sobre las cadenas productivas tecnológicas globales.",
+      "consecuencias": "Los precios futuros del cobre subieron más del 10% hasta 6,04 dólares por libra. El gravamen generará presiones en costes para el sector de la construcción estadounidense y abre riesgos de balanza comercial para las economías mineras sudamericanas.",
+      "que_observar": "La solicitud formal de exenciones que presenten gobiernos exportadores como Chile y Canadá, y el traslado del arancel a los costes de inversión en infraestructura digital.",
+      "seguimiento": {
+        "proceso_id": "aranceles-eeuu-cobre",
+        "es_continuacion": false,
+        "antes_sabiamos": "",
+        "novedad": "La Casa Blanca fijó un gravamen del 15% al cobre refinado importado desde 2027, con un aumento al 30% en 2028.",
+        "que_cambio": "El precio del metal subió más del 10% en los mercados de futuros y se alteró el flujo comercial de socios estratégicos como Chile.",
+        "incierto": "El impacto final sobre la inflación industrial estadounidense y si Washington concederá exenciones bilaterales.",
+        "proximo_hito": "La entrada en vigor efectiva del arancel el 1 de enero de 2027 y las eventuales reclamaciones comerciales de los países exportadores."
+      },
+      "fuentes": [
+        {
+          "id": "F049",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/national/2026/12/trump-hits-copper-with-a-15-tariff-potentially-adding-to-inflationary-pressure-in-housing-and-tech/",
+          "titulo": "Trump hits copper with a 15% tariff, potentially adding to inflationary pressure in housing and tech",
+          "publicado": "2026-12-31T17:51:11+00:00"
+        },
+        {
+          "id": "F156",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/trump-anuncia-arancel-del-15-a-las-importaciones-de-cobre/a-80324952?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Trump anuncia arancel del 15 % a las importaciones de cobre",
+          "publicado": "2026-12-31T11:41:00+00:00"
+        }
+      ],
+      "imagen": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/1/16/Official_Presidential_Portrait_of_President_Donald_J._Trump_%282025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+        "ancho": 1400,
+        "alto": 1750,
+        "descripcion": "Official Presidential Portrait of President Donald J. Trump in his second term",
+        "articulo_wikipedia": "Donald Trump",
+        "autor": "Daniel Torok",
+        "licencia": "Public domain",
+        "licencia_url": "",
+        "archivo_url": "https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg",
+        "fecha_original": "2025-06-02",
+        "es_archivo": true
+      }
+    }
+  ],
+  "otras_noticias": [
+    {
+      "categoria": "Comercio internacional",
+      "titular": "Estados Unidos veta los automóviles chinos al menos hasta 2042",
+      "explicacion": "Donald Trump promulgó una ley que veta por al menos quince años la importación, fabricación y venta de vehículos vinculados a China, Rusia, Irán y Corea del Norte, alegando riesgos de seguridad nacional. La norma también restringe software y componentes automotrices asociados a esos países.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F058",
+          "nombre": "WTOP (Local)",
+          "url": "https://wtop.com/national/2026/12/trump-signs-bill-banning-chinese-vehicles-from-the-us-for-at-least-15-years-in-bid-to-protect-us-auto-industry/",
+          "titulo": "Trump signs bill banning Chinese autos from US for at least 15 years, handing a win to US automakers",
+          "publicado": "2026-12-31T17:28:04+00:00"
+        },
+        {
+          "id": "F149",
+          "nombre": "El País (Economía)",
+          "url": "https://elpais.com/economia/2026-12-31/trump-cierra-el-mercado-estadounidense-a-los-coches-chinos-al-menos-hasta-2042.html",
+          "titulo": "Trump cierra el mercado estadounidense a los coches chinos al menos hasta 2042",
+          "publicado": "2026-12-31T12:06:15+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "América Latina",
+      "titular": "La CIA descarta una amenaza aérea de Cuba tras la ofensiva estadounidense",
+      "explicacion": "Un informe de la CIA concluyó que los drones cubanos carecen de alcance para golpear territorio estadounidense, contradiciendo el argumento oficial de Washington tras su bombardeo contra un astillero en La Habana. Las autoridades cubanas desplegaron vehículos blindados en la capital tras la incursión militar norteamericana.",
+      "proceso_id": "tension-eeuu-cuba",
+      "fuentes": [
+        {
+          "id": "F033",
+          "nombre": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss",
+          "titulo": "Cuba deploys military vehicle in Havana after US strike",
+          "publicado": "2026-12-31T18:16:35+00:00"
+        },
+        {
+          "id": "F082",
+          "nombre": "El País (Internacional)",
+          "url": "https://elpais.com/internacional/2026-12-31/la-cia-desmiente-a-trump-al-concluir-que-los-drones-cubanos-no-pueden-llegar-a-estados-unidos.html",
+          "titulo": "La CIA desmiente a Trump al concluir que los drones cubanos no pueden llegar a Estados Unidos",
+          "publicado": "2026-12-31T16:26:17+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Organismos internacionales",
+      "titular": "Concluye el mandato de la misión de paz de la ONU en Líbano",
+      "explicacion": "La Fuerza Provisional de las Naciones Unidas en el Líbano completó el último día de su mandato de casi cincuenta años. Pese al cierre formal de la misión, los cascos azules cuentan con autorización del organismo para mantener determinadas operaciones hasta finales de 2027 y mitigar riesgos de seguridad.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F020",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/national/2026/12/irans-foreign-minister-says-his-country-is-ready-for-war-and-other-mideast-news/",
+          "titulo": "UN peacekeeping mandate in Lebanon ending, and other Mideast news",
+          "publicado": "2026-12-31T18:28:50+00:00"
+        },
+        {
+          "id": "F108",
+          "nombre": "France 24 (Español)",
+          "url": "https://www.france24.com/es/video/20261231-la-finul-pone-fin-a-casi-50-a%C3%B1os-de-presencia-en-el-l%C3%ADbano",
+          "titulo": "La FINUL pone fin a casi 50 años de presencia en el Líbano",
+          "publicado": "2026-12-31T15:12:29+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "América Latina",
+      "titular": "Condenan a diez años de prisión al expresidente panameño Ricardo Martinelli",
+      "explicacion": "La justicia condenó al expresidente panameño Ricardo Martinelli a diez años de prisión por blanqueo de capitales. El fallo determinó que el exmandatario recibió sobornos de la constructora brasileña Odebrecht durante su período de gobierno entre 2009 y 2014.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F073",
+          "nombre": "Al Jazeera English",
+          "url": "https://www.aljazeera.com/news/2026/12/31/ex-panama-president-martinelli-sentenced-to-10-years-for-money-laundering?traffic_source=rss",
+          "titulo": "Ex-Panama president Martinelli sentenced to 10 years for money laundering",
+          "publicado": "2026-12-31T16:58:52+00:00"
+        }
+      ]
+    },
+    {
+      "categoria": "Estados Unidos",
+      "titular": "Trump promulga una ley de seguridad aérea tras la tragedia del río Potomac",
+      "explicacion": "Donald Trump firmó una ley federal sobre seguridad aérea elaborada a partir del análisis del choque en vuelo registrado sobre el río Potomac en 2025. El trágico accidente, acontecido cerca de Washington, causó la muerte de las sesenta y siete personas que viajaban a bordo de ambas aeronaves.",
+      "proceso_id": "",
+      "fuentes": [
+        {
+          "id": "F005",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/national/2026/12/trump-signs-aviation-safety-bill-based-on-lessons-from-2025-midair-collision-over-the-potomac-river/",
+          "titulo": "Trump signs aviation safety bill based on lessons from 2025 midair collision over the Potomac River",
+          "publicado": "2026-12-31T18:33:49+00:00"
+        },
+        {
+          "id": "F085",
+          "nombre": "DW (English)",
+          "url": "https://www.dw.com/en/us-trump-signs-aviation-safety-bill-after-deadly-midair-collision/a-80327175?maca=en-rss-en-all-1573-rdf",
+          "titulo": "US: Trump signs aviation safety bill after deadly midair collision",
+          "publicado": "2026-12-31T16:18:00+00:00"
+        }
+      ]
+    }
+  ],
+  "el_mundo_conectado": {
+    "titulo": "Geopolítica, energía y tipos: el doble frente de presión sobre las cuentas públicas",
+    "hechos": [
+      "Los precios del petróleo subieron más de un 5% y el rendimiento del bono del Tesoro estadounidense a diez años superó el 5,1% ante la posibilidad de nuevos ataques contra Irán.",
+      "La Casa Blanca impuso un arancel del 15% al cobre refinado que entrará en vigor el 1 de enero de 2027, encareciendo los futuros del metal más del 10%.",
+      "Estados Unidos vetó por al menos quince años la importación y venta de vehículos vinculados a China, Rusia, Irán y Corea del Norte por motivos de seguridad nacional."
+    ],
+    "analisis": [
+      "La combinación de escalada bélica en Oriente Próximo y medidas arancelarias proteccionistas reconfigura el panorama macroeconómico global de cara al inicio de 2027. La eventual reanudación de ataques militares estadounidenses contra Irán amenaza con estrangular el tráfico de crudo en el estrecho de Ormuz, provocando un repunte súbito en los precios de los hidrocarburos. Este movimiento actúa como un choque de oferta adverso que revive riesgos inflacionarios inmediatos y aleja las expectativas de una política monetaria más acomodaticia.",
+      "Para los gestores de deuda soberana y finanzas públicas, el impacto en los mercados crediticios es directo y restrictivo. Con el rendimiento del bono estadounidense a diez años sobrepasando el umbral del 5,1%, el coste de refinanciación global se encarece drásticamente, incrementando el servicio de la deuda en países con rigideces presupuestarias. Simultáneamente, el gravamen del 15% al cobre refinado y el veto a vehículos extranjeros encarecen insumos estratégicos para obras civiles y redes eléctricas, reduciendo el rendimiento del gasto de capital público y forzando a los gobiernos a revaluar sus previsiones fiscales."
+    ],
+    "escenarios": [
+      "Una profundización de la crisis en Ormuz podría consolidar el barril de petróleo en cotas elevadas, obligando a los bancos centrales a postergar recortes de tipos y forzando a los gobiernos a asumir mayores costes de servicio de la deuda soberana.",
+      "La entrada en vigor de los aranceles al cobre y el endurecimiento comercial podrían desatar disputas arancelarias cruzadas, elevando los costes de insumos para la electrificación y deteriorando los balances comerciales de los países mineros exportadores.",
+      "Un eventual éxito de las gestiones diplomáticas en Oriente Próximo y Ucrania podría relajar las primas de riesgo geopolítico, moderando las presiones en los rendimientos de la deuda pública y ofreciendo margen para recomponer los amortiguadores fiscales."
+    ]
+  },
+  "que_hay_que_seguir": [
+    {
+      "fecha": "2027-01-01",
+      "evento": "Entrada en vigor del arancel del 15% al cobre refinado en Estados Unidos",
+      "relevancia": "El nuevo gravamen encarece un insumo clave para redes e infraestructura tecnológica, impactando en costes industriales y en las cuentas comerciales de Chile y Perú.",
+      "fuentes": [
+        {
+          "id": "F049",
+          "nombre": "WTOP",
+          "url": "https://wtop.com/national/2026/12/trump-hits-copper-with-a-15-tariff-potentially-adding-to-inflationary-pressure-in-housing-and-tech/",
+          "titulo": "Trump hits copper with a 15% tariff, potentially adding to inflationary pressure in housing and tech",
+          "publicado": "2026-12-31T17:51:11+00:00"
+        },
+        {
+          "id": "F156",
+          "nombre": "DW (Español)",
+          "url": "https://www.dw.com/es/trump-anuncia-arancel-del-15-a-las-importaciones-de-cobre/a-80324952?maca=spa-rss-sp-all-1122-xml-mrss",
+          "titulo": "Trump anuncia arancel del 15 % a las importaciones de cobre",
+          "publicado": "2026-12-31T11:41:00+00:00"
+        }
+      ]
+    },
+    {
+      "fecha": "2027-01-01",
+      "evento": "Entrada en vigor de nuevas leyes laborales y de seguridad en Washington D.C., Maryland y Virginia",
+      "relevancia": "La región de la capital aplica normativas que incrementan el salario mínimo, restringen armas de fuego y limitan la reventa de billetes para espectáculos y eventos.",
+      "fuentes": [
+        {
+          "id": "F164",
+          "nombre": "The Washington Post (Local)",
+          "url": "https://www.washingtonpost.com/dc-md-va/2026/12/31/what-know-about-new-laws-taking-effect-jan-1-virginia-maryland-dc/",
+          "titulo": "What to know about new laws taking effect Jan. 1 in Virginia, Maryland and D.C.",
+          "publicado": "2026-12-31T11:00:00+00:00"
+        }
+      ]
+    }
+  ],
+  "washington_y_alrededores": {
+    "noticias_dmv": [
+      {
+        "tema": "Seguridad aérea",
+        "titular": "Promulgan ley de seguridad aérea tras la colisión del Potomac",
+        "resumen": "El presidente Donald Trump firmó una ley de seguridad aérea formulada a partir de las recomendaciones del NTSB tras la colisión ocurrida en 2025 sobre el río Potomac. La norma responde a dos años de gestiones de las familias de las 67 víctimas mortales.",
+        "fuentes": [
+          {
+            "id": "F005",
+            "nombre": "WTOP",
+            "url": "https://wtop.com/national/2026/12/trump-signs-aviation-safety-bill-based-on-lessons-from-2025-midair-collision-over-the-potomac-river/",
+            "titulo": "Trump signs aviation safety bill based on lessons from 2025 midair collision over the Potomac River",
+            "publicado": "2026-12-31T18:33:49+00:00"
+          }
+        ]
+      },
+      {
+        "tema": "Transporte y servicios",
+        "titular": "Viajes gratuitos en Metro y fuegos artificiales para Fin de Año",
+        "resumen": "La capital de Estados Unidos y sus alrededores despiden el año 2026 con exhibiciones de fuegos artificiales y transporte gratuito en el sistema de Metro. La medida busca facilitar el desplazamiento seguro de los vecinos durante los festejos nocturnos en la región metropolitana.",
+        "fuentes": [
+          {
+            "id": "F137",
+            "nombre": "The Washington Post (Local)",
+            "url": "https://www.washingtonpost.com/dc-md-va/2026/12/31/celebrate-new-years-eve-around-dc-with-fireworks-free-travel/",
+            "titulo": "Celebrate New Year’s Eve around D.C. with fireworks and free travel",
+            "publicado": "2026-12-31T13:00:00+00:00"
+          }
+        ]
+      }
+    ],
+    "en_el_barrio": [
+      {
+        "zona": "Friendship Heights",
+        "detalle": "El Chevy Chase Athletic Club, situado en el piso 18 del edificio Barlow en Friendship Heights, ofrece instalaciones de acondicionamiento físico y un programa de squash con clases y torneos locales.",
+        "fuentes": [
+          {
+            "id": "F222",
+            "nombre": "Bethesda Today",
+            "url": "https://bethesdamagazine.com/article/gyms/",
+            "titulo": "From Bethesda Magazine: 16 places to stay fit in Montgomery County",
+            "publicado": "2026-12-30T18:00:00+00:00"
+          }
+        ]
+      },
+      {
+        "zona": "Noroeste de Washington",
+        "detalle": "Los comisionados electos de la ANC 3F celebrarán una reunión presencial abierta al público el 6 de enero en el salón del Park Van Ness, ubicado en el 4455 de Connecticut Avenue NW, para iniciar sus funciones institucionales.",
+        "fuentes": [
+          {
+            "id": "F230",
+            "nombre": "Forest Hills Connection (Upper NW)",
+            "url": "https://foresthillsconnection.com/anc-3fs-jan-6-agenda-meet-the-commissioners-at-an-in-person-special-meeting/",
+            "titulo": "ANC 3F’s Jan. 6 agenda: Meet the commissioners at an in-person special meeting",
+            "publicado": "2026-12-30T14:00:52+00:00"
+          }
+        ]
+      }
+    ]
+  },
+  "rincon_millonario": {
+    "resumen": "River Plate cierra un 2026 exitoso proyectando el armado del plantel para 2027, con gestiones por Mateo Retegui, la compra definitiva de Lucas Beltrán y la despedida del mediocampista Fausto Vera.",
+    "items": [
+      {
+        "protagonista": "Mateo Retegui",
+        "estado": "Rumor",
+        "titular": "Gestiones por el préstamo del delantero Mateo Retegui",
+        "detalle": "River Plate negocia la incorporación a préstamo por un año con opción de compra del atacante Mateo Retegui, perteneciente al Al-Qadsiah de Arabia Saudita. El futbolista desea regresar a la Argentina por razones de salud familiares relacionadas con su padre.",
+        "fuentes": [
+          {
+            "id": "F055",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/31/la-publicacion-de-mateo-retegui-en-las-redes-sociales-que-encendio-la-ilusion-de-los-hinchas-de-river-plate/",
+            "titulo": "La publicación de Mateo Retegui en las redes sociales que encendió la ilusión de los hinchas de River Plate",
+            "publicado": "2026-12-31T17:37:11+00:00"
+          },
+          {
+            "id": "F119",
+            "nombre": "Clarín (Deportes)",
+            "url": "https://www.clarin.com/deportes/mateo-retegui-suena-river-motivo-familiar-empuja-vuelta-argentina-traba-salida-arabia-saudita_0_9577t3Sgi4.html",
+            "titulo": "Mateo Retegui suena en River: el motivo familiar que lo empuja de vuelta a la Argentina y la traba para su salida de Arabia Saudita",
+            "publicado": "2026-12-31T14:24:30+00:00"
+          },
+          {
+            "id": "F211",
+            "nombre": "Infobae (Deportes)",
+            "url": "https://www.infobae.com/deportes/2026/12/30/impacto-en-el-mercado-de-pases-los-detalles-del-acercamiento-de-river-plate-para-contratar-a-mateo-retegui/",
+            "titulo": "Impacto en el mercado de pases: los detalles del acercamiento de River Plate para contratar a Mateo Retegui",
+            "publicado": "2026-12-30T21:40:03+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Lucas Beltrán",
+        "estado": "Confirmado",
+        "titular": "Ejecución de la cláusula de compra por Lucas Beltrán",
+        "detalle": "A partir del 1° de enero, River activará la obligación de compra del 54% del pase del delantero Lucas Beltrán por 6,7 millones de dólares a la Fiorentina. La cifra eleva el traspaso total a 7,25 millones tras el préstamo inicial.",
+        "fuentes": [
+          {
+            "id": "F087",
+            "nombre": "Olé (River Plate)",
+            "url": "https://www.ole.com.ar/river-plate/river-plate-lucas-beltran-opcion-compra-camiseta-retro_0_4BKaH1R5PN.html",
+            "titulo": "Cuánto tiene que pagar River por Lucas Beltrán y el look que sorprendió a los hinchas",
+            "publicado": "2026-12-31T16:13:24+00:00"
+          }
+        ]
+      },
+      {
+        "protagonista": "Mauro Icardi",
+        "estado": "Confirmado",
+        "titular": "Mauro Icardi desmiente negociaciones con River Plate",
+        "detalle": "El atacante Mauro Icardi desestimó públicamente las versiones que lo vinculaban con el conjunto millonario. A través de sus redes sociales, el futbolista aclaró que no se ofreció a ningún club y reiteró su decisión de no jugar en el fútbol argentino.",
+        "fuentes": [
+          {
+            "id": "F117",
+            "nombre": "Clarín (Deportes)",
+            "url": "https://www.clarin.com/deportes/mauro-icardi-cruzo-periodistas-descarto-jugar-futbol-argentino-ligo-presidente-club-turco_0_hPNpTFWGgg.html",
+            "titulo": "Mauro Icardi contra todos: cruzó a periodistas, descartó jugar en el fútbol argentino y la ligó hasta el presidente de un club turco",
+            "publicado": "2026-12-31T14:38:12+00:00"
+          }
+        ]
+      }
+    ]
+  },
+  "diccionario_contextual": [
+    {
+      "termino": "Tesoro estadounidense",
+      "categoria": "Concepto económico",
+      "definicion": "Institución financiera del gobierno de Estados Unidos encargada de emitir deuda pública y gestionar las finanzas federales, cuyos bonos a diez años sirven como referencia global para medir el costo del crédito y la estabilidad de los mercados financieros internacionales."
+    },
+    {
+      "termino": "cobre refinado",
+      "categoria": "Término económico",
+      "definicion": "Metal purificado fundamental para la industria tecnológica, la construcción y las redes eléctricas, cuyo encarecimiento por aranceles incrementa los costos de producción y afecta directamente las balanzas comerciales de las principales economías mineras exportadoras de la región."
+    },
+    {
+      "termino": "Casa Blanca",
+      "categoria": "Institución",
+      "definicion": "Sede oficial y centro de ejecutiva del presidente de Estados Unidos, desde donde se coordinan las decisiones clave de política exterior, seguridad nacional, aranceles comerciales y mediaciones diplomáticas en conflictos internacionales de gran impacto macroeconómico."
+    },
+    {
+      "termino": "cascos azules",
+      "categoria": "Término jurídico",
+      "definicion": "Fuerzas militares internacionales integradas bajo mandato de la Organización de las Naciones Unidas para mantener o restablecer la paz en zonas de conflicto, proteger a la población civil y supervisar altos el fuego en regiones de alta volatilidad geopolítica."
+    },
+    {
+      "termino": "Bielorrusia",
+      "categoria": "Región",
+      "definicion": "País de Europa oriental que funciona frecuentemente como territorio estratégico de tránsito y facilitador logístico para encuentros diplomáticos, negociaciones fronterizas y canjes de prisioneros de guerra derivados del conflicto armado en el este europeo."
+    },
+    {
+      "termino": "Gómel",
+      "categoria": "Región",
+      "definicion": "Ciudad situada en Bielorrusia que sirve como punto fronterizo clave para el cruce de personas, la recepción de aeronaves y la facilitación logística de los acuerdos humanitarios e intercambios de prisioneros entre los gobiernos involucrados en la guerra."
+    },
+    {
+      "termino": "crudo Brent",
+      "categoria": "Concepto económico",
+      "definicion": "Principal indicador internacional de precios del petróleo extraído en el mar del Norte, cuya cotización en los mercados globales refleja de inmediato la incertidumbre geopolítica, los bloqueos marítimos y las tensiones militares en Oriente Próximo."
+    },
+    {
+      "termino": "West Texas Intermediate",
+      "categoria": "Concepto económico",
+      "definicion": "Referencia estadounidense de precio para el petróleo de alta calidad comercializado en los mercados de futuros, utilizado para medir la evolución de los costos energéticos y su repercusión inflacionaria sobre la actividad económica y financiera global."
+    },
+    {
+      "termino": "Wall Street",
+      "categoria": "Institución",
+      "definicion": "Principal distrito financiero de Nueva York y símbolo de los mercados bursátiles de Estados Unidos, cuyos índices reaccionan negativamente ante choques de oferta energética, aumentos en las tasas de interés y medidas proteccionistas severas."
+    },
+    {
+      "termino": "Chile",
+      "categoria": "Región",
+      "definicion": "País sudamericano y principal exportador mundial de cobre, cuya economía resulta fuertemente vulnerable y perjudicada por la imposición de aranceles estadounidenses que encarecen el metal y alteran sus flujos comerciales industriales."
+    },
+    {
+      "termino": "República Democrática del Congo",
+      "categoria": "Región",
+      "definicion": "Nación del centro de África con una significativa producción minera exportadora de metales estratégicos, cuyas cuentas comerciales y flujos industriales quedan expuestos directamente a las nuevas medidas arancelarias y restricciones comerciales aplicadas por Washington."
+    },
+    {
+      "termino": "Perú",
+      "categoria": "Región",
+      "definicion": "País sudamericano destacado por su alta producción minera de cobre, cuyos ingresos fiscales y balanza comercial sufren repercusiones negativas directas ante las barreras proteccionistas y aranceles fijados por las principales potencias compradoras."
+    },
+    {
+      "termino": "NTSB",
+      "categoria": "Institución",
+      "definicion": "Junta Nacional de Seguridad en el Transporte de Estados Unidos, organismo independiente encargado de investigar accidentes aéreos y emitir recomendaciones técnicas para prevenir siniestros y modificar normativas federales de seguridad aeronáutica."
+    },
+    {
+      "termino": "ANC 3F",
+      "categoria": "Institución",
+      "definicion": "Comisión Asesora de Vecindario en Washington D.C. integrada por comisionados locales electos que gestionan asuntos administrativos, comunitarios y de desarrollo urbano a nivel municipal dentro de su demarcación geográfica específica."
+    },
+    {
+      "termino": "Al-Qadsiah",
+      "categoria": "Institución",
+      "definicion": "Club deportivo profesional de Arabia Saudita con capacidad financiera para adquirir y retener futbolistas de élite internacional, participando activamente en el mercado de pases y en complejas negociaciones de préstamos con equipos sudamericanos."
+    },
+    {
+      "termino": "Fiorentina",
+      "categoria": "Institución",
+      "definicion": "Entidad deportiva italiana de fútbol profesional propietaria de pases de jugadores, involucrada en acuerdos contractuales internacionales, cláusulas de compra obligatoria y transacciones financieras millonarias con clubes de Argentina."
+    }
+  ],
+  "control_calidad": {
+    "modelo": "gemini-3.5-flash, gemini-3.8-flash",
+    "bloques": {
+      "grandes": {
+        "correcciones": 1,
+        "intentos": 2,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-31T13:45:38-05:00"
+      },
+      "otras": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-31T13:46:26-05:00"
+      },
+      "local": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.5-flash",
+        "aprobado": "2026-12-31T13:54:32-05:00"
+      },
+      "sintesis": {
+        "correcciones": 0,
+        "intentos": 1,
+        "modelo": "gemini-3.8-flash",
+        "aprobado": "2026-12-31T13:56:51-05:00"
+      }
+    },
+    "llamadas_gemini": 10,
+    "ejecuciones": 1,
+    "avisos": [
+      "Edición extensa: 2466 palabras (objetivo 1.200–1.500). Condensa C, F y G y acorta frases sin perder hechos.",
+      "Sin fotografía libre y pertinente para «Trump evalúa nuevos ataques contra Irán y desata un repunte »."
+    ],
+    "elementos_retirados": [
+      "noticias_dmv[2] «El IRS eleva la tarifa de kilometraje comercial a 76,5 centavos»: el texto no coincide con las fuentes citadas ['F176'] (no comparten nombres propios suficientes). Cita las fuentes correctas o corrige el texto.",
+      "Verificación de datos — rincon_millonario[2]: «El mediocampista Fausto Vera oficializó su salida del club de Núñez» → La fuente indica explícitamente que «todavía resta la confirmación oficial», y que el jugador simplemente publicó un mensaje en Instagram en tono de despedida. (contradicha). Corrige según las fuentes citadas o elimina la afirmación.",
+      "que_hay_que_seguir[2] «Tercera tregua e intercambio de 500 prisioneros entre Rusia y Ucrania »: cifras no presentes en las fuentes citadas: ['500']. Elimínalas o cita la fuente que las contiene."
+    ],
+    "noticias_en_lote": 230,
+    "verificacion": "mecánica + verificador independiente por afirmación"
+  },
+  "correcciones": []
+}

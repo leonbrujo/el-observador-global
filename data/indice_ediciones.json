@@ -1,7 +1,20 @@
 {
-  "ultima_edicion": "2026-12-30",
-  "total_ediciones": 29,
+  "ultima_edicion": "2026-12-31",
+  "total_ediciones": 30,
   "ediciones": [
+    {
+      "fecha": "2026-12-31",
+      "fecha_legible": "Jueves, 31 de diciembre de 2026",
+      "numero_edicion": 30,
+      "publicado": "2026-12-31T13:56:56-05:00",
+      "titular_principal": "Moscú y Kiev activan una tregua de Año Nuevo e intercambian otros 700 prisioneros",
+      "titulares": [
+        "Moscú y Kiev activan una tregua de Año Nuevo e intercambian otros 700 prisioneros",
+        "Trump evalúa nuevos ataques contra Irán y desata un repunte del petróleo y de la deuda soberana",
+        "Washington impone un arancel del 15% al cobre refinado e impacta en las cadenas industriales"
+      ],
+      "archivo": "data/ediciones/2026-12-31.json"
+    },
     {
       "fecha": "2026-12-30",
       "fecha_legible": "Miércoles, 30 de diciembre de 2026",

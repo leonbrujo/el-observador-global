@@ -1,6 +1,5 @@
 {
   "intentos": {
-    "2026-12-17": 1,
     "2026-12-18": 1,
     "2026-12-19": 1,
     "2026-12-20": 1,
@@ -13,7 +12,8 @@
     "2026-12-27": 1,
     "2026-12-28": 1,
     "2026-12-29": 1,
-    "2026-12-30": 1
+    "2026-12-30": 1,
+    "2026-12-31": 1
   },
   "historial": [
     {
@@ -5231,8 +5231,141 @@
           "tokens_salida": 792
         }
       ]
+    },
+    {
+      "momento": "2026-12-31T13:56:56-05:00",
+      "fecha_edicion": "2026-12-31",
+      "resultado": "publicada",
+      "detalle": "Edición N.º 30: 2460 palabras, 10 llamadas a Gemini en 1 ejecuciones, 2 avisos, 3 elementos retirados.",
+      "rss": {
+        "noticias": 230,
+        "fuentes_ok": 31,
+        "fuentes_caidas": [
+          {
+            "fuente": "TyC Sports",
+            "error": "404 Client Error: Not Found for url: https://www.tycsports.com/rss.xml"
+          }
+        ],
+        "fuentes_vacias": [
+          "NPR (Economy)",
+          "European Central Bank (Press)",
+          "PoPville"
+        ]
+      },
+      "modelos": [
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "error_temporal",
+          "detalle": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "error_temporal",
+          "detalle": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "ok",
+          "segundos": 184,
+          "tokens_entrada": 87026,
+          "tokens_salida": 2301
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "ok",
+          "segundos": 23,
+          "tokens_entrada": 4586,
+          "tokens_salida": 124
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "ok",
+          "segundos": 33,
+          "tokens_entrada": 89511,
+          "tokens_salida": 2335
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "ok",
+          "segundos": 15,
+          "tokens_entrada": 4585,
+          "tokens_salida": 10
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "ok",
+          "segundos": 28,
+          "tokens_entrada": 31175,
+          "tokens_salida": 707
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "ok",
+          "segundos": 19,
+          "tokens_entrada": 3286,
+          "tokens_salida": 6
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "error_temporal",
+          "detalle": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "error_temporal",
+          "detalle": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "error_temporal",
+          "detalle": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+        },
+        {
+          "modelo": "gemini-3.5-flash",
+          "resultado": "ok",
+          "segundos": 78,
+          "tokens_entrada": 29595,
+          "tokens_salida": 1207
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "error_temporal",
+          "detalle": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "error_temporal",
+          "detalle": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "ok",
+          "segundos": 87,
+          "tokens_entrada": 5217,
+          "tokens_salida": 108
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "error_temporal",
+          "detalle": "503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is currently experiencing high demand. Spikes in demand are usually temporary. Please try again later.', 'status': 'UNAVAILABLE'}}"
+        },
+        {
+          "modelo": "gemini-3.8-flash",
+          "resultado": "ok",
+          "segundos": 110,
+          "tokens_entrada": 32661,
+          "tokens_salida": 1202
+        },
+        {
+          "modelo": "gemini-3.5-flash-lite",
+          "resultado": "ok",
+          "segundos": 4,
+          "tokens_entrada": 3835,
+          "tokens_salida": 1304
+        }
+      ]
     }
   ],
-  "ultima_ejecucion": "2026-12-30T13:56:51-05:00",
+  "ultima_ejecucion": "2026-12-31T13:56:56-05:00",
   "ultimo_resultado": "publicada"
 }

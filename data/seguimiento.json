@@ -340,10 +340,22 @@
             "https://www.france24.com/es/europa/20261230-rusia-y-ucrania-intercambian-700-prisioneros-mientras-intensifican-sus-ataques-antes-de-la-tregua",
             "https://www.dw.com/es/trump-habló-con-putin-y-parece-querer-terminar-la-guerra-en-ucrania/a-80322514?maca=spa-rss-sp-all-1122-xml-mrss"
           ]
+        },
+        {
+          "fecha": "2026-12-31",
+          "edicion": 30,
+          "titular": "Moscú y Kiev activan una tregua de Año Nuevo e intercambian otros 700 prisioneros",
+          "resumen": "Entró en vigor un alto el fuego de 48 horas y se liberaron 350 militares por bando en Bielorrusia bajo mediación de Washington.",
+          "fuentes": [
+            "https://wtop.com/world/2026/12/russia-and-ukraine-enter-2-day-new-year-ceasefire-set-to-swap-more-prisoners/",
+            "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
+            "https://www.dw.com/en/russia-ukraine-exchange-350-pows-each-in-latest-swap/a-80325254?maca=en-rss-en-all-1573-rdf",
+            "https://www.dw.com/es/pese-a-violar-la-tregua-rusia-y-ucrania-intercambian-350-prisioneros/a-80325268?maca=spa-rss-sp-all-1122-xml-mrss"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-30",
-      "proximo_hito": "La ejecución de la segunda fase de intercambio de 350 prisioneros el 31 de diciembre y el inicio de la tregua."
+      "ultima_fecha": "2026-12-31",
+      "proximo_hito": "La tercera tregua y un intercambio adicional de 500 prisioneros previstos para la Navidad ortodoxa en enero."
     },
     "supremo-eeuu-segunda-enmienda": {
       "titulo": "El Tribunal Supremo de Estados Unidos evalúa la constitucionalidad de las prohibiciones a los fusiles semiautomáticos",
@@ -779,10 +791,21 @@
           "fuentes": [
             "https://www.cnbc.com/2026/12/29/us-trump-iran-war-oil.html"
           ]
+        },
+        {
+          "fecha": "2026-12-31",
+          "edicion": 30,
+          "titular": "Trump evalúa nuevos ataques contra Irán y desata un repunte del petróleo y de la deuda soberana",
+          "resumen": "Trascendió que Trump evalúa ataques mayores contra Irán y el canciller Araqchí advirtió que su país está preparado para la guerra.",
+          "fuentes": [
+            "https://wtop.com/world/2026/12/tokyo-and-some-other-asian-markets-are-closed-for-a-holiday-while-those-that-are-open-trade-mixed/",
+            "https://www.cnbc.com/2026/12/31/treasury-yields-iran-war.html",
+            "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-29",
-      "proximo_hito": "El inicio de sesiones del nuevo Congreso en enero con mayoría demócrata y el debate sobre los límites legales al financiamiento militar."
+      "ultima_fecha": "2026-12-31",
+      "proximo_hito": "El inicio del nuevo período legislativo en el Congreso estadounidense y posibles resoluciones operativas en el Golfo."
     },
     "ataque-separatista-reko-diq": {
       "titulo": "Un asalto separatista a una mina en Pakistán deja cinco muertos y rehenes internacionales",
@@ -1712,9 +1735,19 @@
             "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
             "https://www.aljazeera.com/video/newsfeed/2026/12/30/germany-questions-legality-of-us-strikes-on-cuba?traffic_source=rss"
           ]
+        },
+        {
+          "fecha": "2026-12-31",
+          "edicion": 30,
+          "titular": "La CIA descarta una amenaza aérea de Cuba tras la ofensiva estadounidense",
+          "resumen": "Un informe de la CIA concluyó que los drones cubanos carecen de alcance para golpear territorio estadounidense, contradiciendo el argumento oficial de Washington tras su bombardeo contra un astillero en La Habana. Las autoridades cubanas desplegaron vehículos blindados en la capital tras la incursión militar norteamericana.",
+          "fuentes": [
+            "https://www.aljazeera.com/video/newsfeed/2026/12/31/31-12-clip-cuba-military-deployment-havana-us-strike?traffic_source=rss",
+            "https://elpais.com/internacional/2026-12-31/la-cia-desmiente-a-trump-al-concluir-que-los-drones-cubanos-no-pueden-llegar-a-estados-unidos.html"
+          ]
         }
       ],
-      "ultima_fecha": "2026-12-30",
+      "ultima_fecha": "2026-12-31",
       "proximo_hito": "El traspaso de mando parlamentario en el Congreso de Estados Unidos previsto para el 3 de enero de 2027."
     },
     "acuerdo-snapchat-seguridad-menores": {
@@ -1735,7 +1768,26 @@
       ],
       "ultima_fecha": "2026-12-30",
       "proximo_hito": "La entrada en vigor de los nuevos parámetros de seguridad en Snapchat fijada para el 1 de febrero de 2027."
+    },
+    "aranceles-eeuu-cobre": {
+      "titulo": "Washington impone un arancel del 15% al cobre refinado e impacta en las cadenas industriales",
+      "primera_fecha": "2026-12-31",
+      "estado": "activo",
+      "historial": [
+        {
+          "fecha": "2026-12-31",
+          "edicion": 30,
+          "titular": "Washington impone un arancel del 15% al cobre refinado e impacta en las cadenas industriales",
+          "resumen": "La Casa Blanca fijó un gravamen del 15% al cobre refinado importado desde 2027, con un aumento al 30% en 2028.",
+          "fuentes": [
+            "https://wtop.com/national/2026/12/trump-hits-copper-with-a-15-tariff-potentially-adding-to-inflationary-pressure-in-housing-and-tech/",
+            "https://www.dw.com/es/trump-anuncia-arancel-del-15-a-las-importaciones-de-cobre/a-80324952?maca=spa-rss-sp-all-1122-xml-mrss"
+          ]
+        }
+      ],
+      "ultima_fecha": "2026-12-31",
+      "proximo_hito": "La entrada en vigor efectiva del arancel el 1 de enero de 2027 y las eventuales reclamaciones comerciales de los países exportadores."
     }
   },
-  "ultima_actualizacion": "2026-12-30"
+  "ultima_actualizacion": "2026-12-31"
 }
