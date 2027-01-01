@@ -1,0 +1,185 @@
+{
+  "fecha": "2027-01-01",
+  "ejecuciones": 1,
+  "llamadas": 9,
+  "bloques": {
+    "grandes": {
+      "estado": "fallido",
+      "correcciones": 3,
+      "intentos": 4,
+      "modelo": "gemini-3.8-flash",
+      "borrador": {
+        "tres_grandes_noticias": [
+          {
+            "categoria": "Geopolítica",
+            "antetitulo": "Crisis militar en el Caribe",
+            "titular": "Cuba exhibe drones de corto alcance tras el bombardeo y la inteligencia estadounidense descarta un ataque inminente",
+            "bajada": "La Habana abrió a la prensa la base Granma asegurando que sus equipos son defensivos, mientras informes de inteligencia en Washington admiten que no había indicios de una ofensiva inmediata contra territorio norteamericano.",
+            "que_paso": "Las autoridades de Cuba abrieron a la prensa la base Granma bombardeada por Washington. Su director, el capitán Lázaro Hernández Gómez, sostuvo que los drones albergados poseen motores eléctricos y diez kilómetros de alcance con fines defensivos. A la par, jefes de inteligencia de Estados Unidos enviaron un informe al Congreso detallando la producción de aeronaves no tripuladas en la isla, aunque admitieron carecer de pruebas sobre un ataque inminente.",
+            "por_que": "La inspección busca desmentir las afirmaciones de Donald Trump, quien justificó el bombardeo asegurando que las instalaciones fabricaban armas ofensivas que amenazaban directamente a su país.",
+            "antecedentes": "El 28 de diciembre, Estados Unidos atacó la zona portuaria de La Habana en su primera ofensiva directa contra la isla desde 1961, provocando la ruptura diplomática total entre ambos gobiernos.",
+            "actores": "Miguel Díaz-Canel rechaza la ofensiva como una calumnia; la Casa Blanca defiende las incursiones y las agencias de espionaje estadounidenses matizan el peligro inmediato.",
+            "importancia": "La inexistencia de pruebas sobre una amenaza inminente debilita el argumento de la administración norteamericana y agudiza el debate legal sobre el uso unilateral del poder militar exterior.",
+            "consecuencias": "El episodio intensifica la tensión regional, perpetúa la movilización de baterías antiaéreas en la capital cubana y anticipa fuertes choques institucionales en los comités parlamentarios de Washington.",
+            "que_observar": "Conviene observar el escrutinio de los comités legislativos sobre los informes desclasificados de inteligencia, las respuestas diplomáticas de Pekín y Moscú ante los señalamientos de cooperación militar, y las determinaciones operativas del Pentágono en el mar Caribe.",
+            "seguimiento": {
+              "proceso_id": "tension-eeuu-cuba",
+              "es_continuacion": true,
+              "antes_sabiamos": "Estados Unidos bombardeó astilleros en La Habana alegando una amenaza de drones cubanos, mientras un análisis de la CIA ponía en duda su alcance balístico.",
+              "novedad": "Cuba mostró drones eléctricos de diez kilómetros de alcance y la inteligencia estadounidense reconoció formalmente ante el Congreso la falta de pruebas sobre un ataque inminente.",
+              "que_cambio": "El argumento oficial del Ejecutivo pierde respaldo factual, lo que anticipa una fuerte controversia en el Capitolio.",
+              "incierto": "Si el Ejecutivo estadounidense emprenderá nuevas acciones unilaterales ante el inminente cambio de mayorías parlamentarias.",
+              "proximo_hito": "El traspaso de mando parlamentario en el Congreso de Estados Unidos el 3 de enero de 2027."
+            },
+            "imagen_wikipedia": "Havana",
+            "fuentes": [
+              "F023",
+              "F029"
+            ]
+          },
+          {
+            "categoria": "Geopolítica",
+            "antetitulo": "Tensión en Oriente Medio",
+            "titular": "Londres evacúa a sus diplomáticos de Teherán ante el temor a nuevos ataques militares de Washington",
+            "bajada": "El Reino Unido retiró temporalmente a su delegación por precaución, mientras Trump mantiene advertencias contra Irán y Teherán convoca a cancilleres de la región.",
+            "que_paso": "El Reino Unido retiró temporalmente a su personal diplomático de Teherán como precaución ante el riesgo de nuevos ataques militares estadounidenses. La decisión se produjo mientras el presidente Donald Trump evalúa opciones operativas contra la república islámica. En declaraciones en Florida, Trump manifestó que no hay nada inminente, pero acusó al país de portarse mal. El canciller iraní Abbas Araghchi respondió que sus fuerzas están preparadas para la guerra y anunció consultas diplomáticas de seguridad con ministros regionales.",
+            "por_que": "La escalada obedece al fracaso de las vías diplomáticas, a las agresiones a buques comerciales en Ormuz y al bloqueo naval impuesto por Washington.",
+            "antecedentes": "El conflicto armado estalló en febrero de 2026 tras bombardeos conjuntos de Estados Unidos e Israel que causaron la muerte de Alí Jamenei, extendiendo la violencia por la región.",
+            "actores": "La Casa Blanca evalúa golpes militares preventivos; Teherán apela a una alianza regional con Turquía, Arabia Saudita y Qatar; Londres prioriza la seguridad de sus funcionarios en la zona.",
+            "importancia": "Cualquier repunte bélico compromete el suministro de hidrocarburos a través de una arteria vital del comercio mundial, acelerando la inestabilidad de los mercados de deuda soberana e hidrocarburos.",
+            "consecuencias": "Las tensiones mantienen los precios del crudo elevados, restringen el margen fiscal de economías importadoras e incrementan los riesgos de una intervención abierta con repercusiones en la inflación global.",
+            "que_observar": "Habrá que seguir el desarrollo de la reunión de cancilleres del domingo en Teherán, la posición del nuevo liderazgo en el Congreso estadounidense y posibles movimientos navales adicionales en el estrecho.",
+            "seguimiento": {
+              "proceso_id": "conflicto-eeuu-iran-ormuz",
+              "es_continuacion": true,
+              "antes_sabiamos": "Trump evaluaba nuevas incursiones contra Irán y Araghchi declaraba a sus fuerzas en alerta máxima frente al bloqueo en Ormuz.",
+              "novedad": "Londres evacua preventivamente a su personal consular y Trump señala que no hay acciones inminentes aunque acusa a Irán de mal comportamiento.",
+              "que_cambio": "La medida británica confirma la gravedad del riesgo operativo en el terreno y Teherán intenta coordinar un escudo diplomático regional.",
+              "incierto": "Si la iniciativa diplomática regional logrará desactivar los planes de bombardeo antes de la instalación del nuevo Congreso en Estados Unidos.",
+              "proximo_hito": "La reunión de cancilleres en Teherán este fin de semana y la sesión inaugural del Congreso en Washington."
+            },
+            "imagen_wikipedia": "Abbas Araghchi",
+            "fuentes": [
+              "F001",
+              "F030",
+              "F161"
+            ]
+          },
+          {
+            "categoria": "Conflicto",
+            "antetitulo": "Hostilidades en Oriente Medio",
+            "titular": "Ataques israelíes causan 18 muertos en Gaza en una de las jornadas más mortíferas bajo el Ejecutivo de Eisenkot",
+            "bajada": "Los bombardeos contra Al Tuffah y Deir al Balah acabaron con siete miembros de una familia y elevaron el balance a más de un centenar de víctimas desde el relevo de mando en Israel.",
+            "que_paso": "Al menos 18 palestinos fallecieron este viernes en Gaza en ataques aéreos y de artillería israelíes, registrando la jornada más letal desde la asunción del primer ministro Gadi Eisenkot. Siete integrantes de la familia Al-Khalili perecieron en una vivienda de Ciudad de Gaza, mientras otros bombardeos afectaron Deir al Balah, Jabaliya y Zawaida. Las autoridades militares israelíes señalaron haber atacado objetivos de milicianos, en tanto que los equipos sanitarios de la Franja denunciaron la muerte de civiles y menores.",
+            "por_que": "Las acciones responden a la directriz del Gobierno de Eisenkot de combatir a Hamás y fijar un límite para su desarme integral en el enclave.",
+            "antecedentes": "Pese al cese del fuego pactado en octubre de 2025 tras dos años de conflicto, las operaciones intermitentes continúan en Gaza y elevan las víctimas a más de 75.000 fallecidos.",
+            "actores": "El Ejecutivo israelí persigue la eliminación del mando islamista; las facciones gazatíes denuncian crímenes contra la población; las organizaciones humanitarias alertan sobre el colapso hospitalario y sanitario.",
+            "importancia": "La reanudación constante de los ataques pone en evidencia la fragilidad del cese de hostilidades y disipa las esperanzas de una estabilización duradera en el frente palestino-israelí.",
+            "consecuencias": "La devastación prolonga la crisis humanitaria, encarece la reconstrucción civil, debilita las iniciativas multilaterales de paz y genera crecientes tensiones con la comunidad internacional y agencias de la ONU.",
+            "que_observar": "Será clave constatar la postura de los mediadores internacionales frente al plazo del 15 de abril fijado para el desarme de Hamás y la capacidad del sistema médico gazatí ante la continua afluencia de heridos.",
+            "seguimiento": {
+              "proceso_id": "cambio-gobierno-israel-eisenkot",
+              "es_continuacion": true,
+              "antes_sabiamos": "Eisenkot asumió con el compromiso de doblegar a Hamás, mientras continuaban los bombardeos diarios en la Franja de Gaza.",
+              "novedad": "Ataques de Año Nuevo mataron a 18 personas, registrando una de las cifras diarias más altas bajo el nuevo Gobierno israelí y superando el centenar de muertes en su mandato.",
+              "que_cambio": "Se debilita todavía más el frágil alto el fuego mientras Defensa ratifica el 15 de abril como límite temporal para el desarme miliciano.",
+              "incierto": "Si las presiones externas detendrán una escalada a gran escala antes del vencimiento del plazo fijado.",
+              "proximo_hito": "El cumplimiento de la fecha límite para el desarme de Hamás el 15 de abril de 2027."
+            },
+            "imagen_wikipedia": "Gadi Eizenkot",
+            "fuentes": [
+              "F048",
+              "F077"
+            ]
+          }
+        ]
+      },
+      "problemas": [
+        "Verificación de datos — tres_grandes_noticias[0]: «Miguel Díaz-Canel rechaza la ofensiva como una calumnia» → La fuente F029 señala que Díaz-Canel calificó el ataque de Estados Unidos como un «crimen internacional» («international crime»), no como una calumnia. (contradicha). Corrige según las fuentes citadas o elimina la afirmación.",
+        "Verificación de datos — tres_grandes_noticias[2]: «registrando la jornada más letal desde la asunción del primer ministro Gadi Eisenkot» → La fuente F048 indica que fue «una de las jornadas más mortíferas» («one of the deadliest days») desde la llegada del nuevo Gobierno, no la más letal en términos absolutos. (contradicha). Corrige según las fuentes citadas o elimina la afirmación."
+      ]
+    },
+    "local": {
+      "estado": "aprobado",
+      "correcciones": 0,
+      "intentos": 1,
+      "modelo": "gemini-3.8-flash",
+      "contenido": {
+        "washington_y_alrededores": {
+          "noticias_dmv": [
+            {
+              "tema": "Empleo público y relaciones laborales",
+              "titular": "Acuerdo salarial trienal entre Maryland y el sindicato AFSCME",
+              "resumen": "El estado de Maryland y el sindicato AFSCME Council 3 alcanzaron un acuerdo preliminar de tres años que beneficiará a 25.000 empleados públicos. El convenio prevé incrementos salariales significativos, protocolos reforzados de salud y seguridad laboral, y salvaguardas frente a cesantías.",
+              "fuentes": [
+                "F096"
+              ]
+            },
+            {
+              "tema": "Gobierno local y transición municipal",
+              "titular": "Designaciones de gabinete antes de la asunción en Washington D.C.",
+              "resumen": "La alcaldesa electa de Washington D.C., Janeese Lewis George, designó a Andi Lipstein Fristedt al frente de Salud y Servicios Humanos, a Sunny Patel en Salud Conductual y a Brian Shearer en Seguros, Valores y Banca, previo a su asunción de este sábado.",
+              "fuentes": [
+                "F159"
+              ]
+            },
+            {
+              "tema": "Seguridad ciudadana y estadísticas judiciales",
+              "titular": "Montgomery reporta descenso en la cifra de homicidios durante 2026",
+              "resumen": "El condado de Montgomery registró 20 homicidios en 2026, una disminución respecto a los 24 computados en 2025. El jefe interino de policía, David McBain, informó que 17 casos ya fueron esclarecidos y que al menos 12 muertes derivaron de heridas por arma de fuego.",
+              "fuentes": [
+                "F099"
+              ]
+            }
+          ],
+          "en_el_barrio": []
+        },
+        "rincon_millonario": {
+          "resumen": "River Plate avanza en negociaciones para reforzar su plantel mientras se prepara para el amistoso ante Inter Miami con entradas agotadas. En Europa, se evalúa el futuro inmediato de Franco Mastantuono.",
+          "items": [
+            {
+              "protagonista": "Álvaro Montoro",
+              "estado": "Confirmado",
+              "titular": "Oferta formal por el atacante Álvaro Montoro",
+              "detalle": "River Plate presentó una propuesta de 10 millones de dólares a Botafogo para adquirir una fracción mayoritaria de los derechos económicos del atacante de 19 años, subcampeón mundial Sub 20 con Argentina, tras el reciente descenso de la entidad de Río de Janeiro.",
+              "fuentes": [
+                "F211"
+              ]
+            },
+            {
+              "protagonista": "Mateo Retegui",
+              "estado": "Rumor",
+              "titular": "Gestiones para incorporar a préstamo a Mateo Retegui",
+              "detalle": "La dirigencia millonaria gestiona un préstamo anual con opción de compra ante Al Qadsiah por el delantero ítalo-argentino, quien compartió en redes sociales un mensaje enigmático mientras el cuadro saudí evalúa la propuesta para el inicio de la temporada 2027.",
+              "fuentes": [
+                "F217"
+              ]
+            },
+            {
+              "protagonista": "Franco Mastantuono",
+              "estado": "Especulación",
+              "titular": "Real Madrid evalúa el retorno anticipado de Franco Mastantuono",
+              "detalle": "El club español analiza interrumpir anticipadamente el préstamo del mediocampista de 19 años en la Fiorentina debido a la grave lesión de Endrick. Paralelamente, el representante del exjugador de River ya ha recibido cuatro ofrecimientos de cesión semestral de otras entidades.",
+              "fuentes": [
+                "F203"
+              ]
+            },
+            {
+              "protagonista": "Lionel Messi",
+              "estado": "Confirmado",
+              "titular": "Entradas agotadas para recibir a Inter Miami en Núñez",
+              "detalle": "Los simpatizantes de River Plate agotaron la totalidad de las localidades del estadio Monumental para presenciar el amistoso del martes 19 de enero ante el Inter Miami de Lionel Messi, que constituirá el primer encuentro del cuadro dirigido por Leonardo Ponzio en Núñez.",
+              "fuentes": [
+                "F115"
+              ]
+            }
+          ]
+        }
+      },
+      "aprobado": "2027-01-01T14:09:29-05:00"
+    }
+  },
+  "avisos": [],
+  "retirados": [],
+  "fuentes_rss_ok": 29
+}
