@@ -1,102 +1,78 @@
 {
   "fecha": "2027-01-01",
-  "ejecuciones": 1,
-  "llamadas": 9,
+  "ejecuciones": 2,
+  "llamadas": 11,
   "bloques": {
     "grandes": {
       "estado": "fallido",
       "correcciones": 3,
-      "intentos": 4,
+      "intentos": 5,
       "modelo": "gemini-3.8-flash",
       "borrador": {
         "tres_grandes_noticias": [
           {
-            "categoria": "Geopolítica",
-            "antetitulo": "Crisis militar en el Caribe",
-            "titular": "Cuba exhibe drones de corto alcance tras el bombardeo y la inteligencia estadounidense descarta un ataque inminente",
-            "bajada": "La Habana abrió a la prensa la base Granma asegurando que sus equipos son defensivos, mientras informes de inteligencia en Washington admiten que no había indicios de una ofensiva inmediata contra territorio norteamericano.",
-            "que_paso": "Las autoridades de Cuba abrieron a la prensa la base Granma bombardeada por Washington. Su director, el capitán Lázaro Hernández Gómez, sostuvo que los drones albergados poseen motores eléctricos y diez kilómetros de alcance con fines defensivos. A la par, jefes de inteligencia de Estados Unidos enviaron un informe al Congreso detallando la producción de aeronaves no tripuladas en la isla, aunque admitieron carecer de pruebas sobre un ataque inminente.",
-            "por_que": "La inspección busca desmentir las afirmaciones de Donald Trump, quien justificó el bombardeo asegurando que las instalaciones fabricaban armas ofensivas que amenazaban directamente a su país.",
-            "antecedentes": "El 28 de diciembre, Estados Unidos atacó la zona portuaria de La Habana en su primera ofensiva directa contra la isla desde 1961, provocando la ruptura diplomática total entre ambos gobiernos.",
-            "actores": "Miguel Díaz-Canel rechaza la ofensiva como una calumnia; la Casa Blanca defiende las incursiones y las agencias de espionaje estadounidenses matizan el peligro inmediato.",
-            "importancia": "La inexistencia de pruebas sobre una amenaza inminente debilita el argumento de la administración norteamericana y agudiza el debate legal sobre el uso unilateral del poder militar exterior.",
-            "consecuencias": "El episodio intensifica la tensión regional, perpetúa la movilización de baterías antiaéreas en la capital cubana y anticipa fuertes choques institucionales en los comités parlamentarios de Washington.",
-            "que_observar": "Conviene observar el escrutinio de los comités legislativos sobre los informes desclasificados de inteligencia, las respuestas diplomáticas de Pekín y Moscú ante los señalamientos de cooperación militar, y las determinaciones operativas del Pentágono en el mar Caribe.",
-            "seguimiento": {
-              "proceso_id": "tension-eeuu-cuba",
-              "es_continuacion": true,
-              "antes_sabiamos": "Estados Unidos bombardeó astilleros en La Habana alegando una amenaza de drones cubanos, mientras un análisis de la CIA ponía en duda su alcance balístico.",
-              "novedad": "Cuba mostró drones eléctricos de diez kilómetros de alcance y la inteligencia estadounidense reconoció formalmente ante el Congreso la falta de pruebas sobre un ataque inminente.",
-              "que_cambio": "El argumento oficial del Ejecutivo pierde respaldo factual, lo que anticipa una fuerte controversia en el Capitolio.",
-              "incierto": "Si el Ejecutivo estadounidense emprenderá nuevas acciones unilaterales ante el inminente cambio de mayorías parlamentarias.",
-              "proximo_hito": "El traspaso de mando parlamentario en el Congreso de Estados Unidos el 3 de enero de 2027."
-            },
-            "imagen_wikipedia": "Havana",
-            "fuentes": [
-              "F023",
-              "F029"
-            ]
-          },
-          {
-            "categoria": "Geopolítica",
-            "antetitulo": "Tensión en Oriente Medio",
-            "titular": "Londres evacúa a sus diplomáticos de Teherán ante el temor a nuevos ataques militares de Washington",
-            "bajada": "El Reino Unido retiró temporalmente a su delegación por precaución, mientras Trump mantiene advertencias contra Irán y Teherán convoca a cancilleres de la región.",
-            "que_paso": "El Reino Unido retiró temporalmente a su personal diplomático de Teherán como precaución ante el riesgo de nuevos ataques militares estadounidenses. La decisión se produjo mientras el presidente Donald Trump evalúa opciones operativas contra la república islámica. En declaraciones en Florida, Trump manifestó que no hay nada inminente, pero acusó al país de portarse mal. El canciller iraní Abbas Araghchi respondió que sus fuerzas están preparadas para la guerra y anunció consultas diplomáticas de seguridad con ministros regionales.",
-            "por_que": "La escalada obedece al fracaso de las vías diplomáticas, a las agresiones a buques comerciales en Ormuz y al bloqueo naval impuesto por Washington.",
-            "antecedentes": "El conflicto armado estalló en febrero de 2026 tras bombardeos conjuntos de Estados Unidos e Israel que causaron la muerte de Alí Jamenei, extendiendo la violencia por la región.",
-            "actores": "La Casa Blanca evalúa golpes militares preventivos; Teherán apela a una alianza regional con Turquía, Arabia Saudita y Qatar; Londres prioriza la seguridad de sus funcionarios en la zona.",
-            "importancia": "Cualquier repunte bélico compromete el suministro de hidrocarburos a través de una arteria vital del comercio mundial, acelerando la inestabilidad de los mercados de deuda soberana e hidrocarburos.",
-            "consecuencias": "Las tensiones mantienen los precios del crudo elevados, restringen el margen fiscal de economías importadoras e incrementan los riesgos de una intervención abierta con repercusiones en la inflación global.",
-            "que_observar": "Habrá que seguir el desarrollo de la reunión de cancilleres del domingo en Teherán, la posición del nuevo liderazgo en el Congreso estadounidense y posibles movimientos navales adicionales en el estrecho.",
+            "categoria": "Geopolítica y Seguridad",
+            "antetitulo": "Tensión en Oriente Próximo",
+            "titular": "Londres repliega a sus diplomáticos de Teherán ante la amenaza de nuevos bombardeos estadounidenses",
+            "bajada": "Trump modera el tono y descarta una acción inminente tras contactar con Israel, mientras Irán convoca una cumbre regional y advierte de que responderá a cualquier ataque.",
+            "que_paso": "El Reino Unido evacuó de forma preventiva y temporal a su personal diplomático de Irán ante el creciente temor a una nueva ofensiva militar de Estados Unidos. En paralelo, Donald Trump afirmó en Mar-a-Lago que Teherán «se porta mal», aunque descartó ataques inminentes tras consultar con sus asesores de seguridad y con Israel.",
+            "por_que": "La medida británica responde a informes de inteligencia sobre posibles bombardeos estadounidenses, mientras Teherán endureció su retórica y anunció una reunión de urgencia con cancilleres de Arabia Saudita, Turquía, Egipto, Qatar y Pakistán para consolidar respaldos regionales.",
+            "antecedentes": "El enfrentamiento militar abierto comenzó en febrero de 2026 tras bombardeos conjuntos de Washington y Tel Aviv. Pese a un cese del fuego pactado en junio, el pacto naufragó rápidamente y derivó en un bloqueo naval de puertos iraníes y hostigamientos en el estrecho de Ormuz.",
+            "actores": "La Casa Blanca y el gobierno israelí buscan neutralizar la capacidad disuasoria persa; Teherán, liderado por el canciller Abbas Araqchí, intenta romper el cerco diplomático mediante alianzas regionales.",
+            "importancia": "La evacuación diplomática europea eleva al máximo la percepción de riesgo bélico en una arteria crítica para el comercio de hidrocarburos.",
+            "consecuencias": "El crudo y los bonos soberanos mantienen primas de riesgo elevadas, lo que amenaza con encarecer los costes de refinanciación fiscal y las facturas domésticas de energía.",
+            "que_observar": "La cumbre de cancilleres convocada para el domingo en Teherán y eventuales movimientos tácticos navales estadounidenses en el golfo Pérsico.",
             "seguimiento": {
               "proceso_id": "conflicto-eeuu-iran-ormuz",
               "es_continuacion": true,
-              "antes_sabiamos": "Trump evaluaba nuevas incursiones contra Irán y Araghchi declaraba a sus fuerzas en alerta máxima frente al bloqueo en Ormuz.",
-              "novedad": "Londres evacua preventivamente a su personal consular y Trump señala que no hay acciones inminentes aunque acusa a Irán de mal comportamiento.",
-              "que_cambio": "La medida británica confirma la gravedad del riesgo operativo en el terreno y Teherán intenta coordinar un escudo diplomático regional.",
-              "incierto": "Si la iniciativa diplomática regional logrará desactivar los planes de bombardeo antes de la instalación del nuevo Congreso en Estados Unidos.",
-              "proximo_hito": "La reunión de cancilleres en Teherán este fin de semana y la sesión inaugural del Congreso en Washington."
+              "antes_sabiamos": "Washington evaluaba nuevos ataques contra Teherán mientras el petróleo y los rendimientos soberanos repuntaban ante la parálisis en el estrecho de Ormuz.",
+              "novedad": "El Reino Unido retiró preventivamente a sus diplomáticos de Teherán, mientras Donald Trump aseguró que no hay ataques inminentes e Irán convocó a cancilleres de la región.",
+              "que_cambio": "La alerta de seguridad escala al nivel diplomático europeo, mientras la tensión se traslada al diálogo regional de seguridad previsto en Teherán.",
+              "incierto": "Si los contactos diplomáticos regionales frenarán una reactivación de bombardeos estadounidenses a gran escala.",
+              "proximo_hito": "La reunión de ministros de Asuntos Exteriores de la región en Teherán este domingo."
             },
-            "imagen_wikipedia": "Abbas Araghchi",
+            "imagen_wikipedia": "Strait of Hormuz",
             "fuentes": [
               "F001",
+              "F026",
               "F030",
-              "F161"
+              "F161",
+              "F171"
             ]
           },
           {
-            "categoria": "Conflicto",
-            "antetitulo": "Hostilidades en Oriente Medio",
-            "titular": "Ataques israelíes causan 18 muertos en Gaza en una de las jornadas más mortíferas bajo el Ejecutivo de Eisenkot",
-            "bajada": "Los bombardeos contra Al Tuffah y Deir al Balah acabaron con siete miembros de una familia y elevaron el balance a más de un centenar de víctimas desde el relevo de mando en Israel.",
-            "que_paso": "Al menos 18 palestinos fallecieron este viernes en Gaza en ataques aéreos y de artillería israelíes, registrando la jornada más letal desde la asunción del primer ministro Gadi Eisenkot. Siete integrantes de la familia Al-Khalili perecieron en una vivienda de Ciudad de Gaza, mientras otros bombardeos afectaron Deir al Balah, Jabaliya y Zawaida. Las autoridades militares israelíes señalaron haber atacado objetivos de milicianos, en tanto que los equipos sanitarios de la Franja denunciaron la muerte de civiles y menores.",
-            "por_que": "Las acciones responden a la directriz del Gobierno de Eisenkot de combatir a Hamás y fijar un límite para su desarme integral en el enclave.",
-            "antecedentes": "Pese al cese del fuego pactado en octubre de 2025 tras dos años de conflicto, las operaciones intermitentes continúan en Gaza y elevan las víctimas a más de 75.000 fallecidos.",
-            "actores": "El Ejecutivo israelí persigue la eliminación del mando islamista; las facciones gazatíes denuncian crímenes contra la población; las organizaciones humanitarias alertan sobre el colapso hospitalario y sanitario.",
-            "importancia": "La reanudación constante de los ataques pone en evidencia la fragilidad del cese de hostilidades y disipa las esperanzas de una estabilización duradera en el frente palestino-israelí.",
-            "consecuencias": "La devastación prolonga la crisis humanitaria, encarece la reconstrucción civil, debilita las iniciativas multilaterales de paz y genera crecientes tensiones con la comunidad internacional y agencias de la ONU.",
-            "que_observar": "Será clave constatar la postura de los mediadores internacionales frente al plazo del 15 de abril fijado para el desarme de Hamás y la capacidad del sistema médico gazatí ante la continua afluencia de heridos.",
+            "categoria": "Conflicto y Seguridad",
+            "antetitulo": "Crisis en Oriente Próximo",
+            "titular": "Una oleada de ataques israelíes deja al menos 18 muertos en Gaza en la jornada más letal del mandato de Eisenkot",
+            "bajada": "El cese del fuego suscrito en 2025 se debilita mientras el Gobierno israelí reitera su exigencia de desarmar a las milicias antes del plazo fijado para abril.",
+            "que_paso": "Una oleada de bombardeos y disparos de artillería israelíes provocó la muerte de al menos 18 palestinos en la Franja de Gaza durante el primer día de 2027. El ataque, que destruyó una vivienda en Ciudad de Gaza y dejó víctimas en Deir al Balah y Nuseirat, representa la jornada más mortífera desde la llegada al poder del primer ministro Gadi Eisenkot.",
+            "por_que": "El Ejército israelí sostuvo que los bombardeos se dirigieron contra milicianos, en medio de la advertencia del ministro de Defensa, Avigdor Lieberman, de que la Franja afronta un plazo límite hasta el 15 de abril para el desarme total de Hamás.",
+            "antecedentes": "Pese al alto el fuego pactado en octubre de 2025 que permitió la liberación de rehenes, los choques nunca cesaron del todo. Desde que Eisenkot asumió el cargo el pasado 10 de diciembre, más de un centenar de personas han muerto en el enclave.",
+            "actores": "El Ejecutivo de coalición liderado por Eisenkot busca erradicar la presencia armada en Gaza; las facciones palestinas denuncian una violación sistemática de la tregua.",
+            "importancia": "La reactivación de los ataques a gran escala confirma la fragilidad terminal del cese del fuego y amenaza con arrastrar a la región a una conflagración simultánea con Irán.",
+            "consecuencias": "El empeoramiento de la catástrofe humanitaria incrementa las necesidades de auxilio multilateral, mientras los costos de reconstrucción y seguridad elevan el déficit fiscal del Estado israelí.",
+            "que_observar": "La respuesta de los mediadores internacionales frente a las incursiones y las decisiones operativas del Consejo de Seguridad Nacional israelí.",
             "seguimiento": {
               "proceso_id": "cambio-gobierno-israel-eisenkot",
               "es_continuacion": true,
-              "antes_sabiamos": "Eisenkot asumió con el compromiso de doblegar a Hamás, mientras continuaban los bombardeos diarios en la Franja de Gaza.",
-              "novedad": "Ataques de Año Nuevo mataron a 18 personas, registrando una de las cifras diarias más altas bajo el nuevo Gobierno israelí y superando el centenar de muertes en su mandato.",
-              "que_cambio": "Se debilita todavía más el frágil alto el fuego mientras Defensa ratifica el 15 de abril como límite temporal para el desarme miliciano.",
-              "incierto": "Si las presiones externas detendrán una escalada a gran escala antes del vencimiento del plazo fijado.",
-              "proximo_hito": "El cumplimiento de la fecha límite para el desarme de Hamás el 15 de abril de 2027."
+              "antes_sabiamos": "Ataques de artillería en Ciudad de Gaza continuaban de forma esporádica bajo el mandato de Eisenkot pese al frágil alto el fuego en vigor.",
+              "novedad": "Ataques israelíes causaron al menos 18 muertes en Gaza este 1 de enero, marcando el día con más víctimas desde que asumió el nuevo Ejecutivo.",
+              "que_cambio": "Las víctimas mortales palestinas bajo el nuevo Gobierno superaron el centenar, consolidando una erosión severa de la tregua de 2025.",
+              "incierto": "Si las presiones diplomáticas de Washington evitarán una reanudación generalizada de hostilidades terrestres antes de la fecha límite de abril.",
+              "proximo_hito": "El vencimiento del ultimátum del 15 de abril para el desarme de Hamás fijado por Defensa."
             },
-            "imagen_wikipedia": "Gadi Eizenkot",
+            "imagen_wikipedia": "Gadi Eisenkot",
             "fuentes": [
               "F048",
-              "F077"
+              "F077",
+              "F116",
+              "F120"
             ]
           }
         ]
       },
       "problemas": [
-        "Verificación de datos — tres_grandes_noticias[0]: «Miguel Díaz-Canel rechaza la ofensiva como una calumnia» → La fuente F029 señala que Díaz-Canel calificó el ataque de Estados Unidos como un «crimen internacional» («international crime»), no como una calumnia. (contradicha). Corrige según las fuentes citadas o elimina la afirmación.",
-        "Verificación de datos — tres_grandes_noticias[2]: «registrando la jornada más letal desde la asunción del primer ministro Gadi Eisenkot» → La fuente F048 indica que fue «una de las jornadas más mortíferas» («one of the deadliest days») desde la llegada del nuevo Gobierno, no la más letal en términos absolutos. (contradicha). Corrige según las fuentes citadas o elimina la afirmación."
+        "Verificación de datos — tres_grandes_noticias[1]: «representa la jornada más mortífera desde la llegada al poder del primer ministro Gadi Eisenkot» → La fuente F048 señala que fue «una de las jornadas más mortíferas» («one of the deadliest days») desde la toma de posesión del nuevo gobierno, no la más mortífera. (contradicha). Corrige según las fuentes citadas o elimina la afirmación."
       ]
     },
     "local": {
@@ -179,7 +155,11 @@
       "aprobado": "2027-01-01T14:09:29-05:00"
     }
   },
-  "avisos": [],
-  "retirados": [],
+  "avisos": [
+    "Se retiraron 1 grandes noticias que no superaron la verificación."
+  ],
+  "retirados": [
+    "tres_grandes_noticias[1] «Cuba admite la producción de drones defensivos mientras la inteligenci»: cifras no presentes en las fuentes citadas: ['28']. Elimínalas o cita la fuente que las contiene."
+  ],
   "fuentes_rss_ok": 29
 }

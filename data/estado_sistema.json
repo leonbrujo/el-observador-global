@@ -13,7 +13,7 @@
     "2026-12-29": 1,
     "2026-12-30": 1,
     "2026-12-31": 1,
-    "2027-01-01": 1
+    "2027-01-01": 2
   },
   "historial": [
     {
@@ -5388,8 +5388,15 @@
         ]
       },
       "llamadas_hoy": 9
+    },
+    {
+      "momento": "2027-01-01T19:50:47-05:00",
+      "fecha_edicion": "2027-01-01",
+      "resultado": "en_curso",
+      "detalle": "Bloques sin aprobar tras agotar correcciones: ['grandes', 'otras', 'sintesis']. Verificación de datos — tres_grandes_noticias[1]: «representa la jornada más mortífera desde la llegada al poder del primer ministro Gadi Eisenkot» → La fuente F048 señala que fue «una de las jornadas más mortíferas» («one of the deadliest days») desde la toma de posesión del nuevo gobierno, no la más mortífera. (contradicha). Corrige según las fuentes citadas o elimina la afirmación.",
+      "llamadas_hoy": 11
     }
   ],
-  "ultima_ejecucion": "2027-01-01T14:09:29-05:00",
+  "ultima_ejecucion": "2027-01-01T19:50:47-05:00",
   "ultimo_resultado": "en_curso"
 }
